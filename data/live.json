@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:37:09+01:00",
+  "generatedAt": "2026-11-30T19:54:24+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -18,20 +18,19 @@
   },
   "matches": [
     {
-      "id": "19713843",
-      "matchId": "odense-nordsjaelland",
-      "sportmonksId": 19713843,
-      "home": "Odense BK",
-      "away": "Nordsjælland",
+      "id": "19746539",
+      "sportmonksId": 19746539,
+      "home": "Beşiktaş",
+      "away": "Galatasaray",
       "kickoffParis": "19:00",
       "kickoffIso": "2026-11-30T19:00:00+01:00",
-      "country": "Danemark",
-      "countryCode": "DK",
-      "league": "Superliga",
-      "venue": "Nature Energy Park",
-      "status": "LIVE",
-      "stateLabel": "36ʹ",
-      "minute": 36,
+      "country": "—",
+      "countryCode": "",
+      "league": "Super Lig",
+      "venue": "Beşiktaş Stadium",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
       "score": {
         "home": 1,
         "away": 1
@@ -42,120 +41,156 @@
       },
       "stats": {
         "corners": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsOffTarget": {
           "away": 3,
           "home": 3
         },
-        "shotsOffTarget": {
-          "away": 0,
-          "home": 1
-        },
         "shotsTotal": {
-          "away": 6,
-          "home": 1
+          "away": 7,
+          "home": 6
         },
         "attacks": {
-          "away": 39,
-          "home": 30
+          "away": 48,
+          "home": 44
         },
         "dangerousAttacks": {
-          "away": 21,
-          "home": 18
+          "away": 19,
+          "home": 12
         },
         "possession": {
-          "away": 52,
-          "home": 48
+          "away": 54,
+          "home": 46
         },
         "shotsInsideBox": {
-          "away": 3,
-          "home": 0
+          "away": 4,
+          "home": 6
         },
         "shotsOutsideBox": {
           "away": 3,
-          "home": 1
+          "home": 0
+        },
+        "offsides": {
+          "away": 0,
+          "home": 3
         },
         "goals": {
           "away": 1,
           "home": 1
         },
         "fouls": {
-          "away": 2,
-          "home": 6
+          "away": 8,
+          "home": 11
         },
         "saves": {
-          "away": 0,
-          "home": 3
+          "away": 2,
+          "home": 1
         },
         "shotsBlocked": {
           "away": 2,
           "home": 0
         },
+        "assists": {
+          "away": 0,
+          "home": 1
+        },
         "yellowCards": {
           "away": 1,
-          "home": 0
+          "home": 1
         },
         "shotsOnTarget": {
-          "away": 4,
-          "home": 0
+          "away": 2,
+          "home": 3
         }
       },
       "events": [
         {
-          "id": 158845875,
-          "type": "own-goal",
-          "typeId": 15,
-          "team": "home",
-          "player": "Noah Markmann",
+          "id": 158845927,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Barış Alper Yılmaz",
           "relatedPlayer": null,
-          "minute": 7,
+          "minute": 17,
           "extraMinute": null,
-          "minuteLabel": "7",
-          "result": "1-0",
-          "info": "Own Goal",
-          "addition": "1st Own Goal"
+          "minuteLabel": "17",
+          "result": "0-1",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
         },
         {
-          "id": 158846057,
+          "id": 158845943,
           "type": "yellow",
           "typeId": 19,
           "team": "away",
-          "player": "Mark Brink",
+          "player": "Wilfried Singo",
           "relatedPlayer": null,
-          "minute": 31,
+          "minute": 19,
           "extraMinute": null,
-          "minuteLabel": "31",
+          "minuteLabel": "19",
           "result": null,
           "info": "Foul",
           "addition": "1st Yellowcard"
         },
         {
-          "id": 158846160,
+          "id": 158846054,
           "type": "goal",
           "typeId": 14,
-          "team": "away",
-          "player": "Ibrahim Adel",
-          "relatedPlayer": null,
-          "minute": 36,
+          "team": "home",
+          "player": "Dušan Vlahović",
+          "relatedPlayer": "Orkun Kökçü",
+          "minute": 31,
           "extraMinute": null,
-          "minuteLabel": "36",
+          "minuteLabel": "31",
           "result": "1-1",
           "info": "Right foot shot",
-          "addition": "1st Goal"
+          "addition": "2nd Goal"
+        },
+        {
+          "id": 158846361,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Salih Özcan",
+          "relatedPlayer": null,
+          "minute": 41,
+          "extraMinute": null,
+          "minuteLabel": "41",
+          "result": null,
+          "info": "Persistent fouling",
+          "addition": "2nd Yellowcard"
         }
       ],
       "suggestions": [
         {
           "market": "FIRST_SCORER",
-          "label": "Premier buteur : Noah Markmann (Odense BK)",
-          "pick": "Noah Markmann",
+          "label": "Premier buteur : Barış Alper Yılmaz (Galatasaray)",
+          "pick": "Barış Alper Yılmaz",
           "confidence": "Élevée",
-          "reason": "But enregistré à la 7e minute (contre son camp). Donnée issue des événements du match, non inventée."
+          "reason": "But enregistré à la 17e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 1–1."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Nordsjælland",
+          "label": "Prochain but le plus probable : Galatasaray",
           "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 48–52, tirs cadrés 0–4, tirs 1–6, attaques dangereuses 18–21). Aucun chiffre n'a été inventé."
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 46–54, tirs cadrés 3–2, tirs 6–7, attaques dangereuses 12–19). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
@@ -173,10 +208,10 @@
         },
         {
           "market": "OU",
-          "label": "Plus de 3,5 buts",
-          "pick": "O3.5",
+          "label": "Plus de 2,5 buts",
+          "pick": "O2.5",
           "confidence": "Élevée",
-          "reason": "Rythme observé : 2 but(s) en 36 minutes, projection d'environ 5,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "reason": "Rythme observé : 2 but(s) en 45 minutes, projection d'environ 4,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
         },
         {
           "market": "BTTS",
@@ -186,88 +221,276 @@
           "reason": "Score 1–1."
         },
         {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Score actuel 1–1 à la 36e minute (9 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) avant la pause."
-        },
-        {
           "market": "TEAM_OU",
-          "label": "Odense BK : plus de 0,5 buts (déjà atteint)",
+          "label": "Beşiktaş : plus de 0,5 buts (déjà atteint)",
           "pick": "home:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Odense BK."
+          "reason": "Déjà 1 but(s) pour Beşiktaş."
         },
         {
           "market": "TEAM_OU",
-          "label": "Odense BK : plus de 1,5 buts",
-          "pick": "home:O1.5",
-          "confidence": "Moyenne",
-          "reason": "Odense BK a 1 but(s) à la 36e, projection d'environ 2,5."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Nordsjælland : plus de 0,5 buts (déjà atteint)",
+          "label": "Galatasaray : plus de 0,5 buts (déjà atteint)",
           "pick": "away:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Nordsjælland."
+          "reason": "Déjà 1 but(s) pour Galatasaray."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 2,5 cartons",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
+        }
+      ]
+    },
+    {
+      "id": "19629520",
+      "matchId": "lillestrom-hamkam",
+      "sportmonksId": 19629520,
+      "home": "Lillestrøm",
+      "away": "HamKam",
+      "kickoffParis": "19:00",
+      "kickoffIso": "2026-11-30T19:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Eliteserien",
+      "venue": "Åråsen Stadion",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "htScore": {
+        "home": 1,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 0,
+          "home": 6
+        },
+        "shotsOffTarget": {
+          "away": 6,
+          "home": 2
+        },
+        "shotsTotal": {
+          "away": 8,
+          "home": 6
+        },
+        "attacks": {
+          "away": 46,
+          "home": 38
+        },
+        "dangerousAttacks": {
+          "away": 25,
+          "home": 25
+        },
+        "possession": {
+          "away": 37,
+          "home": 63
+        },
+        "shotsInsideBox": {
+          "away": 5,
+          "home": 3
+        },
+        "shotsOutsideBox": {
+          "away": 3,
+          "home": 3
+        },
+        "goals": {
+          "away": 0,
+          "home": 1
+        },
+        "fouls": {
+          "away": 8,
+          "home": 6
+        },
+        "saves": {
+          "away": 0,
+          "home": 2
+        },
+        "shotsBlocked": {
+          "away": 0,
+          "home": 3
+        },
+        "assists": {
+          "away": 0,
+          "home": 1
+        },
+        "yellowCards": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 2,
+          "home": 1
+        }
+      },
+      "events": [
+        {
+          "id": 158845936,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Thomas Lehne Olsen",
+          "relatedPlayer": "Gustav Nordh",
+          "minute": 18,
+          "extraMinute": null,
+          "minuteLabel": "18",
+          "result": "1-0",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        },
+        {
+          "id": 158845946,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Loris Mettler",
+          "relatedPlayer": "Patrick Metcalfe",
+          "minute": 18,
+          "extraMinute": null,
+          "minuteLabel": "18",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
+        },
+        {
+          "id": 158845947,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "H. Opsahl",
+          "relatedPlayer": "F. Sjølstad",
+          "minute": 18,
+          "extraMinute": null,
+          "minuteLabel": "18",
+          "result": null,
+          "info": null,
+          "addition": "2nd Substitution"
+        },
+        {
+          "id": 158846231,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Sturla Ottesen",
+          "relatedPlayer": null,
+          "minute": 37,
+          "extraMinute": null,
+          "minuteLabel": "37",
+          "result": null,
+          "info": "Foul",
+          "addition": "1st Yellowcard"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Thomas Lehne Olsen (Lillestrøm)",
+          "pick": "Thomas Lehne Olsen",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 18e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Lillestrøm",
+          "pick": "1",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 1–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : HamKam",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 63–37, tirs cadrés 1–2, tirs 6–8, corners 6–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "HamKam (mené) marque encore",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "HamKam est mené 1–0 à la 45e minute et les statistiques disponibles lui sont favorables (possession 63–37, tirs cadrés 1–2, tirs 6–8, corners 6–0)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (HamKam revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. HamKam est mené 1–0 à la 45e minute et les statistiques disponibles lui sont favorables (possession 63–37, tirs cadrés 1–2, tirs 6–8, corners 6–0)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de HamKam",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). HamKam est mené 1–0 à la 45e minute et les statistiques disponibles lui sont favorables (possession 63–37, tirs cadrés 1–2, tirs 6–8, corners 6–0)."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–0 (1 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 1 but(s) en 45 minutes, projection d'environ 2,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "HamKam n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
-          "label": "Nordsjælland : plus de 1,5 buts",
-          "pick": "away:O1.5",
-          "confidence": "Moyenne",
-          "reason": "Nordsjælland a 1 but(s) à la 36e, projection d'environ 2,5."
+          "label": "Lillestrøm : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Lillestrøm."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 8,5 corners",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 3–3 (total 6) à la 36e, projection d'environ 15,0."
+          "reason": "Corners actuels 6–0 (total 6) à la 45e, projection d'environ 12,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners",
           "pick": "O9.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 3–3 (total 6) à la 36e, projection d'environ 15,0."
+          "reason": "Corners actuels 6–0 (total 6) à la 45e, projection d'environ 12,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners",
           "pick": "O10",
           "confidence": "Élevée",
-          "reason": "Corners actuels 3–3 (total 6) à la 36e, projection d'environ 15,0."
+          "reason": "Corners actuels 6–0 (total 6) à la 45e, projection d'environ 12,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners",
           "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 3–3 (total 6) à la 36e, projection d'environ 15,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 3–3 (total 6) à la 36e, projection d'environ 15,0."
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 6–0 (total 6) à la 45e, projection d'environ 12,0."
         }
       ],
       "picks": [
@@ -277,26 +500,17 @@
           "bundleTitle": "Top Tip IA du jour",
           "label": "Plus de 1,5 buts",
           "market": "O1.5",
-          "odds": 1.14,
-          "status": "won"
+          "odds": 1.16,
+          "status": "pending"
         },
         {
           "source": "ticket",
-          "bundleId": "t2",
-          "bundleTitle": "Ultra-safe 2 — Mixte buts",
-          "label": "Les deux équipes marquent : oui",
-          "market": "BTTS",
-          "odds": 1.5,
-          "status": "won"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t3",
-          "bundleTitle": "Ultra-safe 3 — Buts (plus de 1,5 / BTTS / plus de 2,5)",
-          "label": "Les deux équipes marquent : oui",
-          "market": "BTTS",
-          "odds": 1.5,
-          "status": "won"
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Buts et doubles chances",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
         },
         {
           "source": "ticket",
@@ -304,8 +518,8 @@
           "bundleTitle": "Dernier ticket du soir",
           "label": "Plus de 1,5 buts",
           "market": "O1.5",
-          "odds": 1.14,
-          "status": "won"
+          "odds": 1.16,
+          "status": "pending"
         }
       ]
     },
@@ -322,8 +536,8 @@
       "league": "Serie A",
       "venue": "Stadio Comunale Via del Mare",
       "status": "LIVE",
-      "stateLabel": "45ʹ",
-      "minute": 45,
+      "stateLabel": "62ʹ",
+      "minute": 62,
       "score": {
         "home": 1,
         "away": 2
@@ -335,63 +549,67 @@
       "stats": {
         "corners": {
           "away": 1,
-          "home": 6
+          "home": 8
         },
         "shotsOffTarget": {
           "away": 1,
-          "home": 1
+          "home": 3
         },
         "shotsTotal": {
-          "away": 4,
-          "home": 6
+          "away": 5,
+          "home": 13
         },
         "attacks": {
-          "away": 40,
-          "home": 47
+          "away": 61,
+          "home": 59
         },
         "dangerousAttacks": {
-          "away": 13,
-          "home": 28
+          "away": 18,
+          "home": 37
         },
         "possession": {
           "away": 66,
           "home": 34
         },
         "shotsInsideBox": {
-          "away": 3,
-          "home": 5
+          "away": 4,
+          "home": 10
         },
         "shotsOutsideBox": {
           "away": 1,
-          "home": 1
+          "home": 3
         },
         "offsides": {
-          "away": 0,
-          "home": 1
+          "away": 1,
+          "home": 2
         },
         "goals": {
           "away": 2,
           "home": 1
         },
         "fouls": {
-          "away": 2,
-          "home": 5
+          "away": 3,
+          "home": 9
         },
         "saves": {
-          "away": 2,
-          "home": 1
+          "away": 5,
+          "home": 2
         },
         "shotsBlocked": {
           "away": 0,
-          "home": 2
+          "home": 4
         },
         "assists": {
           "away": 2,
           "home": 0
         },
+        "yellowCards": {
+          "away": 0,
+          "home": 1
+        },
         "shotsOnTarget": {
-          "away": 3,
-          "home": 3
+          "away": 4,
+          "home": 6
         }
       },
       "events": [
@@ -450,6 +668,48 @@
           "result": null,
           "info": null,
           "addition": "1st Substitution"
+        },
+        {
+          "id": 158846411,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Sead Kolasinac",
+          "relatedPlayer": "Raoul Bellanova",
+          "minute": 60,
+          "extraMinute": null,
+          "minuteLabel": "60",
+          "result": null,
+          "info": null,
+          "addition": "2nd Substitution"
+        },
+        {
+          "id": 158846412,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Jonathan Rowe",
+          "relatedPlayer": "Charles De Ketelaere",
+          "minute": 60,
+          "extraMinute": null,
+          "minuteLabel": "60",
+          "result": null,
+          "info": null,
+          "addition": "3rd Substitution"
+        },
+        {
+          "id": 158846433,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Joël Monteiro",
+          "relatedPlayer": null,
+          "minute": 62,
+          "extraMinute": null,
+          "minuteLabel": "62",
+          "result": null,
+          "info": null,
+          "addition": "1st Yellowcard"
         }
       ],
       "suggestions": [
@@ -461,32 +721,39 @@
           "reason": "But enregistré à la 5e minute (buteur). Donnée issue des événements du match, non inventée."
         },
         {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Atalanta",
+          "pick": "2",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 1–2."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 3 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
           "market": "NEXT_GOAL",
           "label": "Prochain but le plus probable : Lecce",
           "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 34–66, tirs 6–4, attaques dangereuses 28–13, corners 6–1). Aucun chiffre n'a été inventé."
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 34–66, tirs cadrés 6–4, tirs 13–5, attaques dangereuses 37–18, corners 8–1). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Lecce (mené) marque encore",
           "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "Lecce est mené 1–2 à la 45e minute et les statistiques disponibles lui sont favorables (possession 34–66, tirs 6–4, attaques dangereuses 28–13, corners 6–1)."
+          "confidence": "Élevée",
+          "reason": "Lecce est mené 1–2 à la 62e minute et les statistiques disponibles lui sont favorables (possession 34–66, tirs cadrés 6–4, tirs 13–5, attaques dangereuses 37–18, corners 8–1)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Lecce revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Lecce est mené 1–2 à la 45e minute et les statistiques disponibles lui sont favorables (possession 34–66, tirs 6–4, attaques dangereuses 28–13, corners 6–1)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de Lecce",
-          "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Lecce est mené 1–2 à la 45e minute et les statistiques disponibles lui sont favorables (possession 34–66, tirs 6–4, attaques dangereuses 28–13, corners 6–1)."
+          "reason": "Écart d'un but uniquement. Lecce est mené 1–2 à la 62e minute et les statistiques disponibles lui sont favorables (possession 34–66, tirs cadrés 6–4, tirs 13–5, attaques dangereuses 37–18, corners 8–1)."
         },
         {
           "market": "OU",
@@ -511,10 +778,10 @@
         },
         {
           "market": "OU",
-          "label": "Plus de 4,5 buts",
-          "pick": "O4.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 3 but(s) en 45 minutes, projection d'environ 6,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "label": "Plus de 3,5 buts",
+          "pick": "O3.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 3 but(s) en 62 minutes, projection d'environ 4,4 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
         },
         {
           "market": "BTTS",
@@ -524,39 +791,18 @@
           "reason": "Score 1–2."
         },
         {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Atalanta",
-          "pick": "2",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–2 à la 45e minute (0 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 2,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) avant la pause."
-        },
-        {
           "market": "TEAM_OU",
           "label": "Lecce : plus de 0,5 buts (déjà atteint)",
           "pick": "home:O0.5",
           "confidence": "Élevée",
           "reason": "Déjà 1 but(s) pour Lecce."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Lecce : moins de 2,5 buts",
+          "pick": "home:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Lecce a 1 but(s) à la 62e, projection d'environ 1,5."
         },
         {
           "market": "TEAM_OU",
@@ -573,46 +819,67 @@
           "reason": "Déjà 2 but(s) pour Atalanta."
         },
         {
-          "market": "TEAM_OU",
-          "label": "Atalanta : plus de 2,5 buts",
-          "pick": "away:O2.5",
-          "confidence": "Moyenne",
-          "reason": "Atalanta a 2 but(s) à la 45e, projection d'environ 4,0."
-        },
-        {
           "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
+          "label": "Plus de 8,5 corners (déjà atteint)",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–1 (total 7) à la 45e, projection d'environ 14,0."
+          "reason": "Corners actuels : 8–1 (total 9)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners",
           "pick": "O9.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–1 (total 7) à la 45e, projection d'environ 14,0."
+          "reason": "Corners actuels 8–1 (total 9) à la 62e, projection d'environ 13,1."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners",
           "pick": "O10",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–1 (total 7) à la 45e, projection d'environ 14,0."
+          "reason": "Corners actuels 8–1 (total 9) à la 62e, projection d'environ 13,1."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners",
           "pick": "O10.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–1 (total 7) à la 45e, projection d'environ 14,0."
+          "reason": "Corners actuels 8–1 (total 9) à la 62e, projection d'environ 13,1."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 11,5 corners",
           "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 6–1 (total 7) à la 45e, projection d'environ 14,0."
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 8–1 (total 9) à la 62e, projection d'environ 13,1."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 3,5 cartons",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 62e, projection d'environ 1,5."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 4,5 cartons",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 62e, projection d'environ 1,5."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 5,5 cartons",
+          "pick": "U5.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 62e, projection d'environ 1,5."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 6,5 cartons",
+          "pick": "U6.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 62e, projection d'environ 1,5."
         }
       ],
       "picks": [
@@ -664,409 +931,176 @@
       ]
     },
     {
-      "id": "19629520",
-      "matchId": "lillestrom-hamkam",
-      "sportmonksId": 19629520,
-      "home": "Lillestrøm",
-      "away": "HamKam",
+      "id": "19713843",
+      "matchId": "odense-nordsjaelland",
+      "sportmonksId": 19713843,
+      "home": "Odense BK",
+      "away": "Nordsjælland",
       "kickoffParis": "19:00",
       "kickoffIso": "2026-11-30T19:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Eliteserien",
-      "venue": "Åråsen Stadion",
-      "status": "LIVE",
-      "stateLabel": "36ʹ",
-      "minute": 36,
+      "country": "Danemark",
+      "countryCode": "DK",
+      "league": "Superliga",
+      "venue": "Nature Energy Park",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
       "score": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "htScore": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "stats": {
         "corners": {
-          "away": 0,
+          "away": 5,
           "home": 4
         },
         "shotsOffTarget": {
-          "away": 5,
-          "home": 2
-        },
-        "shotsTotal": {
-          "away": 5,
-          "home": 6
-        },
-        "attacks": {
-          "away": 34,
-          "home": 26
-        },
-        "dangerousAttacks": {
-          "away": 18,
-          "home": 14
-        },
-        "possession": {
-          "away": 36,
-          "home": 64
-        },
-        "shotsInsideBox": {
-          "away": 2,
-          "home": 3
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 3
-        },
-        "goals": {
-          "away": 0,
-          "home": 1
-        },
-        "fouls": {
-          "away": 6,
-          "home": 3
-        },
-        "shotsBlocked": {
-          "away": 0,
-          "home": 3
-        },
-        "assists": {
-          "away": 0,
-          "home": 1
-        },
-        "shotsOnTarget": {
-          "away": 0,
-          "home": 1
-        }
-      },
-      "events": [
-        {
-          "id": 158845936,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Thomas Lehne Olsen",
-          "relatedPlayer": "Gustav Nordh",
-          "minute": 18,
-          "extraMinute": null,
-          "minuteLabel": "18",
-          "result": "1-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158845946,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Loris Mettler",
-          "relatedPlayer": "Patrick Metcalfe",
-          "minute": 18,
-          "extraMinute": null,
-          "minuteLabel": "18",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158845947,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "H. Opsahl",
-          "relatedPlayer": "F. Sjølstad",
-          "minute": 18,
-          "extraMinute": null,
-          "minuteLabel": "18",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Thomas Lehne Olsen (Lillestrøm)",
-          "pick": "Thomas Lehne Olsen",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 18e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Lillestrøm",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 64–36, tirs cadrés 1–0, tirs 6–5, attaques dangereuses 14–18, corners 4–0). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "HamKam (mené) marque encore",
-          "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "HamKam est mené 1–0 à la 36e minute (54 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (HamKam revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. HamKam est mené 1–0 à la 36e minute (54 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de HamKam",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). HamKam est mené 1–0 à la 36e minute (54 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–0 (1 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts",
-          "pick": "O1.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 36 minutes, projection d'environ 2,5 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 36 minutes, projection d'environ 2,5 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "HamKam n'a pas encore marqué à la 36e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Lillestrøm",
-          "pick": "1",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–0 à la 36e minute (9 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 2,5 buts en 1re mi-temps",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 1,2 buts d'ici la pause."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Lillestrøm : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Lillestrøm."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Lillestrøm : plus de 1,5 buts",
-          "pick": "home:O1.5",
-          "confidence": "Moyenne",
-          "reason": "Lillestrøm a 1 but(s) à la 36e, projection d'environ 2,5."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
-          "pick": "O8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–0 (total 4) à la 36e, projection d'environ 10,0."
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t1",
-          "bundleTitle": "Ultra-safe 1 — Buts et doubles chances",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t5",
-          "bundleTitle": "Dernier ticket du soir",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19746539",
-      "sportmonksId": 19746539,
-      "home": "Beşiktaş",
-      "away": "Galatasaray",
-      "kickoffParis": "19:00",
-      "kickoffIso": "2026-11-30T19:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Super Lig",
-      "venue": "Beşiktaş Stadium",
-      "status": "LIVE",
-      "stateLabel": "36ʹ",
-      "minute": 36,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "htScore": {
-        "home": 1,
-        "away": 1
-      },
-      "stats": {
-        "corners": {
           "away": 1,
           "home": 1
         },
-        "shotsOffTarget": {
-          "away": 2,
-          "home": 3
-        },
         "shotsTotal": {
-          "away": 5,
-          "home": 6
+          "away": 8,
+          "home": 1
         },
         "attacks": {
-          "away": 31,
-          "home": 31
+          "away": 48,
+          "home": 36
         },
         "dangerousAttacks": {
-          "away": 14,
-          "home": 11
+          "away": 28,
+          "home": 25
         },
         "possession": {
-          "away": 54,
-          "home": 46
+          "away": 55,
+          "home": 45
         },
         "shotsInsideBox": {
           "away": 3,
-          "home": 6
+          "home": 0
         },
         "shotsOutsideBox": {
-          "away": 2,
-          "home": 0
+          "away": 5,
+          "home": 1
         },
         "offsides": {
           "away": 0,
-          "home": 3
+          "home": 1
         },
         "goals": {
           "away": 1,
           "home": 1
         },
         "fouls": {
-          "away": 6,
-          "home": 6
+          "away": 3,
+          "home": 7
         },
         "saves": {
-          "away": 2,
-          "home": 1
+          "away": 0,
+          "home": 4
         },
         "shotsBlocked": {
-          "away": 1,
+          "away": 2,
           "home": 0
-        },
-        "assists": {
-          "away": 0,
-          "home": 1
         },
         "yellowCards": {
           "away": 1,
           "home": 0
         },
         "shotsOnTarget": {
-          "away": 2,
-          "home": 3
+          "away": 5,
+          "home": 0
         }
       },
       "events": [
         {
-          "id": 158845927,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Barış Alper Yılmaz",
+          "id": 158845875,
+          "type": "own-goal",
+          "typeId": 15,
+          "team": "home",
+          "player": "Noah Markmann",
           "relatedPlayer": null,
-          "minute": 17,
+          "minute": 7,
           "extraMinute": null,
-          "minuteLabel": "17",
-          "result": "0-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
+          "minuteLabel": "7",
+          "result": "1-0",
+          "info": "Own Goal",
+          "addition": "1st Own Goal"
         },
         {
-          "id": 158845943,
+          "id": 158846057,
           "type": "yellow",
           "typeId": 19,
           "team": "away",
-          "player": "Wilfried Singo",
+          "player": "Mark Brink",
           "relatedPlayer": null,
-          "minute": 19,
+          "minute": 31,
           "extraMinute": null,
-          "minuteLabel": "19",
+          "minuteLabel": "31",
           "result": null,
           "info": "Foul",
           "addition": "1st Yellowcard"
         },
         {
-          "id": 158846054,
+          "id": 158846160,
           "type": "goal",
           "typeId": 14,
-          "team": "home",
-          "player": "Dušan Vlahović",
-          "relatedPlayer": "Orkun Kökçü",
-          "minute": 31,
+          "team": "away",
+          "player": "Ibrahim Adel",
+          "relatedPlayer": null,
+          "minute": 36,
           "extraMinute": null,
-          "minuteLabel": "31",
+          "minuteLabel": "36",
           "result": "1-1",
           "info": "Right foot shot",
-          "addition": "2nd Goal"
+          "addition": "1st Goal"
+        },
+        {
+          "id": 158846364,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Adam Sørensen",
+          "relatedPlayer": "Mikkel Rakneberg",
+          "minute": 41,
+          "extraMinute": null,
+          "minuteLabel": "41",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
         }
       ],
       "suggestions": [
         {
           "market": "FIRST_SCORER",
-          "label": "Premier buteur : Barış Alper Yılmaz (Galatasaray)",
-          "pick": "Barış Alper Yılmaz",
+          "label": "Premier buteur : Noah Markmann (Odense BK)",
+          "pick": "Noah Markmann",
           "confidence": "Élevée",
-          "reason": "But enregistré à la 17e minute (buteur). Donnée issue des événements du match, non inventée."
+          "reason": "But enregistré à la 7e minute (contre son camp). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 1–1."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Beşiktaş",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 46–54, tirs cadrés 3–2, tirs 6–5, attaques dangereuses 11–14). Aucun chiffre n'a été inventé."
+          "label": "Prochain but le plus probable : Nordsjælland",
+          "pick": "away",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 45–55, tirs cadrés 0–5, tirs 1–8, attaques dangereuses 25–28, corners 4–5). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
@@ -1084,10 +1118,10 @@
         },
         {
           "market": "OU",
-          "label": "Plus de 3,5 buts",
-          "pick": "O3.5",
+          "label": "Plus de 2,5 buts",
+          "pick": "O2.5",
           "confidence": "Élevée",
-          "reason": "Rythme observé : 2 but(s) en 36 minutes, projection d'environ 5,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "reason": "Rythme observé : 2 but(s) en 45 minutes, projection d'environ 4,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
         },
         {
           "market": "BTTS",
@@ -1097,53 +1131,91 @@
           "reason": "Score 1–1."
         },
         {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Score actuel 1–1 à la 36e minute (9 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) avant la pause."
-        },
-        {
           "market": "TEAM_OU",
-          "label": "Beşiktaş : plus de 0,5 buts (déjà atteint)",
+          "label": "Odense BK : plus de 0,5 buts (déjà atteint)",
           "pick": "home:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Beşiktaş."
+          "reason": "Déjà 1 but(s) pour Odense BK."
         },
         {
           "market": "TEAM_OU",
-          "label": "Beşiktaş : plus de 1,5 buts",
-          "pick": "home:O1.5",
-          "confidence": "Moyenne",
-          "reason": "Beşiktaş a 1 but(s) à la 36e, projection d'environ 2,5."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Galatasaray : plus de 0,5 buts (déjà atteint)",
+          "label": "Nordsjælland : plus de 0,5 buts (déjà atteint)",
           "pick": "away:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Galatasaray."
+          "reason": "Déjà 1 but(s) pour Nordsjælland."
         },
         {
-          "market": "TEAM_OU",
-          "label": "Galatasaray : plus de 1,5 buts",
-          "pick": "away:O1.5",
-          "confidence": "Moyenne",
-          "reason": "Galatasaray a 1 but(s) à la 36e, projection d'environ 2,5."
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners (déjà atteint)",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 4–5 (total 9)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–5 (total 9) à la 45e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–5 (total 9) à la 45e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–5 (total 9) à la 45e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–5 (total 9) à la 45e, projection d'environ 18,0."
+        }
+      ],
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.14,
+          "status": "won"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Mixte buts",
+          "label": "Les deux équipes marquent : oui",
+          "market": "BTTS",
+          "odds": 1.5,
+          "status": "won"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t3",
+          "bundleTitle": "Ultra-safe 3 — Buts (plus de 1,5 / BTTS / plus de 2,5)",
+          "label": "Les deux équipes marquent : oui",
+          "market": "BTTS",
+          "odds": 1.5,
+          "status": "won"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t5",
+          "bundleTitle": "Dernier ticket du soir",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.14,
+          "status": "won"
         }
       ]
     }
@@ -1367,6 +1439,30 @@
       "venue": "RCDE Stadium",
       "status": "NS",
       "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ],
       "picks": [
         {
           "source": "topTip",
@@ -1539,7 +1635,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 45,
+          "minute": 62,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1554,8 +1650,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 36,
-          "matchStatus": "LIVE",
+          "minute": 45,
+          "matchStatus": "HT",
           "covered": true
         },
         {
@@ -1569,8 +1665,8 @@
             "home": 1,
             "away": 1
           },
-          "minute": 36,
-          "matchStatus": "LIVE",
+          "minute": 45,
+          "matchStatus": "HT",
           "covered": true
         },
         {
@@ -1580,7 +1676,10 @@
           "market": "U3.5",
           "odds": 1.24,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -1630,7 +1729,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 45,
+          "minute": 62,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1645,8 +1744,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 36,
-          "matchStatus": "LIVE",
+          "minute": 45,
+          "matchStatus": "HT",
           "covered": true
         },
         {
@@ -1671,7 +1770,10 @@
           "market": "U3.5",
           "odds": 1.24,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -1719,7 +1821,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 45,
+          "minute": 62,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1734,8 +1836,8 @@
             "home": 1,
             "away": 1
           },
-          "minute": 36,
-          "matchStatus": "LIVE",
+          "minute": 45,
+          "matchStatus": "HT",
           "covered": true
         },
         {
@@ -1775,7 +1877,10 @@
           "market": "U3.5",
           "odds": 1.24,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -1799,7 +1904,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 45,
+          "minute": 62,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1814,8 +1919,8 @@
             "home": 1,
             "away": 1
           },
-          "minute": 36,
-          "matchStatus": "LIVE",
+          "minute": 45,
+          "matchStatus": "HT",
           "covered": true
         },
         {
@@ -1891,7 +1996,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 45,
+          "minute": 62,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1947,7 +2052,10 @@
           "market": "U3.5",
           "odds": 1.24,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -1983,8 +2091,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 36,
-          "matchStatus": "LIVE",
+          "minute": 45,
+          "matchStatus": "HT",
           "covered": true
         },
         {
@@ -1998,8 +2106,8 @@
             "home": 1,
             "away": 1
           },
-          "minute": 36,
-          "matchStatus": "LIVE",
+          "minute": 45,
+          "matchStatus": "HT",
           "covered": true
         },
         {
