@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:44:19+01:00",
+  "generatedAt": "2026-11-30T17:12:22+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -16,8 +16,211 @@
     ],
     "addOns": []
   },
-  "matches": [],
+  "matches": [
+    {
+      "id": "19746542",
+      "sportmonksId": 19746542,
+      "home": "Göztepe",
+      "away": "Trabzonspor",
+      "kickoffParis": "17:00",
+      "kickoffIso": "2026-11-30T17:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Super Lig",
+      "venue": "Göztepe Gürsel Aksel Stadı (İzmir)",
+      "status": "LIVE",
+      "stateLabel": "9ʹ",
+      "minute": 9,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 1,
+          "home": 2
+        },
+        "shotsOffTarget": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsTotal": {
+          "away": 1,
+          "home": 3
+        },
+        "attacks": {
+          "away": 11,
+          "home": 7
+        },
+        "dangerousAttacks": {
+          "away": 4,
+          "home": 3
+        },
+        "possession": {
+          "away": 49,
+          "home": 51
+        },
+        "shotsInsideBox": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 1
+        },
+        "fouls": {
+          "away": 0,
+          "home": 1
+        },
+        "saves": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsBlocked": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 1,
+          "home": 1
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Göztepe",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 51–49, tirs 3–1, attaques dangereuses 3–4, corners 2–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Göztepe et Trabzonspor n'a pas encore marqué à la 9e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 9e minute (36 min. réglementaires avant la pause)."
+        }
+      ]
+    }
+  ],
   "upcoming": [
+    {
+      "id": "19713493",
+      "matchId": "lecce-atalanta",
+      "sportmonksId": 19713493,
+      "home": "Lecce",
+      "away": "Atalanta",
+      "kickoffParis": "18:30",
+      "kickoffIso": "2026-11-30T18:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Stadio Comunale Via del Mare",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.21,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Doubles chances et favoris",
+          "label": "Double chance X2 (nul ou Atalanta)",
+          "market": "X2",
+          "odds": 1.28,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.21,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t3",
+          "bundleTitle": "Ultra-safe 3 — Sélections validées par toutes les sources IA disponibles",
+          "label": "Double chance X2 (nul ou Atalanta)",
+          "market": "X2",
+          "odds": 1.28,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t4",
+          "bundleTitle": "Grosse cote — 6 sélections (RISQUÉ)",
+          "label": "Plus de 2,5 buts",
+          "market": "O2.5",
+          "odds": 1.67,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19629520",
+      "matchId": "lillestrom-hamkam",
+      "sportmonksId": 19629520,
+      "home": "Lillestrøm",
+      "away": "HamKam",
+      "kickoffParis": "19:00",
+      "kickoffIso": "2026-11-30T19:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Eliteserien",
+      "venue": "Åråsen Stadion",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Doubles chances et favoris",
+          "label": "Double chance 1X (Lillestrøm ou nul)",
+          "market": "1X",
+          "odds": 1.22,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
+        }
+      ]
+    },
     {
       "id": "19713843",
       "matchId": "odense-nordsjaelland",
@@ -79,6 +282,338 @@
           "status": "pending"
         }
       ]
+    },
+    {
+      "id": "19746539",
+      "sportmonksId": 19746539,
+      "home": "Beşiktaş",
+      "away": "Galatasaray",
+      "kickoffParis": "19:00",
+      "kickoffIso": "2026-11-30T19:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Super Lig",
+      "venue": "Beşiktaş Stadium",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19744958",
+      "matchId": "oviedo-celtab",
+      "sportmonksId": 19744958,
+      "home": "Real Oviedo",
+      "away": "Celta Fortuna",
+      "kickoffParis": "20:30",
+      "kickoffIso": "2026-11-30T20:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "La Liga 2",
+      "venue": "Estadio Nuevo Carlos Tartiere",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Doubles chances et favoris",
+          "label": "Double chance 1X (Real Oviedo ou nul)",
+          "market": "1X",
+          "odds": 1.16,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+          "label": "Double chance 1X (Real Oviedo ou nul)",
+          "market": "1X",
+          "odds": 1.16,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t4",
+          "bundleTitle": "Grosse cote — 6 sélections (RISQUÉ)",
+          "label": "Plus de 2,5 buts",
+          "market": "O2.5",
+          "odds": 1.72,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19768785",
+      "matchId": "catanzaro-avellino",
+      "sportmonksId": 19768785,
+      "home": "Catanzaro",
+      "away": "Avellino",
+      "kickoffParis": "20:30",
+      "kickoffIso": "2026-11-30T20:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie B",
+      "venue": "Stadio Nicola Ceravolo",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.27,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t3",
+          "bundleTitle": "Ultra-safe 3 — Sélections validées par toutes les sources IA disponibles",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.27,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t4",
+          "bundleTitle": "Grosse cote — 6 sélections (RISQUÉ)",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.42,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19713497",
+      "matchId": "cagliari-milan",
+      "sportmonksId": 19713497,
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-11-30T20:45:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Unipol Domus",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Double chance X2 (nul ou AC Milan)",
+          "market": "X2",
+          "odds": 1.23,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Doubles chances et favoris",
+          "label": "Double chance X2 (nul ou AC Milan)",
+          "market": "X2",
+          "odds": 1.23,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.35,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t3",
+          "bundleTitle": "Ultra-safe 3 — Sélections validées par toutes les sources IA disponibles",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.35,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19732608",
+      "matchId": "espanyol-getafe",
+      "sportmonksId": 19732608,
+      "home": "Espanyol",
+      "away": "Getafe",
+      "kickoffParis": "21:00",
+      "kickoffIso": "2026-11-30T21:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "La Liga",
+      "venue": "RCDE Stadium",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.22,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Doubles chances et favoris",
+          "label": "Double chance 1X (Espanyol ou nul)",
+          "market": "1X",
+          "odds": 1.25,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.22,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t3",
+          "bundleTitle": "Ultra-safe 3 — Sélections validées par toutes les sources IA disponibles",
+          "label": "Double chance 1X (Espanyol ou nul)",
+          "market": "1X",
+          "odds": 1.25,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t4",
+          "bundleTitle": "Grosse cote — 6 sélections (RISQUÉ)",
+          "label": "Moins de 2,5 buts",
+          "market": "U2.5",
+          "odds": 1.65,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19736751",
+      "matchId": "benfica-famalicao",
+      "sportmonksId": 19736751,
+      "home": "Benfica",
+      "away": "Famalicão",
+      "kickoffParis": "21:15",
+      "kickoffIso": "2026-11-30T21:15:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Liga Portugal",
+      "venue": "Estádio do Sport Lisboa e Benfica",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.15,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Doubles chances et favoris",
+          "label": "Benfica gagnant",
+          "market": "1",
+          "odds": 1.21,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.15,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t3",
+          "bundleTitle": "Ultra-safe 3 — Sélections validées par toutes les sources IA disponibles",
+          "label": "Plus de 2,5 buts",
+          "market": "O2.5",
+          "odds": 1.47,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t4",
+          "bundleTitle": "Grosse cote — 6 sélections (RISQUÉ)",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.74,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19736756",
+      "matchId": "casapia-braga",
+      "sportmonksId": 19736756,
+      "home": "Casa Pia",
+      "away": "Sporting Braga",
+      "kickoffParis": "21:15",
+      "kickoffIso": "2026-11-30T21:15:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Liga Portugal",
+      "venue": "Estádio Pina Manique",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Double chance X2 (nul ou SC Braga)",
+          "market": "X2",
+          "odds": 1.13,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Doubles chances et favoris",
+          "label": "SC Braga gagnant",
+          "market": "2",
+          "odds": 1.52,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.34,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t3",
+          "bundleTitle": "Ultra-safe 3 — Sélections validées par toutes les sources IA disponibles",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.34,
+          "status": "pending"
+        }
+      ]
     }
   ],
   "tipStatus": [
@@ -96,8 +631,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "cagliari-milan",
@@ -108,8 +643,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "odense-nordsjaelland",
@@ -132,8 +667,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "benfica-famalicao",
@@ -144,8 +679,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "lillestrom-hamkam",
@@ -156,8 +691,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "espanyol-getafe",
@@ -168,8 +703,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         }
       ]
     }
@@ -190,8 +725,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "lillestrom-hamkam",
@@ -202,8 +737,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "odense-nordsjaelland",
@@ -226,8 +761,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "cagliari-milan",
@@ -238,8 +773,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "espanyol-getafe",
@@ -250,8 +785,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "benfica-famalicao",
@@ -262,8 +797,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "casapia-braga",
@@ -274,8 +809,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         }
       ]
     },
@@ -294,8 +829,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "odense-nordsjaelland",
@@ -318,8 +853,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "catanzaro-avellino",
@@ -330,8 +865,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "oviedo-celtab",
@@ -342,8 +877,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "cagliari-milan",
@@ -354,8 +889,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "espanyol-getafe",
@@ -366,8 +901,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "casapia-braga",
@@ -378,8 +913,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "benfica-famalicao",
@@ -390,8 +925,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         }
       ]
     },
@@ -410,8 +945,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "odense-nordsjaelland",
@@ -434,8 +969,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "cagliari-milan",
@@ -446,8 +981,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "espanyol-getafe",
@@ -458,8 +993,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "casapia-braga",
@@ -470,8 +1005,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "benfica-famalicao",
@@ -482,8 +1017,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         }
       ]
     },
@@ -502,8 +1037,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "odense-nordsjaelland",
@@ -526,8 +1061,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "catanzaro-avellino",
@@ -538,8 +1073,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "espanyol-getafe",
@@ -550,8 +1085,8 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         },
         {
           "matchId": "benfica-famalicao",
@@ -562,13 +1097,13 @@
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         }
       ]
     }
   ],
-  "emptyReason": "Aucun match en direct parmi les championnats couverts par votre abonnement SportMonks (Premier League, Bundesliga, Superliga, Premiership, Premiership Play-Offs, Superliga Play-offs). Les autres championnats apparaîtront après un passage à un plan payant.",
+  "emptyReason": null,
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
     "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
