@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T23:43:05+01:00",
+  "generatedAt": "2026-12-01T00:12:44+01:00",
   "timezone": "Europe/Paris",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "source": "SportMonks",
   "planNote": "Abonnement détecté : Growth - Trialing until 2026-12-14 16:55:03. Championnats football accessibles : Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs. Les autres championnats et certaines données (cotes in-play, xG, prédictions) n'apparaissent que s'ils sont inclus dans l'abonnement.",
   "subscription": {
@@ -41,468 +41,58 @@
     "addOns": []
   },
   "matches": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "id": "19722079",
+      "matchId": "coventry-city-ipswich-town",
+      "sportmonksId": 19722079,
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "kickoffParis": "21:00",
+      "kickoffIso": "2026-12-01T21:00:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "The Coventry Building Society Arena",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.2,
+          "status": "pending"
+        }
+      ]
+    }
+  ],
   "signals": [],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
   "tipStatus": [
     {
       "title": "Top Tip IA du jour",
-      "totalOdds": 2.51,
+      "totalOdds": 1.2,
       "status": "pending",
       "legs": [
         {
-          "matchId": "lecce-atalanta",
-          "label": "Lecce – Atalanta",
+          "matchId": "coventry-city-ipswich-town",
+          "label": "Coventry City – Ipswich Town",
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
-          "odds": 1.18,
+          "odds": 1.2,
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "lillestrom-hamkam",
-          "label": "Lillestrøm – HamKam",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "odense-nordsjaelland",
-          "label": "Odense – FC Nordsjælland",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.14,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "espanyol-getafe",
-          "label": "Espanyol – Getafe",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.24,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "benfica-famalicao",
-          "label": "Benfica – Famalicão",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.15,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "casapia-braga",
-          "label": "Casa Pia – SC Braga",
-          "pick": "Double chance X2 (nul ou SC Braga)",
-          "market": "X2",
-          "odds": 1.13,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
+          "matchStatus": "NS",
+          "covered": true
         }
       ]
     }
   ],
-  "ticketStatus": [
-    {
-      "id": "t1",
-      "title": "Ultra-safe 1 — Buts et doubles chances",
-      "totalOdds": 5.54,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "lecce-atalanta",
-          "label": "Lecce – Atalanta",
-          "pick": "Plus de 2,5 buts",
-          "market": "O2.5",
-          "odds": 1.6,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "lillestrom-hamkam",
-          "label": "Lillestrøm – HamKam",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "cagliari-milan",
-          "label": "Cagliari – AC Milan",
-          "pick": "Double chance X2 (nul ou AC Milan)",
-          "market": "X2",
-          "odds": 1.24,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "espanyol-getafe",
-          "label": "Espanyol – Getafe",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.24,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "benfica-famalicao",
-          "label": "Benfica – Famalicão",
-          "pick": "Plus de 2,5 buts",
-          "market": "O2.5",
-          "odds": 1.47,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "casapia-braga",
-          "label": "Casa Pia – SC Braga",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.32,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    },
-    {
-      "id": "t2",
-      "title": "Ultra-safe 2 — Mixte buts",
-      "totalOdds": 5.58,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "lecce-atalanta",
-          "label": "Lecce – Atalanta",
-          "pick": "Plus de 2,5 buts",
-          "market": "O2.5",
-          "odds": 1.6,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "odense-nordsjaelland",
-          "label": "Odense – FC Nordsjælland",
-          "pick": "Les deux équipes marquent : oui",
-          "market": "BTTS",
-          "odds": 1.5,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "catanzaro-avellino",
-          "label": "Catanzaro – Avellino",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.42,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "cagliari-milan",
-          "label": "Cagliari – AC Milan",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.32,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "espanyol-getafe",
-          "label": "Espanyol – Getafe",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.24,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    },
-    {
-      "id": "t3",
-      "title": "Ultra-safe 3 — Buts (plus de 1,5 / BTTS / plus de 2,5)",
-      "totalOdds": 5.85,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "lecce-atalanta",
-          "label": "Lecce – Atalanta",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.18,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "odense-nordsjaelland",
-          "label": "Odense – FC Nordsjælland",
-          "pick": "Les deux équipes marquent : oui",
-          "market": "BTTS",
-          "odds": 1.5,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "catanzaro-avellino",
-          "label": "Catanzaro – Avellino",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.29,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "cagliari-milan",
-          "label": "Cagliari – AC Milan",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.32,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "benfica-famalicao",
-          "label": "Benfica – Famalicão",
-          "pick": "Plus de 2,5 buts",
-          "market": "O2.5",
-          "odds": 1.47,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "casapia-braga",
-          "label": "Casa Pia – SC Braga",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.32,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    },
-    {
-      "id": "t4",
-      "title": "Grosse cote — 6 sélections (RISQUÉ)",
-      "totalOdds": 20.07,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "lecce-atalanta",
-          "label": "Lecce – Atalanta",
-          "pick": "Plus de 2,5 buts",
-          "market": "O2.5",
-          "odds": 1.6,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "oviedo-celtab",
-          "label": "Real Oviedo – Celta Vigo B",
-          "pick": "Les deux équipes marquent : oui",
-          "market": "BTTS",
-          "odds": 1.8,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "catanzaro-avellino",
-          "label": "Catanzaro – Avellino",
-          "pick": "Les deux équipes marquent : oui",
-          "market": "BTTS",
-          "odds": 1.67,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "cagliari-milan",
-          "label": "Cagliari – AC Milan",
-          "pick": "AC Milan gagnant",
-          "market": "2",
-          "odds": 1.87,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "espanyol-getafe",
-          "label": "Espanyol – Getafe",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.24,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "casapia-braga",
-          "label": "Casa Pia – SC Braga",
-          "pick": "Les deux équipes marquent : non",
-          "market": "BTTS_NO",
-          "odds": 1.8,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    },
-    {
-      "id": "t5",
-      "title": "Dernier ticket du soir",
-      "totalOdds": 3.0,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "lillestrom-hamkam",
-          "label": "Lillestrøm – HamKam",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "odense-nordsjaelland",
-          "label": "Odense – FC Nordsjælland",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.14,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "oviedo-celtab",
-          "label": "Real Oviedo – Celta Vigo B",
-          "pick": "Double chance 1X (Real Oviedo ou nul)",
-          "market": "1X",
-          "odds": 1.17,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "casapia-braga",
-          "label": "Casa Pia – SC Braga",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.32,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "benfica-famalicao",
-          "label": "Benfica – Famalicão",
-          "pick": "Plus de 2,5 buts",
-          "market": "O2.5",
-          "odds": 1.47,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    }
-  ],
+  "ticketStatus": [],
   "emptyReason": "Aucun match en direct parmi les championnats couverts par votre abonnement SportMonks (Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs). Les autres championnats apparaîtront après un passage à un plan payant.",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
