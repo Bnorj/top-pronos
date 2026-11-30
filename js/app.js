@@ -25,6 +25,9 @@ const state = {
   datesWithData: [],
   results: null,
   newResults: [],
+  calYear: null,
+  calMonth: null,
+  calSelected: null,
 };
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -498,6 +501,8 @@ function countsLine(c) {
 }
 
 function alertHTML() {
+  // Un lien direct vers un jour (ex. ?jour=2026-11-26) affiche le calendrier, pas le bandeau.
+  if (new URLSearchParams(location.search).has("jour")) return "";
   const items = state.newResults || [];
   if (!items.length) return "";
   const lis = items.slice(0, 8).map((it) => `<li>${esc(it.label)}</li>`).join("");
@@ -514,12 +519,213 @@ function alertHTML() {
   </aside>`;
 }
 
+function resultsDates() {
+  const fromRes = Object.keys((state.results && state.results.days) || {});
+  const all = new Set([...(state.datesWithData || []), ...fromRes]);
+  if (state.date) all.add(state.date);
+  return [...all].sort();
+}
+
+function parisToday() {
+  return new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Paris" });
+}
+
+function ensureCalState() {
+  const dates = resultsDates();
+  const fallback = state.calSelected || state.date || dates[dates.length - 1] || parisToday();
+  if (!state.calYear || !state.calMonth) {
+    const [y, m] = fallback.split("-").map(Number);
+    state.calYear = y;
+    state.calMonth = m;
+  }
+  const prefix = `${state.calYear}-${String(state.calMonth).padStart(2, "0")}`;
+  const inMonth = dates.filter((d) => d.startsWith(prefix));
+  if (state.calSelected && !state.calSelected.startsWith(prefix)) {
+    state.calSelected = inMonth[inMonth.length - 1] || null;
+  } else if (!state.calSelected) {
+    state.calSelected = inMonth[inMonth.length - 1] || null;
+  }
+}
+
+function shiftCalMonth(delta) {
+  let y = state.calYear, m = state.calMonth + delta;
+  if (m < 1) { m = 12; y -= 1; }
+  if (m > 12) { m = 1; y += 1; }
+  state.calYear = y;
+  state.calMonth = m;
+  const prefix = `${y}-${String(m).padStart(2, "0")}`;
+  const inMonth = resultsDates().filter((d) => d.startsWith(prefix));
+  state.calSelected = inMonth[inMonth.length - 1] || null;
+  render();
+  const cal = document.getElementById("results-calendar");
+  if (cal) cal.scrollIntoView({ block: "start" });
+}
+
+function dayRecord(iso) {
+  return (state.results && state.results.days && state.results.days[iso]) || null;
+}
+
+function ticketShort(ticket, ultraIndex) {
+  if ((ticket.kind || "") === "grosse-cote") return "Grosse cote";
+  return "Ultra-safe " + ultraIndex;
+}
+
+function ticketDots(day) {
+  const tickets = (day && day.tickets) || [];
+  let ultra = 0;
+  return tickets.map((t) => {
+    const isGc = (t.kind || "") === "grosse-cote";
+    if (!isGc) ultra += 1;
+    const label = isGc ? "Grosse cote" : "Ultra-safe " + ultra;
+    return { status: t.status || "pending", label, title: t.title || label };
+  });
+}
+
+function addCount(c, st) {
+  if (st && st in c) c[st] += 1;
+}
+
+function withRate(c) {
+  c.settled = c.won + c.lost;
+  c.winRate = c.settled ? Math.round((1000 * c.won) / c.settled) / 10 : null;
+  return c;
+}
+
+function monthStats(year, month) {
+  const prefix = `${year}-${String(month).padStart(2, "0")}`;
+  const empty = () => ({ won: 0, lost: 0, pending: 0, unverified: 0, settled: 0, winRate: null });
+  const tip = empty(), tickets = empty(), ultra = empty(), gc = empty();
+  const days = Object.values((state.results && state.results.days) || {}).filter((d) => (d.date || "").startsWith(prefix));
+  for (const d of days) {
+    if (d.topTip && d.topTip.status) addCount(tip, d.topTip.status);
+    for (const t of d.tickets || []) {
+      addCount(tickets, t.status);
+      if ((t.kind || "") === "grosse-cote") addCount(gc, t.status);
+      else addCount(ultra, t.status);
+    }
+  }
+  return {
+    days: days.length,
+    tip: withRate(tip),
+    tickets: withRate(tickets),
+    ultra: withRate(ultra),
+    gc: withRate(gc),
+  };
+}
+
+function legDetailRow(leg) {
+  const mark = leg.status === "won" ? "✅" : leg.status === "lost" ? "❌" : "";
+  return `<div class="results-row">
+    <div class="left">
+      <strong>${esc(leg.home || "")} – ${esc(leg.away || "")}</strong>${leg.scoreText ? `<span class="score-mini">${esc(leg.scoreText)}</span>` : ""}${mark ? `<span class="mark">${mark}</span>` : ""}
+      <div class="muted">${esc(leg.pick || "Sélection non indiquée")} · cote ${esc(fmtOdds(leg.odds))}</div>
+    </div>
+    <span class="tag ${esc(leg.status || "pending")}">${tagLabel(leg.status)}</span>
+  </div>`;
+}
+
+function bundleDetailHTML(title, bundle, kicker) {
+  if (!bundle) return "";
+  const legs = (bundle.legs || []).map(legDetailRow).join("");
+  const bits = [];
+  if (bundle.won != null) bits.push(bundle.won + " gagnante" + (bundle.won > 1 ? "s" : ""));
+  if (bundle.lost != null) bits.push(bundle.lost + " perdante" + (bundle.lost > 1 ? "s" : ""));
+  if (bundle.pending) bits.push(bundle.pending + " en attente");
+  if (bundle.unverified) bits.push(bundle.unverified + " non vérifiée" + (bundle.unverified > 1 ? "s" : ""));
+  bits.push("cote " + fmtOdds(bundle.totalOdds));
+  return `<article class="card results-day">
+    <div class="results-row" style="border-top:0;padding-top:0">
+      <div class="left">
+        ${kicker ? `<div class="muted">${esc(kicker)}</div>` : ""}
+        <h3 style="margin:0">${esc(title)}</h3>
+        <div class="muted">${esc(bits.join(" · "))}</div>
+      </div>
+      <span class="tag ${esc(bundle.status || "pending")}">${tagLabel(bundle.status)}</span>
+    </div>
+    ${legs || "<p class='muted'>Aucune sélection.</p>"}
+  </article>`;
+}
+
+function selectedDayHTML(iso) {
+  if (!iso) {
+    return `<div class="empty"><strong>Aucun jour sélectionné</strong>Touche un jour coloré pour voir le détail des pronos.</div>`;
+  }
+  const day = dayRecord(iso);
+  const label = (day && day.dateLabel) || iso;
+  if (!day) {
+    return `<article class="card results-day" id="cal-day-detail"><h3>${esc(label)}</h3><p class="muted">Pas de résultat vérifié pour cette date.</p></article>`;
+  }
+  let ultra = 0;
+  const tickets = (day.tickets || []).map((t) => {
+    if ((t.kind || "") !== "grosse-cote") ultra += 1;
+    const title = (t.kind || "") === "grosse-cote" ? (t.title || "Grosse cote") : (t.title || ticketShort(t, ultra));
+    const kicker = (t.kind || "") === "grosse-cote" ? "Ticket Grosse cote" : "Ticket ultra-safe " + ultra;
+    return bundleDetailHTML(title, t, kicker);
+  }).join("");
+  return `<div id="cal-day-detail">
+    <p class="section-title">Détail du ${esc(label)}</p>
+    ${bundleDetailHTML(day.topTip && day.topTip.title || "Top Tip IA", day.topTip, "Top Tip IA")}
+    ${tickets}
+  </div>`;
+}
+
+function resultsCalendarHTML() {
+  ensureCalState();
+  const y = state.calYear, mo = state.calMonth;
+  const months = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre".split(",");
+  const dows = ["L", "M", "M", "J", "V", "S", "D"];
+  const first = new Date(Date.UTC(y, mo - 1, 1));
+  const startDow = first.getUTCDay();
+  const daysIn = new Date(Date.UTC(y, mo, 0)).getUTCDate();
+  const offset = (startDow + 6) % 7;
+  const prefix = `${y}-${String(mo).padStart(2, "0")}`;
+  const today = parisToday();
+  let cells = dows.map((d) => `<div class="dow">${d}</div>`).join("");
+  for (let i = 0; i < offset; i++) cells += `<div></div>`;
+  for (let d = 1; d <= daysIn; d++) {
+    const iso = `${prefix}-${String(d).padStart(2, "0")}`;
+    const rec = dayRecord(iso);
+    const has = !!rec || (state.datesWithData || []).includes(iso);
+    const tipSt = rec && rec.topTip ? rec.topTip.status : (has ? "pending" : "");
+    const cls = ["res-cal-day", has ? "has" : "", tipSt ? "tip-" + tipSt : "", iso === state.calSelected ? "selected" : "", iso === today ? "today" : ""].filter(Boolean).join(" ");
+    const dots = ticketDots(rec).map((x) => `<i class="dot ${esc(x.status)}" title="${esc(x.label + " : " + tagLabel(x.status))}"></i>`).join("");
+    const aria = has
+      ? `${d} ${months[mo - 1]} : Top Tip ${tagLabel(tipSt || "pending")}`
+      : `${d} ${months[mo - 1]} : pas de prono`;
+    cells += `<button type="button" class="${cls}" data-cal-day="${iso}" ${has ? "" : "disabled"} aria-label="${esc(aria)}" aria-pressed="${iso === state.calSelected ? "true" : "false"}">
+      <span class="num">${d}</span>
+      <span class="dots">${dots}</span>
+    </button>`;
+  }
+  const ms = monthStats(y, mo);
+  return `<article class="card cal-month" id="results-calendar">
+    <div class="cal-nav">
+      <button type="button" data-cal-nav="prev" aria-label="Mois précédent">‹</button>
+      <h2>${esc(months[mo - 1])} ${y}</h2>
+      <button type="button" data-cal-nav="next" aria-label="Mois suivant">›</button>
+    </div>
+    <div class="res-cal-grid">${cells}</div>
+    <div class="cal-legend">
+      <span><i class="swatch tip-won"></i> Top Tip gagné</span>
+      <span><i class="swatch tip-lost"></i> Top Tip perdu</span>
+      <span><i class="swatch tip-pending"></i> En attente / non vérifié</span>
+      <span>Pastilles : tickets ultra-safe 1, 2, 3 puis Grosse cote</span>
+    </div>
+  </article>
+  <p class="section-title">Résumé de ${esc(months[mo - 1])} ${y}</p>
+  <div class="stat-grid">
+    <div class="stat-card"><h3>Top Tip</h3><div class="big">${esc(fmtRate(ms.tip))}</div><p>${esc(countsLine(ms.tip))}</p></div>
+    <div class="stat-card"><h3>Tous les tickets</h3><div class="big">${esc(fmtRate(ms.tickets))}</div><p>${esc(countsLine(ms.tickets))}</p></div>
+    <div class="stat-card"><h3>Tickets ultra-safe</h3><div class="big">${esc(fmtRate(ms.ultra))}</div><p>${esc(countsLine(ms.ultra))}</p></div>
+    <div class="stat-card"><h3>Grosse cote</h3><div class="big">${esc(fmtRate(ms.gc))}</div><p>${esc(countsLine(ms.gc))}</p></div>
+  </div>`;
+}
+
 function resultsHTML() {
   const res = state.results;
   if (!res) {
     return `<div class="empty"><strong>Résultats indisponibles</strong>Le suivi n'a pas encore été publié.</div>` + rgHTML();
   }
-  const s = res.summary || {};
   let updated = "";
   if (res.updatedAt) {
     try {
@@ -531,45 +737,23 @@ function resultsHTML() {
       updated = "Mis à jour le " + res.updatedAt + " (heure de Paris)";
     }
   }
-  const stats = `
+  const s = res.summary || {};
+  const notif = (typeof Notification !== "undefined" && Notification.permission === "default")
+    ? `<div class="notif-card"><strong>Alertes sur le téléphone</strong><p class="muted" style="margin:4px 0 0">Autorise les notifications pour être prévenu à l'ouverture de l'appli quand de nouveaux résultats arrivent (pas d'envoi en arrière-plan).</p><button type="button" id="btn-enable-notif">Activer les notifications</button></div>`
+    : "";
+  ensureCalState();
+  return `<p class="section-title">Calendrier des résultats</p>
+    ${resultsCalendarHTML()}
+    ${selectedDayHTML(state.calSelected)}
+    ${notif}
+    <p class="section-title">Bilan depuis le début</p>
     <div class="stat-grid">
       <div class="stat-card"><h3>Top Tip (combinés)</h3><div class="big">${esc(fmtRate(s.topTipTickets))}</div><p>${esc(countsLine(s.topTipTickets))}</p></div>
       <div class="stat-card"><h3>Sélections Top Tip</h3><div class="big">${esc(fmtRate(s.topTipLegs))}</div><p>${esc(countsLine(s.topTipLegs))}</p></div>
       <div class="stat-card"><h3>Tickets ultra-safe</h3><div class="big">${esc(fmtRate(s.ultraSafeTickets))}</div><p>${esc(countsLine(s.ultraSafeTickets))}</p></div>
       <div class="stat-card"><h3>Tickets Grosse cote</h3><div class="big">${esc(fmtRate(s.grosseCoteTickets))}</div><p>${esc(countsLine(s.grosseCoteTickets))}</p></div>
-    </div>`;
-  const notif = (typeof Notification !== "undefined" && Notification.permission === "default")
-    ? `<div class="notif-card"><strong>Alertes sur le téléphone</strong><p class="muted" style="margin:4px 0 0">Autorise les notifications pour être prévenu à l'ouverture de l'appli quand de nouveaux résultats arrivent (pas d'envoi en arrière-plan).</p><button type="button" id="btn-enable-notif">Activer les notifications</button></div>`
-    : "";
-  const days = (s.byDay || []).slice().reverse();
-  const blocks = days.map((d) => {
-    const day = res.days && res.days[d.date];
-    const tip = day && day.topTip;
-    const tipLine = tip ? `<div class="results-row">
-        <div class="left"><strong>Top Tip IA</strong><div class="muted">${tip.won} gagnante${tip.won > 1 ? "s" : ""} · ${tip.lost} perdante${tip.lost > 1 ? "s" : ""}${tip.pending ? " · " + tip.pending + " en attente" : ""}${tip.unverified ? " · " + tip.unverified + " non vérifiée(s)" : ""} · cote ${fmtOdds(tip.totalOdds)}</div></div>
-        <span class="tag ${tip.status}">${tagLabel(tip.status)}</span>
-      </div>` : "";
-    const tLines = ((day && day.tickets) || []).map((tk) => `<div class="results-row">
-        <div class="left"><strong>${esc(tk.title)}</strong><div class="muted">${tk.won} ok · ${tk.lost} perdu${tk.pending ? " · " + tk.pending + " attente" : ""}${tk.unverified ? " · " + tk.unverified + " non vérifié" : ""} · cote ${fmtOdds(tk.totalOdds)}</div></div>
-        <span class="tag ${tk.status}">${tagLabel(tk.status)}</span>
-      </div>`).join("");
-    const legs = tip ? (tip.legs || []).map((leg) => `<div class="results-row">
-        <div class="left">${esc(leg.home)} – ${esc(leg.away)}${leg.scoreText ? `<span class="score-mini">${esc(leg.scoreText)}</span>` : ""}<div class="muted">${esc(leg.pick)}${leg.note ? " · " + esc(leg.note) : ""}</div></div>
-        <span class="tag ${leg.status}">${tagLabel(leg.status)}</span>
-      </div>`).join("") : "";
-    return `<article class="card results-day">
-      <h3>${esc(d.dateLabel || d.date)}</h3>
-      ${tipLine}${tLines}
-      <button class="details-btn" data-open="res-${esc(d.date)}">Détail des sélections du Top Tip</button>
-      <div class="details" id="d-res-${esc(d.date)}">${legs || "<p class='muted'>Aucune sélection.</p>"}</div>
-    </article>`;
-  }).join("");
-  return `<p class="section-title">Bilan</p>
-    ${stats}
-    ${notif}
+    </div>
     <p class="muted" style="font-size:.75rem;margin:0 0 10px">${esc(updated)}. ${esc(res.sourceNote || "")}</p>
-    <p class="section-title">Historique par jour</p>
-    ${blocks || `<div class="empty"><strong>Pas encore d'historique</strong></div>`}
     ${rgHTML()}`;
 }
 
@@ -846,6 +1030,19 @@ function bind() {
       }
       return;
     }
+    const calNav = e.target.closest("[data-cal-nav]");
+    if (calNav) {
+      shiftCalMonth(calNav.dataset.calNav === "next" ? 1 : -1);
+      return;
+    }
+    const calDay = e.target.closest("[data-cal-day]");
+    if (calDay && !calDay.disabled) {
+      state.calSelected = calDay.dataset.calDay;
+      render();
+      const el = document.getElementById("cal-day-detail");
+      if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
     if (e.target.id === "btn-see-results") {
       markResultsSeen();
       goToResults();
@@ -902,6 +1099,13 @@ async function main() {
   if (params.get("tab") && $$(".nav-item").some((b) => b.dataset.tab === params.get("tab"))) {
     state.tab = params.get("tab");
     $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.tab === state.tab));
+  }
+  const jour = params.get("jour");
+  if (jour && /^\d{4}-\d{2}-\d{2}$/.test(jour)) {
+    state.calSelected = jour;
+    const [yy, mm] = jour.split("-").map(Number);
+    state.calYear = yy;
+    state.calMonth = mm;
   }
   await loadResults();
   try {
