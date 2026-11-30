@@ -1,6 +1,6 @@
 /* Top Pronos service worker — cache the app shell, network-first for daily JSON. */
-const SHELL = "toppronos-shell-v3";
-const DATA = "toppronos-data-v1";
+const SHELL = "toppronos-shell-v4";
+const DATA = "toppronos-data-v2";
 const SHELL_URLS = [
   "./",
   "./index.html",
@@ -62,3 +62,35 @@ async function cacheFirst(req, cacheName) {
   if (res && res.ok) cache.put(req, res.clone());
   return res;
 }
+
+self.addEventListener("message", (event) => {
+  const data = event.data || {};
+  if (data.type !== "NOTIFY_RESULTS") return;
+  event.waitUntil(
+    self.registration.showNotification(data.title || "Top Pronos", {
+      body: data.body || "De nouveaux résultats sont disponibles.",
+      icon: "./icons/icon-192.png",
+      badge: "./icons/icon-96.png",
+      lang: "fr",
+      tag: "toppronos-results",
+      renotify: true,
+      data: { url: data.url || "./?tab=results" },
+    })
+  );
+});
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const url = (event.notification.data && event.notification.data.url) || "./?tab=results";
+  event.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((clients) => {
+      for (const c of clients) {
+        if (c.url && "focus" in c) {
+          c.postMessage({ type: "OPEN_TAB", tab: "results" });
+          return c.focus();
+        }
+      }
+      if (self.clients.openWindow) return self.clients.openWindow(url);
+    })
+  );
+});

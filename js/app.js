@@ -14,6 +14,7 @@ const FLAGS = {
   CO: "🇨🇴", JM: "🇯🇲", BA: "🇧🇦", AL: "🇦🇱", GE: "🇬🇪", AD: "🇦🇩", KZ: "🇰🇿", LT: "🇱🇹",
 };
 const FAV_KEY = "toppronos-favs";
+const SEEN_KEY = "toppronos-results-seen";
 const state = {
   data: null,
   date: null,
@@ -22,6 +23,8 @@ const state = {
   filter: "all",
   favs: new Set(JSON.parse(localStorage.getItem(FAV_KEY) || "[]")),
   datesWithData: [],
+  results: null,
+  newResults: [],
 };
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -130,9 +133,78 @@ function settle(market, score, status, pickLabel) {
 }
 
 function tagLabel(st) {
-  if (st === "won") return "OK";
-  if (st === "lost") return "Perdu";
-  return "En cours";
+  if (st === "won") return "Gagnant ✅";
+  if (st === "lost") return "Perdant ❌";
+  if (st === "unverified") return "Non vérifié";
+  return "En attente";
+}
+
+function dayResults() {
+  return (state.results && state.results.days && state.date)
+    ? state.results.days[state.date] : null;
+}
+
+function officialLegStatus(kind, ticketId, matchId) {
+  const day = dayResults();
+  if (!day) return null;
+  if (kind === "topTip") {
+    const leg = ((day.topTip && day.topTip.legs) || []).find((l) => l.matchId === matchId);
+    return leg ? leg.status : null;
+  }
+  const ticket = (day.tickets || []).find((x) => x.id === ticketId);
+  const leg = ticket && (ticket.legs || []).find((l) => l.matchId === matchId);
+  return leg ? leg.status : null;
+}
+
+function officialBundleStatus(kind, ticketId) {
+  const day = dayResults();
+  if (!day) return null;
+  if (kind === "topTip") return day.topTip ? day.topTip.status : null;
+  const ticket = (day.tickets || []).find((x) => x.id === ticketId);
+  return ticket ? ticket.status : null;
+}
+
+function isPastDate(iso) {
+  if (!iso) return false;
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Paris" });
+  return iso < today;
+}
+
+function applyResultsToData(data) {
+  const day = state.results && state.results.days && data.date
+    ? state.results.days[data.date] : null;
+  if (!day) return { ...data, resultsDay: null };
+  const past = isPastDate(data.date);
+  const matches = (data.matches || []).map((m) => {
+    const r = day.matches && day.matches[m.id];
+    if (!r) {
+      if (past && (m.status === "LIVE" || m.status === "HT")) {
+        return { ...m, status: "NS", score: null, minute: null };
+      }
+      return m;
+    }
+    const copy = { ...m };
+    if (r.score && r.score.home != null) {
+      copy.score = r.score;
+      copy.status = r.status || "FT";
+      if (r.htScore) copy.htScore = r.htScore;
+      if (r.source) copy.scoreSource = "Score : " + r.source;
+    } else if (past && (copy.status === "LIVE" || copy.status === "HT")) {
+      copy.status = r.status === "NS" ? "NS" : "NS";
+      copy.score = null;
+      copy.minute = null;
+    } else if (r.status && r.status !== "unverified") {
+      copy.status = r.status;
+    }
+    if (r.scorerNote) copy.scorerNote = r.scorerNote;
+    return copy;
+  });
+  return { ...data, matches, resultsDay: day };
+}
+
+function settleStatus(market, score, status, pickLabel, official) {
+  if (official) return official;
+  return settle(market, score, status, pickLabel);
 }
 
 function saveFavs() {
@@ -219,6 +291,7 @@ function cardHTML(m) {
         <span class="badge">${esc(pickBadge(p))}</span>
         <span class="odds">${esc(fmtOdds(p.odds))}</span>
         <span class="conf ${confClass(p.confidence)}">${esc(p.confidence || "")}</span>
+        <span class="tag ${settle(p.market, m.score, m.status, p.label)}">${tagLabel(settle(p.market, m.score, m.status, p.label))}</span>
       </div>
       <p class="explain">${esc(p.explanation || "")}</p>`;
   }
@@ -263,12 +336,15 @@ function cardHTML(m) {
 function ticketHTML(t) {
   const legs = t.legs.map((leg) => {
     const match = matchById(leg.matchId);
-    const st = match ? settle(leg.market, match.score, match.status, leg.pick) : "pending";
+    const official = officialLegStatus("ticket", t.id, leg.matchId);
+    const st = official || (match ? settle(leg.market, match.score, match.status, leg.pick) : "pending");
     return { ...leg, st, match };
   });
+  const officialOverall = officialBundleStatus("ticket", t.id);
   const lost = legs.some((l) => l.st === "lost");
   const won = legs.every((l) => l.st === "won");
-  const overall = lost ? "lost" : won ? "won" : "pending";
+  const unverified = legs.some((l) => l.st === "unverified") && !lost && !legs.some((l) => l.st === "pending");
+  const overall = officialOverall || (lost ? "lost" : won ? "won" : unverified ? "unverified" : "pending");
   const rows = legs.map((l) => `
     <div class="leg">
       <span class="time">${esc(l.time)}</span>
@@ -304,7 +380,8 @@ function tipHTML(tip) {
   }
   const legs = tip.legs.map((leg) => {
     const match = matchById(leg.matchId);
-    const st = match ? settle(leg.market, match.score, match.status, leg.pick) : "pending";
+    const official = officialLegStatus("topTip", null, leg.matchId);
+    const st = official || (match ? settle(leg.market, match.score, match.status, leg.pick) : "pending");
     const flag = FLAGS[(match && match.countryCode) || leg.countryCode] || "🏳️";
     const league = [leg.country || (match && match.country), leg.league || (match && match.league)].filter(Boolean).join(" · ");
     let scoreBit = "";
@@ -327,15 +404,18 @@ function tipHTML(tip) {
       ${leg.consensusScore != null ? `<div class="consensus">Consensus ${esc(String(leg.consensusScore))}</div>` : ""}
     </article>`;
   }).join("");
+  const officialOverall = officialBundleStatus("topTip");
   const lost = (tip.legs || []).some((leg) => {
     const match = matchById(leg.matchId);
-    return match && settle(leg.market, match.score, match.status, leg.pick) === "lost";
+    const st = officialLegStatus("topTip", null, leg.matchId) || (match && settle(leg.market, match.score, match.status, leg.pick));
+    return st === "lost";
   });
   const won = (tip.legs || []).every((leg) => {
     const match = matchById(leg.matchId);
-    return match && settle(leg.market, match.score, match.status, leg.pick) === "won";
+    const st = officialLegStatus("topTip", null, leg.matchId) || (match && settle(leg.market, match.score, match.status, leg.pick));
+    return st === "won";
   });
-  const overall = lost ? "lost" : won ? "won" : "pending";
+  const overall = officialOverall || (lost ? "lost" : won ? "won" : "pending");
   return `<section class="tip-hero">
       <p class="tip-kicker">Analyse IA</p>
       <h2>${esc(tip.title || "Top Tip IA du jour")}</h2>
@@ -407,6 +487,166 @@ function bannerHTML() {
   </aside>`;
 }
 
+function fmtRate(c) {
+  if (!c || c.winRate == null) return "n.d.";
+  return String(c.winRate).replace(".", ",") + " %";
+}
+
+function countsLine(c) {
+  if (!c) return "Pas encore de bilan.";
+  return `${c.won} gagné${c.won > 1 ? "s" : ""} · ${c.lost} perdu${c.lost > 1 ? "s" : ""} · ${c.pending} en attente · ${c.unverified} non vérifié${c.unverified > 1 ? "s" : ""}`;
+}
+
+function alertHTML() {
+  const items = state.newResults || [];
+  if (!items.length) return "";
+  const lis = items.slice(0, 8).map((it) => `<li>${esc(it.label)}</li>`).join("");
+  const more = items.length > 8 ? `<li>… et ${items.length - 8} autre${items.length - 8 > 1 ? "s" : ""}</li>` : "";
+  const canAsk = typeof Notification !== "undefined" && Notification.permission === "default";
+  return `<aside class="alert-results" id="results-alert">
+    <strong>Nouveaux résultats</strong>
+    <ul>${lis}${more}</ul>
+    <div class="alert-actions">
+      <button type="button" id="btn-see-results">Voir les résultats</button>
+      ${canAsk ? `<button type="button" class="secondary" id="btn-enable-notif">Activer les notifications</button>` : ""}
+      <button type="button" class="secondary" id="btn-dismiss-alert">OK</button>
+    </div>
+  </aside>`;
+}
+
+function resultsHTML() {
+  const res = state.results;
+  if (!res) {
+    return `<div class="empty"><strong>Résultats indisponibles</strong>Le suivi n'a pas encore été publié.</div>` + rgHTML();
+  }
+  const s = res.summary || {};
+  let updated = "";
+  if (res.updatedAt) {
+    try {
+      updated = "Mis à jour le " + new Date(res.updatedAt).toLocaleString("fr-FR", {
+        timeZone: "Europe/Paris", day: "numeric", month: "long", year: "numeric",
+        hour: "2-digit", minute: "2-digit",
+      }) + " (heure de Paris)";
+    } catch (_) {
+      updated = "Mis à jour le " + res.updatedAt + " (heure de Paris)";
+    }
+  }
+  const stats = `
+    <div class="stat-grid">
+      <div class="stat-card"><h3>Top Tip (combinés)</h3><div class="big">${esc(fmtRate(s.topTipTickets))}</div><p>${esc(countsLine(s.topTipTickets))}</p></div>
+      <div class="stat-card"><h3>Sélections Top Tip</h3><div class="big">${esc(fmtRate(s.topTipLegs))}</div><p>${esc(countsLine(s.topTipLegs))}</p></div>
+      <div class="stat-card"><h3>Tickets ultra-safe</h3><div class="big">${esc(fmtRate(s.ultraSafeTickets))}</div><p>${esc(countsLine(s.ultraSafeTickets))}</p></div>
+      <div class="stat-card"><h3>Tickets Grosse cote</h3><div class="big">${esc(fmtRate(s.grosseCoteTickets))}</div><p>${esc(countsLine(s.grosseCoteTickets))}</p></div>
+    </div>`;
+  const notif = (typeof Notification !== "undefined" && Notification.permission === "default")
+    ? `<div class="notif-card"><strong>Alertes sur le téléphone</strong><p class="muted" style="margin:4px 0 0">Autorise les notifications pour être prévenu à l'ouverture de l'appli quand de nouveaux résultats arrivent (pas d'envoi en arrière-plan).</p><button type="button" id="btn-enable-notif">Activer les notifications</button></div>`
+    : "";
+  const days = (s.byDay || []).slice().reverse();
+  const blocks = days.map((d) => {
+    const day = res.days && res.days[d.date];
+    const tip = day && day.topTip;
+    const tipLine = tip ? `<div class="results-row">
+        <div class="left"><strong>Top Tip IA</strong><div class="muted">${tip.won} gagnante${tip.won > 1 ? "s" : ""} · ${tip.lost} perdante${tip.lost > 1 ? "s" : ""}${tip.pending ? " · " + tip.pending + " en attente" : ""}${tip.unverified ? " · " + tip.unverified + " non vérifiée(s)" : ""} · cote ${fmtOdds(tip.totalOdds)}</div></div>
+        <span class="tag ${tip.status}">${tagLabel(tip.status)}</span>
+      </div>` : "";
+    const tLines = ((day && day.tickets) || []).map((tk) => `<div class="results-row">
+        <div class="left"><strong>${esc(tk.title)}</strong><div class="muted">${tk.won} ok · ${tk.lost} perdu${tk.pending ? " · " + tk.pending + " attente" : ""}${tk.unverified ? " · " + tk.unverified + " non vérifié" : ""} · cote ${fmtOdds(tk.totalOdds)}</div></div>
+        <span class="tag ${tk.status}">${tagLabel(tk.status)}</span>
+      </div>`).join("");
+    const legs = tip ? (tip.legs || []).map((leg) => `<div class="results-row">
+        <div class="left">${esc(leg.home)} – ${esc(leg.away)}${leg.scoreText ? `<span class="score-mini">${esc(leg.scoreText)}</span>` : ""}<div class="muted">${esc(leg.pick)}${leg.note ? " · " + esc(leg.note) : ""}</div></div>
+        <span class="tag ${leg.status}">${tagLabel(leg.status)}</span>
+      </div>`).join("") : "";
+    return `<article class="card results-day">
+      <h3>${esc(d.dateLabel || d.date)}</h3>
+      ${tipLine}${tLines}
+      <button class="details-btn" data-open="res-${esc(d.date)}">Détail des sélections du Top Tip</button>
+      <div class="details" id="d-res-${esc(d.date)}">${legs || "<p class='muted'>Aucune sélection.</p>"}</div>
+    </article>`;
+  }).join("");
+  return `<p class="section-title">Bilan</p>
+    ${stats}
+    ${notif}
+    <p class="muted" style="font-size:.75rem;margin:0 0 10px">${esc(updated)}. ${esc(res.sourceNote || "")}</p>
+    <p class="section-title">Historique par jour</p>
+    ${blocks || `<div class="empty"><strong>Pas encore d'historique</strong></div>`}
+    ${rgHTML()}`;
+}
+
+function markResultsSeen() {
+  if (!state.results) return;
+  localStorage.setItem(SEEN_KEY, JSON.stringify(settledFingerprint(state.results)));
+  state.newResults = [];
+}
+
+function settledFingerprint(results) {
+  const bits = [];
+  const days = (results && results.days) || {};
+  for (const date of Object.keys(days)) {
+    const day = days[date];
+    const labelDate = (day.dateLabel || date);
+    if (day.topTip && ["won", "lost", "unverified"].includes(day.topTip.status)) {
+      bits.push({
+        key: `${date}|topTip|${day.topTip.status}`,
+        label: `${labelDate} — Top Tip IA : ${tagLabel(day.topTip.status)}`,
+      });
+    }
+    for (const t of day.tickets || []) {
+      if (["won", "lost", "unverified"].includes(t.status)) {
+        bits.push({
+          key: `${date}|${t.id}|${t.status}`,
+          label: `${labelDate} — ${t.title} : ${tagLabel(t.status)}`,
+        });
+      }
+    }
+  }
+  bits.sort((a, b) => a.key.localeCompare(b.key));
+  return bits;
+}
+
+function computeNewResults(results) {
+  let prev = [];
+  try { prev = JSON.parse(localStorage.getItem(SEEN_KEY) || "[]"); } catch (_) { prev = []; }
+  const prevSet = new Set(Array.isArray(prev) ? prev.map((x) => (typeof x === "string" ? x : x.key)) : []);
+  return settledFingerprint(results).filter((x) => !prevSet.has(x.key));
+}
+
+async function requestNotifPermission() {
+  if (!("Notification" in window)) return false;
+  if (Notification.permission === "granted") return true;
+  if (Notification.permission === "denied") return false;
+  try {
+    const perm = await Notification.requestPermission();
+    return perm === "granted";
+  } catch (_) {
+    return false;
+  }
+}
+
+async function notifyNewResults(items) {
+  if (!items.length || !("Notification" in window) || Notification.permission !== "granted") return;
+  const body = items.slice(0, 4).map((x) => x.label).join("\n") + (items.length > 4 ? `\n… et ${items.length - 4} autres` : "");
+  const title = items.length === 1 ? "Nouveau résultat" : `${items.length} nouveaux résultats`;
+  const payload = { type: "NOTIFY_RESULTS", title, body, url: "./?tab=results" };
+  try {
+    const reg = await navigator.serviceWorker.getRegistration();
+    if (reg && reg.active) {
+      reg.active.postMessage(payload);
+      return;
+    }
+  } catch (_) { /* repli ci-dessous */ }
+  try {
+    new Notification(title, { body, icon: "icons/icon-192.png", tag: "toppronos-results" });
+  } catch (_) { /* ignore */ }
+}
+
+function goToResults() {
+  state.tab = "results";
+  $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.tab === "results"));
+  render();
+  window.scrollTo(0, 0);
+}
+
 function render() {
   if (!state.data) return;
   $("#date-label").textContent = state.data.dateLabel || state.data.date;
@@ -420,13 +660,18 @@ function render() {
   renderFilters();
 
   const main = $("#main");
+  const alert = alertHTML();
+  if (state.tab === "results") {
+    main.innerHTML = alert + resultsHTML();
+    return;
+  }
   if (state.tab === "tip") {
-    main.innerHTML = tipHTML(state.data.topTip) + rgHTML();
+    main.innerHTML = alert + tipHTML(state.data.topTip) + rgHTML();
     return;
   }
   if (state.tab === "tickets") {
     const tickets = state.data.tickets || [];
-    main.innerHTML = (tickets.length ? tickets.map(ticketHTML).join("") : `<div class="empty"><strong>Pas de ticket</strong>Aucun ticket pour cette date.</div>`)
+    main.innerHTML = alert + (tickets.length ? tickets.map(ticketHTML).join("") : `<div class="empty"><strong>Pas de ticket</strong>Aucun ticket pour cette date.</div>`)
       + rgHTML();
     return;
   }
@@ -449,7 +694,7 @@ function render() {
     <button class="primary" id="btn-install" hidden>Installer</button>
   </div>`;
 
-  main.innerHTML = (state.tab === "all" ? install : "")
+  main.innerHTML = alert + (state.tab === "all" ? install : "")
     + (state.tab === "all" ? bannerHTML() : "")
     + `<p class="section-title">${esc(title)} · ${list.length}</p>`
     + (list.length ? list.map(cardHTML).join("") : `<div class="empty"><strong>${esc(emptyMsg[0])}</strong>${esc(emptyMsg[1])}</div>`)
@@ -477,12 +722,31 @@ function maybeShowInstall() {
   }
 }
 
+async function loadResults() {
+  try {
+    const res = await fetch("data/results.json", { cache: "no-cache" });
+    if (!res.ok) return;
+    state.results = await res.json();
+    const known = Object.keys(state.results.days || {});
+    for (const d of known) {
+      if (!state.datesWithData.includes(d)) state.datesWithData.push(d);
+    }
+    state.datesWithData.sort();
+    const fresh = computeNewResults(state.results);
+    state.newResults = fresh;
+    if (fresh.length) notifyNewResults(fresh);
+  } catch (_) {
+    state.results = state.results || null;
+  }
+}
+
 async function loadDate(date) {
   const url = date ? `data/predictions-${date}.json` : "data/latest.json";
   const res = await fetch(url, { cache: "no-cache" });
   if (!res.ok) throw new Error("Impossible de charger " + url);
-  state.data = await res.json();
-  state.date = state.data.date;
+  const raw = await res.json();
+  state.date = raw.date;
+  state.data = applyResultsToData(raw);
   document.title = `Top Pronos — ${state.data.dateLabel || state.data.date}`;
   render();
 }
@@ -582,12 +846,32 @@ function bind() {
       }
       return;
     }
+    if (e.target.id === "btn-see-results") {
+      markResultsSeen();
+      goToResults();
+      return;
+    }
+    if (e.target.id === "btn-dismiss-alert") {
+      markResultsSeen();
+      render();
+      return;
+    }
+    if (e.target.id === "btn-enable-notif") {
+      requestNotifPermission().then((ok) => {
+        if (ok && state.newResults.length) notifyNewResults(state.newResults);
+        render();
+      });
+      return;
+    }
     const open = e.target.closest("[data-open]");
     if (open) {
       const dl = document.getElementById("d-" + open.dataset.open);
       if (dl) {
         dl.classList.toggle("open");
-        open.textContent = dl.classList.contains("open") ? "Masquer le détail" : "Voir le détail";
+        const isRes = open.dataset.open.startsWith("res-");
+        open.textContent = dl.classList.contains("open")
+          ? (isRes ? "Masquer le détail" : "Masquer le détail")
+          : (isRes ? "Détail des sélections du Top Tip" : "Voir le détail");
       }
     }
   });
@@ -615,14 +899,28 @@ function bind() {
 async function main() {
   bind();
   const params = new URLSearchParams(location.search);
+  if (params.get("tab") && $$(".nav-item").some((b) => b.dataset.tab === params.get("tab"))) {
+    state.tab = params.get("tab");
+    $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.tab === state.tab));
+  }
+  await loadResults();
   try {
     await loadDate(params.get("date"));
   } catch (err) {
     $("#date-label").textContent = "Données indisponibles";
-    $("#main").innerHTML = `<div class="empty"><strong>Chargement impossible</strong>${esc(err.message)}</div>`;
+    $("#main").innerHTML = alertHTML() + `<div class="empty"><strong>Chargement impossible</strong>${esc(err.message)}</div>`;
   }
   if ("serviceWorker" in navigator) {
-    try { await navigator.serviceWorker.register("sw.js"); } catch (_) { /* offline first later */ }
+    try {
+      await navigator.serviceWorker.register("sw.js");
+      navigator.serviceWorker.addEventListener("message", (ev) => {
+        if (ev.data && ev.data.type === "OPEN_TAB" && ev.data.tab) {
+          state.tab = ev.data.tab;
+          $$(".nav-item").forEach((b) => b.classList.toggle("active", b.dataset.tab === state.tab));
+          render();
+        }
+      });
+    } catch (_) { /* hors ligne plus tard */ }
   }
 }
 
