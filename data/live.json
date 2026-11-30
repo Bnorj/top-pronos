@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:51:02+01:00",
+  "generatedAt": "2026-11-30T18:08:19+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -28,9 +28,9 @@
       "countryCode": "",
       "league": "Super Lig",
       "venue": "Göztepe Gürsel Aksel Stadı (İzmir)",
-      "status": "LIVE",
-      "stateLabel": "48ʹ",
-      "minute": 48,
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
       "score": {
         "home": 0,
         "away": 0
@@ -46,19 +46,19 @@
         },
         "shotsOffTarget": {
           "away": 3,
-          "home": 4
+          "home": 3
         },
         "shotsTotal": {
           "away": 6,
           "home": 8
         },
         "attacks": {
-          "away": 55,
-          "home": 45
+          "away": 56,
+          "home": 48
         },
         "dangerousAttacks": {
           "away": 25,
-          "home": 20
+          "home": 21
         },
         "possession": {
           "away": 61,
@@ -66,7 +66,7 @@
         },
         "shotsInsideBox": {
           "away": 4,
-          "home": 3
+          "home": 4
         },
         "shotsOutsideBox": {
           "away": 2,
@@ -85,7 +85,7 @@
           "home": 10
         },
         "saves": {
-          "away": 3,
+          "away": 4,
           "home": 3
         },
         "shotsBlocked": {
@@ -98,7 +98,7 @@
         },
         "shotsOnTarget": {
           "away": 3,
-          "home": 3
+          "home": 4
         }
       },
       "events": [
@@ -147,53 +147,39 @@
       ],
       "suggestions": [
         {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Trabzonspor",
-          "pick": "away",
+          "label": "Prochain but le plus probable : Göztepe",
+          "pick": "home",
           "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 39–61, tirs 8–6, attaques dangereuses 20–25, corners 6–4). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 39–61, tirs cadrés 4–3, tirs 8–6, attaques dangereuses 21–25, corners 6–4). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
           "label": "Moins de 1,5 buts",
           "pick": "U1.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 48 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Göztepe et Trabzonspor n'a pas encore marqué à la 48e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–0 à la 48e minute (0 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 0,5 buts en 1re mi-temps",
-          "pick": "U0.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 0,0 buts d'ici la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 1,5 buts en 1re mi-temps",
-          "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 0,0 buts d'ici la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 2,5 buts en 1re mi-temps",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+          "reason": "Göztepe et Trabzonspor n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "CORNERS",
@@ -214,28 +200,28 @@
           "label": "Plus de 10 corners",
           "pick": "O10",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–4 (total 10) à la 48e, projection d'environ 18,8."
+          "reason": "Corners actuels 6–4 (total 10) à la 45e, projection d'environ 20,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners",
           "pick": "O10.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–4 (total 10) à la 48e, projection d'environ 18,8."
+          "reason": "Corners actuels 6–4 (total 10) à la 45e, projection d'environ 20,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 11,5 corners",
           "pick": "O11.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–4 (total 10) à la 48e, projection d'environ 18,8."
+          "reason": "Corners actuels 6–4 (total 10) à la 45e, projection d'environ 20,0."
         },
         {
           "market": "CARDS",
           "label": "Plus de 2,5 cartons",
           "pick": "O2.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 48e, projection d'environ 3,8."
+          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
         }
       ]
     }
@@ -383,6 +369,15 @@
           "market": "O1.5",
           "odds": 1.16,
           "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t5",
+          "bundleTitle": "Dernier ticket du soir",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
         }
       ]
     },
@@ -451,6 +446,15 @@
           "market": "BTTS",
           "odds": 1.5,
           "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t5",
+          "bundleTitle": "Dernier ticket du soir",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.14,
+          "status": "pending"
         }
       ]
     },
@@ -514,6 +518,15 @@
           "label": "Les deux équipes marquent : oui",
           "market": "BTTS",
           "odds": 1.8,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t5",
+          "bundleTitle": "Dernier ticket du soir",
+          "label": "Double chance 1X (Real Oviedo ou nul)",
+          "market": "1X",
+          "odds": 1.17,
           "status": "pending"
         }
       ]
@@ -709,6 +722,15 @@
           "market": "O2.5",
           "odds": 1.47,
           "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t5",
+          "bundleTitle": "Dernier ticket du soir",
+          "label": "Plus de 2,5 buts",
+          "market": "O2.5",
+          "odds": 1.47,
+          "status": "pending"
         }
       ]
     },
@@ -761,6 +783,15 @@
           "label": "Les deux équipes marquent : non",
           "market": "BTTS_NO",
           "odds": 1.8,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t5",
+          "bundleTitle": "Dernier ticket du soir",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.32,
           "status": "pending"
         }
       ]
@@ -1178,6 +1209,80 @@
           "pick": "Les deux équipes marquent : non",
           "market": "BTTS_NO",
           "odds": 1.8,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "title": "Dernier ticket du soir",
+      "totalOdds": 3.0,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "lillestrom-hamkam",
+          "label": "Lillestrøm – HamKam",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "odense-nordsjaelland",
+          "label": "Odense – FC Nordsjælland",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.14,
+          "status": "pending",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "oviedo-celtab",
+          "label": "Real Oviedo – Celta Vigo B",
+          "pick": "Double chance 1X (Real Oviedo ou nul)",
+          "market": "1X",
+          "odds": 1.17,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "casapia-braga",
+          "label": "Casa Pia – SC Braga",
+          "pick": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.32,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "benfica-famalicao",
+          "label": "Benfica – Famalicão",
+          "pick": "Plus de 2,5 buts",
+          "market": "O2.5",
+          "odds": 1.47,
           "status": "pending",
           "score": null,
           "minute": null,
