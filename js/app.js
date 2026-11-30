@@ -831,6 +831,26 @@ function goToResults() {
   window.scrollTo(0, 0);
 }
 
+
+const ANDROID_APK_URL = "https://github.com/Bnorj/top-pronos/releases/latest/download/TopPronos.apk";
+
+function isStandaloneApp() {
+  return window.matchMedia("(display-mode: standalone)").matches
+    || window.matchMedia("(display-mode: fullscreen)").matches
+    || !!window.navigator.standalone;
+}
+
+function apkBannerHTML() {
+  if (isStandaloneApp()) return "";
+  return `<div class="apk-banner" id="apk-banner">
+    <div>
+      <strong>Appli Android</strong>
+      <p>Installez Top Pronos sur votre téléphone (fichier APK officiel).</p>
+    </div>
+    <a class="apk-btn" href="${ANDROID_APK_URL}">Télécharger l’appli Android</a>
+  </div>`;
+}
+
 function render() {
   if (!state.data) return;
   $("#date-label").textContent = state.data.dateLabel || state.data.date;
@@ -846,16 +866,16 @@ function render() {
   const main = $("#main");
   const alert = alertHTML();
   if (state.tab === "results") {
-    main.innerHTML = alert + resultsHTML();
+    main.innerHTML = alert + apkBannerHTML() + resultsHTML();
     return;
   }
   if (state.tab === "tip") {
-    main.innerHTML = alert + tipHTML(state.data.topTip) + rgHTML();
+    main.innerHTML = alert + apkBannerHTML() + tipHTML(state.data.topTip) + rgHTML();
     return;
   }
   if (state.tab === "tickets") {
     const tickets = state.data.tickets || [];
-    main.innerHTML = alert + (tickets.length ? tickets.map(ticketHTML).join("") : `<div class="empty"><strong>Pas de ticket</strong>Aucun ticket pour cette date.</div>`)
+    main.innerHTML = alert + apkBannerHTML() + (tickets.length ? tickets.map(ticketHTML).join("") : `<div class="empty"><strong>Pas de ticket</strong>Aucun ticket pour cette date.</div>`)
       + rgHTML();
     return;
   }
@@ -874,11 +894,11 @@ function render() {
 
   const install = `<div class="install" id="install-box">
     <strong>Installer l’appli</strong>
-    <p class="muted" style="margin:4px 0 0">Sur Android : « Ajouter à l’écran d’accueil ». Sur iPhone : bouton Partager, puis « Sur l’écran d’accueil ».</p>
+    <p class="muted" style="margin:4px 0 0">Sur Android, téléchargez l’APK ci-dessus, ou ajoutez le site à l’écran d’accueil. Sur iPhone : bouton Partager, puis « Sur l’écran d’accueil ».</p>
     <button class="primary" id="btn-install" hidden>Installer</button>
   </div>`;
 
-  main.innerHTML = alert + (state.tab === "all" ? install : "")
+  main.innerHTML = alert + apkBannerHTML() + (state.tab === "all" ? install : "")
     + (state.tab === "all" ? bannerHTML() : "")
     + `<p class="section-title">${esc(title)} · ${list.length}</p>`
     + (list.length ? list.map(cardHTML).join("") : `<div class="empty"><strong>${esc(emptyMsg[0])}</strong>${esc(emptyMsg[1])}</div>`)
