@@ -28,6 +28,7 @@ const state = {
   calYear: null,
   calMonth: null,
   calSelected: null,
+  live: null,
 };
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -832,6 +833,197 @@ function goToResults() {
 }
 
 
+
+function liveMatchCount() {
+  if (state.live && Array.isArray(state.live.matches)) {
+    return state.live.matches.filter((m) => m.status === "LIVE" || m.status === "HT").length;
+  }
+  return ((state.data && state.data.matches) || []).filter(isLive).length;
+}
+
+function updateLiveChip() {
+  const chip = $("#live-count");
+  if (!chip) return;
+  const liveN = liveMatchCount();
+  if (liveN) {
+    chip.hidden = false;
+    const txt = $("#live-count-txt");
+    if (txt) txt.textContent = `${liveN} en direct`;
+  } else chip.hidden = true;
+}
+
+function liveConfClass(c) {
+  return confClass(c);
+}
+
+function liveStatRow(stats) {
+  if (!stats) return "";
+  const order = [
+    ["possession", "Possession", "%"],
+    ["shotsOnTarget", "Tirs cadrés", ""],
+    ["shotsTotal", "Tirs", ""],
+    ["xg", "xG", ""],
+    ["dangerousAttacks", "Att. dang.", ""],
+    ["corners", "Corners", ""],
+    ["yellowCards", "Jaunes", ""],
+    ["redCards", "Rouges", ""],
+  ];
+  const cells = [];
+  for (const [key, label, suffix] of order) {
+    const v = stats[key];
+    if (!v || (v.home == null && v.away == null)) continue;
+    const h = v.home == null ? "–" : String(v.home).replace(".", ",");
+    const a = v.away == null ? "–" : String(v.away).replace(".", ",");
+    cells.push(`<div class="live-stat"><span class="live-stat-l">${esc(label)}</span><span>${esc(h)}${suffix ? esc(suffix) : ""} – ${esc(a)}${suffix ? esc(suffix) : ""}</span></div>`);
+  }
+  return cells.length ? `<div class="live-stats">${cells.join("")}</div>` : "";
+}
+
+function liveEventsRow(events) {
+  const evs = (events || []).filter((e) => ["goal", "own-goal", "penalty", "red", "yellow-red", "yellow"].includes(e.type));
+  if (!evs.length) return "";
+  const icon = (t) => t === "red" || t === "yellow-red" ? "🟥" : t === "yellow" ? "🟨" : "⚽";
+  const items = evs.map((e) => {
+    const mn = e.minuteLabel || (e.minute != null ? e.minute : "?");
+    const who = e.player || "";
+    const kind = e.type === "own-goal" ? "CSC" : e.type === "penalty" ? "Pén." : "";
+    return `<li>${icon(e.type)} ${esc(String(mn))}ʹ ${esc(who)}${kind ? " (" + esc(kind) + ")" : ""}</li>`;
+  }).join("");
+  return `<ul class="live-events">${items}</ul>`;
+}
+
+function liveSuggestions(list) {
+  if (!list || !list.length) return "";
+  return `<div class="live-sugs">${list.map((s) => `
+    <div class="live-sug">
+      <div class="live-sug-top">
+        <span class="live-sug-lab">${esc(s.label || "")}</span>
+        <span class="conf ${liveConfClass(s.confidence)}">${esc(s.confidence || "")}</span>
+      </div>
+      <p class="explain">${esc(s.reason || "")}</p>
+    </div>`).join("")}</div>`;
+}
+
+function livePicks(picks) {
+  if (!picks || !picks.length) return "";
+  return `<div class="live-picks">${picks.map((p) => {
+    const src = p.source === "topTip" ? "Top Tip" : (p.bundleTitle || "Ticket");
+    return `<div class="pick-row compact">
+      <span class="badge">${esc(src)}</span>
+      <span>${esc(p.label || "")}</span>
+      ${p.odds != null ? `<span class="odds">${esc(fmtOdds(p.odds))}</span>` : ""}
+      <span class="tag ${esc(p.status || "pending")}">${tagLabel(p.status || "pending")}</span>
+    </div>`;
+  }).join("")}</div>`;
+}
+
+function liveCardHTML(m, upcoming) {
+  const flag = FLAGS[m.countryCode] || "🏳️";
+  const live = m.status === "LIVE" || m.status === "HT";
+  const hasScore = m.score && m.score.home != null;
+  const scoreTxt = hasScore ? `${m.score.home}–${m.score.away}` : (m.kickoffParis ? m.kickoffParis : "—");
+  const ht = m.htScore && m.htScore.home != null ? `MT ${m.htScore.home}–${m.htScore.away}` : "";
+  const league = [m.country, m.league].filter(Boolean).join(" · ");
+  const statusTxt = m.stateLabel || statusLabel(m);
+  return `<article class="card live-card${upcoming ? " upcoming" : ""}">
+    <div class="card-head">
+      <span class="flag">${flag}</span>
+      <span class="league">${esc(league)}</span>
+    </div>
+    <div class="teams">
+      <div class="team">${esc(m.home)}</div>
+      <div class="score-box">
+        <div class="${hasScore && live ? "score live" : "score"}">${esc(String(scoreTxt))}</div>
+        <div class="meta-score">${esc(ht)}</div>
+        <div class="status ${live ? "live" : (m.status === "FT" ? "ft" : "")}">${esc(statusTxt)}</div>
+      </div>
+      <div class="team away">${esc(m.away)}</div>
+    </div>
+    ${liveStatRow(m.stats)}
+    ${liveEventsRow(m.events)}
+    ${livePicks(m.picks)}
+    ${upcoming ? "" : liveSuggestions(m.suggestions)}
+  </article>`;
+}
+
+function liveBundleHTML(title, bundles) {
+  if (!bundles || !bundles.length) return "";
+  const cards = bundles.map((b) => {
+    const rows = (b.legs || []).map((l) => {
+      const cov = l.covered ? "" : " · hors abonnement";
+      const sc = l.score && l.score.home != null ? ` ${l.score.home}–${l.score.away}` : "";
+      return `<div class="leg">
+        <span class="time">${esc(l.matchStatus === "LIVE" && l.minute != null ? l.minute + "ʹ" : (l.matchStatus || ""))}</span>
+        <span><strong>${esc(l.label || "")}${esc(sc)}</strong><br><span class="pick">${esc(l.pick || "")}${esc(cov)}</span></span>
+        <span class="odds">${l.odds != null ? esc(fmtOdds(l.odds)) : ""}</span>
+        <span class="tag ${esc(l.status || "pending")}">${tagLabel(l.status || "pending")}</span>
+      </div>`;
+    }).join("");
+    return `<article class="card ticket">
+      <div class="ticket-top">
+        <div><h3>${esc(b.title || title)}</h3></div>
+        <div style="text-align:right">
+          ${b.totalOdds != null ? `<div class="tot">${esc(fmtOdds(b.totalOdds))}</div>` : ""}
+          <span class="tag ${esc(b.status || "pending")}">${tagLabel(b.status || "pending")}</span>
+        </div>
+      </div>
+      ${rows}
+    </article>`;
+  }).join("");
+  return `<p class="section-title">${esc(title)}</p>${cards}`;
+}
+
+function liveUpdatedLabel() {
+  const raw = state.live && state.live.generatedAt;
+  if (!raw) return "";
+  try {
+    const d = new Date(raw);
+    if (Number.isNaN(d.getTime())) return "";
+    const fmt = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", hour: "2-digit", minute: "2-digit" });
+    return `Mis à jour à ${fmt.format(d).replace(":", "h")} (heure de Paris)`;
+  } catch (_) {
+    return "";
+  }
+}
+
+function liveHTML() {
+  const live = state.live;
+  const alert = alertHTML();
+  if (!live) {
+    return alert + apkBannerHTML() + `<div class="empty"><strong>Suivi en direct indisponible</strong>Les données live n’ont pas encore été publiées. Réouvrez l’onglet un peu plus tard.</div>` + rgHTML();
+  }
+  const matches = live.matches || [];
+  const upcoming = live.upcoming || [];
+  const updated = liveUpdatedLabel();
+  const note = live.planNote ? `<p class="muted live-plan">${esc(live.planNote)}</p>` : "";
+  let body = "";
+  if (!matches.length) {
+    const reason = live.emptyReason || "Aucun match en direct parmi les championnats couverts par votre abonnement.";
+    body += `<div class="empty"><strong>Aucun match en direct</strong>${esc(reason)}</div>`;
+  } else {
+    body += `<p class="section-title">En direct · ${matches.length}</p>` + matches.map((m) => liveCardHTML(m, false)).join("");
+  }
+  if (upcoming.length) {
+    body += `<p class="section-title">À venir aujourd’hui · ${upcoming.length}</p>` + upcoming.map((m) => liveCardHTML(m, true)).join("");
+  }
+  body += liveBundleHTML("Top Tip en direct", live.tipStatus);
+  body += liveBundleHTML("Tickets en direct", live.ticketStatus);
+  if (updated) body += `<p class="muted live-updated">${esc(updated)}</p>`;
+  body += note;
+  return alert + apkBannerHTML() + body + rgHTML();
+}
+
+async function loadLive() {
+  try {
+    const res = await fetch("data/live.json", { cache: "no-cache" });
+    if (!res.ok) return;
+    state.live = await res.json();
+  } catch (_) {
+    state.live = state.live || null;
+  }
+}
+
+
 const ANDROID_APK_URL = "https://github.com/Bnorj/top-pronos/releases/latest/download/TopPronos.apk";
 
 function isStandaloneApp() {
@@ -854,12 +1046,7 @@ function apkBannerHTML() {
 function render() {
   if (!state.data) return;
   $("#date-label").textContent = state.data.dateLabel || state.data.date;
-  const liveN = (state.data.matches || []).filter(isLive).length;
-  const chip = $("#live-count");
-  if (liveN) {
-    chip.hidden = false;
-    $("#live-count-txt").textContent = `${liveN} en direct`;
-  } else chip.hidden = true;
+  updateLiveChip();
 
   renderFilters();
 
@@ -877,6 +1064,10 @@ function render() {
     const tickets = state.data.tickets || [];
     main.innerHTML = alert + apkBannerHTML() + (tickets.length ? tickets.map(ticketHTML).join("") : `<div class="empty"><strong>Pas de ticket</strong>Aucun ticket pour cette date.</div>`)
       + rgHTML();
+    return;
+  }
+  if (state.tab === "live") {
+    main.innerHTML = liveHTML();
     return;
   }
 
@@ -1128,6 +1319,7 @@ async function main() {
     state.calMonth = mm;
   }
   await loadResults();
+  await loadLive();
   try {
     await loadDate(params.get("date"));
   } catch (err) {
@@ -1147,5 +1339,13 @@ async function main() {
     } catch (_) { /* hors ligne plus tard */ }
   }
 }
+
+setInterval(() => {
+  if (document.visibilityState !== "visible") return;
+  loadLive().then(() => {
+    updateLiveChip();
+    if (state.tab === "live") render();
+  });
+}, 60000);
 
 main();
