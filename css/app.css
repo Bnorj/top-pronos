@@ -239,15 +239,15 @@ a { color: var(--green-dark); }
   padding-bottom: var(--safe-b);
   background: #fff;
   border-top: 1px solid var(--line);
-  display: grid; grid-template-columns: repeat(6, 1fr);
+  display: grid; grid-template-columns: repeat(7, 1fr);
   max-width: 560px; margin: 0 auto;
 }
 .nav-item {
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 2px; font-size: .58rem; font-weight: 700; color: #8A929C;
+  gap: 2px; font-size: .52rem; font-weight: 700; color: #8A929C;
 }
 .nav-item.active { color: var(--green); }
-.nav-item svg { width: 22px; height: 22px; }
+.nav-item svg { width: 20px; height: 20px; }
 
 /* Calendar modal */
 .modal {
@@ -530,3 +530,23 @@ a { color: var(--green-dark); }
   margin: 0 4px 8px;
   line-height: 1.4;
 }
+
+/* Semaine */
+.week-days { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 12px; }
+.week-day {
+  background: var(--card); border-radius: 12px; box-shadow: var(--shadow);
+  padding: 8px 10px; font-size: .75rem; color: var(--muted);
+}
+.week-day strong { display: block; color: var(--text); font-size: .82rem; margin-bottom: 2px; }
+.ticket.risky { outline: 1px solid #F5A623; }
+.ticket .risk-pill { background: #FFF4D6; color: #8A5A00; font-size: .68rem; font-weight: 800; border-radius: 999px; padding: 2px 7px; display: inline-block; margin-top: 4px; }
+.leg-clean { grid-template-columns: 1fr auto auto; }
+.leg .pick-short { font-weight: 800; white-space: nowrap; }
+.scorer {
+  background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 12px 14px; margin-bottom: 8px;
+}
+.scorer h4 { margin: 0 0 2px; font-size: .95rem; }
+.scorer .meta { color: var(--muted); font-size: .75rem; margin: 0 0 4px; }
+.scorer .bits { font-size: .8rem; font-weight: 600; }
+@media (max-width: 380px) { .week-days { grid-template-columns: repeat(2, 1fr); } }

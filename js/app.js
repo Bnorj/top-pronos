@@ -29,6 +29,7 @@ const state = {
   calMonth: null,
   calSelected: null,
   live: null,
+  week: null,
 };
 
 const $ = (sel, root = document) => root.querySelector(sel);
@@ -337,6 +338,24 @@ function cardHTML(m) {
   </article>`;
 }
 
+
+const SHORT_PICK = {
+  "1":"1","2":"2","X":"X","1X":"1X","X2":"X2","12":"12",
+  "O0.5":"+0,5","O1.5":"+1,5","O2.5":"+2,5","O3.5":"+3,5",
+  "U0.5":"-0,5","U1.5":"-1,5","U2.5":"-2,5","U3.5":"-3,5",
+  "BTTS":"BTTS Oui","BTTS_YES":"BTTS Oui","BTTS YES":"BTTS Oui",
+  "BTTSN":"BTTS Non","BTTS_NO":"BTTS Non","BTTS NO":"BTTS Non",
+};
+function shortPick(leg) {
+  if (leg.shortPick) return leg.shortPick;
+  const m = (leg.market || "").trim();
+  return SHORT_PICK[m] || SHORT_PICK[m.toUpperCase()] || (leg.pick || m || "—");
+}
+function legMatchLabel(leg) {
+  if (leg.home && leg.away) return `${leg.home} – ${leg.away}`;
+  return leg.match || leg.label || "—";
+}
+
 function ticketHTML(t) {
   const legs = t.legs.map((leg) => {
     const match = matchById(leg.matchId);
@@ -350,25 +369,23 @@ function ticketHTML(t) {
   const unverified = legs.some((l) => l.st === "unverified") && !lost && !legs.some((l) => l.st === "pending");
   const overall = officialOverall || (lost ? "lost" : won ? "won" : unverified ? "unverified" : "pending");
   const rows = legs.map((l) => `
-    <div class="leg">
-      <span class="time">${esc(l.time)}</span>
-      <span><strong>${esc(l.label)}</strong><br><span class="pick">${esc(l.pick)}</span></span>
+    <div class="leg leg-clean">
+      <span><strong>${esc(legMatchLabel(l))}</strong></span>
+      <span class="pick-short">${esc(shortPick(l))}</span>
       <span class="odds">${esc(fmtOdds(l.odds))}</span>
-      <span class="tag ${l.st}">${tagLabel(l.st)}</span>
     </div>`).join("");
-  return `<article class="card ticket">
+  const risky = t.risky ? `<span class="risk-pill">RISQUÉ</span>` : "";
+  return `<article class="card ticket${t.risky ? " risky" : ""}">
     <div class="ticket-top">
       <div>
         <h3>${esc(t.title)}</h3>
-        <p class="muted" style="margin:0;font-size:.8rem">${esc(t.subtitle || "")} · Confiance : ${esc(t.confidence || "n.d.")}</p>
+        ${risky}
       </div>
       <div style="text-align:right">
         <div class="tot">${esc(fmtOdds(t.totalOdds))}</div>
-        <span class="tag ${overall}">${tagLabel(overall)}</span>
       </div>
     </div>
     ${rows}
-    <p class="muted" style="font-size:.75rem;margin:8px 0 0">${esc(t.note || "")}</p>
   </article>`;
 }
 
@@ -1063,6 +1080,67 @@ function apkBannerHTML() {
   </div>`;
 }
 
+
+async function loadWeek() {
+  try {
+    const res = await fetch("data/week.json", { cache: "no-cache" });
+    if (!res.ok) { state.week = null; return; }
+    state.week = await res.json();
+  } catch (_) {
+    state.week = null;
+  }
+}
+
+function weekTicketHTML(t) {
+  if (!(t.legs || []).length) return "";
+  const rows = t.legs.map((l) => {
+    const when = l.date && l.date.length >= 10 ? `${l.date.slice(8,10)}/${l.date.slice(5,7)}` : "";
+    const name = legMatchLabel(l);
+    return `<div class="leg leg-clean">
+      <span><strong>${esc(name)}</strong>${when ? `<span class="meta"> · ${esc(when)}</span>` : ""}</span>
+      <span class="pick-short">${esc(shortPick(l))}</span>
+      <span class="odds">${esc(fmtOdds(l.odds))}</span>
+    </div>`;
+  }).join("");
+  const risky = t.risky ? `<span class="risk-pill">RISQUÉ</span>` : "";
+  return `<article class="card ticket${t.risky ? " risky" : ""}">
+    <div class="ticket-top">
+      <div>
+        <h3>${esc(t.title)}</h3>
+        ${risky}
+      </div>
+      <div style="text-align:right">
+        <div class="tot">${esc(fmtOdds(t.totalOdds))}</div>
+      </div>
+    </div>
+    ${rows}
+  </article>`;
+}
+
+function weekHTML() {
+  const w = state.week;
+  if (!w) {
+    return `<div class="empty"><strong>Tickets de la semaine indisponibles</strong>Le fichier n’a pas encore été publié.</div>` + rgHTML();
+  }
+  const days = (w.overview || []).map((d) => `<div class="week-day"><strong>${esc(d.day || "")} ${esc((d.date || "").slice(8,10))}/${esc((d.date || "").slice(5,7))}</strong>${esc(String(d.analysed || 0))} analysés / ${esc(String(d.fixturesSportMonks || 0))}</div>`).join("");
+  const tickets = (w.tickets || []).filter((t) => (t.legs || []).length).map(weekTicketHTML).join("");
+  const scorers = (w.scorers || []).map((b) => {
+    const when = b.date && b.date.length >= 10 ? `${b.date.slice(8,10)}/${b.date.slice(5,7)}` : "";
+    const cote = b.odds != null ? fmtOdds(b.odds) : "à vérifier chez le bookmaker";
+    return `<article class="scorer">
+      <h4>${esc(b.player || "")}</h4>
+      <p class="meta">${esc(when)} · ${esc(b.match || "")}</p>
+      <p class="bits">Cote buteur : ${esc(cote)}</p>
+    </article>`;
+  }).join("");
+  const rg = `<aside class="rg"><strong>18+ uniquement.</strong> ${esc(w.responsibleGambling || "18+ | Jouer comporte des risques. Joueurs Info Service 09 74 75 13 13")}</aside>`;
+  return `<p class="section-title">${esc(w.weekLabel || "Semaine")}</p>
+    <div class="week-days">${days}</div>
+    ${tickets}
+    ${scorers ? `<p class="section-title">Buteurs potentiels</p>${scorers}` : ""}
+    ${rg}`;
+}
+
 function render() {
   if (!state.data) return;
   $("#date-label").textContent = state.data.dateLabel || state.data.date;
@@ -1072,6 +1150,12 @@ function render() {
 
   const main = $("#main");
   const alert = alertHTML();
+  if (state.tab === "week") {
+    const label = (state.week && state.week.weekLabel) || "Semaine";
+    $("#date-label").textContent = label;
+    main.innerHTML = alert + apkBannerHTML() + weekHTML();
+    return;
+  }
   if (state.tab === "results") {
     main.innerHTML = alert + apkBannerHTML() + resultsHTML();
     return;
@@ -1340,6 +1424,7 @@ async function main() {
   }
   await loadResults();
   await loadLive();
+  await loadWeek();
   try {
     await loadDate(params.get("date"));
   } catch (err) {
