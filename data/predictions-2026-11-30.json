@@ -1529,6 +1529,82 @@
      "explanation": "Probabilité modèle football-stats 55 % ; taux SportMonks (saison + 10 derniers matchs des deux équipes) 64,3 % ; estimation combinée 58,7 % (60 % modèle / 40 % SportMonks, estimation). Sources IA compatibles : 1/2."
     }
    ]
+  },
+  {
+   "id": "t5",
+   "kind": "dernier",
+   "title": "Dernier ticket du soir",
+   "subtitle": "5 sélections · cote ≈ 3 · sans Lecce–Atalanta",
+   "totalOdds": 3.0,
+   "confidence": "Moyenne +",
+   "note": "Cote totale 3,00 (produit des meilleures cotes football-stats relues à 17h55, heure de Paris ; inchangées par rapport à 17h25 ; souvent un peu plus basse chez un opérateur agréé ANJ). Probabilité combinée estimée ≈ 29 % (matchs supposés indépendants). Lecce–Atalanta (18h30) est volontairement exclu : les autres tickets en dépendent déjà. Oviedo 1X n’apparaît sur aucun autre ticket. Benfica plus de 2,5 buts est la sélection la moins certaine (estimation 67 %). Aucun pari n’est garanti.",
+   "legs": [
+    {
+     "matchId": "lillestrom-hamkam",
+     "time": "19h00",
+     "label": "Lillestrøm – HamKam",
+     "home": "Lillestrøm",
+     "away": "HamKam",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.16,
+     "source": "football-stats.co.uk (meilleure cote, fiche relue à 17h55 heure de Paris ; inchangée par rapport à 17h25)",
+     "probEstimate": 85.0,
+     "explanation": "Probabilité modèle football-stats 82,1 % ; taux SportMonks (saison + 10 derniers matchs des deux équipes) 89,4 % ; estimation combinée 85 % (60 % modèle / 40 % SportMonks, estimation). Sources IA compatibles : 2/2."
+    },
+    {
+     "matchId": "odense-nordsjaelland",
+     "time": "19h00",
+     "label": "Odense – FC Nordsjælland",
+     "home": "Odense",
+     "away": "FC Nordsjælland",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.14,
+     "source": "football-stats.co.uk (meilleure cote, fiche relue à 17h55 heure de Paris ; inchangée par rapport à 17h25)",
+     "probEstimate": 83.5,
+     "explanation": "Probabilité modèle football-stats 83,6 % ; taux SportMonks (saison + 10 derniers matchs des deux équipes) 83,3 % ; estimation combinée 83,5 % (60 % modèle / 40 % SportMonks, estimation). Sources IA compatibles : 3/3."
+    },
+    {
+     "matchId": "oviedo-celtab",
+     "time": "20h30",
+     "label": "Real Oviedo – Celta Vigo B",
+     "home": "Real Oviedo",
+     "away": "Celta Vigo B",
+     "pick": "Double chance 1X (Real Oviedo ou nul)",
+     "market": "1X",
+     "odds": 1.17,
+     "source": "football-stats.co.uk (meilleure cote, fiche relue à 17h55 heure de Paris ; inchangée par rapport à 17h25)",
+     "probEstimate": 78.0,
+     "explanation": "Probabilité modèle football-stats 83,4 % ; taux SportMonks (saison + 10 derniers matchs des deux équipes) 70 % ; estimation combinée 78 % (60 % modèle / 40 % SportMonks, estimation). Sources IA compatibles : 2/2."
+    },
+    {
+     "matchId": "casapia-braga",
+     "time": "21h15",
+     "label": "Casa Pia – SC Braga",
+     "home": "Casa Pia",
+     "away": "SC Braga",
+     "pick": "Moins de 3,5 buts",
+     "market": "U3.5",
+     "odds": 1.32,
+     "source": "football-stats.co.uk (meilleure cote, fiche relue à 17h55 heure de Paris ; inchangée par rapport à 17h25)",
+     "probEstimate": 76.9,
+     "explanation": "Probabilité modèle football-stats 72,5 % ; taux SportMonks (saison + 10 derniers matchs des deux équipes) 83,4 % ; estimation combinée 76,9 % (60 % modèle / 40 % SportMonks, estimation). Sources IA compatibles : 2/2."
+    },
+    {
+     "matchId": "benfica-famalicao",
+     "time": "21h15",
+     "label": "Benfica – Famalicão",
+     "home": "Benfica",
+     "away": "Famalicão",
+     "pick": "Plus de 2,5 buts",
+     "market": "O2.5",
+     "odds": 1.47,
+     "source": "football-stats.co.uk (meilleure cote, fiche relue à 17h55 heure de Paris ; inchangée par rapport à 17h25)",
+     "probEstimate": 67.2,
+     "explanation": "Probabilité modèle football-stats 66 % ; taux SportMonks (saison + 10 derniers matchs des deux équipes) 69,1 % ; estimation combinée 67,2 % (60 % modèle / 40 % SportMonks, estimation). Sources IA compatibles : 2/2."
+    }
+   ]
   }
  ],
  "externalModels": {
