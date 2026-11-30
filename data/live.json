@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:08:19+01:00",
+  "generatedAt": "2026-11-30T18:20:07+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -28,12 +28,12 @@
       "countryCode": "",
       "league": "Super Lig",
       "venue": "Göztepe Gürsel Aksel Stadı (İzmir)",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
+      "status": "LIVE",
+      "stateLabel": "56ʹ",
+      "minute": 56,
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "htScore": {
         "home": 0,
@@ -42,31 +42,31 @@
       "stats": {
         "corners": {
           "away": 4,
-          "home": 6
+          "home": 8
         },
         "shotsOffTarget": {
           "away": 3,
-          "home": 3
+          "home": 4
         },
         "shotsTotal": {
-          "away": 6,
-          "home": 8
+          "away": 8,
+          "home": 11
         },
         "attacks": {
-          "away": 56,
-          "home": 48
+          "away": 61,
+          "home": 63
         },
         "dangerousAttacks": {
-          "away": 25,
-          "home": 21
+          "away": 27,
+          "home": 27
         },
         "possession": {
-          "away": 61,
-          "home": 39
+          "away": 58,
+          "home": 42
         },
         "shotsInsideBox": {
-          "away": 4,
-          "home": 4
+          "away": 6,
+          "home": 7
         },
         "shotsOutsideBox": {
           "away": 2,
@@ -76,29 +76,37 @@
           "away": 0,
           "home": 1
         },
+        "goals": {
+          "away": 1,
+          "home": 0
+        },
         "goalAttempts": {
           "away": 2,
           "home": 6
         },
         "fouls": {
-          "away": 1,
+          "away": 2,
           "home": 10
         },
         "saves": {
-          "away": 4,
-          "home": 3
+          "away": 5,
+          "home": 4
         },
         "shotsBlocked": {
           "away": 0,
-          "home": 1
+          "home": 2
+        },
+        "assists": {
+          "away": 1,
+          "home": 0
         },
         "yellowCards": {
           "away": 1,
           "home": 1
         },
         "shotsOnTarget": {
-          "away": 3,
-          "home": 4
+          "away": 5,
+          "home": 5
         }
       },
       "events": [
@@ -143,8 +151,159 @@
           "result": null,
           "info": "Persistent fouling",
           "addition": "2nd Yellowcard"
+        },
+        {
+          "id": 158845627,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Ernest Muci",
+          "relatedPlayer": "Mohamed Salah",
+          "minute": 47,
+          "extraMinute": null,
+          "minuteLabel": "47",
+          "result": "0-1",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
         }
       ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Ernest Muci (Trabzonspor)",
+          "pick": "Ernest Muci",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 47e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 1",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Göztepe",
+          "pick": "home",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 42–58, tirs 11–8, corners 8–4). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Göztepe (mené) marque encore",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "Göztepe est mené 0–1 à la 56e minute et les statistiques disponibles lui sont favorables (possession 42–58, tirs 11–8, corners 8–4)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (Göztepe revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. Göztepe est mené 0–1 à la 56e minute et les statistiques disponibles lui sont favorables (possession 42–58, tirs 11–8, corners 8–4)."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 2,5 buts",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 1 but(s) en 56 minutes, projection d'environ 1,6 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Göztepe n'a pas encore marqué à la 56e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "MORE_GOALS_HALF",
+          "label": "Plus de buts en 2e mi-temps",
+          "pick": "2H",
+          "confidence": "Faible",
+          "reason": "0 but(s) en 1re mi-temps, 1 déjà en 2e, projection d'environ 4,1 en 2e période."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Trabzonspor : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Trabzonspor."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners (déjà atteint)",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 8–4 (total 12)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners (déjà atteint)",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 8–4 (total 12)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners (déjà atteint)",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 8–4 (total 12)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners (déjà atteint)",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 8–4 (total 12)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners (déjà atteint)",
+          "pick": "O11.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 8–4 (total 12)."
+        }
+      ]
+    },
+    {
+      "id": "19713493",
+      "matchId": "lecce-atalanta",
+      "sportmonksId": 19713493,
+      "home": "Lecce",
+      "away": "Atalanta",
+      "kickoffParis": "18:30",
+      "kickoffIso": "2026-11-30T18:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Stadio Comunale Via del Mare",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
       "suggestions": [
         {
           "market": "HT_RESULT",
@@ -159,69 +318,53 @@
           "pick": null,
           "confidence": "Élevée",
           "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ],
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.18,
+          "status": "pending"
         },
         {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Göztepe",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 39–61, tirs cadrés 4–3, tirs 8–6, attaques dangereuses 21–25, corners 6–4). Aucun chiffre n'a été inventé."
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Buts et doubles chances",
+          "label": "Plus de 2,5 buts",
+          "market": "O2.5",
+          "odds": 1.6,
+          "status": "pending"
         },
         {
-          "market": "OU",
-          "label": "Moins de 1,5 buts",
-          "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "source": "ticket",
+          "bundleId": "t2",
+          "bundleTitle": "Ultra-safe 2 — Mixte buts",
+          "label": "Plus de 2,5 buts",
+          "market": "O2.5",
+          "odds": 1.6,
+          "status": "pending"
         },
         {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Göztepe et Trabzonspor n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "source": "ticket",
+          "bundleId": "t3",
+          "bundleTitle": "Ultra-safe 3 — Buts (plus de 1,5 / BTTS / plus de 2,5)",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.18,
+          "status": "pending"
         },
         {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 6–4 (total 10)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners (déjà atteint)",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 6–4 (total 10)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 6–4 (total 10) à la 45e, projection d'environ 20,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 6–4 (total 10) à la 45e, projection d'environ 20,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 6–4 (total 10) à la 45e, projection d'environ 20,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons",
-          "pick": "O2.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
+          "source": "ticket",
+          "bundleId": "t4",
+          "bundleTitle": "Grosse cote — 6 sélections (RISQUÉ)",
+          "label": "Plus de 2,5 buts",
+          "market": "O2.5",
+          "odds": 1.6,
+          "status": "pending"
         }
       ]
     }
