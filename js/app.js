@@ -986,6 +986,26 @@ function liveUpdatedLabel() {
   }
 }
 
+function liveSignalsHTML(signals, note) {
+  if (!signals || !signals.length) return "";
+  const cards = signals.map((s) => {
+    const sc = s.score && s.score.home != null ? `${s.score.home}–${s.score.away}` : "–";
+    const mn = s.status === "HT" ? "MT" : (s.minute != null ? `${s.minute}ʹ` : "");
+    const pair = `${s.home || ""} – ${s.away || ""}`.replace(/^ – | – $/g, "");
+    return `<div class="live-signal">
+      <div class="live-sug-top">
+        <span class="live-sug-lab">${esc(s.label || "")}</span>
+        <span class="conf ${liveConfClass(s.confidence)}">${esc(s.confidence || "")}</span>
+      </div>
+      <div class="live-signal-meta">${esc(pair)}${mn ? " · " + esc(mn) : ""} · ${esc(sc)}</div>
+      <p class="explain">${esc(s.reason || "")}</p>
+    </div>`;
+  }).join("");
+  const disclaimer = `<p class="muted live-signal-note">Cote live non fournie : vérifie chez ton bookmaker, ne joue que si la cote est ≥ 1,30. Ce n’est pas un gain assuré.</p>`;
+  const extra = note ? `<p class="muted live-signal-note">${esc(note)}</p>` : "";
+  return `<p class="section-title">Opportunités live · ${signals.length}</p>${disclaimer}${cards}${extra}`;
+}
+
 function liveHTML() {
   const live = state.live;
   const alert = alertHTML();
@@ -996,7 +1016,7 @@ function liveHTML() {
   const upcoming = live.upcoming || [];
   const updated = liveUpdatedLabel();
   const note = live.planNote ? `<p class="muted live-plan">${esc(live.planNote)}</p>` : "";
-  let body = "";
+  let body = liveSignalsHTML(live.signals, live.signalsNote);
   if (!matches.length) {
     const reason = live.emptyReason || "Aucun match en direct parmi les championnats couverts par votre abonnement.";
     body += `<div class="empty"><strong>Aucun match en direct</strong>${esc(reason)}</div>`;

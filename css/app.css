@@ -512,3 +512,21 @@ a { color: var(--green-dark); }
   line-height: 1.4;
 }
 .live-card.upcoming .live-sugs { display: none; }
+
+.live-signal {
+  background: var(--green-soft);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+}
+.live-signal-meta {
+  font-size: .75rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-top: 2px;
+}
+.live-signal-note {
+  font-size: .72rem;
+  margin: 0 4px 8px;
+  line-height: 1.4;
+}
