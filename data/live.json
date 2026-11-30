@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T22:08:33+01:00",
+  "generatedAt": "2026-11-30T22:24:55+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -54,11 +54,11 @@
       "league": "La Liga 2",
       "venue": "Estadio Nuevo Carlos Tartiere",
       "status": "LIVE",
-      "stateLabel": "79ʹ",
-      "minute": 79,
+      "stateLabel": "95ʹ",
+      "minute": 95,
       "score": {
         "home": 2,
-        "away": 1
+        "away": 2
       },
       "htScore": {
         "home": 1,
@@ -66,35 +66,35 @@
       },
       "stats": {
         "corners": {
-          "away": 7,
-          "home": 1
-        },
-        "shotsOffTarget": {
-          "away": 4,
+          "away": 9,
           "home": 2
         },
+        "shotsOffTarget": {
+          "away": 5,
+          "home": 4
+        },
         "shotsTotal": {
-          "away": 14,
-          "home": 7
+          "away": 19,
+          "home": 9
         },
         "attacks": {
-          "away": 93,
-          "home": 64
+          "away": 107,
+          "home": 86
         },
         "dangerousAttacks": {
-          "away": 42,
-          "home": 23
+          "away": 53,
+          "home": 29
         },
         "possession": {
-          "away": 50,
-          "home": 50
+          "away": 51,
+          "home": 49
         },
         "shotsInsideBox": {
-          "away": 6,
-          "home": 5
+          "away": 10,
+          "home": 7
         },
         "shotsOutsideBox": {
-          "away": 8,
+          "away": 9,
           "home": 2
         },
         "offsides": {
@@ -102,7 +102,7 @@
           "home": 4
         },
         "goals": {
-          "away": 1,
+          "away": 2,
           "home": 2
         },
         "goalAttempts": {
@@ -110,19 +110,19 @@
           "home": 1
         },
         "fouls": {
-          "away": 8,
-          "home": 13
+          "away": 10,
+          "home": 15
         },
         "saves": {
           "away": 3,
-          "home": 6
+          "home": 7
         },
         "shotsBlocked": {
-          "away": 3,
+          "away": 4,
           "home": 0
         },
         "assists": {
-          "away": 0,
+          "away": 1,
           "home": 2
         },
         "yellowCards": {
@@ -130,7 +130,7 @@
           "home": 3
         },
         "shotsOnTarget": {
-          "away": 7,
+          "away": 10,
           "home": 5
         }
       },
@@ -316,6 +316,90 @@
           "result": null,
           "info": null,
           "addition": "4th Substitution"
+        },
+        {
+          "id": 158847646,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Alberto Reina",
+          "relatedPlayer": "Mikel Goti",
+          "minute": 82,
+          "extraMinute": null,
+          "minuteLabel": "82",
+          "result": null,
+          "info": null,
+          "addition": "6th Substitution"
+        },
+        {
+          "id": 158847648,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Estanis Pedrola",
+          "relatedPlayer": "Ilyas Chaira",
+          "minute": 82,
+          "extraMinute": null,
+          "minuteLabel": "82",
+          "result": null,
+          "info": null,
+          "addition": "5th Substitution"
+        },
+        {
+          "id": 158847680,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Ángel Dávila",
+          "relatedPlayer": "Álvaro Marín",
+          "minute": 88,
+          "extraMinute": null,
+          "minuteLabel": "88",
+          "result": null,
+          "info": null,
+          "addition": "8th Substitution"
+        },
+        {
+          "id": 158847681,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Jorge Pérez Lafuente",
+          "relatedPlayer": "Aldrine Kibet",
+          "minute": 88,
+          "extraMinute": null,
+          "minuteLabel": "88",
+          "result": null,
+          "info": null,
+          "addition": "7th Substitution"
+        },
+        {
+          "id": 158847683,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Alexis Olmedo",
+          "relatedPlayer": "Vlad",
+          "minute": 89,
+          "extraMinute": null,
+          "minuteLabel": "89",
+          "result": "2-2",
+          "info": "Right foot shot",
+          "addition": "3rd Goal"
+        },
+        {
+          "id": 158847694,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Carlos Fernández",
+          "relatedPlayer": "Alexandru Ișfan",
+          "minute": 90,
+          "extraMinute": null,
+          "minuteLabel": "90",
+          "result": null,
+          "info": null,
+          "addition": "9th Substitution"
         }
       ],
       "suggestions": [
@@ -335,7 +419,7 @@
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 2",
+          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 3",
           "pick": null,
           "confidence": "Élevée",
           "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
@@ -345,63 +429,49 @@
           "label": "Prochain but le plus probable : Celta Fortuna",
           "pick": "away",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (tirs cadrés 5–7, tirs 7–14, attaques dangereuses 23–42, corners 1–7). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Celta Fortuna (mené) marque encore",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "Celta Fortuna est mené 2–1 à la 79e minute et les statistiques disponibles lui sont favorables (tirs cadrés 5–7, tirs 7–14, attaques dangereuses 23–42, corners 1–7)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Celta Fortuna revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Celta Fortuna est mené 2–1 à la 79e minute et les statistiques disponibles lui sont favorables (tirs cadrés 5–7, tirs 7–14, attaques dangereuses 23–42, corners 1–7)."
+          "reason": "D'après les statistiques disponibles (possession 49–51, tirs cadrés 5–10, tirs 9–19, attaques dangereuses 29–53, corners 2–9). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
           "label": "Plus de 0,5 buts (déjà atteint)",
           "pick": "O0.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 0,5 dépassée."
+          "reason": "Score actuel 2–2 (4 buts), ligne 0,5 dépassée."
         },
         {
           "market": "OU",
           "label": "Plus de 1,5 buts (déjà atteint)",
           "pick": "O1.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 1,5 dépassée."
+          "reason": "Score actuel 2–2 (4 buts), ligne 1,5 dépassée."
         },
         {
           "market": "OU",
           "label": "Plus de 2,5 buts (déjà atteint)",
           "pick": "O2.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 2,5 dépassée."
+          "reason": "Score actuel 2–2 (4 buts), ligne 2,5 dépassée."
         },
         {
           "market": "OU",
-          "label": "Moins de 4,5 buts",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 3 but(s) en 79 minutes, projection d'environ 3,4 buts à 90 minutes."
+          "label": "Plus de 3,5 buts (déjà atteint)",
+          "pick": "O3.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 2–2 (4 buts), ligne 3,5 dépassée."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes ont déjà marqué",
           "pick": "yes",
           "confidence": "Élevée",
-          "reason": "Score 2–1."
+          "reason": "Score 2–2."
         },
         {
           "market": "MORE_GOALS_HALF",
           "label": "Plus de buts en 2e mi-temps",
           "pick": "2H",
           "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, 2 déjà en 2e, projection d'environ 2,6 en 2e période."
+          "reason": "1 but(s) en 1re mi-temps, 3 déjà en 2e, projection d'environ 3,0 en 2e période."
         },
         {
           "market": "TEAM_OU",
@@ -422,21 +492,42 @@
           "label": "Celta Fortuna : plus de 0,5 buts (déjà atteint)",
           "pick": "away:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Celta Fortuna."
+          "reason": "Déjà 2 but(s) pour Celta Fortuna."
         },
         {
           "market": "TEAM_OU",
-          "label": "Celta Fortuna : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Celta Fortuna a 1 but(s) à la 79e, projection d'environ 1,1."
+          "label": "Celta Fortuna : plus de 1,5 buts (déjà atteint)",
+          "pick": "away:O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) pour Celta Fortuna."
         },
         {
           "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–7 (total 8) à la 79e, projection d'environ 9,1."
+          "label": "Plus de 8,5 corners (déjà atteint)",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 2–9 (total 11)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners (déjà atteint)",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 2–9 (total 11)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners (déjà atteint)",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 2–9 (total 11)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners (déjà atteint)",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 2–9 (total 11)."
         },
         {
           "market": "CARDS",
@@ -458,58 +549,13 @@
           "pick": "O4.5",
           "confidence": "Élevée",
           "reason": "Cartons recensés : 3–2 (jaunes/rouges disponibles)."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "away",
-          "label": "Celta Fortuna va marquer",
-          "short": "Celta. but",
-          "confidence": "Moyenne",
-          "reason": "Celta Fortuna pousse malgré le score 2–1 à la 79e (tirs cadrés 5–7, tirs 7–14, attaques dangereuses 23–42, corners 1–7).",
-          "side": "away",
-          "line": null,
-          "matchId": "19744958",
-          "home": "Real Oviedo",
-          "away": "Celta Fortuna",
-          "league": "La Liga 2",
-          "minute": 79,
-          "status": "LIVE",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "htScore": {
-            "home": 1,
-            "away": 0
-          },
-          "key": "19744958:sig:TEAM_SCORE:away"
         },
         {
-          "market": "NEXT_GOAL",
-          "pick": "away",
-          "label": "Prochain but : Celta Fortuna",
-          "short": "Cel. p.but",
+          "market": "CARDS",
+          "label": "Moins de 6,5 cartons",
+          "pick": "U6.5",
           "confidence": "Moyenne",
-          "reason": "Les stats disponibles penchent pour Celta Fortuna (tirs cadrés 5–7, tirs 7–14, attaques dangereuses 23–42, corners 1–7).",
-          "side": "away",
-          "line": null,
-          "matchId": "19744958",
-          "home": "Real Oviedo",
-          "away": "Celta Fortuna",
-          "league": "La Liga 2",
-          "minute": 79,
-          "status": "LIVE",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "htScore": {
-            "home": 1,
-            "away": 0
-          },
-          "key": "19744958:sig:NEXT_GOAL:away"
+          "reason": "5 carton(s) à la 95e, projection d'environ 5,0."
         }
       ],
       "picks": [
@@ -545,9 +591,9 @@
       "countryCode": "",
       "league": "Liga Portugal",
       "venue": "Estádio do Sport Lisboa e Benfica",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
+      "status": "LIVE",
+      "stateLabel": "51ʹ",
+      "minute": 51,
       "score": {
         "home": 1,
         "away": 0
@@ -563,23 +609,23 @@
         },
         "shotsOffTarget": {
           "away": 1,
-          "home": 5
+          "home": 6
         },
         "shotsTotal": {
           "away": 2,
-          "home": 10
+          "home": 11
         },
         "attacks": {
           "away": 23,
-          "home": 69
+          "home": 83
         },
         "dangerousAttacks": {
-          "away": 8,
-          "home": 47
+          "away": 9,
+          "home": 56
         },
         "possession": {
-          "away": 36,
-          "home": 64
+          "away": 35,
+          "home": 65
         },
         "shotsInsideBox": {
           "away": 0,
@@ -587,7 +633,7 @@
         },
         "shotsOutsideBox": {
           "away": 2,
-          "home": 1
+          "home": 2
         },
         "offsides": {
           "away": 0,
@@ -598,7 +644,7 @@
           "home": 1
         },
         "fouls": {
-          "away": 7,
+          "away": 8,
           "home": 6
         },
         "saves": {
@@ -675,28 +721,28 @@
           "label": "Prochain but le plus probable : Benfica",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 64–36, tirs 10–2, attaques dangereuses 47–8, corners 6–0). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 65–35, tirs 11–2, attaques dangereuses 56–9, corners 6–0). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Famalicão (mené) marque encore",
           "pick": "away",
           "confidence": "Moyenne",
-          "reason": "Famalicão est mené 1–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Famalicão est mené 1–0 à la 51e minute (39 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Famalicão revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Famalicão est mené 1–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Écart d'un but uniquement. Famalicão est mené 1–0 à la 51e minute (39 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_WIN",
           "label": "Remontada : victoire de Famalicão",
           "pick": "away",
           "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Famalicão est mené 1–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Famalicão est mené 1–0 à la 51e minute (39 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
@@ -707,17 +753,17 @@
         },
         {
           "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
+          "label": "Moins de 2,5 buts",
+          "pick": "U2.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 45 minutes, projection d'environ 2,0 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 51 minutes, projection d'environ 1,8 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Famalicão n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Famalicão n'a pas encore marqué à la 51e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
@@ -731,46 +777,50 @@
           "label": "Plus de 8,5 corners",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–0 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 6–0 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 6–0 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 6–0 (total 6) à la 45e, projection d'environ 12,0."
+          "reason": "Corners actuels 6–0 (total 6) à la 51e, projection d'environ 10,6."
         }
       ],
       "signals": [
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Benfica",
+          "short": "Ben. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Benfica (possession 65–35, tirs 11–2, attaques dangereuses 56–9, corners 6–0).",
+          "side": "home",
+          "line": null,
+          "matchId": "19736751",
+          "home": "Benfica",
+          "away": "Famalicão",
+          "league": "Liga Portugal",
+          "minute": 51,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "key": "19736751:sig:NEXT_GOAL:home"
+        },
         {
           "market": "SECOND_OU",
           "pick": "O0.5",
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
           "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 2 tirs cadrés.",
+          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 51e, 2 tirs cadrés.",
           "side": null,
           "line": 0.5,
           "matchId": "19736751",
           "home": "Benfica",
           "away": "Famalicão",
           "league": "Liga Portugal",
-          "minute": 45,
-          "status": "HT",
+          "minute": 51,
+          "status": "LIVE",
           "score": {
             "home": 1,
             "away": 0
@@ -780,31 +830,6 @@
             "away": 0
           },
           "key": "19736751:sig:SECOND_OU:O0.5"
-        },
-        {
-          "market": "CORNERS",
-          "pick": "O10.5",
-          "label": "Plus de 10,5 corners",
-          "short": "+10,5 cor",
-          "confidence": "Moyenne",
-          "reason": "Corners 6–0 (total 6) à la 45e, projection d'environ 12,0.",
-          "side": null,
-          "line": 10.5,
-          "matchId": "19736751",
-          "home": "Benfica",
-          "away": "Famalicão",
-          "league": "Liga Portugal",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "htScore": {
-            "home": 1,
-            "away": 0
-          },
-          "key": "19736751:sig:CORNERS:O10.5"
         }
       ],
       "picks": [
@@ -859,8 +884,8 @@
       "league": "Serie B",
       "venue": "Stadio Nicola Ceravolo",
       "status": "LIVE",
-      "stateLabel": "79ʹ",
-      "minute": 79,
+      "stateLabel": "95ʹ",
+      "minute": 95,
       "score": {
         "home": 2,
         "away": 1
@@ -871,35 +896,35 @@
       },
       "stats": {
         "corners": {
-          "away": 3,
+          "away": 4,
           "home": 3
         },
         "shotsOffTarget": {
-          "away": 5,
+          "away": 6,
           "home": 2
         },
         "shotsTotal": {
-          "away": 12,
+          "away": 17,
           "home": 7
         },
         "attacks": {
-          "away": 97,
-          "home": 52
+          "away": 119,
+          "home": 58
         },
         "dangerousAttacks": {
-          "away": 48,
+          "away": 68,
           "home": 16
         },
         "possession": {
-          "away": 65,
-          "home": 35
+          "away": 68,
+          "home": 32
         },
         "shotsInsideBox": {
-          "away": 9,
+          "away": 10,
           "home": 2
         },
         "shotsOutsideBox": {
-          "away": 3,
+          "away": 7,
           "home": 5
         },
         "goals": {
@@ -911,15 +936,15 @@
           "home": 4
         },
         "fouls": {
-          "away": 16,
-          "home": 11
+          "away": 18,
+          "home": 14
         },
         "saves": {
           "away": 1,
           "home": 5
         },
         "shotsBlocked": {
-          "away": 2,
+          "away": 5,
           "home": 2
         },
         "assists": {
@@ -931,11 +956,11 @@
           "home": 1
         },
         "yellowCards": {
-          "away": 3,
+          "away": 4,
           "home": 1
         },
         "shotsOnTarget": {
-          "away": 5,
+          "away": 6,
           "home": 3
         }
       },
@@ -1163,6 +1188,62 @@
           "result": null,
           "info": null,
           "addition": "7th Substitution"
+        },
+        {
+          "id": 158847657,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Luca Pandolfi",
+          "relatedPlayer": "Armando Izzo",
+          "minute": 83,
+          "extraMinute": null,
+          "minuteLabel": "83",
+          "result": null,
+          "info": null,
+          "addition": "8th Substitution"
+        },
+        {
+          "id": 158847685,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Franck Tchaouna",
+          "relatedPlayer": "Emanuele Pecorino",
+          "minute": 89,
+          "extraMinute": null,
+          "minuteLabel": "89",
+          "result": null,
+          "info": null,
+          "addition": "10th Substitution"
+        },
+        {
+          "id": 158847691,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Federico Di Francesco",
+          "relatedPlayer": "Jacopo Petriccione",
+          "minute": 89,
+          "extraMinute": null,
+          "minuteLabel": "89",
+          "result": null,
+          "info": null,
+          "addition": "9th Substitution"
+        },
+        {
+          "id": 158847709,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Michele Besaggio",
+          "relatedPlayer": null,
+          "minute": 90,
+          "extraMinute": 2,
+          "minuteLabel": "90+2",
+          "result": null,
+          "info": "Foul",
+          "addition": "5th Yellowcard"
         }
       ],
       "suggestions": [
@@ -1192,21 +1273,21 @@
           "label": "Prochain but le plus probable : Avellino",
           "pick": "away",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 32–68, tirs cadrés 3–6, tirs 7–17, attaques dangereuses 16–68, corners 3–4). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Avellino (mené) marque encore",
           "pick": "away",
-          "confidence": "Élevée",
-          "reason": "Avellino est mené 2–1 à la 79e minute et les statistiques disponibles lui sont favorables (possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48)."
+          "confidence": "Faible",
+          "reason": "Avellino est mené 2–1 à la 95e minute et les statistiques disponibles lui sont favorables (possession 32–68, tirs cadrés 3–6, tirs 7–17, attaques dangereuses 16–68, corners 3–4)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Avellino revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Avellino est mené 2–1 à la 79e minute et les statistiques disponibles lui sont favorables (possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48)."
+          "reason": "Écart d'un but uniquement. Avellino est mené 2–1 à la 95e minute et les statistiques disponibles lui sont favorables (possession 32–68, tirs cadrés 3–6, tirs 7–17, attaques dangereuses 16–68, corners 3–4)."
         },
         {
           "market": "OU",
@@ -1233,8 +1314,8 @@
           "market": "OU",
           "label": "Moins de 4,5 buts",
           "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 3 but(s) en 79 minutes, projection d'environ 3,4 buts à 90 minutes."
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 3 but(s) en 95 minutes, projection d'environ 3,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
@@ -1248,7 +1329,7 @@
           "label": "Plus de buts en 1re mi-temps",
           "pick": "1H",
           "confidence": "Moyenne",
-          "reason": "2 but(s) en 1re mi-temps, 1 en 2e à la 79e, projection d'environ 1,3 en 2e période."
+          "reason": "2 but(s) en 1re mi-temps, 1 en 2e à la 95e, projection d'environ 1,0 en 2e période."
         },
         {
           "market": "TEAM_OU",
@@ -1276,140 +1357,70 @@
           "label": "Avellino : moins de 2,5 buts",
           "pick": "away:U2.5",
           "confidence": "Moyenne",
-          "reason": "Avellino a 1 but(s) à la 79e, projection d'environ 1,1."
+          "reason": "Avellino a 1 but(s) à la 95e, projection d'environ 1,0."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 8,5 corners",
           "pick": "U8.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–3 (total 6) à la 79e, projection d'environ 6,8."
+          "reason": "Corners actuels 3–4 (total 7) à la 95e, projection d'environ 7,0."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 9,5 corners",
           "pick": "U9.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–3 (total 6) à la 79e, projection d'environ 6,8."
+          "reason": "Corners actuels 3–4 (total 7) à la 95e, projection d'environ 7,0."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 10 corners",
           "pick": "U10",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–3 (total 6) à la 79e, projection d'environ 6,8."
+          "reason": "Corners actuels 3–4 (total 7) à la 95e, projection d'environ 7,0."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 10,5 corners",
           "pick": "U10.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–3 (total 6) à la 79e, projection d'environ 6,8."
+          "reason": "Corners actuels 3–4 (total 7) à la 95e, projection d'environ 7,0."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 11,5 corners",
           "pick": "U11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–3 (total 6) à la 79e, projection d'environ 6,8."
+          "reason": "Corners actuels 3–4 (total 7) à la 95e, projection d'environ 7,0."
         },
         {
           "market": "CARDS",
           "label": "Plus de 2,5 cartons (déjà atteint)",
           "pick": "O2.5",
           "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–3 (jaunes/rouges disponibles)."
+          "reason": "Cartons recensés : 2–4 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
           "label": "Plus de 3,5 cartons (déjà atteint)",
           "pick": "O3.5",
           "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–3 (jaunes/rouges disponibles)."
+          "reason": "Cartons recensés : 2–4 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
           "label": "Plus de 4,5 cartons (déjà atteint)",
           "pick": "O4.5",
           "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–3 (jaunes/rouges disponibles)."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "away",
-          "label": "Avellino va marquer",
-          "short": "Avell. but",
-          "confidence": "Élevée",
-          "reason": "mené 2–1 à la 79e, possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48.",
-          "side": "away",
-          "line": null,
-          "matchId": "19768785",
-          "home": "Catanzaro",
-          "away": "Avellino",
-          "league": "Serie B",
-          "minute": 79,
-          "status": "LIVE",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "htScore": {
-            "home": 2,
-            "away": 0
-          },
-          "key": "19768785:sig:TEAM_SCORE:away"
+          "reason": "Cartons recensés : 2–4 (jaunes/rouges disponibles)."
         },
         {
-          "market": "NEXT_GOAL",
-          "pick": "away",
-          "label": "Prochain but : Avellino",
-          "short": "Ave. p.but",
+          "market": "CARDS",
+          "label": "Plus de 5,5 cartons (déjà atteint)",
+          "pick": "O5.5",
           "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour Avellino (possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48).",
-          "side": "away",
-          "line": null,
-          "matchId": "19768785",
-          "home": "Catanzaro",
-          "away": "Avellino",
-          "league": "Serie B",
-          "minute": 79,
-          "status": "LIVE",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "htScore": {
-            "home": 2,
-            "away": 0
-          },
-          "key": "19768785:sig:NEXT_GOAL:away"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "X2",
-          "label": "Double chance X2 (Avellino)",
-          "short": "DC X2",
-          "confidence": "Élevée",
-          "reason": "mené 2–1 à la 79e, possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48.",
-          "side": "away",
-          "line": null,
-          "matchId": "19768785",
-          "home": "Catanzaro",
-          "away": "Avellino",
-          "league": "Serie B",
-          "minute": 79,
-          "status": "LIVE",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "htScore": {
-            "home": 2,
-            "away": 0
-          },
-          "key": "19768785:sig:DOUBLE_CHANCE:X2"
+          "reason": "Cartons recensés : 2–4 (jaunes/rouges disponibles)."
         }
       ],
       "picks": [
@@ -1455,8 +1466,8 @@
       "league": "Serie A",
       "venue": "Unipol Domus",
       "status": "LIVE",
-      "stateLabel": "64ʹ",
-      "minute": 64,
+      "stateLabel": "81ʹ",
+      "minute": 81,
       "score": {
         "home": 0,
         "away": 1
@@ -1467,36 +1478,36 @@
       },
       "stats": {
         "corners": {
-          "away": 6,
+          "away": 7,
           "home": 2
         },
         "shotsOffTarget": {
-          "away": 4,
+          "away": 7,
           "home": 6
         },
         "shotsTotal": {
-          "away": 8,
-          "home": 10
+          "away": 14,
+          "home": 12
         },
         "attacks": {
-          "away": 72,
-          "home": 77
+          "away": 94,
+          "home": 89
         },
         "dangerousAttacks": {
-          "away": 27,
-          "home": 28
+          "away": 36,
+          "home": 34
         },
         "possession": {
-          "away": 46,
-          "home": 54
+          "away": 49,
+          "home": 51
         },
         "shotsInsideBox": {
-          "away": 6,
-          "home": 6
+          "away": 9,
+          "home": 7
         },
         "shotsOutsideBox": {
-          "away": 2,
-          "home": 4
+          "away": 5,
+          "home": 5
         },
         "offsides": {
           "away": 1,
@@ -1511,15 +1522,15 @@
           "home": 2
         },
         "fouls": {
-          "away": 7,
-          "home": 6
+          "away": 9,
+          "home": 7
         },
         "saves": {
-          "away": 1,
-          "home": 1
+          "away": 3,
+          "home": 2
         },
         "shotsBlocked": {
-          "away": 2,
+          "away": 4,
           "home": 3
         },
         "yellowCards": {
@@ -1527,8 +1538,8 @@
           "home": 1
         },
         "shotsOnTarget": {
-          "away": 2,
-          "home": 1
+          "away": 3,
+          "home": 3
         }
       },
       "events": [
@@ -1629,6 +1640,48 @@
           "result": null,
           "info": null,
           "addition": "3rd Substitution"
+        },
+        {
+          "id": 158847675,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Alphadjo Cissè",
+          "relatedPlayer": "Omari Hutchinson",
+          "minute": 72,
+          "extraMinute": null,
+          "minuteLabel": "72",
+          "result": null,
+          "info": null,
+          "addition": "5th Substitution"
+        },
+        {
+          "id": 158847686,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Jacopo Fazzini",
+          "relatedPlayer": "Alessandro Romano",
+          "minute": 74,
+          "extraMinute": null,
+          "minuteLabel": "74",
+          "result": null,
+          "info": null,
+          "addition": "6th Substitution"
+        },
+        {
+          "id": 158847692,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "M'Bala Nzola",
+          "relatedPlayer": "Zé Pedro",
+          "minute": 74,
+          "extraMinute": null,
+          "minuteLabel": "74",
+          "result": null,
+          "info": null,
+          "addition": "7th Substitution"
         }
       ],
       "suggestions": [
@@ -1655,24 +1708,24 @@
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Cagliari",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 54–46, tirs cadrés 1–2, tirs 10–8, attaques dangereuses 28–27, corners 2–6). Aucun chiffre n'a été inventé."
+          "label": "Prochain but le plus probable : AC Milan",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 51–49, tirs 12–14, attaques dangereuses 34–36, corners 2–7). Cagliari est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Cagliari (mené) marque encore",
           "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "Cagliari est mené 0–1 à la 64e minute et les statistiques disponibles lui sont favorables (possession 54–46, tirs cadrés 1–2, tirs 10–8, attaques dangereuses 28–27, corners 2–6)."
+          "confidence": "Faible",
+          "reason": "Cagliari est mené 0–1 à la 81e minute (9 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Cagliari revient)",
           "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Cagliari est mené 0–1 à la 64e minute et les statistiques disponibles lui sont favorables (possession 54–46, tirs cadrés 1–2, tirs 10–8, attaques dangereuses 28–27, corners 2–6)."
+          "confidence": "Faible",
+          "reason": "Écart d'un but uniquement. Cagliari est mené 0–1 à la 81e minute (9 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
@@ -1685,29 +1738,36 @@
           "market": "OU",
           "label": "Moins de 2,5 buts",
           "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 64 minutes, projection d'environ 1,4 buts à 90 minutes."
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 1 but(s) en 81 minutes, projection d'environ 1,1 buts à 90 minutes."
         },
         {
           "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
+          "label": "Les deux équipes marquent : de moins en moins probable",
+          "pick": "no",
+          "confidence": "Faible",
+          "reason": "Cagliari n'a pas encore marqué à la 81e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "MORE_GOALS_HALF",
+          "label": "Plus de buts en 1re mi-temps",
+          "pick": "1H",
           "confidence": "Moyenne",
-          "reason": "Cagliari n'a pas encore marqué à la 64e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "1 but(s) en 1re mi-temps, 0 en 2e à la 81e, projection d'environ 0,0 en 2e période."
         },
         {
           "market": "TEAM_OU",
           "label": "Cagliari : moins de 1,5 buts",
           "pick": "home:U1.5",
           "confidence": "Moyenne",
-          "reason": "Cagliari a 0 but(s) à la 64e, projection d'environ 0,0."
+          "reason": "Cagliari a 0 but(s) à la 81e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
           "label": "Cagliari : moins de 2,5 buts",
           "pick": "home:U2.5",
           "confidence": "Moyenne",
-          "reason": "Cagliari a 0 but(s) à la 64e, projection d'environ 0,0."
+          "reason": "Cagliari a 0 but(s) à la 81e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
@@ -1721,66 +1781,66 @@
           "label": "AC Milan : moins de 2,5 buts",
           "pick": "away:U2.5",
           "confidence": "Moyenne",
-          "reason": "AC Milan a 1 but(s) à la 64e, projection d'environ 1,4."
+          "reason": "AC Milan a 1 but(s) à la 81e, projection d'environ 1,1."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
+          "label": "Plus de 8,5 corners (déjà atteint)",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 2–6 (total 8) à la 64e, projection d'environ 11,2."
+          "reason": "Corners actuels : 2–7 (total 9)."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
+          "label": "Moins de 11,5 corners",
+          "pick": "U11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 2–6 (total 8) à la 64e, projection d'environ 11,2."
+          "reason": "Corners actuels 2–7 (total 9) à la 81e, projection d'environ 10,0."
         },
         {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
+          "market": "CARDS",
+          "label": "Moins de 3,5 cartons",
+          "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 2–6 (total 8) à la 64e, projection d'environ 11,2."
+          "reason": "2 carton(s) à la 81e, projection d'environ 2,2."
         },
         {
           "market": "CARDS",
           "label": "Moins de 4,5 cartons",
           "pick": "U4.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 64e, projection d'environ 2,8."
+          "reason": "2 carton(s) à la 81e, projection d'environ 2,2."
         },
         {
           "market": "CARDS",
           "label": "Moins de 5,5 cartons",
           "pick": "U5.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 64e, projection d'environ 2,8."
+          "reason": "2 carton(s) à la 81e, projection d'environ 2,2."
         },
         {
           "market": "CARDS",
           "label": "Moins de 6,5 cartons",
           "pick": "U6.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 64e, projection d'environ 2,8."
+          "reason": "2 carton(s) à la 81e, projection d'environ 2,2."
         }
       ],
       "signals": [
         {
           "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 64e, 3 tirs cadrés.",
+          "pick": "U1.5",
+          "label": "Moins de 1,5 buts en 2e MT",
+          "short": "-1,5 2MT",
+          "confidence": "Élevée",
+          "reason": "0 but(s) en 2e mi-temps à la 81e, rythme offensif limité.",
           "side": null,
-          "line": 0.5,
+          "line": 1.5,
           "matchId": "19713497",
           "home": "Cagliari",
           "away": "AC Milan",
           "league": "Serie A",
-          "minute": 64,
+          "minute": 81,
           "status": "LIVE",
           "score": {
             "home": 0,
@@ -1790,7 +1850,7 @@
             "home": 0,
             "away": 1
           },
-          "key": "19713497:sig:SECOND_OU:O0.5"
+          "key": "19713497:sig:SECOND_OU:U1.5"
         }
       ],
       "picks": [
@@ -1844,9 +1904,9 @@
       "countryCode": "",
       "league": "Liga Portugal",
       "venue": "Estádio Pina Manique",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
+      "status": "LIVE",
+      "stateLabel": "47ʹ",
+      "minute": 47,
       "score": {
         "home": 1,
         "away": 0
@@ -1870,11 +1930,11 @@
         },
         "attacks": {
           "away": 47,
-          "home": 59
+          "home": 65
         },
         "dangerousAttacks": {
           "away": 35,
-          "home": 17
+          "home": 25
         },
         "possession": {
           "away": 56,
@@ -2002,28 +2062,28 @@
           "label": "Prochain but le plus probable : Sporting Braga",
           "pick": "away",
           "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 44–56, tirs cadrés 4–1, attaques dangereuses 17–35, corners 1–4). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Sporting Braga (mené) marque encore",
           "pick": "away",
           "confidence": "Moyenne",
-          "reason": "Sporting Braga est mené 1–0 à la 45e minute et les statistiques disponibles lui sont favorables (possession 44–56, tirs cadrés 4–1, attaques dangereuses 17–35, corners 1–4)."
+          "reason": "Sporting Braga est mené 1–0 à la 47e minute et les statistiques disponibles lui sont favorables (possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Sporting Braga revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Sporting Braga est mené 1–0 à la 45e minute et les statistiques disponibles lui sont favorables (possession 44–56, tirs cadrés 4–1, attaques dangereuses 17–35, corners 1–4)."
+          "reason": "Écart d'un but uniquement. Sporting Braga est mené 1–0 à la 47e minute et les statistiques disponibles lui sont favorables (possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4)."
         },
         {
           "market": "TRAILING_WIN",
           "label": "Remontada : victoire de Sporting Braga",
           "pick": "away",
           "confidence": "Moyenne",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Sporting Braga est mené 1–0 à la 45e minute et les statistiques disponibles lui sont favorables (possession 44–56, tirs cadrés 4–1, attaques dangereuses 17–35, corners 1–4)."
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Sporting Braga est mené 1–0 à la 47e minute et les statistiques disponibles lui sont favorables (possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4)."
         },
         {
           "market": "OU",
@@ -2037,14 +2097,14 @@
           "label": "Moins de 3,5 buts",
           "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 45 minutes, projection d'environ 2,0 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 47 minutes, projection d'environ 1,9 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Sporting Braga n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Sporting Braga n'a pas encore marqué à la 47e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
@@ -2054,18 +2114,11 @@
           "reason": "Déjà 1 but(s) pour Casa Pia."
         },
         {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
-          "pick": "O8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–4 (total 5) à la 45e, projection d'environ 10,0."
-        },
-        {
           "market": "CARDS",
           "label": "Plus de 2,5 cartons",
           "pick": "O2.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
+          "reason": "2 carton(s) à la 47e, projection d'environ 3,8."
         }
       ],
       "signals": [
@@ -2075,15 +2128,15 @@
           "label": "Sporting Braga va marquer",
           "short": "Braga but",
           "confidence": "Moyenne",
-          "reason": "mené 1–0 à la 45e, possession 44–56, tirs cadrés 4–1, attaques dangereuses 17–35, corners 1–4.",
+          "reason": "mené 1–0 à la 47e, possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4.",
           "side": "away",
           "line": null,
           "matchId": "19736756",
           "home": "Casa Pia",
           "away": "Sporting Braga",
           "league": "Liga Portugal",
-          "minute": 45,
-          "status": "HT",
+          "minute": 47,
+          "status": "LIVE",
           "score": {
             "home": 1,
             "away": 0
@@ -2095,20 +2148,45 @@
           "key": "19736756:sig:TEAM_SCORE:away"
         },
         {
-          "market": "DOUBLE_CHANCE",
-          "pick": "X2",
-          "label": "Double chance X2 (Sporting Braga)",
-          "short": "DC X2",
+          "market": "NEXT_GOAL",
+          "pick": "away",
+          "label": "Prochain but : Sporting Braga",
+          "short": "Bra. p.but",
           "confidence": "Moyenne",
-          "reason": "mené 1–0 à la 45e, possession 44–56, tirs cadrés 4–1, attaques dangereuses 17–35, corners 1–4.",
+          "reason": "Prochain but le plus probable pour Sporting Braga (possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4).",
           "side": "away",
           "line": null,
           "matchId": "19736756",
           "home": "Casa Pia",
           "away": "Sporting Braga",
           "league": "Liga Portugal",
-          "minute": 45,
-          "status": "HT",
+          "minute": 47,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "key": "19736756:sig:NEXT_GOAL:away"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "X2",
+          "label": "Double chance X2 (Sporting Braga)",
+          "short": "DC X2",
+          "confidence": "Moyenne",
+          "reason": "mené 1–0 à la 47e, possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4.",
+          "side": "away",
+          "line": null,
+          "matchId": "19736756",
+          "home": "Casa Pia",
+          "away": "Sporting Braga",
+          "league": "Liga Portugal",
+          "minute": 47,
+          "status": "LIVE",
           "score": {
             "home": 1,
             "away": 0
@@ -2125,15 +2203,15 @@
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
           "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 5 tirs cadrés.",
+          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 47e, 5 tirs cadrés.",
           "side": null,
           "line": 0.5,
           "matchId": "19736756",
           "home": "Casa Pia",
           "away": "Sporting Braga",
           "league": "Liga Portugal",
-          "minute": 45,
-          "status": "HT",
+          "minute": 47,
+          "status": "LIVE",
           "score": {
             "home": 1,
             "away": 0
@@ -2206,8 +2284,8 @@
       "league": "La Liga",
       "venue": "RCDE Stadium",
       "status": "LIVE",
-      "stateLabel": "49ʹ",
-      "minute": 49,
+      "stateLabel": "65ʹ",
+      "minute": 65,
       "score": {
         "home": 0,
         "away": 0
@@ -2218,32 +2296,32 @@
       },
       "stats": {
         "corners": {
-          "away": 0,
-          "home": 1
+          "away": 1,
+          "home": 2
         },
         "shotsOffTarget": {
-          "away": 4,
+          "away": 5,
           "home": 2
         },
         "shotsTotal": {
-          "away": 6,
-          "home": 4
+          "away": 8,
+          "home": 5
         },
         "attacks": {
-          "away": 47,
-          "home": 67
+          "away": 57,
+          "home": 98
         },
         "dangerousAttacks": {
-          "away": 15,
-          "home": 17
+          "away": 23,
+          "home": 30
         },
         "possession": {
-          "away": 34,
-          "home": 66
+          "away": 31,
+          "home": 69
         },
         "shotsInsideBox": {
-          "away": 2,
-          "home": 3
+          "away": 4,
+          "home": 4
         },
         "shotsOutsideBox": {
           "away": 4,
@@ -2254,24 +2332,24 @@
           "home": 0
         },
         "fouls": {
-          "away": 15,
-          "home": 6
+          "away": 18,
+          "home": 7
         },
         "saves": {
-          "away": 0,
-          "home": 1
+          "away": 1,
+          "home": 2
         },
         "shotsBlocked": {
           "away": 1,
           "home": 2
         },
         "yellowCards": {
-          "away": 1,
+          "away": 2,
           "home": 1
         },
         "shotsOnTarget": {
-          "away": 1,
-          "home": 0
+          "away": 2,
+          "home": 1
         }
       },
       "events": [
@@ -2302,6 +2380,48 @@
           "result": null,
           "info": "Foul",
           "addition": "2nd Yellowcard"
+        },
+        {
+          "id": 158847666,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Andrés García",
+          "relatedPlayer": null,
+          "minute": 55,
+          "extraMinute": null,
+          "minuteLabel": "55",
+          "result": null,
+          "info": "Foul",
+          "addition": "3rd Yellowcard"
+        },
+        {
+          "id": 158847708,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Javi Hernández",
+          "relatedPlayer": "Javi Puado",
+          "minute": 62,
+          "extraMinute": null,
+          "minuteLabel": "62",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
+        },
+        {
+          "id": 158847712,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Tyrhys Dolan",
+          "relatedPlayer": "Alejandro Santiago",
+          "minute": 63,
+          "extraMinute": null,
+          "minuteLabel": "63",
+          "result": null,
+          "info": null,
+          "addition": "2nd Substitution"
         }
       ],
       "suggestions": [
@@ -2324,45 +2444,147 @@
           "label": "Prochain but le plus probable : Espanyol",
           "pick": "home",
           "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 66–34, tirs cadrés 0–1, tirs 4–6, attaques dangereuses 17–15, corners 1–0). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 69–31, tirs cadrés 1–2, tirs 5–8, attaques dangereuses 30–23, corners 2–1). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
           "label": "Moins de 1,5 buts",
           "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 49 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 0 but(s) en 65 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Espanyol et Getafe n'a pas encore marqué à la 49e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Espanyol et Getafe n'a pas encore marqué à la 65e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Espanyol : moins de 1,5 buts",
+          "pick": "home:U1.5",
+          "confidence": "Moyenne",
+          "reason": "Espanyol a 0 but(s) à la 65e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Espanyol : moins de 2,5 buts",
+          "pick": "home:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Espanyol a 0 but(s) à la 65e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Getafe : moins de 1,5 buts",
+          "pick": "away:U1.5",
+          "confidence": "Moyenne",
+          "reason": "Getafe a 0 but(s) à la 65e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Getafe : moins de 2,5 buts",
+          "pick": "away:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Getafe a 0 but(s) à la 65e, projection d'environ 0,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 8,5 corners",
+          "pick": "U8.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–1 (total 3) à la 65e, projection d'environ 4,2."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 9,5 corners",
+          "pick": "U9.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–1 (total 3) à la 65e, projection d'environ 4,2."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 10 corners",
+          "pick": "U10",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–1 (total 3) à la 65e, projection d'environ 4,2."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 10,5 corners",
+          "pick": "U10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–1 (total 3) à la 65e, projection d'environ 4,2."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 11,5 corners",
+          "pick": "U11.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–1 (total 3) à la 65e, projection d'environ 4,2."
         },
         {
           "market": "CARDS",
-          "label": "Plus de 2,5 cartons",
+          "label": "Plus de 2,5 cartons (déjà atteint)",
           "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Cartons recensés : 1–2 (jaunes/rouges disponibles)."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 5,5 cartons",
+          "pick": "U5.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 49e, projection d'environ 3,7."
+          "reason": "3 carton(s) à la 65e, projection d'environ 4,2."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 6,5 cartons",
+          "pick": "U6.5",
+          "confidence": "Moyenne",
+          "reason": "3 carton(s) à la 65e, projection d'environ 4,2."
         }
       ],
       "signals": [
+        {
+          "market": "CARDS",
+          "pick": "O3.5",
+          "label": "Plus de 3,5 cartons",
+          "short": "+3,5 ctn",
+          "confidence": "Élevée",
+          "reason": "3 carton(s) à la 65e d'après les statistiques, 25 fautes, projection d'environ 4,2.",
+          "side": null,
+          "line": 3.5,
+          "matchId": "19732608",
+          "home": "Espanyol",
+          "away": "Getafe",
+          "league": "La Liga",
+          "minute": 65,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19732608:sig:CARDS:O3.5"
+        },
         {
           "market": "TEAM_SCORE",
           "pick": "home",
           "label": "Espanyol va marquer",
           "short": "Espan. but",
           "confidence": "Moyenne",
-          "reason": "Espanyol était favori avant le match, score 0–0 à la 49e, possession 66–34, tirs cadrés 0–1, tirs 4–6, attaques dangereuses 17–15, corners 1–0.",
+          "reason": "Espanyol était favori avant le match, score 0–0 à la 65e, possession 69–31, tirs cadrés 1–2, tirs 5–8, attaques dangereuses 30–23, corners 2–1.",
           "side": "home",
           "line": null,
           "matchId": "19732608",
           "home": "Espanyol",
           "away": "Getafe",
           "league": "La Liga",
-          "minute": 49,
+          "minute": 65,
           "status": "LIVE",
           "score": {
             "home": 0,
@@ -2380,14 +2602,14 @@
           "label": "Double chance 1X (Espanyol)",
           "short": "DC 1X",
           "confidence": "Moyenne",
-          "reason": "Espanyol était favori avant le match, score 0–0 à la 49e, possession 66–34, tirs cadrés 0–1, tirs 4–6, attaques dangereuses 17–15, corners 1–0.",
+          "reason": "Espanyol était favori avant le match, score 0–0 à la 65e, possession 69–31, tirs cadrés 1–2, tirs 5–8, attaques dangereuses 30–23, corners 2–1.",
           "side": "home",
           "line": null,
           "matchId": "19732608",
           "home": "Espanyol",
           "away": "Getafe",
           "league": "La Liga",
-          "minute": 49,
+          "minute": 65,
           "status": "LIVE",
           "score": {
             "home": 0,
@@ -2398,6 +2620,31 @@
             "away": 0
           },
           "key": "19732608:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e à la 65e, 3 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19732608",
+          "home": "Espanyol",
+          "away": "Getafe",
+          "league": "La Liga",
+          "minute": 65,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19732608:sig:SECOND_OU:O0.5"
         }
       ],
       "picks": [
@@ -2443,42 +2690,23 @@
   "upcoming": [],
   "signals": [
     {
-      "key": "19744958:sig:TEAM_SCORE:away",
-      "matchId": "19744958",
-      "home": "Real Oviedo",
-      "away": "Celta Fortuna",
-      "league": "La Liga 2",
-      "minute": 79,
+      "key": "19736751:sig:NEXT_GOAL:home",
+      "matchId": "19736751",
+      "home": "Benfica",
+      "away": "Famalicão",
+      "league": "Liga Portugal",
+      "minute": 51,
       "status": "LIVE",
       "score": {
-        "home": 2,
-        "away": 1
-      },
-      "market": "TEAM_SCORE",
-      "pick": "away",
-      "label": "Celta Fortuna va marquer",
-      "short": "Celta. but",
-      "confidence": "Moyenne",
-      "reason": "Celta Fortuna pousse malgré le score 2–1 à la 79e (tirs cadrés 5–7, tirs 7–14, attaques dangereuses 23–42, corners 1–7)."
-    },
-    {
-      "key": "19744958:sig:NEXT_GOAL:away",
-      "matchId": "19744958",
-      "home": "Real Oviedo",
-      "away": "Celta Fortuna",
-      "league": "La Liga 2",
-      "minute": 79,
-      "status": "LIVE",
-      "score": {
-        "home": 2,
-        "away": 1
+        "home": 1,
+        "away": 0
       },
       "market": "NEXT_GOAL",
-      "pick": "away",
-      "label": "Prochain but : Celta Fortuna",
-      "short": "Cel. p.but",
-      "confidence": "Moyenne",
-      "reason": "Les stats disponibles penchent pour Celta Fortuna (tirs cadrés 5–7, tirs 7–14, attaques dangereuses 23–42, corners 1–7)."
+      "pick": "home",
+      "label": "Prochain but : Benfica",
+      "short": "Ben. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Benfica (possession 65–35, tirs 11–2, attaques dangereuses 56–9, corners 6–0)."
     },
     {
       "key": "19736751:sig:SECOND_OU:O0.5",
@@ -2486,8 +2714,8 @@
       "home": "Benfica",
       "away": "Famalicão",
       "league": "Liga Portugal",
-      "minute": 45,
-      "status": "HT",
+      "minute": 51,
+      "status": "LIVE",
       "score": {
         "home": 1,
         "away": 0
@@ -2497,102 +2725,26 @@
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 2 tirs cadrés."
+      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 51e, 2 tirs cadrés."
     },
     {
-      "key": "19736751:sig:CORNERS:O10.5",
-      "matchId": "19736751",
-      "home": "Benfica",
-      "away": "Famalicão",
-      "league": "Liga Portugal",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "market": "CORNERS",
-      "pick": "O10.5",
-      "label": "Plus de 10,5 corners",
-      "short": "+10,5 cor",
-      "confidence": "Moyenne",
-      "reason": "Corners 6–0 (total 6) à la 45e, projection d'environ 12,0."
-    },
-    {
-      "key": "19768785:sig:TEAM_SCORE:away",
-      "matchId": "19768785",
-      "home": "Catanzaro",
-      "away": "Avellino",
-      "league": "Serie B",
-      "minute": 79,
-      "status": "LIVE",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "market": "TEAM_SCORE",
-      "pick": "away",
-      "label": "Avellino va marquer",
-      "short": "Avell. but",
-      "confidence": "Élevée",
-      "reason": "mené 2–1 à la 79e, possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48."
-    },
-    {
-      "key": "19768785:sig:NEXT_GOAL:away",
-      "matchId": "19768785",
-      "home": "Catanzaro",
-      "away": "Avellino",
-      "league": "Serie B",
-      "minute": 79,
-      "status": "LIVE",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "market": "NEXT_GOAL",
-      "pick": "away",
-      "label": "Prochain but : Avellino",
-      "short": "Ave. p.but",
-      "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour Avellino (possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48)."
-    },
-    {
-      "key": "19768785:sig:DOUBLE_CHANCE:X2",
-      "matchId": "19768785",
-      "home": "Catanzaro",
-      "away": "Avellino",
-      "league": "Serie B",
-      "minute": 79,
-      "status": "LIVE",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "market": "DOUBLE_CHANCE",
-      "pick": "X2",
-      "label": "Double chance X2 (Avellino)",
-      "short": "DC X2",
-      "confidence": "Élevée",
-      "reason": "mené 2–1 à la 79e, possession 35–65, tirs cadrés 3–5, tirs 7–12, attaques dangereuses 16–48."
-    },
-    {
-      "key": "19713497:sig:SECOND_OU:O0.5",
+      "key": "19713497:sig:SECOND_OU:U1.5",
       "matchId": "19713497",
       "home": "Cagliari",
       "away": "AC Milan",
       "league": "Serie A",
-      "minute": 64,
+      "minute": 81,
       "status": "LIVE",
       "score": {
         "home": 0,
         "away": 1
       },
       "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 64e, 3 tirs cadrés."
+      "pick": "U1.5",
+      "label": "Moins de 1,5 buts en 2e MT",
+      "short": "-1,5 2MT",
+      "confidence": "Élevée",
+      "reason": "0 but(s) en 2e mi-temps à la 81e, rythme offensif limité."
     },
     {
       "key": "19736756:sig:TEAM_SCORE:away",
@@ -2600,8 +2752,8 @@
       "home": "Casa Pia",
       "away": "Sporting Braga",
       "league": "Liga Portugal",
-      "minute": 45,
-      "status": "HT",
+      "minute": 47,
+      "status": "LIVE",
       "score": {
         "home": 1,
         "away": 0
@@ -2611,7 +2763,26 @@
       "label": "Sporting Braga va marquer",
       "short": "Braga but",
       "confidence": "Moyenne",
-      "reason": "mené 1–0 à la 45e, possession 44–56, tirs cadrés 4–1, attaques dangereuses 17–35, corners 1–4."
+      "reason": "mené 1–0 à la 47e, possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4."
+    },
+    {
+      "key": "19736756:sig:NEXT_GOAL:away",
+      "matchId": "19736756",
+      "home": "Casa Pia",
+      "away": "Sporting Braga",
+      "league": "Liga Portugal",
+      "minute": 47,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "away",
+      "label": "Prochain but : Sporting Braga",
+      "short": "Bra. p.but",
+      "confidence": "Moyenne",
+      "reason": "Prochain but le plus probable pour Sporting Braga (possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4)."
     },
     {
       "key": "19736756:sig:DOUBLE_CHANCE:X2",
@@ -2619,8 +2790,8 @@
       "home": "Casa Pia",
       "away": "Sporting Braga",
       "league": "Liga Portugal",
-      "minute": 45,
-      "status": "HT",
+      "minute": 47,
+      "status": "LIVE",
       "score": {
         "home": 1,
         "away": 0
@@ -2630,7 +2801,7 @@
       "label": "Double chance X2 (Sporting Braga)",
       "short": "DC X2",
       "confidence": "Moyenne",
-      "reason": "mené 1–0 à la 45e, possession 44–56, tirs cadrés 4–1, attaques dangereuses 17–35, corners 1–4."
+      "reason": "mené 1–0 à la 47e, possession 44–56, tirs cadrés 4–1, attaques dangereuses 25–35, corners 1–4."
     },
     {
       "key": "19736756:sig:SECOND_OU:O0.5",
@@ -2638,8 +2809,8 @@
       "home": "Casa Pia",
       "away": "Sporting Braga",
       "league": "Liga Portugal",
-      "minute": 45,
-      "status": "HT",
+      "minute": 47,
+      "status": "LIVE",
       "score": {
         "home": 1,
         "away": 0
@@ -2649,7 +2820,26 @@
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 5 tirs cadrés."
+      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 47e, 5 tirs cadrés."
+    },
+    {
+      "key": "19732608:sig:CARDS:O3.5",
+      "matchId": "19732608",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "league": "La Liga",
+      "minute": 65,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "CARDS",
+      "pick": "O3.5",
+      "label": "Plus de 3,5 cartons",
+      "short": "+3,5 ctn",
+      "confidence": "Élevée",
+      "reason": "3 carton(s) à la 65e d'après les statistiques, 25 fautes, projection d'environ 4,2."
     },
     {
       "key": "19732608:sig:TEAM_SCORE:home",
@@ -2657,7 +2847,7 @@
       "home": "Espanyol",
       "away": "Getafe",
       "league": "La Liga",
-      "minute": 49,
+      "minute": 65,
       "status": "LIVE",
       "score": {
         "home": 0,
@@ -2668,7 +2858,7 @@
       "label": "Espanyol va marquer",
       "short": "Espan. but",
       "confidence": "Moyenne",
-      "reason": "Espanyol était favori avant le match, score 0–0 à la 49e, possession 66–34, tirs cadrés 0–1, tirs 4–6, attaques dangereuses 17–15, corners 1–0."
+      "reason": "Espanyol était favori avant le match, score 0–0 à la 65e, possession 69–31, tirs cadrés 1–2, tirs 5–8, attaques dangereuses 30–23, corners 2–1."
     },
     {
       "key": "19732608:sig:DOUBLE_CHANCE:1X",
@@ -2676,7 +2866,7 @@
       "home": "Espanyol",
       "away": "Getafe",
       "league": "La Liga",
-      "minute": 49,
+      "minute": 65,
       "status": "LIVE",
       "score": {
         "home": 0,
@@ -2687,7 +2877,26 @@
       "label": "Double chance 1X (Espanyol)",
       "short": "DC 1X",
       "confidence": "Moyenne",
-      "reason": "Espanyol était favori avant le match, score 0–0 à la 49e, possession 66–34, tirs cadrés 0–1, tirs 4–6, attaques dangereuses 17–15, corners 1–0."
+      "reason": "Espanyol était favori avant le match, score 0–0 à la 65e, possession 69–31, tirs cadrés 1–2, tirs 5–8, attaques dangereuses 30–23, corners 2–1."
+    },
+    {
+      "key": "19732608:sig:SECOND_OU:O0.5",
+      "matchId": "19732608",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "league": "La Liga",
+      "minute": 65,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Moyenne",
+      "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e à la 65e, 3 tirs cadrés."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
@@ -2744,7 +2953,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 49,
+          "minute": 65,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -2759,8 +2968,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 51,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -2774,8 +2983,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 47,
+          "matchStatus": "LIVE",
           "covered": true
         }
       ]
@@ -2823,7 +3032,7 @@
             "home": 0,
             "away": 1
           },
-          "minute": 64,
+          "minute": 81,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -2838,7 +3047,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 49,
+          "minute": 65,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -2853,8 +3062,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 51,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -2868,8 +3077,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 47,
+          "matchStatus": "LIVE",
           "covered": true
         }
       ]
@@ -2915,7 +3124,7 @@
             "home": 2,
             "away": 1
           },
-          "minute": 79,
+          "minute": 95,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -2930,7 +3139,7 @@
             "home": 0,
             "away": 1
           },
-          "minute": 64,
+          "minute": 81,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -2945,7 +3154,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 49,
+          "minute": 65,
           "matchStatus": "LIVE",
           "covered": true
         }
@@ -2992,7 +3201,7 @@
             "home": 2,
             "away": 1
           },
-          "minute": 79,
+          "minute": 95,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -3007,7 +3216,7 @@
             "home": 0,
             "away": 1
           },
-          "minute": 64,
+          "minute": 81,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -3022,8 +3231,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 51,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -3037,8 +3246,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 47,
+          "matchStatus": "LIVE",
           "covered": true
         }
       ]
@@ -3070,9 +3279,9 @@
           "status": "won",
           "score": {
             "home": 2,
-            "away": 1
+            "away": 2
           },
-          "minute": 79,
+          "minute": 95,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -3087,7 +3296,7 @@
             "home": 2,
             "away": 1
           },
-          "minute": 79,
+          "minute": 95,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -3102,7 +3311,7 @@
             "home": 0,
             "away": 1
           },
-          "minute": 64,
+          "minute": 81,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -3117,7 +3326,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 49,
+          "minute": 65,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -3132,8 +3341,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 47,
+          "matchStatus": "LIVE",
           "covered": true
         }
       ]
@@ -3177,9 +3386,9 @@
           "status": "pending",
           "score": {
             "home": 2,
-            "away": 1
+            "away": 2
           },
-          "minute": 79,
+          "minute": 95,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -3194,8 +3403,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 47,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -3209,8 +3418,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 51,
+          "matchStatus": "LIVE",
           "covered": true
         }
       ]
