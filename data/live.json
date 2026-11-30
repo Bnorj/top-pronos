@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:12:22+01:00",
+  "generatedAt": "2026-11-30T17:23:01+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -29,8 +29,8 @@
       "league": "Super Lig",
       "venue": "Göztepe Gürsel Aksel Stadı (İzmir)",
       "status": "LIVE",
-      "stateLabel": "9ʹ",
-      "minute": 9,
+      "stateLabel": "20ʹ",
+      "minute": 20,
       "score": {
         "home": 0,
         "away": 0
@@ -41,7 +41,7 @@
       },
       "stats": {
         "corners": {
-          "away": 1,
+          "away": 2,
           "home": 2
         },
         "shotsOffTarget": {
@@ -49,67 +49,125 @@
           "home": 1
         },
         "shotsTotal": {
-          "away": 1,
+          "away": 2,
           "home": 3
         },
         "attacks": {
-          "away": 11,
-          "home": 7
+          "away": 19,
+          "home": 19
         },
         "dangerousAttacks": {
-          "away": 4,
-          "home": 3
+          "away": 6,
+          "home": 8
         },
         "possession": {
-          "away": 49,
-          "home": 51
+          "away": 58,
+          "home": 42
         },
         "shotsInsideBox": {
           "away": 1,
-          "home": 1
+          "home": 2
         },
         "shotsOutsideBox": {
-          "away": 0,
+          "away": 1,
           "home": 1
         },
         "fouls": {
           "away": 0,
-          "home": 1
+          "home": 2
         },
         "saves": {
           "away": 1,
-          "home": 1
+          "home": 2
         },
         "shotsBlocked": {
           "away": 0,
           "home": 1
         },
         "shotsOnTarget": {
-          "away": 1,
+          "away": 2,
           "home": 1
         }
       },
+      "events": [
+        {
+          "id": 158845338,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Alex Matos",
+          "relatedPlayer": "Novatus Miroshi",
+          "minute": 19,
+          "extraMinute": null,
+          "minuteLabel": "19",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
+        }
+      ],
       "suggestions": [
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Göztepe",
-          "pick": "home",
+          "label": "Prochain but le plus probable : Trabzonspor",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 42–58, tirs cadrés 1–2, tirs 3–2, attaques dangereuses 8–6). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 51–49, tirs 3–1, attaques dangereuses 3–4, corners 2–1). Aucun chiffre n'a été inventé."
+          "reason": "Rythme observé : 0 but(s) en 20 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Göztepe et Trabzonspor n'a pas encore marqué à la 9e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Göztepe et Trabzonspor n'a pas encore marqué à la 20e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
           "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 9e minute (36 min. réglementaires avant la pause)."
+          "reason": "Score actuel 0–0 à la 20e minute (25 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–2 (total 4) à la 20e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–2 (total 4) à la 20e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–2 (total 4) à la 20e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–2 (total 4) à la 20e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–2 (total 4) à la 20e, projection d'environ 18,0."
         }
       ]
     }
@@ -129,6 +187,30 @@
       "venue": "Stadio Comunale Via del Mare",
       "status": "NS",
       "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ],
       "picks": [
         {
           "source": "topTip",
@@ -665,7 +747,10 @@
           "market": "O1.5",
           "odds": 1.21,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -723,7 +808,10 @@
           "market": "X2",
           "odds": 1.28,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -827,7 +915,10 @@
           "market": "O1.5",
           "odds": 1.21,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -943,7 +1034,10 @@
           "market": "X2",
           "odds": 1.28,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -1035,7 +1129,10 @@
           "market": "O2.5",
           "odds": 1.67,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
