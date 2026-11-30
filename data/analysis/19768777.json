@@ -1,0 +1,421 @@
+{
+ "fixtureId": 19768777,
+ "date": "2026-12-05",
+ "time": "15:00",
+ "league": "Serie B",
+ "leagueId": 387,
+ "home": "Cesena",
+ "away": "Carrarese",
+ "homeId": 1234,
+ "awayId": 7766,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 2,
+  "L": 0,
+  "GF": 11,
+  "GA": 5,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VVVNN",
+  "matches": [
+   "2026-11-24 dom vs Ascoli 5-1",
+   "2026-11-07 dom vs Catanzaro 1-0",
+   "2026-10-27 dom vs Empoli 2-1",
+   "2026-10-18 dom vs Avellino 1-1",
+   "2026-09-12 dom vs Cremonese 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 4,
+  "GA": 6,
+  "o15": 3,
+  "o25": 2,
+  "o35": 0,
+  "u25": 3,
+  "u35": 5,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VDDVD",
+  "matches": [
+   "2026-11-24 ext vs Vicenza 1-0",
+   "2026-11-01 ext vs Hellas Verona 0-3",
+   "2026-10-25 ext vs Palermo 1-2",
+   "2026-10-11 ext vs Calcio Padova 2-0",
+   "2026-09-12 ext vs Catanzaro 0-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 4,
+  "L": 2,
+  "GF": 14,
+  "GA": 11,
+  "o15": 9,
+  "o25": 3,
+  "o35": 1,
+  "u25": 7,
+  "u35": 9,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "NVVVNVDNDN",
+  "matches": [
+   "2026-11-28 ext vs Vicenza 1-1",
+   "2026-11-24 dom vs Ascoli 5-1",
+   "2026-11-20 ext vs Hellas Verona 2-0",
+   "2026-11-07 dom vs Catanzaro 1-0",
+   "2026-10-31 ext vs Südtirol 1-1",
+   "2026-10-27 dom vs Empoli 2-1",
+   "2026-10-24 ext vs Modena 0-3",
+   "2026-10-18 dom vs Avellino 1-1",
+   "2026-10-10 ext vs Benevento 0-2",
+   "2026-09-18 ext vs Juve Stabia 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 0,
+  "L": 4,
+  "GF": 12,
+  "GA": 10,
+  "o15": 6,
+  "o25": 5,
+  "o35": 1,
+  "u25": 5,
+  "u35": 9,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VVVDDVDVVD",
+  "matches": [
+   "2026-11-28 dom vs Juve Stabia 3-1",
+   "2026-11-24 ext vs Vicenza 1-0",
+   "2026-11-21 dom vs Virtus Entella 1-0",
+   "2026-11-08 dom vs Sampdoria 0-1",
+   "2026-11-01 ext vs Hellas Verona 0-3",
+   "2026-10-28 dom vs Arezzo 2-1",
+   "2026-10-25 ext vs Palermo 1-2",
+   "2026-10-17 dom vs Modena 2-1",
+   "2026-10-11 ext vs Calcio Padova 2-0",
+   "2026-09-19 dom vs Benevento 0-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 1,
+  "o15": 3,
+  "o25": 2,
+  "o35": 0,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-05-01 Carrarese vs Cesena 0-0 (score ext de l'équipe qui reçoit)",
+   "2025-10-28 Cesena vs Carrarese 2-1 (score dom de l'équipe qui reçoit)",
+   "2024-12-29 Carrarese vs Cesena 0-2 (score ext de l'équipe qui reçoit)",
+   "2024-08-18 Cesena vs Carrarese 2-1 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "1234": {
+   "position": 6,
+   "points": 22,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 4,
+    "L": 0,
+    "GF": 13,
+    "GA": 7
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 3,
+    "L": 2,
+    "GF": 7,
+    "GA": 9
+   },
+   "nTeams": 20
+  },
+  "7766": {
+   "position": 9,
+   "points": 19,
+   "played": 14,
+   "home": {
+    "P": 8,
+    "W": 4,
+    "D": 0,
+    "L": 4,
+    "GF": 9,
+    "GA": 8
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 5,
+    "GA": 7
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Cesena": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Carrarese": {
+   "prev": null,
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Cesena",
+   "P": 7,
+   "W": 3,
+   "D": 4,
+   "L": 0,
+   "GF": 13,
+   "GA": 7
+  },
+  "awayAway": {
+   "team": "Carrarese",
+   "P": 6,
+   "W": 2,
+   "D": 1,
+   "L": 3,
+   "GF": 5,
+   "GA": 7
+  },
+  "h2hList": [
+   {
+    "date": "1/5/26",
+    "match": "Carrarese 0–0 Cesena"
+   },
+   {
+    "date": "28/10/25",
+    "match": "Cesena 2–1 Carrarese"
+   },
+   {
+    "date": "29/12/24",
+    "match": "Carrarese 2–0 Cesena"
+   },
+   {
+    "date": "18/8/24",
+    "match": "Cesena 2–1 Carrarese"
+   },
+   {
+    "date": "5/3/24",
+    "match": "Carrarese 3–2 Cesena"
+   },
+   {
+    "date": "30/10/23",
+    "match": "Cesena 2–1 Carrarese"
+   }
+  ],
+  "recent": {
+   "Cesena": [
+    {
+     "res": "D",
+     "date": "28/11/26",
+     "match": "Vicenza Virtus 1–1 Cesena"
+    },
+    {
+     "res": "W",
+     "date": "24/11/26",
+     "match": "Cesena 5–1 Ascoli"
+    },
+    {
+     "res": "W",
+     "date": "20/11/26",
+     "match": "Hellas Verona 0–2 Cesena"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Cesena 1–0 Catanzaro"
+    },
+    {
+     "res": "D",
+     "date": "31/10/26",
+     "match": "Südtirol 1–1 Cesena"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Cesena": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "AC Cesena",
+   "home": {
+    "seq": "DDWWW",
+    "ppg": 1.86
+   },
+   "away": {
+    "seq": "LLDWD",
+    "ppg": 1.29
+   },
+   "pos": "6 /20"
+  },
+  "away": {
+   "team": "Carrarese Calcio",
+   "home": {
+    "seq": "WWLWW",
+    "ppg": 1.5
+   },
+   "away": {
+    "seq": "LWLLW",
+    "ppg": 1.17
+   },
+   "pos": "9 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Cesena seulement 3/5 victoires à domicile (VVVNN)",
+    "✘ Carrarese a gagné 2/5 à l'extérieur",
+    "✔ H2H 2V-1N-1D pour Cesena",
+    "✘ saison à domicile (football-stats) seulement 3V-4N-0D",
+    "✔ Cesena 6e contre 9e",
+    "✔ aucun absent clé chez Cesena"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Carrarese seulement 2/5 victoires à l'extérieur (VDDVD)",
+    "✘ Cesena a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Carrarese (1V-1N-2D)",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-1N-3D",
+    "✘ Carrarese 9e, moins bien classé que Cesena (6e)",
+    "✔ aucun absent clé chez Carrarese"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Cesena 0 défaite(s) sur 5 à domicile (VVVNN)",
+    "✔ Carrarese 2/5 victoires à l'extérieur",
+    "✔ H2H Carrarese 1 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 0 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Carrarese 3 défaites sur 5 à l'extérieur (VDDVD)",
+    "✘ Cesena 3/5 victoires à domicile",
+    "✔ H2H Cesena 2 victoire(s) sur 4",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Cesena 2/5, Carrarese 0/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Cesena à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Carrarese à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.43 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Cesena à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Carrarese à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.43 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Cesena à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Carrarese à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.43 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Cesena à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Carrarese à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.43 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Cesena à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Carrarese à l'extérieur",
+    "✔ H2H 4/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.43 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Cesena à domicile",
+    "✘ les 2 marquent : seulement 1/5 matchs de Carrarese à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Cesena à domicile",
+    "✔ les 2 ne marquent pas : 4/5 matchs de Carrarese à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "cesena-carrarese-2026-12-05",
+ "summary": "2026-12-05 15:00 · Serie B · Cesena – Carrarese (fixture SportMonks 19768777)\n  Cesena à domicile (5 derniers) : 3V-2N-0D, buts 11-5 (VVVNN)\n  Carrarese à l'extérieur (5 derniers) : 2V-0N-3D, buts 4-6 (VDDVD)\n  10 derniers toutes venues : Cesena 4V-4N-2D, buts 14-11 (NVVVNVDNDN) | Carrarese 6V-0N-4D, buts 12-10 (VVVDDVDVVD)\n  H2H 4 derniers (SportMonks head-to-head) : 2V Cesena / 1N / 1V Carrarese — 2026-05-01 Carrarese vs Cesena 0-0 (score ext de l'équipe qui reçoit) | 2025-10-28 Cesena vs Carrarese 2-1 (score dom de l'équipe qui reçoit) | 2024-12-29 Carrarese vs Cesena 0-2 (score ext de l'équipe qui reçoit) | 2024-08-18 Cesena vs Carrarese 2-1 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Cesena dom 3V-4N-0D 13-7 | Carrarese ext 2V-1N-3D 5-7\n  Classement SportMonks : Cesena 6e (22 pts) | Carrarese 9e (19 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Cesena 7\n  footystats : AC Cesena dom DDWWW (PPG 1.86) | Carrarese Calcio ext LWLLW (PPG 1.17)"
+}

@@ -1,0 +1,452 @@
+{
+ "fixtureId": 19722728,
+ "date": "2026-12-02",
+ "time": "20:45",
+ "league": "Premiership",
+ "leagueId": 501,
+ "home": "St. Johnstone",
+ "away": "St. Mirren",
+ "homeId": 734,
+ "awayId": 496,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 6,
+  "GA": 6,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VNNND",
+  "matches": [
+   "2026-11-07 dom vs Dundee 2-1",
+   "2026-10-28 dom vs Motherwell 2-2",
+   "2026-10-17 dom vs Dundee United 1-1",
+   "2026-09-19 dom vs Falkirk 1-1",
+   "2026-09-09 dom vs Celtic 0-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 0,
+  "L": 5,
+  "GF": 2,
+  "GA": 14,
+  "o15": 3,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DDDDD",
+  "matches": [
+   "2026-11-21 ext vs Celtic 1-4",
+   "2026-10-31 ext vs Motherwell 0-1",
+   "2026-10-17 ext vs Aberdeen 1-3",
+   "2026-10-10 ext vs Hearts 0-5",
+   "2026-09-09 ext vs Rangers 0-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 4,
+  "L": 3,
+  "GF": 17,
+  "GA": 16,
+  "o15": 8,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VDVNNDNVND",
+  "matches": [
+   "2026-11-28 ext vs Dundee United 7-2",
+   "2026-11-21 ext vs Falkirk 1-2",
+   "2026-11-07 dom vs Dundee 2-1",
+   "2026-10-31 ext vs Kilmarnock 2-2",
+   "2026-10-28 dom vs Motherwell 2-2",
+   "2026-10-24 ext vs Rangers 0-4",
+   "2026-10-17 dom vs Dundee United 1-1",
+   "2026-10-11 ext vs Aberdeen 1-0",
+   "2026-09-19 dom vs Falkirk 1-1",
+   "2026-09-09 dom vs Celtic 0-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 1,
+  "L": 8,
+  "GF": 6,
+  "GA": 25,
+  "o15": 8,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DDDDNVDDDD",
+  "matches": [
+   "2026-11-28 dom vs Kilmarnock 1-4",
+   "2026-11-21 ext vs Celtic 1-4",
+   "2026-11-07 dom vs Rangers 0-2",
+   "2026-10-31 ext vs Motherwell 0-1",
+   "2026-10-28 dom vs Hibernian 1-1",
+   "2026-10-24 dom vs Dundee 2-1",
+   "2026-10-17 ext vs Aberdeen 1-3",
+   "2026-10-10 ext vs Hearts 0-5",
+   "2026-09-19 dom vs Dundee United 0-3",
+   "2026-09-09 ext vs Rangers 0-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 1,
+  "D": 0,
+  "awayW": 3,
+  "o15": 2,
+  "o25": 2,
+  "o35": 2,
+  "u25": 2,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-08-08 St. Mirren vs St. Johnstone 0-1 (score ext de l'équipe qui reçoit)",
+   "2025-02-01 St. Mirren vs St. Johnstone 1-0 (score ext de l'équipe qui reçoit)",
+   "2024-12-14 St. Johnstone vs St. Mirren 2-3 (score dom de l'équipe qui reçoit)",
+   "2024-10-30 St. Mirren vs St. Johnstone 1-3 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "734": {
+   "position": 5,
+   "points": 20,
+   "played": 15,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 3,
+    "L": 1,
+    "GF": 12,
+    "GA": 10
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 2,
+    "L": 4,
+    "GF": 13,
+    "GA": 14
+   },
+   "nTeams": 12
+  },
+  "496": {
+   "position": 11,
+   "points": 14,
+   "played": 15,
+   "home": {
+    "P": 8,
+    "W": 2,
+    "D": 2,
+    "L": 4,
+    "GF": 9,
+    "GA": 16
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 0,
+    "L": 5,
+    "GF": 5,
+    "GA": 14
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37555366,
+   "name": "Malik Dijksteel",
+   "teamId": 496,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-07-31",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 30191,
+   "name": "Nikolas Agrafiotis",
+   "teamId": 496,
+   "category": "injury",
+   "reason": "Calf Injury",
+   "since": "2026-10-10",
+   "until": null,
+   "lineups": 4,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 267,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "St. Johnstone": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "St. Mirren": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "ST Johnstone",
+   "P": 7,
+   "W": 3,
+   "D": 3,
+   "L": 1,
+   "GF": 12,
+   "GA": 10
+  },
+  "awayAway": {
+   "team": "ST Mirren",
+   "P": 7,
+   "W": 2,
+   "D": 0,
+   "L": 5,
+   "GF": 5,
+   "GA": 14
+  },
+  "h2hList": [
+   {
+    "date": "8/8/26",
+    "match": "ST Mirren 1–0 ST Johnstone"
+   },
+   {
+    "date": "1/2/25",
+    "match": "ST Mirren 0–1 ST Johnstone"
+   },
+   {
+    "date": "14/12/24",
+    "match": "ST Johnstone 2–3 ST Mirren"
+   },
+   {
+    "date": "30/10/24",
+    "match": "ST Mirren 3–1 ST Johnstone"
+   },
+   {
+    "date": "24/2/24",
+    "match": "ST Mirren 2–0 ST Johnstone"
+   },
+   {
+    "date": "6/12/23",
+    "match": "ST Johnstone 1–0 ST Mirren"
+   }
+  ],
+  "recent": {
+   "ST Johnstone": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Dundee United 2–7 ST Johnstone"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Falkirk 2–1 ST Johnstone"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "ST Johnstone 2–1 Dundee"
+    },
+    {
+     "res": "D",
+     "date": "31/10/26",
+     "match": "Kilmarnock 2–2 ST Johnstone"
+    },
+    {
+     "res": "D",
+     "date": "28/10/26",
+     "match": "ST Johnstone 2–2 Motherwell"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "ST Johnstone": 4
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Saint Johnstone FC",
+   "home": {
+    "seq": "LDDDW",
+    "ppg": 1.71
+   },
+   "away": {
+    "seq": "WLDLW",
+    "ppg": 1.0
+   },
+   "pos": "5 /12"
+  },
+  "away": {
+   "team": "Saint Mirren FC",
+   "home": {
+    "seq": "LWDLL",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "LLLLL",
+    "ppg": 0.86
+   },
+   "pos": "11 /12"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ St. Johnstone seulement 1/5 victoires à domicile (VNNND)",
+    "✔ St. Mirren 0/5 victoires à l'extérieur",
+    "✘ H2H négatif pour St. Johnstone (1V-0N-3D)",
+    "✘ saison à domicile (football-stats) seulement 3V-3N-1D",
+    "✔ St. Johnstone 5e contre 11e",
+    "✔ aucun absent clé chez St. Johnstone"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ St. Mirren seulement 0/5 victoires à l'extérieur (DDDDD)",
+    "✔ St. Johnstone 1/5 victoires à domicile",
+    "✔ H2H 3V-0N-1D pour St. Mirren",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-0N-5D",
+    "✘ St. Mirren 11e, moins bien classé que St. Johnstone (5e)",
+    "✔ aucun absent clé chez St. Mirren"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ St. Johnstone 1 défaite(s) sur 5 à domicile (VNNND)",
+    "✔ St. Mirren 0/5 victoires à l'extérieur",
+    "✘ H2H St. Mirren 3 victoires sur 4",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ St. Mirren 5 défaites sur 5 à l'extérieur (DDDDD)",
+    "✔ St. Johnstone 1/5 victoires à domicile",
+    "✔ H2H St. Johnstone 1 victoire(s) sur 4",
+    "✘ saison à l'extérieur (football-stats) 5 défaites/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (St. Johnstone 3/5, St. Mirren 0/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de St. Johnstone à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de St. Mirren à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.93 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de St. Johnstone à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de St. Mirren à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.93 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de St. Johnstone à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de St. Mirren à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.93 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de St. Johnstone à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de St. Mirren à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.93 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de St. Johnstone à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de St. Mirren à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.93 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de St. Johnstone à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de St. Mirren à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de St. Johnstone à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de St. Mirren à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "st-johnstone-st-mirren-2026-12-02",
+ "summary": "2026-12-02 20:45 · Premiership · St. Johnstone – St. Mirren (fixture SportMonks 19722728)\n  St. Johnstone à domicile (5 derniers) : 1V-3N-1D, buts 6-6 (VNNND)\n  St. Mirren à l'extérieur (5 derniers) : 0V-0N-5D, buts 2-14 (DDDDD)\n  10 derniers toutes venues : St. Johnstone 3V-4N-3D, buts 17-16 (VDVNNDNVND) | St. Mirren 1V-1N-8D, buts 6-25 (DDDDNVDDDD)\n  H2H 4 derniers (SportMonks head-to-head) : 1V St. Johnstone / 0N / 3V St. Mirren — 2026-08-08 St. Mirren vs St. Johnstone 0-1 (score ext de l'équipe qui reçoit) | 2025-02-01 St. Mirren vs St. Johnstone 1-0 (score ext de l'équipe qui reçoit) | 2024-12-14 St. Johnstone vs St. Mirren 2-3 (score dom de l'équipe qui reçoit) | 2024-10-30 St. Mirren vs St. Johnstone 1-3 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : St. Johnstone dom 3V-3N-1D 12-10 | St. Mirren ext 2V-0N-5D 5-14\n  Classement SportMonks : St. Johnstone 5e (20 pts) | St. Mirren 11e (14 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : ST Johnstone 4\n  footystats : Saint Johnstone FC dom LDDDW (PPG 1.71) | Saint Mirren FC ext LLLLL (PPG 0.86)"
+}

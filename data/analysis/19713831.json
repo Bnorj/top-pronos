@@ -1,0 +1,501 @@
+{
+ "fixtureId": 19713831,
+ "date": "2026-12-06",
+ "time": "14:00",
+ "league": "Superliga",
+ "leagueId": 271,
+ "home": "FC Midtjylland",
+ "away": "Silkeborg IF",
+ "homeId": 939,
+ "awayId": 86,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 2,
+  "L": 0,
+  "GF": 13,
+  "GA": 8,
+  "o15": 5,
+  "o25": 5,
+  "o35": 4,
+  "u25": 0,
+  "u35": 1,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "NVVVN",
+  "matches": [
+   "2026-11-08 dom vs Sønderjyske Fodbold 2-2",
+   "2026-10-25 dom vs Lyngby Boldklub 3-2",
+   "2026-10-11 dom vs FC København 2-1",
+   "2026-09-14 dom vs Brøndby IF 4-1",
+   "2026-09-07 dom vs Nordsjælland 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 8,
+  "GA": 13,
+  "o15": 5,
+  "o25": 5,
+  "o35": 5,
+  "u25": 0,
+  "u35": 0,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDDVN",
+  "matches": [
+   "2026-11-22 ext vs Horsens 1-3",
+   "2026-11-01 ext vs Odense BK 1-4",
+   "2026-10-18 ext vs Sønderjyske Fodbold 0-4",
+   "2026-09-18 ext vs Lyngby Boldklub 4-0",
+   "2026-09-05 ext vs AGF 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 4,
+  "L": 0,
+  "GF": 21,
+  "GA": 12,
+  "o15": 9,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "NVNVVVVNVN",
+  "matches": [
+   "2026-11-29 ext vs FC København 0-0",
+   "2026-11-23 ext vs Brøndby IF 2-0",
+   "2026-11-08 dom vs Sønderjyske Fodbold 2-2",
+   "2026-11-01 ext vs Nordsjælland 3-2",
+   "2026-10-25 dom vs Lyngby Boldklub 3-2",
+   "2026-10-19 ext vs Viborg FF 2-1",
+   "2026-10-11 dom vs FC København 2-1",
+   "2026-09-19 ext vs Odense BK 1-1",
+   "2026-09-14 dom vs Brøndby IF 4-1",
+   "2026-09-07 dom vs Nordsjælland 2-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 4,
+  "L": 4,
+  "GF": 14,
+  "GA": 21,
+  "o15": 9,
+  "o25": 7,
+  "o35": 6,
+  "u25": 3,
+  "u35": 4,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DDVDNDNVNN",
+  "matches": [
+   "2026-11-29 dom vs AGF 0-3",
+   "2026-11-22 ext vs Horsens 1-3",
+   "2026-11-06 dom vs Lyngby Boldklub 1-0",
+   "2026-11-01 ext vs Odense BK 1-4",
+   "2026-10-25 dom vs Nordsjælland 1-1",
+   "2026-10-18 ext vs Sønderjyske Fodbold 0-4",
+   "2026-10-11 dom vs Horsens 3-3",
+   "2026-09-18 ext vs Lyngby Boldklub 4-0",
+   "2026-09-13 dom vs Viborg FF 1-1",
+   "2026-09-05 ext vs AGF 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 4,
+  "D": 1,
+  "awayW": 0,
+  "o15": 4,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2026-08-30 Silkeborg IF vs FC Midtjylland 1-1 (score ext de l'équipe qui reçoit)",
+   "2026-02-22 Silkeborg IF vs FC Midtjylland 4-0 (score ext de l'équipe qui reçoit)",
+   "2025-08-24 FC Midtjylland vs Silkeborg IF 4-2 (score dom de l'équipe qui reçoit)",
+   "2024-11-25 FC Midtjylland vs Silkeborg IF 1-0 (score dom de l'équipe qui reçoit)",
+   "2024-09-01 Silkeborg IF vs FC Midtjylland 3-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "939": {
+   "position": 1,
+   "points": 36,
+   "played": 16,
+   "home": {
+    "P": 7,
+    "W": 5,
+    "D": 2,
+    "L": 0,
+    "GF": 16,
+    "GA": 9
+   },
+   "away": {
+    "P": 9,
+    "W": 5,
+    "D": 4,
+    "L": 0,
+    "GF": 15,
+    "GA": 8
+   },
+   "nTeams": 12
+  },
+  "86": {
+   "position": 9,
+   "points": 15,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 2,
+    "D": 4,
+    "L": 2,
+    "GF": 9,
+    "GA": 12
+   },
+   "away": {
+    "P": 8,
+    "W": 1,
+    "D": 2,
+    "L": 5,
+    "GF": 10,
+    "GA": 18
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 1548396,
+   "name": "Júnior Brumado",
+   "teamId": 939,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-07-15",
+   "until": "2026-12-31",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37597536,
+   "name": "Mikel Gogorza",
+   "teamId": 939,
+   "category": "injury",
+   "reason": "Groin Injury",
+   "since": "2026-07-22",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 21,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 21772823,
+   "name": "Nordin Bakker",
+   "teamId": 939,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-11-07",
+   "until": null,
+   "lineups": 4,
+   "goals": null,
+   "assists": null,
+   "minutes": 360,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 38219046,
+   "name": "Malthe Hansen",
+   "teamId": 86,
+   "category": "injury",
+   "reason": "Knock",
+   "since": "2026-11-18",
+   "until": null,
+   "lineups": 1,
+   "goals": 1,
+   "assists": null,
+   "minutes": 102,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 85866,
+   "name": "Andreas Poulsen",
+   "teamId": 86,
+   "category": "injury",
+   "reason": "Knock",
+   "since": "2026-11-19",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 189,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37552103,
+   "name": "Mads Freundlich",
+   "teamId": 86,
+   "category": "injury",
+   "reason": "Knock",
+   "since": "2026-11-19",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 250,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37738595,
+   "name": "William Møller",
+   "teamId": 86,
+   "category": "suspended",
+   "reason": "Red Card Suspension",
+   "since": "2026-11-26",
+   "until": "2026-12-08",
+   "lineups": 9,
+   "goals": null,
+   "assists": null,
+   "minutes": 710,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 16 matchs)"
+  }
+ ],
+ "congestion": {
+  "FC Midtjylland": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Silkeborg IF": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "FC Midtjylland",
+   "P": 7,
+   "W": 5,
+   "D": 2,
+   "L": 0,
+   "GF": 16,
+   "GA": 9
+  },
+  "awayAway": {
+   "team": "Silkeborg",
+   "P": 8,
+   "W": 1,
+   "D": 2,
+   "L": 5,
+   "GF": 10,
+   "GA": 18
+  },
+  "h2hList": [
+   {
+    "date": "30/8/26",
+    "match": "Silkeborg 1–1 FC Midtjylland"
+   },
+   {
+    "date": "4/7/26",
+    "match": "FC Midtjylland 4–2 Silkeborg"
+   },
+   {
+    "date": "22/2/26",
+    "match": "Silkeborg 0–4 FC Midtjylland"
+   },
+   {
+    "date": "30/10/25",
+    "match": "FC Midtjylland 4–0 Silkeborg"
+   },
+   {
+    "date": "24/8/25",
+    "match": "FC Midtjylland 4–2 Silkeborg"
+   },
+   {
+    "date": "27/6/25",
+    "match": "FC Midtjylland 2–0 Silkeborg"
+   }
+  ],
+  "recent": {
+   "FC Midtjylland": [
+    {
+     "res": "D",
+     "date": "29/11/26",
+     "match": "FC Copenhagen 0–0 FC Midtjylland"
+    },
+    {
+     "res": "W",
+     "date": "26/11/26",
+     "match": "Pafos 0–2 FC Midtjylland"
+    },
+    {
+     "res": "W",
+     "date": "23/11/26",
+     "match": "Brøndby 0–2 FC Midtjylland"
+    },
+    {
+     "res": "D",
+     "date": "8/11/26",
+     "match": "FC Midtjylland 2–2 Sønderjyske"
+    },
+    {
+     "res": "L",
+     "date": "5/11/26",
+     "match": "FC Midtjylland 1–6 Ajax"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "FC Midtjylland": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ FC Midtjylland seulement 3/5 victoires à domicile (NVVVN)",
+    "✔ Silkeborg IF 1/5 victoires à l'extérieur",
+    "✔ H2H 4V-1N-0D pour FC Midtjylland",
+    "✔ saison à domicile (football-stats) 5V-2N-0D",
+    "✔ FC Midtjylland 1e contre 9e",
+    "✔ aucun absent clé chez FC Midtjylland"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Silkeborg IF seulement 1/5 victoires à l'extérieur (DDDVN)",
+    "✘ FC Midtjylland a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Silkeborg IF (0V-1N-4D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-2N-5D",
+    "✘ Silkeborg IF 9e, moins bien classé que FC Midtjylland (1e)",
+    "✘ absent(s) clé(s) chez Silkeborg IF : William Møller (titulaire régulier (9 titularisations / 16 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ FC Midtjylland 0 défaite(s) sur 5 à domicile (NVVVN)",
+    "✔ Silkeborg IF 1/5 victoires à l'extérieur",
+    "✔ H2H Silkeborg IF 0 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 0 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Silkeborg IF 3 défaites sur 5 à l'extérieur (DDDVN)",
+    "✘ FC Midtjylland 3/5 victoires à domicile",
+    "✘ H2H FC Midtjylland 4 victoires sur 5",
+    "✘ saison à l'extérieur (football-stats) 5 défaites/8"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (FC Midtjylland 2/5, Silkeborg IF 1/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de FC Midtjylland à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Silkeborg IF à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.54 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +2,5 buts : 5/5 matchs de FC Midtjylland à domicile",
+    "✔ +2,5 buts : 5/5 matchs de Silkeborg IF à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.54 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +3,5 buts : 4/5 matchs de FC Midtjylland à domicile",
+    "✔ +3,5 buts : 5/5 matchs de Silkeborg IF à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.54 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 0/5 matchs de FC Midtjylland à domicile",
+    "✘ -2,5 buts : seulement 0/5 matchs de Silkeborg IF à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.54 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 1/5 matchs de FC Midtjylland à domicile",
+    "✘ -3,5 buts : seulement 0/5 matchs de Silkeborg IF à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.54 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 5/5 matchs de FC Midtjylland à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Silkeborg IF à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de FC Midtjylland à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Silkeborg IF à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "fc-midtjylland-silkeborg-2026-12-06",
+ "summary": "2026-12-06 14:00 · Superliga · FC Midtjylland – Silkeborg IF (fixture SportMonks 19713831)\n  FC Midtjylland à domicile (5 derniers) : 3V-2N-0D, buts 13-8 (NVVVN)\n  Silkeborg IF à l'extérieur (5 derniers) : 1V-1N-3D, buts 8-13 (DDDVN)\n  10 derniers toutes venues : FC Midtjylland 6V-4N-0D, buts 21-12 (NVNVVVVNVN) | Silkeborg IF 2V-4N-4D, buts 14-21 (DDVDNDNVNN)\n  H2H 5 derniers (SportMonks head-to-head) : 4V FC Midtjylland / 1N / 0V Silkeborg IF — 2026-08-30 Silkeborg IF vs FC Midtjylland 1-1 (score ext de l'équipe qui reçoit) | 2026-02-22 Silkeborg IF vs FC Midtjylland 4-0 (score ext de l'équipe qui reçoit) | 2025-08-24 FC Midtjylland vs Silkeborg IF 4-2 (score dom de l'équipe qui reçoit) | 2024-11-25 FC Midtjylland vs Silkeborg IF 1-0 (score dom de l'équipe qui reçoit) | 2024-09-01 Silkeborg IF vs FC Midtjylland 3-1 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : FC Midtjylland dom 5V-2N-0D 16-9 | Silkeborg IF ext 1V-2N-5D 10-18\n  Classement SportMonks : FC Midtjylland 1e (36 pts) | Silkeborg IF 9e (15 pts)\n  Absents clés (SportMonks) : William Møller (ext)\n  Repos (jours depuis le dernier match, football-stats) : FC Midtjylland 7"
+}

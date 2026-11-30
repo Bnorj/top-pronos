@@ -1,0 +1,210 @@
+{
+ "fixtureId": 19905207,
+ "date": "2026-12-04",
+ "time": "20:30",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Wimborne Town",
+ "away": "Bradford City",
+ "homeId": 2245,
+ "awayId": 137,
+ "homeHomeForm": {
+  "n": 3,
+  "W": 2,
+  "D": 1,
+  "L": 0,
+  "GF": 3,
+  "GA": 0,
+  "o15": 1,
+  "o25": 0,
+  "o35": 0,
+  "u25": 3,
+  "u35": 3,
+  "btts": 0,
+  "bttsNo": 3,
+  "seq": "VVN",
+  "matches": [
+   "2026-11-08 dom vs Crawley Town 2-0",
+   "2026-10-17 dom vs Chelmsford City 1-0",
+   "2026-09-05 dom vs Portishead Town 0-0"
+  ]
+ },
+ "awayAwayForm": null,
+ "homeLast10": {
+  "n": 6,
+  "W": 4,
+  "D": 2,
+  "L": 0,
+  "GF": 9,
+  "GA": 3,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 4,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 3,
+  "seq": "VVVNVN",
+  "matches": [
+   "2026-11-08 dom vs Crawley Town 2-0",
+   "2026-10-17 dom vs Chelmsford City 1-0",
+   "2026-10-03 ext vs Crowborough Athletic 2-1",
+   "2026-09-19 ext vs Weston-super-Mare 1-1",
+   "2026-09-08 ext vs Portishead Town 3-1",
+   "2026-09-05 dom vs Portishead Town 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 1,
+  "W": 1,
+  "D": 0,
+  "L": 0,
+  "GF": 7,
+  "GA": 0,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 0,
+  "u35": 0,
+  "btts": 0,
+  "bttsNo": 1,
+  "seq": "V",
+  "matches": [
+   "2026-11-07 dom vs Marine 7-0"
+  ]
+ },
+ "h2h": {
+  "n": 0,
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {},
+ "absentees": [
+  {
+   "playerId": 27453987,
+   "name": "Tyreik Wright",
+   "teamId": 137,
+   "category": "injury",
+   "reason": "Torn Thigh Muscle",
+   "since": "2026-08-01",
+   "until": "2027-01-31",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37658386,
+   "name": "Bobby Pointon",
+   "teamId": 137,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-11-08",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 23,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Wimborne Town": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Bradford City": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wimborne Town 3 matchs à domicile, Bradford City 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19905207",
+ "summary": "2026-12-04 20:30 · FA Cup · Wimborne Town – Bradford City (fixture SportMonks 19905207)\n  Wimborne Town à domicile (5 derniers) : 2V-1N-0D, buts 3-0 (VVN)\n  Bradford City à l'extérieur (5 derniers) : n.d.\n  10 derniers toutes venues : Wimborne Town 4V-2N-0D, buts 9-3 (VVVNVN) | Bradford City 1V-0N-0D, buts 7-0 (V)\n  H2H : aucun\n  Absents clés (SportMonks) : aucun"
+}

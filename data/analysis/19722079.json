@@ -1,0 +1,510 @@
+{
+ "fixtureId": 19722079,
+ "date": "2026-12-01",
+ "time": "21:00",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Coventry City",
+ "away": "Ipswich Town",
+ "homeId": 117,
+ "awayId": 116,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 10,
+  "GA": 10,
+  "o15": 4,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVDVD",
+  "matches": [
+   "2026-11-21 dom vs Crystal Palace 3-2",
+   "2026-10-31 dom vs Sunderland 3-1",
+   "2026-10-24 dom vs Fulham 0-1",
+   "2026-10-12 dom vs Newcastle United 4-1",
+   "2026-09-13 dom vs Brighton & Hove Albion 0-5"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 7,
+  "GA": 10,
+  "o15": 4,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DNDDV",
+  "matches": [
+   "2026-11-21 ext vs Tottenham Hotspur 0-2",
+   "2026-10-31 ext vs Hull City 2-2",
+   "2026-10-17 ext vs Manchester City 2-3",
+   "2026-09-19 ext vs Everton 0-1",
+   "2026-09-12 ext vs Crystal Palace 3-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 0,
+  "L": 6,
+  "GF": 13,
+  "GA": 20,
+  "o15": 7,
+  "o25": 7,
+  "o35": 6,
+  "u25": 3,
+  "u35": 4,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DVDVDDVVDD",
+  "matches": [
+   "2026-11-28 ext vs Leeds United 0-3",
+   "2026-11-21 dom vs Crystal Palace 3-2",
+   "2026-11-06 ext vs Everton 1-3",
+   "2026-10-31 dom vs Sunderland 3-1",
+   "2026-10-24 dom vs Fulham 0-1",
+   "2026-10-19 ext vs Tottenham Hotspur 1-3",
+   "2026-10-12 dom vs Newcastle United 4-1",
+   "2026-09-19 ext vs Nottingham Forest 1-0",
+   "2026-09-13 dom vs Brighton & Hove Albion 0-5",
+   "2026-09-05 ext vs Manchester City 0-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 3,
+  "L": 5,
+  "GF": 13,
+  "GA": 18,
+  "o15": 9,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NDDNNDVDVD",
+  "matches": [
+   "2026-11-28 dom vs Aston Villa 2-2",
+   "2026-11-21 ext vs Tottenham Hotspur 0-2",
+   "2026-11-08 dom vs AFC Bournemouth 1-2",
+   "2026-10-31 ext vs Hull City 2-2",
+   "2026-10-23 dom vs Nottingham Forest 1-1",
+   "2026-10-17 ext vs Manchester City 2-3",
+   "2026-10-10 dom vs Fulham 2-1",
+   "2026-09-19 ext vs Everton 0-1",
+   "2026-09-12 ext vs Crystal Palace 3-2",
+   "2026-09-04 dom vs Liverpool 0-2"
+  ]
+ },
+ "h2h": {
+  "n": 3,
+  "homeW": 0,
+  "D": 0,
+  "awayW": 3,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 1,
+  "u35": 2,
+  "btts": 1,
+  "bttsNo": 2,
+  "matches": [
+   "2025-12-29 Coventry City vs Ipswich Town 0-2 (score dom de l'équipe qui reçoit)",
+   "2025-12-06 Ipswich Town vs Coventry City 0-3 (score ext de l'équipe qui reçoit)",
+   "2025-02-08 Coventry City vs Ipswich Town 1-4 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "116": {
+   "position": 15,
+   "points": 12,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 2,
+    "L": 2,
+    "GF": 8,
+    "GA": 9
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 1,
+    "L": 4,
+    "GF": 9,
+    "GA": 15
+   },
+   "nTeams": 20
+  },
+  "117": {
+   "position": 16,
+   "points": 12,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 0,
+    "L": 3,
+    "GF": 10,
+    "GA": 11
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 0,
+    "L": 5,
+    "GF": 3,
+    "GA": 13
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37328095,
+   "name": "Aurèle Amenda",
+   "teamId": 117,
+   "category": "injury",
+   "reason": "Calf Injury",
+   "since": "2026-09-17",
+   "until": "2026-12-18",
+   "lineups": 4,
+   "goals": null,
+   "assists": null,
+   "minutes": 360,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Coventry City": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Ipswich Town": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Coventry",
+   "P": 6,
+   "W": 3,
+   "D": 0,
+   "L": 3,
+   "GF": 10,
+   "GA": 11
+  },
+  "awayAway": {
+   "team": "Ipswich",
+   "P": 6,
+   "W": 1,
+   "D": 1,
+   "L": 4,
+   "GF": 9,
+   "GA": 15
+  },
+  "table": {
+   "home": {
+    "pos": 16,
+    "pts": 12
+   },
+   "away": {
+    "pos": 15,
+    "pts": 12
+   }
+  },
+  "h2hAll": {
+   "n": 11,
+   "team": "Coventry",
+   "W": 2,
+   "D": 2,
+   "L": 7,
+   "GF": 10,
+   "GA": 22
+  },
+  "h2hList": [
+   {
+    "date": "29/12/25",
+    "match": "Coventry 0–2 Ipswich"
+   },
+   {
+    "date": "6/12/25",
+    "match": "Ipswich 3–0 Coventry"
+   },
+   {
+    "date": "8/2/25",
+    "match": "Coventry 1–4 Ipswich"
+   },
+   {
+    "date": "30/4/24",
+    "match": "Coventry 1–2 Ipswich"
+   },
+   {
+    "date": "2/12/23",
+    "match": "Ipswich 2–1 Coventry"
+   },
+   {
+    "date": "7/3/20",
+    "match": "Ipswich 0–1 Coventry"
+   }
+  ],
+  "recent": {
+   "Coventry": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Leeds 3–0 Coventry"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Coventry 3–2 Crystal Palace"
+    },
+    {
+     "res": "L",
+     "date": "6/11/26",
+     "match": "Everton 3–1 Coventry"
+    },
+    {
+     "res": "W",
+     "date": "31/10/26",
+     "match": "Coventry 3–1 Sunderland"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "Coventry 0–1 Fulham"
+    }
+   ]
+  },
+  "absences": {
+   "Coventry": [
+    {
+     "player": "A. Amenda",
+     "status": "calf injury · will miss the match"
+    },
+    {
+     "player": "T. Awoniyi",
+     "status": "ankle injury · will miss the match"
+    },
+    {
+     "player": "J. Eccles",
+     "status": "ankle injury · will miss the match"
+    },
+    {
+     "player": "L. Woolfenden",
+     "status": "knee injury · will miss the match"
+    },
+    {
+     "player": "H. Wright",
+     "status": "muscle injury · will miss the match"
+    },
+    {
+     "player": "C. Yirenkyi",
+     "status": "injury · doubtful"
+    }
+   ]
+  },
+  "likely": "Coventry 1–1 Ipswich, roughly 3 goals in total."
+ },
+ "restDays": {
+  "Coventry": 3
+ },
+ "fsAbsences": {
+  "Coventry": [
+   {
+    "player": "A. Amenda",
+    "status": "calf injury · will miss the match"
+   },
+   {
+    "player": "T. Awoniyi",
+    "status": "ankle injury · will miss the match"
+   },
+   {
+    "player": "J. Eccles",
+    "status": "ankle injury · will miss the match"
+   },
+   {
+    "player": "L. Woolfenden",
+    "status": "knee injury · will miss the match"
+   },
+   {
+    "player": "H. Wright",
+    "status": "muscle injury · will miss the match"
+   },
+   {
+    "player": "C. Yirenkyi",
+    "status": "injury · doubtful"
+   }
+  ]
+ },
+ "footystats": {
+  "home": {
+   "team": "Coventry City FC",
+   "home": {
+    "seq": "LWLWW",
+    "ppg": 1.5
+   },
+   "away": {
+    "seq": "LWLLL",
+    "ppg": 0.5
+   },
+   "pos": "16 /20"
+  },
+  "away": {
+   "team": "Ipswich Town FC",
+   "home": {
+    "seq": "LWDLD",
+    "ppg": 1.33
+   },
+   "away": {
+    "seq": "WLLDL",
+    "ppg": 0.67
+   },
+   "pos": "15 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Coventry City seulement 3/5 victoires à domicile (VVDVD)",
+    "✔ Ipswich Town 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Coventry City (0V-0N-3D)",
+    "✔ saison à domicile (football-stats) 3V-0N-3D",
+    "✘ Coventry City 16e, moins bien classé que Ipswich Town (15e)",
+    "✔ aucun absent clé chez Coventry City"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Ipswich Town seulement 1/5 victoires à l'extérieur (DNDDV)",
+    "✘ Coventry City a gagné 3/5 à domicile",
+    "✔ H2H 3V-0N-0D pour Ipswich Town",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-1N-4D",
+    "✔ Ipswich Town 15e contre 16e",
+    "✔ aucun absent clé chez Ipswich Town"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Coventry City 2 défaites sur 5 à domicile (VVDVD)",
+    "✔ Ipswich Town 1/5 victoires à l'extérieur",
+    "✘ H2H Ipswich Town 3 victoires sur 3",
+    "✘ saison à domicile (football-stats) 3 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Ipswich Town 3 défaites sur 5 à l'extérieur (DNDDV)",
+    "✘ Coventry City 3/5 victoires à domicile",
+    "✔ H2H Coventry City 0 victoire(s) sur 3",
+    "✘ saison à l'extérieur (football-stats) 4 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Coventry City 0/5 dom, Ipswich Town 1/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Coventry City à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Ipswich Town à l'extérieur",
+    "✔ H2H 3/3",
+    "✔ moyenne saison dom/ext (football-stats) 3.75 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Coventry City à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "✔ H2H 2/3",
+    "✔ moyenne saison dom/ext (football-stats) 3.75 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +3,5 buts : 4/5 matchs de Coventry City à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "✘ H2H seulement 1/3",
+    "✔ moyenne saison dom/ext (football-stats) 3.75 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Coventry City à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "✘ H2H seulement 1/3",
+    "✘ moyenne saison dom/ext (football-stats) 3.75 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 1/5 matchs de Coventry City à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "✔ H2H 2/3",
+    "✘ moyenne saison dom/ext (football-stats) 3.75 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Coventry City à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "✘ H2H seulement 1/3"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Coventry City à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "✔ H2H 2/3"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "coventry-ipswich-2026-12-01",
+ "summary": "2026-12-01 21:00 · Premier League · Coventry City – Ipswich Town (fixture SportMonks 19722079)\n  Coventry City à domicile (5 derniers) : 3V-0N-2D, buts 10-10 (VVDVD)\n  Ipswich Town à l'extérieur (5 derniers) : 1V-1N-3D, buts 7-10 (DNDDV)\n  10 derniers toutes venues : Coventry City 4V-0N-6D, buts 13-20 (DVDVDDVVDD) | Ipswich Town 2V-3N-5D, buts 13-18 (NDDNNDVDVD)\n  H2H 3 derniers (SportMonks head-to-head) : 0V Coventry City / 0N / 3V Ipswich Town — 2025-12-29 Coventry City vs Ipswich Town 0-2 (score dom de l'équipe qui reçoit) | 2025-12-06 Ipswich Town vs Coventry City 0-3 (score ext de l'équipe qui reçoit) | 2025-02-08 Coventry City vs Ipswich Town 1-4 (score dom de l'équipe qui reçoit)\n  H2H toutes époques (football-stats) : 11 matchs, Coventry 2V-2N-7D\n  Saison (football-stats) : Coventry City dom 3V-0N-3D 10-11 | Ipswich Town ext 1V-1N-4D 9-15\n  Classement SportMonks : Coventry City 16e (12 pts) | Ipswich Town 15e (12 pts)\n  Classement football-stats : 16e / 15e\n  Absents clés (SportMonks) : aucun\n  Absents annoncés (football-stats) : Coventry : A. Amenda (absent), T. Awoniyi (absent), J. Eccles (absent), L. Woolfenden (absent), H. Wright (absent), C. Yirenkyi (incertain)\n  Repos (jours depuis le dernier match, football-stats) : Coventry 3\n  footystats : Coventry City FC dom LWLWW (PPG 1.5) | Ipswich Town FC ext WLLDL (PPG 0.67)"
+}

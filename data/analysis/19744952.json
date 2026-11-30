@@ -1,0 +1,449 @@
+{
+ "fixtureId": 19744952,
+ "date": "2026-12-06",
+ "time": "18:30",
+ "league": "La Liga 2",
+ "leagueId": 567,
+ "home": "Ceuta",
+ "away": "Albacete",
+ "homeId": 12330,
+ "awayId": 3169,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 0,
+  "L": 4,
+  "GF": 7,
+  "GA": 10,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DDDDV",
+  "matches": [
+   "2026-11-23 dom vs Almería 2-3",
+   "2026-11-01 dom vs Sporting Gijón 0-2",
+   "2026-10-18 dom vs Real Oviedo 1-2",
+   "2026-10-10 dom vs Sabadell 1-2",
+   "2026-09-26 dom vs Real Sociedad II 3-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 0,
+  "L": 4,
+  "GF": 4,
+  "GA": 11,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVDDD",
+  "matches": [
+   "2026-11-22 ext vs Burgos 0-1",
+   "2026-11-07 ext vs Leganés 3-1",
+   "2026-10-17 ext vs Sporting Gijón 1-2",
+   "2026-10-12 ext vs Real Valladolid 0-5",
+   "2026-09-25 ext vs Girona 0-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 1,
+  "L": 8,
+  "GF": 10,
+  "GA": 22,
+  "o15": 10,
+  "o25": 7,
+  "o35": 4,
+  "u25": 3,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DDDDDDDDNV",
+  "matches": [
+   "2026-11-29 ext vs Granada 1-3",
+   "2026-11-23 dom vs Almería 2-3",
+   "2026-11-15 ext vs Tenerife 0-2",
+   "2026-11-07 ext vs Córdoba 0-3",
+   "2026-11-01 dom vs Sporting Gijón 0-2",
+   "2026-10-25 ext vs Cádiz 1-3",
+   "2026-10-18 dom vs Real Oviedo 1-2",
+   "2026-10-10 dom vs Sabadell 1-2",
+   "2026-10-04 ext vs Castellón 1-1",
+   "2026-09-26 dom vs Real Sociedad II 3-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 0,
+  "L": 5,
+  "GF": 14,
+  "GA": 15,
+  "o15": 8,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VDVVVVDDDD",
+  "matches": [
+   "2026-11-28 dom vs Tenerife 4-0",
+   "2026-11-22 ext vs Burgos 0-1",
+   "2026-11-16 dom vs Celta Fortuna 1-0",
+   "2026-11-07 ext vs Leganés 3-1",
+   "2026-10-31 dom vs Sabadell 2-1",
+   "2026-10-25 dom vs Eldense 2-0",
+   "2026-10-17 ext vs Sporting Gijón 1-2",
+   "2026-10-12 ext vs Real Valladolid 0-5",
+   "2026-10-03 dom vs SD Eibar 1-3",
+   "2026-09-25 ext vs Girona 0-2"
+  ]
+ },
+ "h2h": {
+  "n": 2,
+  "homeW": 1,
+  "D": 1,
+  "awayW": 0,
+  "o15": 0,
+  "o25": 0,
+  "o35": 0,
+  "u25": 2,
+  "u35": 2,
+  "btts": 0,
+  "bttsNo": 2,
+  "matches": [
+   "2026-05-30 Ceuta vs Albacete 1-0 (score dom de l'équipe qui reçoit)",
+   "2025-10-12 Albacete vs Ceuta 0-0 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "3169": {
+   "position": 17,
+   "points": 16,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 4,
+    "D": 0,
+    "L": 4,
+    "GF": 12,
+    "GA": 9
+   },
+   "away": {
+    "P": 8,
+    "W": 1,
+    "D": 1,
+    "L": 6,
+    "GF": 6,
+    "GA": 16
+   },
+   "nTeams": 22
+  },
+  "12330": {
+   "position": 22,
+   "points": 5,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 1,
+    "D": 1,
+    "L": 6,
+    "GF": 8,
+    "GA": 15
+   },
+   "away": {
+    "P": 8,
+    "W": 0,
+    "D": 1,
+    "L": 7,
+    "GF": 5,
+    "GA": 23
+   },
+   "nTeams": 22
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 21035924,
+   "name": "Samuel Obeng Gyabaa",
+   "teamId": 3169,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-16",
+   "until": "2027-04-16",
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 53,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 187128,
+   "name": "Antonio Puertas",
+   "teamId": 3169,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-04-19",
+   "until": "2027-02-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 27048484,
+   "name": "Javi Moreno",
+   "teamId": 3169,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-09-18",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 245,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Ceuta": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Albacete": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "AD Ceuta FC",
+   "P": 8,
+   "W": 1,
+   "D": 1,
+   "L": 6,
+   "GF": 8,
+   "GA": 15
+  },
+  "awayAway": {
+   "team": "Albacete",
+   "P": 8,
+   "W": 1,
+   "D": 1,
+   "L": 6,
+   "GF": 6,
+   "GA": 16
+  },
+  "h2hList": [
+   {
+    "date": "30/5/26",
+    "match": "AD Ceuta FC 1–0 Albacete"
+   },
+   {
+    "date": "12/10/25",
+    "match": "Albacete 0–0 AD Ceuta FC"
+   }
+  ],
+  "recent": {
+   "AD Ceuta FC": [
+    {
+     "res": "L",
+     "date": "29/11/26",
+     "match": "Granada CF 3–1 AD Ceuta FC"
+    },
+    {
+     "res": "L",
+     "date": "23/11/26",
+     "match": "AD Ceuta FC 2–3 Almería"
+    },
+    {
+     "res": "L",
+     "date": "15/11/26",
+     "match": "Tenerife 2–0 AD Ceuta FC"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Córdoba 3–0 AD Ceuta FC"
+    },
+    {
+     "res": "L",
+     "date": "1/11/26",
+     "match": "AD Ceuta FC 0–2 Sporting Gijón"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "AD Ceuta FC": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Agrupación Deportiva Ceuta FC",
+   "home": {
+    "seq": "WLLLL",
+    "ppg": 0.5
+   },
+   "away": {
+    "seq": "DLLLL",
+    "ppg": 0.13
+   },
+   "pos": "22 /22"
+  },
+  "away": {
+   "team": "Albacete Balompié",
+   "home": {
+    "seq": "LWWWW",
+    "ppg": 1.5
+   },
+   "away": {
+    "seq": "LLLWL",
+    "ppg": 0.5
+   },
+   "pos": "17 /22"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Ceuta seulement 1/5 victoires à domicile (DDDDV)",
+    "✔ Albacete 1/5 victoires à l'extérieur",
+    "✔ H2H 1V-1N-0D pour Ceuta",
+    "✘ saison à domicile (football-stats) seulement 1V-1N-6D",
+    "✘ Ceuta 22e, moins bien classé que Albacete (17e)",
+    "✔ aucun absent clé chez Ceuta"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Albacete seulement 1/5 victoires à l'extérieur (DVDDD)",
+    "✔ Ceuta 1/5 victoires à domicile",
+    "✘ H2H négatif pour Albacete (0V-1N-1D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-1N-6D",
+    "✔ Albacete 17e contre 22e",
+    "✔ aucun absent clé chez Albacete"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Ceuta 4 défaites sur 5 à domicile (DDDDV)",
+    "✔ Albacete 1/5 victoires à l'extérieur",
+    "✔ H2H Albacete 0 victoire(s) sur 2",
+    "✘ saison à domicile (football-stats) 6 défaites/8"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Albacete 4 défaites sur 5 à l'extérieur (DVDDD)",
+    "✔ Ceuta 1/5 victoires à domicile",
+    "✔ H2H Ceuta 1 victoire(s) sur 2",
+    "✘ saison à l'extérieur (football-stats) 6 défaites/8"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Ceuta 0/5 dom, Albacete 0/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Ceuta à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Albacete à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.81 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Ceuta à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Albacete à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.81 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Ceuta à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Albacete à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 2.81 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Ceuta à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Albacete à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 2.81 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Ceuta à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Albacete à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.81 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Ceuta à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Albacete à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Ceuta à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Albacete à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "ad-ceuta-fc-albacete-2026-12-06",
+ "summary": "2026-12-06 18:30 · La Liga 2 · Ceuta – Albacete (fixture SportMonks 19744952)\n  Ceuta à domicile (5 derniers) : 1V-0N-4D, buts 7-10 (DDDDV)\n  Albacete à l'extérieur (5 derniers) : 1V-0N-4D, buts 4-11 (DVDDD)\n  10 derniers toutes venues : Ceuta 1V-1N-8D, buts 10-22 (DDDDDDDDNV) | Albacete 5V-0N-5D, buts 14-15 (VDVVVVDDDD)\n  H2H 2 derniers (SportMonks head-to-head) : 1V Ceuta / 1N / 0V Albacete — 2026-05-30 Ceuta vs Albacete 1-0 (score dom de l'équipe qui reçoit) | 2025-10-12 Albacete vs Ceuta 0-0 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Ceuta dom 1V-1N-6D 8-15 | Albacete ext 1V-1N-6D 6-16\n  Classement SportMonks : Ceuta 22e (5 pts) | Albacete 17e (16 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : AD Ceuta FC 7\n  footystats : Agrupación Deportiva Ceuta FC dom WLLLL (PPG 0.5) | Albacete Balompié ext LLLWL (PPG 0.5)"
+}

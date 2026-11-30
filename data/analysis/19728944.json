@@ -1,0 +1,479 @@
+{
+ "fixtureId": 19728944,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "Championship",
+ "leagueId": 9,
+ "home": "Norwich City",
+ "away": "Wrexham",
+ "homeId": 33,
+ "awayId": 283,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 6,
+  "GA": 6,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NVVDD",
+  "matches": [
+   "2026-11-24 dom vs Queens Park Rangers 1-1",
+   "2026-11-21 dom vs Cardiff City 2-1",
+   "2026-10-31 dom vs Watford 3-2",
+   "2026-10-17 dom vs Portsmouth 0-1",
+   "2026-10-14 dom vs Southampton 0-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 3,
+  "GA": 5,
+  "o15": 3,
+  "o25": 0,
+  "o35": 0,
+  "u25": 5,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NVDDN",
+  "matches": [
+   "2026-11-24 ext vs Bristol City 1-1",
+   "2026-11-21 ext vs Lincoln City 1-0",
+   "2026-10-30 ext vs Sheffield United 0-1",
+   "2026-10-24 ext vs Blackburn Rovers 0-2",
+   "2026-10-10 ext vs Derby County 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 20,
+  "GA": 10,
+  "o15": 8,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "NNVVVVVDDD",
+  "matches": [
+   "2026-11-28 ext vs Preston North End 1-1",
+   "2026-11-24 dom vs Queens Park Rangers 1-1",
+   "2026-11-21 dom vs Cardiff City 2-1",
+   "2026-11-07 ext vs Bristol City 5-0",
+   "2026-11-03 ext vs Derby County 4-0",
+   "2026-10-31 dom vs Watford 3-2",
+   "2026-10-24 ext vs Charlton Athletic 3-1",
+   "2026-10-17 dom vs Portsmouth 0-1",
+   "2026-10-14 dom vs Southampton 0-1",
+   "2026-10-10 ext vs Swansea City 1-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 3,
+  "L": 3,
+  "GF": 12,
+  "GA": 9,
+  "o15": 7,
+  "o25": 2,
+  "o35": 1,
+  "u25": 8,
+  "u35": 9,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VNVNVDDVDN",
+  "matches": [
+   "2026-11-28 dom vs Portsmouth 1-0",
+   "2026-11-24 ext vs Bristol City 1-1",
+   "2026-11-21 ext vs Lincoln City 1-0",
+   "2026-11-07 dom vs Wolverhampton Wanderers 1-1",
+   "2026-11-04 dom vs Middlesbrough 2-0",
+   "2026-10-30 ext vs Sheffield United 0-1",
+   "2026-10-24 ext vs Blackburn Rovers 0-2",
+   "2026-10-17 dom vs Preston North End 4-1",
+   "2026-10-13 dom vs West Bromwich Albion 1-2",
+   "2026-10-10 ext vs Derby County 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 2,
+  "homeW": 1,
+  "D": 0,
+  "awayW": 1,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 0,
+  "u35": 1,
+  "btts": 2,
+  "bttsNo": 0,
+  "matches": [
+   "2026-01-17 Wrexham vs Norwich City 2-1 (score ext de l'équipe qui reçoit)",
+   "2025-09-20 Norwich City vs Wrexham 2-3 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "33": {
+   "position": 12,
+   "points": 26,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 4,
+    "D": 1,
+    "L": 4,
+    "GF": 16,
+    "GA": 14
+   },
+   "away": {
+    "P": 9,
+    "W": 4,
+    "D": 1,
+    "L": 4,
+    "GF": 20,
+    "GA": 13
+   },
+   "nTeams": 24
+  },
+  "283": {
+   "position": 14,
+   "points": 25,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 4,
+    "D": 3,
+    "L": 2,
+    "GF": 14,
+    "GA": 9
+   },
+   "away": {
+    "P": 9,
+    "W": 2,
+    "D": 4,
+    "L": 3,
+    "GF": 7,
+    "GA": 12
+   },
+   "nTeams": 24
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 33587292,
+   "name": "Sebastian Revan",
+   "teamId": 283,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-02-14",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37677550,
+   "name": "Papa Amadou Diallo",
+   "teamId": 33,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-09-18",
+   "until": null,
+   "lineups": 1,
+   "goals": 1,
+   "assists": null,
+   "minutes": 161,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 33576939,
+   "name": "Pelle Mattsson",
+   "teamId": 33,
+   "category": "injury",
+   "reason": "Thigh Problems",
+   "since": "2026-10-25",
+   "until": null,
+   "lineups": 11,
+   "goals": null,
+   "assists": 1,
+   "minutes": 966,
+   "key": true,
+   "keyReason": "titulaire régulier (11 titularisations / 18 matchs)"
+  },
+  {
+   "playerId": 37625846,
+   "name": "Ali Ahmed",
+   "teamId": 33,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-05",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37359803,
+   "name": "Mohamed Touré",
+   "teamId": 33,
+   "category": "injury",
+   "reason": "Shoulder Injury",
+   "since": "2026-09-21",
+   "until": null,
+   "lineups": 7,
+   "goals": 5,
+   "assists": null,
+   "minutes": 456,
+   "key": true,
+   "keyReason": "5 buts + 0 passes déc."
+  }
+ ],
+ "congestion": {
+  "Norwich City": {
+   "prev": null,
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Wrexham": {
+   "prev": null,
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Norwich",
+   "P": 9,
+   "W": 4,
+   "D": 1,
+   "L": 4,
+   "GF": 16,
+   "GA": 14
+  },
+  "awayAway": {
+   "team": "Wrexham",
+   "P": 9,
+   "W": 2,
+   "D": 4,
+   "L": 3,
+   "GF": 7,
+   "GA": 12
+  },
+  "h2hList": [
+   {
+    "date": "17/1/26",
+    "match": "Wrexham 1–2 Norwich"
+   },
+   {
+    "date": "20/9/25",
+    "match": "Norwich 2–3 Wrexham"
+   }
+  ],
+  "recent": {
+   "Norwich": [
+    {
+     "res": "D",
+     "date": "28/11/26",
+     "match": "Preston 1–1 Norwich"
+    },
+    {
+     "res": "D",
+     "date": "24/11/26",
+     "match": "Norwich 1–1 QPR"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Norwich 2–1 Cardiff"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Bristol City 0–5 Norwich"
+    },
+    {
+     "res": "W",
+     "date": "3/11/26",
+     "match": "Derby 0–4 Norwich"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Norwich": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Norwich City FC",
+   "home": {
+    "seq": "LLWWD",
+    "ppg": 1.44
+   },
+   "away": {
+    "seq": "LWWWD",
+    "ppg": 1.44
+   },
+   "pos": "12 /24"
+  },
+  "away": {
+   "team": "Wrexham FC",
+   "home": {
+    "seq": "LWWDW",
+    "ppg": 1.67
+   },
+   "away": {
+    "seq": "DLLWD",
+    "ppg": 1.11
+   },
+   "pos": "14 /24"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Norwich City seulement 2/5 victoires à domicile (NVVDD)",
+    "✔ Wrexham 1/5 victoires à l'extérieur",
+    "✔ H2H 1V-0N-1D pour Norwich City",
+    "✘ saison à domicile (football-stats) seulement 4V-1N-4D",
+    "✔ Norwich City 12e contre 14e",
+    "✘ absent(s) clé(s) chez Norwich City : Pelle Mattsson (titulaire régulier (11 titularisations / 18 matchs)), Mohamed Touré (5 buts + 0 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Wrexham seulement 1/5 victoires à l'extérieur (NVDDN)",
+    "✘ Norwich City a gagné 2/5 à domicile",
+    "✔ H2H 1V-0N-1D pour Wrexham",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-4N-3D",
+    "✘ Wrexham 14e, moins bien classé que Norwich City (12e)",
+    "✔ aucun absent clé chez Wrexham"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Norwich City 2 défaites sur 5 à domicile (NVVDD)",
+    "✔ Wrexham 1/5 victoires à l'extérieur",
+    "✔ H2H Wrexham 1 victoire(s) sur 2",
+    "✘ saison à domicile (football-stats) 4 défaites/9"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Wrexham 2 défaites sur 5 à l'extérieur (NVDDN)",
+    "✔ Norwich City 2/5 victoires à domicile",
+    "✔ H2H Norwich City 1 victoire(s) sur 2",
+    "✔ saison à l'extérieur (football-stats) 3 défaite(s)/9"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Norwich City 1/5, Wrexham 2/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Norwich City à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Wrexham à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.72 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Norwich City à domicile",
+    "✘ +2,5 buts : seulement 0/5 matchs de Wrexham à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.72 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Norwich City à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Wrexham à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 2.72 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Norwich City à domicile",
+    "✔ -2,5 buts : 5/5 matchs de Wrexham à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 2.72 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Norwich City à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Wrexham à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.72 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Norwich City à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Wrexham à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Norwich City à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Wrexham à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "norwich-wrexham-2026-12-05",
+ "summary": "2026-12-05 16:00 · Championship · Norwich City – Wrexham (fixture SportMonks 19728944)\n  Norwich City à domicile (5 derniers) : 2V-1N-2D, buts 6-6 (NVVDD)\n  Wrexham à l'extérieur (5 derniers) : 1V-2N-2D, buts 3-5 (NVDDN)\n  10 derniers toutes venues : Norwich City 5V-2N-3D, buts 20-10 (NNVVVVVDDD) | Wrexham 4V-3N-3D, buts 12-9 (VNVNVDDVDN)\n  H2H 2 derniers (SportMonks head-to-head) : 1V Norwich City / 0N / 1V Wrexham — 2026-01-17 Wrexham vs Norwich City 2-1 (score ext de l'équipe qui reçoit) | 2025-09-20 Norwich City vs Wrexham 2-3 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Norwich City dom 4V-1N-4D 16-14 | Wrexham ext 2V-4N-3D 7-12\n  Classement SportMonks : Norwich City 12e (26 pts) | Wrexham 14e (25 pts)\n  Absents clés (SportMonks) : Pelle Mattsson (dom), Mohamed Touré (dom)\n  Repos (jours depuis le dernier match, football-stats) : Norwich 7\n  footystats : Norwich City FC dom LLWWD (PPG 1.44) | Wrexham FC ext DLLWD (PPG 1.11)"
+}

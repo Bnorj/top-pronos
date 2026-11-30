@@ -1,0 +1,507 @@
+{
+ "fixtureId": 19722076,
+ "date": "2026-12-02",
+ "time": "20:30",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Manchester City",
+ "away": "Leeds United",
+ "homeId": 9,
+ "awayId": 71,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 10,
+  "GA": 7,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NDVVV",
+  "matches": [
+   "2026-11-21 dom vs Fulham 1-1",
+   "2026-10-31 dom vs Brighton & Hove Albion 0-1",
+   "2026-10-17 dom vs Ipswich Town 3-2",
+   "2026-09-20 dom vs Sunderland 5-3",
+   "2026-09-05 dom vs Coventry City 1-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 6,
+  "GA": 6,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VDNDN",
+  "matches": [
+   "2026-11-21 ext vs Chelsea 4-1",
+   "2026-10-31 ext vs AFC Bournemouth 0-2",
+   "2026-10-25 ext vs Sunderland 0-0",
+   "2026-10-10 ext vs Arsenal 1-2",
+   "2026-09-05 ext vs Brighton & Hove Albion 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 18,
+  "GA": 14,
+  "o15": 7,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "NNDDDVVVVV",
+  "matches": [
+   "2026-11-29 ext vs Arsenal 2-2",
+   "2026-11-21 dom vs Fulham 1-1",
+   "2026-11-07 ext vs Nottingham Forest 1-3",
+   "2026-10-31 dom vs Brighton & Hove Albion 0-1",
+   "2026-10-24 ext vs Aston Villa 1-2",
+   "2026-10-17 dom vs Ipswich Town 3-2",
+   "2026-10-11 ext vs Liverpool 3-0",
+   "2026-09-20 dom vs Sunderland 5-3",
+   "2026-09-13 ext vs Manchester United 1-0",
+   "2026-09-05 dom vs Coventry City 1-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 4,
+  "L": 2,
+  "GF": 15,
+  "GA": 8,
+  "o15": 7,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VVVDNNDNVN",
+  "matches": [
+   "2026-11-28 dom vs Coventry City 3-0",
+   "2026-11-21 ext vs Chelsea 4-1",
+   "2026-11-07 dom vs Tottenham Hotspur 1-0",
+   "2026-10-31 ext vs AFC Bournemouth 0-2",
+   "2026-10-25 ext vs Sunderland 0-0",
+   "2026-10-18 dom vs Manchester United 1-1",
+   "2026-10-10 ext vs Arsenal 1-2",
+   "2026-09-20 dom vs Crystal Palace 0-0",
+   "2026-09-14 dom vs Newcastle United 4-1",
+   "2026-09-05 ext vs Brighton & Hove Albion 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 5,
+  "D": 0,
+  "awayW": 0,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2026-02-28 Leeds 0–1 Manchester City",
+   "2025-11-29 Manchester City 3–2 Leeds",
+   "2023-05-06 Manchester City 2–1 Leeds",
+   "2022-12-28 Leeds 1–3 Manchester City",
+   "2022-04-30 Leeds 0–4 Manchester City"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "9": {
+   "position": 2,
+   "points": 23,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 4,
+    "D": 1,
+    "L": 1,
+    "GF": 12,
+    "GA": 8
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 1,
+    "L": 2,
+    "GF": 12,
+    "GA": 8
+   },
+   "nTeams": 20
+  },
+  "71": {
+   "position": 7,
+   "points": 20,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 3,
+    "L": 0,
+    "GF": 10,
+    "GA": 3
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 2,
+    "L": 2,
+    "GF": 7,
+    "GA": 6
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37568967,
+   "name": "Mateo Joseph",
+   "teamId": 71,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-04-08",
+   "until": "2027-02-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 10990678,
+   "name": "Antoine Semenyo",
+   "teamId": 9,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-10-18",
+   "until": "2026-12-19",
+   "lineups": 6,
+   "goals": 2,
+   "assists": 3,
+   "minutes": 553,
+   "key": true,
+   "keyReason": "titulaire régulier (6 titularisations / 12 matchs) ; 2 buts + 3 passes déc."
+  }
+ ],
+ "congestion": {
+  "Manchester City": {
+   "prev": "2026-11-29",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Leeds United": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Manchester City",
+   "P": 6,
+   "W": 4,
+   "D": 1,
+   "L": 1,
+   "GF": 12,
+   "GA": 8
+  },
+  "awayAway": {
+   "team": "Leeds",
+   "P": 6,
+   "W": 2,
+   "D": 2,
+   "L": 2,
+   "GF": 7,
+   "GA": 6
+  },
+  "table": {
+   "home": {
+    "pos": 2,
+    "pts": 23
+   },
+   "away": {
+    "pos": 7,
+    "pts": 20
+   }
+  },
+  "h2hAll": {
+   "n": 9,
+   "team": "Manchester City",
+   "W": 7,
+   "D": 1,
+   "L": 1,
+   "GF": 26,
+   "GA": 7
+  },
+  "h2hList": [
+   {
+    "date": "28/2/26",
+    "match": "Leeds 0–1 Manchester City"
+   },
+   {
+    "date": "29/11/25",
+    "match": "Manchester City 3–2 Leeds"
+   },
+   {
+    "date": "6/5/23",
+    "match": "Manchester City 2–1 Leeds"
+   },
+   {
+    "date": "28/12/22",
+    "match": "Leeds 1–3 Manchester City"
+   },
+   {
+    "date": "30/4/22",
+    "match": "Leeds 0–4 Manchester City"
+   },
+   {
+    "date": "14/12/21",
+    "match": "Manchester City 7–0 Leeds"
+   }
+  ],
+  "recent": {
+   "Leeds": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Leeds 3–0 Coventry"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Chelsea 1–4 Leeds"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Leeds 1–0 Tottenham"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Bournemouth 2–0 Leeds"
+    },
+    {
+     "res": "D",
+     "date": "25/10/26",
+     "match": "Sunderland 0–0 Leeds"
+    }
+   ]
+  },
+  "absences": {
+   "Manchester City": [
+    {
+     "player": "A. Semenyo",
+     "status": "knee injury · will miss the match"
+    }
+   ],
+   "Leeds": [
+    {
+     "player": "J. Bogle",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "M. Joseph",
+     "status": "knee injury · will miss the match"
+    }
+   ]
+  },
+  "likely": "Manchester City 2–1 Leeds, roughly 3 goals in total."
+ },
+ "restDays": {
+  "Leeds": 4
+ },
+ "fsAbsences": {
+  "Manchester City": [
+   {
+    "player": "A. Semenyo",
+    "status": "knee injury · will miss the match"
+   }
+  ],
+  "Leeds": [
+   {
+    "player": "J. Bogle",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "M. Joseph",
+    "status": "knee injury · will miss the match"
+   }
+  ]
+ },
+ "footystats": {
+  "home": {
+   "team": "Manchester City FC",
+   "home": {
+    "seq": "WWWLD",
+    "ppg": 2.17
+   },
+   "away": {
+    "seq": "WWLLD",
+    "ppg": 1.67
+   },
+   "pos": "2 /20"
+  },
+  "away": {
+   "team": "Leeds United FC",
+   "home": {
+    "seq": "WDDWW",
+    "ppg": 2.0
+   },
+   "away": {
+    "seq": "DLDLW",
+    "ppg": 1.33
+   },
+   "pos": "7 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Manchester City seulement 3/5 victoires à domicile (NDVVV)",
+    "✔ Leeds United 1/5 victoires à l'extérieur",
+    "✔ H2H 5V-0N-0D pour Manchester City",
+    "✔ saison à domicile (football-stats) 4V-1N-1D",
+    "✔ Manchester City 2e contre 7e",
+    "✘ absent(s) clé(s) chez Manchester City : Antoine Semenyo (titulaire régulier (6 titularisations / 12 matchs) ; 2 buts + 3 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Leeds United seulement 1/5 victoires à l'extérieur (VDNDN)",
+    "✘ Manchester City a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Leeds United (0V-0N-5D)",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-2N-2D",
+    "✘ Leeds United 7e, moins bien classé que Manchester City (2e)",
+    "✔ aucun absent clé chez Leeds United"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Manchester City 1 défaite(s) sur 5 à domicile (NDVVV)",
+    "✔ Leeds United 1/5 victoires à l'extérieur",
+    "✔ H2H Leeds United 0 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Leeds United 2 défaites sur 5 à l'extérieur (VDNDN)",
+    "✘ Manchester City 3/5 victoires à domicile",
+    "✘ H2H Manchester City 5 victoires sur 5",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Manchester City 1/5, Leeds United 2/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Manchester City à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Leeds United à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Manchester City à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Leeds United à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Manchester City à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Leeds United à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Manchester City à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Leeds United à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Manchester City à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Leeds United à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Manchester City à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Leeds United à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Manchester City à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Leeds United à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "manchester-city-leeds-2026-12-02",
+ "summary": "2026-12-02 20:30 · Premier League · Manchester City – Leeds United (fixture SportMonks 19722076)\n  Manchester City à domicile (5 derniers) : 3V-1N-1D, buts 10-7 (NDVVV)\n  Leeds United à l'extérieur (5 derniers) : 1V-2N-2D, buts 6-6 (VDNDN)\n  10 derniers toutes venues : Manchester City 5V-2N-3D, buts 18-14 (NNDDDVVVVV) | Leeds United 4V-4N-2D, buts 15-8 (VVVDNNDNVN)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 5V Manchester City / 0N / 0V Leeds United — 2026-02-28 Leeds 0–1 Manchester City | 2025-11-29 Manchester City 3–2 Leeds | 2023-05-06 Manchester City 2–1 Leeds | 2022-12-28 Leeds 1–3 Manchester City | 2022-04-30 Leeds 0–4 Manchester City\n  H2H toutes époques (football-stats) : 9 matchs, Manchester City 7V-1N-1D\n  Saison (football-stats) : Manchester City dom 4V-1N-1D 12-8 | Leeds United ext 2V-2N-2D 7-6\n  Classement SportMonks : Manchester City 2e (23 pts) | Leeds United 7e (20 pts)\n  Classement football-stats : 2e / 7e\n  Absents clés (SportMonks) : Antoine Semenyo (dom)\n  Absents annoncés (football-stats) : Manchester City : A. Semenyo (absent) | Leeds : J. Bogle (absent), M. Joseph (absent)\n  Repos (jours depuis le dernier match, football-stats) : Leeds 4\n  footystats : Manchester City FC dom WWWLD (PPG 2.17) | Leeds United FC ext DLDLW (PPG 1.33)"
+}

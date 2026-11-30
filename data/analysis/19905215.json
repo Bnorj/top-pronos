@@ -1,0 +1,187 @@
+{
+ "fixtureId": 19905215,
+ "date": "2026-12-04",
+ "time": "20:45",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Wycombe Wanderers",
+ "away": "Milton Keynes Dons",
+ "homeId": 183,
+ "awayId": 341,
+ "homeHomeForm": null,
+ "awayAwayForm": null,
+ "homeLast10": {
+  "n": 2,
+  "W": 1,
+  "D": 0,
+  "L": 1,
+  "GF": 2,
+  "GA": 4,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 1,
+  "u35": 1,
+  "btts": 0,
+  "bttsNo": 2,
+  "seq": "VD",
+  "matches": [
+   "2026-11-07 ext vs Accrington Stanley 2-0",
+   "2025-12-06 ext vs Exeter City 0-4"
+  ]
+ },
+ "awayLast10": {
+  "n": 2,
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "GF": 5,
+  "GA": 2,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 0,
+  "u35": 1,
+  "btts": 2,
+  "bttsNo": 0,
+  "seq": "VV",
+  "matches": [
+   "2026-11-07 dom vs Swindon Town 2-1",
+   "2025-12-06 dom vs Oldham Athletic 3-1"
+  ]
+ },
+ "h2h": {
+  "n": 0,
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {},
+ "absentees": [
+  {
+   "playerId": 1682,
+   "name": "Kane Wilson",
+   "teamId": 341,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2025-09-06",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 4307,
+   "name": "Matt Macey",
+   "teamId": 183,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-07-26",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Wycombe Wanderers": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Milton Keynes Dons": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wycombe Wanderers 0 matchs à domicile, Milton Keynes Dons 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19905215",
+ "summary": "2026-12-04 20:45 · FA Cup · Wycombe Wanderers – Milton Keynes Dons (fixture SportMonks 19905215)\n  Wycombe Wanderers à domicile (5 derniers) : n.d.\n  Milton Keynes Dons à l'extérieur (5 derniers) : n.d.\n  10 derniers toutes venues : Wycombe Wanderers 1V-0N-1D, buts 2-4 (VD) | Milton Keynes Dons 2V-0N-0D, buts 5-2 (VV)\n  H2H : aucun\n  Absents clés (SportMonks) : aucun"
+}

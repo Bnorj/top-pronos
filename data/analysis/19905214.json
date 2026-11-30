@@ -1,0 +1,272 @@
+{
+ "fixtureId": 19905214,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Chesterfield",
+ "away": "Cheltenham Town",
+ "homeId": 248,
+ "awayId": 351,
+ "homeHomeForm": {
+  "n": 2,
+  "W": 1,
+  "D": 0,
+  "L": 1,
+  "GF": 5,
+  "GA": 5,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 0,
+  "u35": 1,
+  "btts": 2,
+  "bttsNo": 0,
+  "seq": "VD",
+  "matches": [
+   "2026-11-07 dom vs Yeovil Town 4-3",
+   "2025-12-06 dom vs Doncaster Rovers 1-2"
+  ]
+ },
+ "awayAwayForm": null,
+ "homeLast10": {
+  "n": 2,
+  "W": 1,
+  "D": 0,
+  "L": 1,
+  "GF": 5,
+  "GA": 5,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 0,
+  "u35": 1,
+  "btts": 2,
+  "bttsNo": 0,
+  "seq": "VD",
+  "matches": [
+   "2026-11-07 dom vs Yeovil Town 4-3",
+   "2025-12-06 dom vs Doncaster Rovers 1-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 3,
+  "W": 2,
+  "D": 0,
+  "L": 1,
+  "GF": 8,
+  "GA": 4,
+  "o15": 3,
+  "o25": 1,
+  "o35": 1,
+  "u25": 2,
+  "u35": 2,
+  "btts": 1,
+  "bttsNo": 2,
+  "seq": "VDV",
+  "matches": [
+   "2026-11-07 dom vs Halifax Town 2-0",
+   "2026-01-10 dom vs Leicester City 0-2",
+   "2025-12-06 dom vs Buxton 6-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 2,
+  "o15": 3,
+  "o25": 1,
+  "o35": 0,
+  "u25": 4,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-09-26 Cheltenham 2–1 Chesterfield",
+   "2026-04-03 Chesterfield 1–0 Cheltenham",
+   "2025-08-09 Cheltenham 0–2 Chesterfield",
+   "2025-02-01 Cheltenham 1–0 Chesterfield",
+   "2024-09-21 Chesterfield 1–1 Cheltenham"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {},
+ "absentees": [
+  {
+   "playerId": 37583490,
+   "name": "Will Dickson",
+   "teamId": 248,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-07-01",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Chesterfield": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Cheltenham Town": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "h2hList": [
+   {
+    "date": "26/9/26",
+    "match": "Cheltenham 2–1 Chesterfield"
+   },
+   {
+    "date": "3/4/26",
+    "match": "Chesterfield 1–0 Cheltenham"
+   },
+   {
+    "date": "9/8/25",
+    "match": "Cheltenham 0–2 Chesterfield"
+   },
+   {
+    "date": "1/2/25",
+    "match": "Cheltenham 1–0 Chesterfield"
+   },
+   {
+    "date": "21/9/24",
+    "match": "Chesterfield 1–1 Cheltenham"
+   },
+   {
+    "date": "17/3/18",
+    "match": "Cheltenham 1–1 Chesterfield"
+   }
+  ],
+  "recent": {
+   "Chesterfield": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Swindon Town 0–2 Chesterfield"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Chesterfield 4–1 Shrewsbury"
+    },
+    {
+     "res": "W",
+     "date": "14/11/26",
+     "match": "Bristol Rovers 0–2 Chesterfield"
+    },
+    {
+     "res": "L",
+     "date": "30/10/26",
+     "match": "Newport County 4–1 Chesterfield"
+    },
+    {
+     "res": "W",
+     "date": "24/10/26",
+     "match": "Chesterfield 5–1 Crewe"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Chesterfield": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Chesterfield 2 matchs à domicile, Cheltenham Town 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "chesterfield-cheltenham-2026-12-05",
+ "summary": "2026-12-05 16:00 · FA Cup · Chesterfield – Cheltenham Town (fixture SportMonks 19905214)\n  Chesterfield à domicile (5 derniers) : 1V-0N-1D, buts 5-5 (VD)\n  Cheltenham Town à l'extérieur (5 derniers) : n.d.\n  10 derniers toutes venues : Chesterfield 1V-0N-1D, buts 5-5 (VD) | Cheltenham Town 2V-0N-1D, buts 8-4 (VDV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 2V Chesterfield / 1N / 2V Cheltenham Town — 2026-09-26 Cheltenham 2–1 Chesterfield | 2026-04-03 Chesterfield 1–0 Cheltenham | 2025-08-09 Cheltenham 0–2 Chesterfield | 2025-02-01 Cheltenham 1–0 Chesterfield | 2024-09-21 Chesterfield 1–1 Cheltenham\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Chesterfield 7"
+}

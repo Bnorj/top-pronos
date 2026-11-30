@@ -1,0 +1,456 @@
+{
+ "fixtureId": 19744947,
+ "date": "2026-12-06",
+ "time": "18:30",
+ "league": "La Liga 2",
+ "leagueId": 567,
+ "home": "Sporting Gijón",
+ "away": "Granada",
+ "homeId": 344,
+ "awayId": 103,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 6,
+  "GA": 8,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDVVD",
+  "matches": [
+   "2026-11-22 dom vs Las Palmas 0-2",
+   "2026-11-08 dom vs Real Valladolid 1-2",
+   "2026-10-17 dom vs Albacete 2-1",
+   "2026-10-04 dom vs Celta Fortuna 3-2",
+   "2026-09-13 dom vs Eldense 0-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 9,
+  "GA": 6,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NVVVD",
+  "matches": [
+   "2026-11-21 ext vs Sabadell 1-1",
+   "2026-11-01 ext vs Eldense 2-0",
+   "2026-10-12 ext vs Burgos 1-0",
+   "2026-10-04 ext vs Real Sociedad II 3-2",
+   "2026-09-20 ext vs Leganés 2-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 1,
+  "L": 5,
+  "GF": 11,
+  "GA": 16,
+  "o15": 8,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DDNDVDVVVD",
+  "matches": [
+   "2026-11-29 ext vs Almería 0-1",
+   "2026-11-22 dom vs Las Palmas 0-2",
+   "2026-11-14 ext vs Real Sociedad II 2-2",
+   "2026-11-08 dom vs Real Valladolid 1-2",
+   "2026-11-01 ext vs Ceuta 2-0",
+   "2026-10-25 ext vs Castellón 0-4",
+   "2026-10-17 dom vs Albacete 2-1",
+   "2026-10-11 ext vs Cádiz 1-0",
+   "2026-10-04 dom vs Celta Fortuna 3-2",
+   "2026-09-27 ext vs Real Oviedo 0-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 19,
+  "GA": 11,
+  "o15": 8,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VNVVVVVVDD",
+  "matches": [
+   "2026-11-29 dom vs Ceuta 3-1",
+   "2026-11-21 ext vs Sabadell 1-1",
+   "2026-11-15 dom vs Las Palmas 1-0",
+   "2026-11-01 ext vs Eldense 2-0",
+   "2026-10-23 dom vs Real Valladolid 2-1",
+   "2026-10-18 dom vs Cádiz 2-0",
+   "2026-10-12 ext vs Burgos 1-0",
+   "2026-10-04 ext vs Real Sociedad II 3-2",
+   "2026-09-26 dom vs FC Andorra 2-3",
+   "2026-09-20 ext vs Leganés 2-3"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 2,
+  "o15": 3,
+  "o25": 3,
+  "o35": 1,
+  "u25": 1,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 1,
+  "matches": [
+   "2026-05-30 Granada vs Sporting Gijón 2-1 (score ext de l'équipe qui reçoit)",
+   "2025-12-13 Sporting Gijón vs Granada 1-0 (score dom de l'équipe qui reçoit)",
+   "2025-01-26 Granada vs Sporting Gijón 1-3 (score ext de l'équipe qui reçoit)",
+   "2024-11-16 Sporting Gijón vs Granada 1-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "103": {
+   "position": 3,
+   "points": 30,
+   "played": 15,
+   "home": {
+    "P": 7,
+    "W": 5,
+    "D": 1,
+    "L": 1,
+    "GF": 13,
+    "GA": 6
+   },
+   "away": {
+    "P": 8,
+    "W": 4,
+    "D": 2,
+    "L": 2,
+    "GF": 12,
+    "GA": 10
+   },
+   "nTeams": 22
+  },
+  "344": {
+   "position": 10,
+   "points": 23,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 3,
+    "D": 1,
+    "L": 4,
+    "GF": 7,
+    "GA": 10
+   },
+   "away": {
+    "P": 8,
+    "W": 4,
+    "D": 1,
+    "L": 3,
+    "GF": 9,
+    "GA": 10
+   },
+   "nTeams": 22
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 25548528,
+   "name": "Antonio Casas",
+   "teamId": 344,
+   "category": "injury",
+   "reason": "Torn Thigh Muscle",
+   "since": "2026-10-04",
+   "until": "2027-01-04",
+   "lineups": 2,
+   "goals": 3,
+   "assists": null,
+   "minutes": 183,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37743805,
+   "name": "Manu Rodríguez",
+   "teamId": 344,
+   "category": "injury",
+   "reason": "Shoulder Injury",
+   "since": "2026-10-21",
+   "until": "2027-01-04",
+   "lineups": 7,
+   "goals": null,
+   "assists": null,
+   "minutes": 535,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 4545463,
+   "name": "César Gelabert",
+   "teamId": 344,
+   "category": "injury",
+   "reason": "Meniscus Tear",
+   "since": "2026-10-30",
+   "until": "2027-01-04",
+   "lineups": 10,
+   "goals": 1,
+   "assists": null,
+   "minutes": 806,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 16 matchs)"
+  }
+ ],
+ "congestion": {
+  "Sporting Gijón": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Granada": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Sporting Gijón",
+   "P": 8,
+   "W": 3,
+   "D": 1,
+   "L": 4,
+   "GF": 7,
+   "GA": 10
+  },
+  "awayAway": {
+   "team": "Granada CF",
+   "P": 8,
+   "W": 4,
+   "D": 2,
+   "L": 2,
+   "GF": 12,
+   "GA": 10
+  },
+  "h2hList": [
+   {
+    "date": "30/5/26",
+    "match": "Granada CF 1–2 Sporting Gijón"
+   },
+   {
+    "date": "13/12/25",
+    "match": "Sporting Gijón 1–0 Granada CF"
+   },
+   {
+    "date": "26/1/25",
+    "match": "Granada CF 3–1 Sporting Gijón"
+   },
+   {
+    "date": "16/11/24",
+    "match": "Sporting Gijón 1–2 Granada CF"
+   },
+   {
+    "date": "2/4/23",
+    "match": "Sporting Gijón 1–0 Granada CF"
+   },
+   {
+    "date": "13/10/22",
+    "match": "Granada CF 5–0 Sporting Gijón"
+   }
+  ],
+  "recent": {
+   "Sporting Gijón": [
+    {
+     "res": "L",
+     "date": "29/11/26",
+     "match": "Almería 1–0 Sporting Gijón"
+    },
+    {
+     "res": "L",
+     "date": "22/11/26",
+     "match": "Sporting Gijón 0–2 Las Palmas"
+    },
+    {
+     "res": "D",
+     "date": "14/11/26",
+     "match": "Real Sociedad II 2–2 Sporting Gijón"
+    },
+    {
+     "res": "L",
+     "date": "8/11/26",
+     "match": "Sporting Gijón 1–2 Valladolid"
+    },
+    {
+     "res": "W",
+     "date": "1/11/26",
+     "match": "AD Ceuta FC 0–2 Sporting Gijón"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Sporting Gijón": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "Granada CF",
+   "home": {
+    "seq": "LWWWW",
+    "ppg": 2.29
+   },
+   "away": {
+    "seq": "LWWWD",
+    "ppg": 1.75
+   },
+   "pos": "3 /22"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Sporting Gijón seulement 2/5 victoires à domicile (DDVVD)",
+    "✘ Granada a gagné 3/5 à l'extérieur",
+    "✔ H2H 2V-0N-2D pour Sporting Gijón",
+    "✘ saison à domicile (football-stats) seulement 3V-1N-4D",
+    "✘ Sporting Gijón 10e, moins bien classé que Granada (3e)",
+    "✘ absent(s) clé(s) chez Sporting Gijón : César Gelabert (titulaire régulier (10 titularisations / 16 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Granada seulement 3/5 victoires à l'extérieur (NVVVD)",
+    "✘ Sporting Gijón a gagné 2/5 à domicile",
+    "✔ H2H 2V-0N-2D pour Granada",
+    "✔ saison à l'extérieur (football-stats) 4V-2N-2D",
+    "✔ Granada 3e contre 10e",
+    "✔ aucun absent clé chez Granada"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Sporting Gijón 3 défaites sur 5 à domicile (DDVVD)",
+    "✘ Granada 3/5 victoires à l'extérieur",
+    "✔ H2H Granada 2 victoire(s) sur 4",
+    "✘ saison à domicile (football-stats) 4 défaites/8"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Granada 1 défaite(s) sur 5 à l'extérieur (NVVVD)",
+    "✔ Sporting Gijón 2/5 victoires à domicile",
+    "✔ H2H Sporting Gijón 2 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/8"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Sporting Gijón 0/5 dom, Granada 1/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Sporting Gijón à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Granada à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.44 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Sporting Gijón à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Granada à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.44 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Sporting Gijón à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Granada à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.44 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Sporting Gijón à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Granada à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.44 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Sporting Gijón à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Granada à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.44 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Sporting Gijón à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Granada à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Sporting Gijón à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Granada à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sporting-gijon-granada-cf-2026-12-06",
+ "summary": "2026-12-06 18:30 · La Liga 2 · Sporting Gijón – Granada (fixture SportMonks 19744947)\n  Sporting Gijón à domicile (5 derniers) : 2V-0N-3D, buts 6-8 (DDVVD)\n  Granada à l'extérieur (5 derniers) : 3V-1N-1D, buts 9-6 (NVVVD)\n  10 derniers toutes venues : Sporting Gijón 4V-1N-5D, buts 11-16 (DDNDVDVVVD) | Granada 7V-1N-2D, buts 19-11 (VNVVVVVVDD)\n  H2H 4 derniers (SportMonks head-to-head) : 2V Sporting Gijón / 0N / 2V Granada — 2026-05-30 Granada vs Sporting Gijón 2-1 (score ext de l'équipe qui reçoit) | 2025-12-13 Sporting Gijón vs Granada 1-0 (score dom de l'équipe qui reçoit) | 2025-01-26 Granada vs Sporting Gijón 1-3 (score ext de l'équipe qui reçoit) | 2024-11-16 Sporting Gijón vs Granada 1-2 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Sporting Gijón dom 3V-1N-4D 7-10 | Granada ext 4V-2N-2D 12-10\n  Classement SportMonks : Sporting Gijón 10e (23 pts) | Granada 3e (30 pts)\n  Absents clés (SportMonks) : César Gelabert (dom)\n  Repos (jours depuis le dernier match, football-stats) : Sporting Gijón 7"
+}

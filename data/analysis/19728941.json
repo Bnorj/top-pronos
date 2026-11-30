@@ -1,0 +1,320 @@
+{
+ "fixtureId": 19728941,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "Championship",
+ "leagueId": 9,
+ "home": "Stoke City",
+ "away": "Queens Park Rangers",
+ "homeId": 26,
+ "awayId": 47,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 7,
+  "GA": 4,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVVND",
+  "matches": [
+   "2026-11-25 dom vs Millwall 2-1",
+   "2026-11-21 dom vs Birmingham City 1-0",
+   "2026-10-31 dom vs Preston North End 2-0",
+   "2026-10-24 dom vs Bristol City 0-0",
+   "2026-10-13 dom vs Middlesbrough 2-3"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 4,
+  "GA": 9,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NVDDN",
+  "matches": [
+   "2026-11-24 ext vs Norwich City 1-1",
+   "2026-11-21 ext vs Millwall 1-0",
+   "2026-10-31 ext vs Southampton 1-4",
+   "2026-10-17 ext vs Birmingham City 0-3",
+   "2026-10-09 ext vs West Ham United 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 14,
+  "GA": 8,
+  "o15": 6,
+  "o25": 5,
+  "o35": 1,
+  "u25": 5,
+  "u35": 9,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DVVVVVNVDV",
+  "matches": [
+   "2026-11-28 ext vs West Ham United 0-1",
+   "2026-11-25 dom vs Millwall 2-1",
+   "2026-11-21 dom vs Birmingham City 1-0",
+   "2026-11-07 ext vs Portsmouth 2-1",
+   "2026-11-03 ext vs Blackburn Rovers 2-1",
+   "2026-10-31 dom vs Preston North End 2-0",
+   "2026-10-24 dom vs Bristol City 0-0",
+   "2026-10-17 ext vs Derby County 1-0",
+   "2026-10-13 dom vs Middlesbrough 2-3",
+   "2026-10-10 ext vs Bolton Wanderers 2-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 4,
+  "L": 2,
+  "GF": 17,
+  "GA": 13,
+  "o15": 9,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NNVVNDVDVN",
+  "matches": [
+   "2026-11-28 dom vs Sheffield United 1-1",
+   "2026-11-24 ext vs Norwich City 1-1",
+   "2026-11-21 ext vs Millwall 1-0",
+   "2026-11-07 dom vs Lincoln City 2-1",
+   "2026-11-03 dom vs Burnley 1-1",
+   "2026-10-31 ext vs Southampton 1-4",
+   "2026-10-24 dom vs Swansea City 5-0",
+   "2026-10-17 ext vs Birmingham City 0-3",
+   "2026-10-14 dom vs Derby County 4-1",
+   "2026-10-09 ext vs West Ham United 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 1,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-01-17 Stoke City vs Queens Park Rangers 0-0 (score dom de l'équipe qui reçoit)",
+   "2025-09-20 Queens Park Rangers vs Stoke City 0-1 (score ext de l'équipe qui reçoit)",
+   "2025-03-29 Stoke City vs Queens Park Rangers 3-1 (score dom de l'équipe qui reçoit)",
+   "2024-11-23 Queens Park Rangers vs Stoke City 1-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "26": {
+   "position": 4,
+   "points": 35,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 6,
+    "D": 1,
+    "L": 2,
+    "GF": 15,
+    "GA": 7
+   },
+   "away": {
+    "P": 9,
+    "W": 5,
+    "D": 1,
+    "L": 3,
+    "GF": 12,
+    "GA": 13
+   },
+   "nTeams": 24
+  },
+  "47": {
+   "position": 8,
+   "points": 29,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 4,
+    "D": 4,
+    "L": 1,
+    "GF": 17,
+    "GA": 8
+   },
+   "away": {
+    "P": 9,
+    "W": 3,
+    "D": 4,
+    "L": 2,
+    "GF": 10,
+    "GA": 12
+   },
+   "nTeams": 24
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Stoke City": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Queens Park Rangers": {
+   "prev": null,
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "footystats": {
+  "home": {
+   "team": "Swansea City AFC",
+   "home": {
+    "seq": "WLWDW",
+    "ppg": 2.0
+   },
+   "away": {
+    "seq": "WLLLL",
+    "ppg": 1.33
+   },
+   "pos": "7 /24"
+  },
+  "away": null
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Stoke City seulement 3/5 victoires à domicile (VVVND)",
+    "✔ Queens Park Rangers 1/5 victoires à l'extérieur",
+    "✔ H2H 1V-2N-1D pour Stoke City",
+    "✔ Stoke City 4e contre 8e",
+    "✔ aucun absent clé chez Stoke City"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Queens Park Rangers seulement 1/5 victoires à l'extérieur (NVDDN)",
+    "✘ Stoke City a gagné 3/5 à domicile",
+    "✔ H2H 1V-2N-1D pour Queens Park Rangers",
+    "✘ Queens Park Rangers 8e, moins bien classé que Stoke City (4e)",
+    "✔ aucun absent clé chez Queens Park Rangers"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Stoke City 1 défaite(s) sur 5 à domicile (VVVND)",
+    "✔ Queens Park Rangers 1/5 victoires à l'extérieur",
+    "✔ H2H Queens Park Rangers 1 victoire(s) sur 4"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Queens Park Rangers 2 défaites sur 5 à l'extérieur (NVDDN)",
+    "✘ Stoke City 3/5 victoires à domicile",
+    "✔ H2H Stoke City 1 victoire(s) sur 4"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Stoke City 1/5, Queens Park Rangers 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Stoke City à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Queens Park Rangers à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Stoke City à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Queens Park Rangers à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Stoke City à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Queens Park Rangers à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Stoke City à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Queens Park Rangers à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Stoke City à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Queens Park Rangers à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Stoke City à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Queens Park Rangers à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Stoke City à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Queens Park Rangers à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19728941",
+ "summary": "2026-12-05 16:00 · Championship · Stoke City – Queens Park Rangers (fixture SportMonks 19728941)\n  Stoke City à domicile (5 derniers) : 3V-1N-1D, buts 7-4 (VVVND)\n  Queens Park Rangers à l'extérieur (5 derniers) : 1V-2N-2D, buts 4-9 (NVDDN)\n  10 derniers toutes venues : Stoke City 7V-1N-2D, buts 14-8 (DVVVVVNVDV) | Queens Park Rangers 4V-4N-2D, buts 17-13 (NNVVNDVDVN)\n  H2H 4 derniers (SportMonks head-to-head) : 1V Stoke City / 2N / 1V Queens Park Rangers — 2026-01-17 Stoke City vs Queens Park Rangers 0-0 (score dom de l'équipe qui reçoit) | 2025-09-20 Queens Park Rangers vs Stoke City 0-1 (score ext de l'équipe qui reçoit) | 2025-03-29 Stoke City vs Queens Park Rangers 3-1 (score dom de l'équipe qui reçoit) | 2024-11-23 Queens Park Rangers vs Stoke City 1-1 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Stoke City 4e (35 pts) | Queens Park Rangers 8e (29 pts)\n  Absents clés (SportMonks) : aucun\n  footystats : Swansea City AFC dom WLWDW (PPG 2.0)"
+}

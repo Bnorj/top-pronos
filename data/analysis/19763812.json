@@ -1,0 +1,377 @@
+{
+ "fixtureId": 19763812,
+ "date": "2026-12-06",
+ "time": "17:00",
+ "league": "Super League",
+ "leagueId": 325,
+ "home": "OFI",
+ "away": "Iraklis 1908 FC",
+ "homeId": 118,
+ "awayId": 7171,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 2,
+  "L": 0,
+  "GF": 7,
+  "GA": 3,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VNVNV",
+  "matches": [
+   "2026-11-29 dom vs Levadiakos 1-0",
+   "2026-11-08 dom vs Atromitos 0-0",
+   "2026-10-25 dom vs PAOK 2-1",
+   "2026-09-20 dom vs Asteras Tripolis 2-2",
+   "2026-09-06 dom vs Kifisia 2-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 6,
+  "GA": 9,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DNDNV",
+  "matches": [
+   "2026-11-22 ext vs Olympiacos F.C. 2-6",
+   "2026-11-02 ext vs Kalamata 1-1",
+   "2026-10-18 ext vs PAOK 1-2",
+   "2026-09-19 ext vs Aris 0-0",
+   "2026-09-07 ext vs Asteras Tripolis 2-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 12,
+  "GA": 12,
+  "o15": 6,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "VDNVVDDNVV",
+  "matches": [
+   "2026-11-29 dom vs Levadiakos 1-0",
+   "2026-11-22 ext vs Panathinaikos 0-2",
+   "2026-11-08 dom vs Atromitos 0-0",
+   "2026-11-01 ext vs Panaitolikos 1-0",
+   "2026-10-25 dom vs PAOK 2-1",
+   "2026-10-18 ext vs Kalamata 3-4",
+   "2026-10-10 ext vs AEK Athens 0-3",
+   "2026-09-20 dom vs Asteras Tripolis 2-2",
+   "2026-09-12 ext vs Olympiacos F.C. 1-0",
+   "2026-09-06 dom vs Kifisia 2-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 15,
+  "GA": 15,
+  "o15": 9,
+  "o25": 5,
+  "o35": 2,
+  "u25": 5,
+  "u35": 8,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VDDNDDVNNV",
+  "matches": [
+   "2026-11-28 dom vs Panaitolikos 3-0",
+   "2026-11-22 ext vs Olympiacos F.C. 2-6",
+   "2026-11-08 dom vs Panathinaikos 1-2",
+   "2026-11-02 ext vs Kalamata 1-1",
+   "2026-10-24 dom vs Kifisia 2-3",
+   "2026-10-18 ext vs PAOK 1-2",
+   "2026-10-11 dom vs Levadiakos 2-0",
+   "2026-09-19 ext vs Aris 0-0",
+   "2026-09-12 dom vs Atromitos 1-1",
+   "2026-09-07 ext vs Asteras Tripolis 2-0"
+  ]
+ },
+ "h2h": {
+  "n": 0,
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "118": {
+   "position": 6,
+   "points": 20,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 4,
+    "D": 2,
+    "L": 0,
+    "GF": 9,
+    "GA": 3
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 0,
+    "L": 4,
+    "GF": 6,
+    "GA": 11
+   },
+   "nTeams": 14
+  },
+  "7171": {
+   "position": 8,
+   "points": 13,
+   "played": 12,
+   "home": {
+    "P": 5,
+    "W": 2,
+    "D": 1,
+    "L": 2,
+    "GF": 9,
+    "GA": 6
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 3,
+    "L": 3,
+    "GF": 7,
+    "GA": 14
+   },
+   "nTeams": 14
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 186869,
+   "name": "Kenan Kodro",
+   "teamId": 118,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-09",
+   "until": null,
+   "lineups": 5,
+   "goals": 4,
+   "assists": null,
+   "minutes": 483,
+   "key": true,
+   "keyReason": "4 buts + 0 passes déc."
+  },
+  {
+   "playerId": 162789,
+   "name": "Pedro Marques",
+   "teamId": 7171,
+   "category": "injury",
+   "reason": "Muscular problems",
+   "since": "2026-11-21",
+   "until": null,
+   "lineups": 6,
+   "goals": 3,
+   "assists": 1,
+   "minutes": 631,
+   "key": true,
+   "keyReason": "titulaire régulier (6 titularisations / 12 matchs) ; 3 buts + 1 passes déc."
+  },
+  {
+   "playerId": 362192,
+   "name": "Yohan Roche",
+   "teamId": 7171,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-12-04",
+   "until": "2026-12-08",
+   "lineups": 7,
+   "goals": null,
+   "assists": 1,
+   "minutes": 630,
+   "key": true,
+   "keyReason": "titulaire régulier (7 titularisations / 12 matchs)"
+  },
+  {
+   "playerId": 108970,
+   "name": "Achilleas Poungouras",
+   "teamId": 118,
+   "category": "injury",
+   "reason": "Appendicitis",
+   "since": "2026-11-25",
+   "until": null,
+   "lineups": 9,
+   "goals": null,
+   "assists": null,
+   "minutes": 838,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 12 matchs)"
+  },
+  {
+   "playerId": 380828,
+   "name": "Borja González",
+   "teamId": 118,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-25",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": 1,
+   "minutes": 271,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 132165,
+   "name": "Lorenzo Dickmann",
+   "teamId": 118,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-11-26",
+   "until": null,
+   "lineups": 9,
+   "goals": null,
+   "assists": 1,
+   "minutes": 721,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 12 matchs)"
+  }
+ ],
+ "congestion": {
+  "OFI": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Iraklis 1908 FC": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ OFI seulement 3/5 victoires à domicile (VNVNV)",
+    "✔ Iraklis 1908 FC 1/5 victoires à l'extérieur",
+    "· H2H : aucun match dans SportMonks",
+    "✔ OFI 6e contre 8e",
+    "✘ absent(s) clé(s) chez OFI : Kenan Kodro (4 buts + 0 passes déc.), Achilleas Poungouras (titulaire régulier (9 titularisations / 12 matchs)), Lorenzo Dickmann (titulaire régulier (9 titularisations / 12 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Iraklis 1908 FC seulement 1/5 victoires à l'extérieur (DNDNV)",
+    "✘ OFI a gagné 3/5 à domicile",
+    "· H2H : aucun match dans SportMonks",
+    "✘ Iraklis 1908 FC 8e, moins bien classé que OFI (6e)",
+    "✘ absent(s) clé(s) chez Iraklis 1908 FC : Pedro Marques (titulaire régulier (6 titularisations / 12 matchs) ; 3 buts + 1 passes déc.), Yohan Roche (titulaire régulier (7 titularisations / 12 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ OFI 0 défaite(s) sur 5 à domicile (VNVNV)",
+    "✔ Iraklis 1908 FC 1/5 victoires à l'extérieur",
+    "✘ 3 absents clés chez OFI"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Iraklis 1908 FC 2 défaites sur 5 à l'extérieur (DNDNV)",
+    "✘ OFI 3/5 victoires à domicile"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (OFI 2/5, Iraklis 1908 FC 2/5)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de OFI à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Iraklis 1908 FC à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de OFI à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Iraklis 1908 FC à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de OFI à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Iraklis 1908 FC à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de OFI à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Iraklis 1908 FC à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de OFI à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Iraklis 1908 FC à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de OFI à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Iraklis 1908 FC à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de OFI à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Iraklis 1908 FC à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19763812",
+ "summary": "2026-12-06 17:00 · Super League · OFI – Iraklis 1908 FC (fixture SportMonks 19763812)\n  OFI à domicile (5 derniers) : 3V-2N-0D, buts 7-3 (VNVNV)\n  Iraklis 1908 FC à l'extérieur (5 derniers) : 1V-2N-2D, buts 6-9 (DNDNV)\n  10 derniers toutes venues : OFI 5V-2N-3D, buts 12-12 (VDNVVDDNVV) | Iraklis 1908 FC 3V-3N-4D, buts 15-15 (VDDNDDVNNV)\n  H2H : aucun\n  Classement SportMonks : OFI 6e (20 pts) | Iraklis 1908 FC 8e (13 pts)\n  Absents clés (SportMonks) : Kenan Kodro (dom), Pedro Marques (ext), Yohan Roche (ext), Achilleas Poungouras (dom), Lorenzo Dickmann (dom)"
+}

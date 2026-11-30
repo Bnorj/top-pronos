@@ -1,0 +1,305 @@
+{
+ "fixtureId": 19902654,
+ "date": "2026-12-04",
+ "time": "04:00",
+ "league": "Liga MX",
+ "leagueId": 743,
+ "home": "Monterrey",
+ "away": "Guadalajara",
+ "homeId": 2662,
+ "awayId": 427,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 6,
+  "GA": 5,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NNDVV",
+  "matches": [
+   "2026-11-26 dom vs América 0-0",
+   "2026-11-01 dom vs Tijuana 3-3",
+   "2026-10-25 dom vs Guadalajara 0-1",
+   "2026-10-19 dom vs Pachuca 2-1",
+   "2026-09-20 dom vs Cruz Azul 1-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 6,
+  "GA": 6,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DNVNN",
+  "matches": [
+   "2026-11-27 ext vs Pachuca 1-2",
+   "2026-11-09 ext vs León 1-1",
+   "2026-10-25 ext vs Monterrey 1-0",
+   "2026-10-11 ext vs Atlas 1-1",
+   "2026-09-20 ext vs América 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 15,
+  "GA": 11,
+  "o15": 7,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VNVVDNDVVN",
+  "matches": [
+   "2026-11-29 ext vs América 2-0",
+   "2026-11-26 dom vs América 0-0",
+   "2026-11-22 ext vs Pumas UNAM 2-0",
+   "2026-11-15 ext vs Querétaro 1-0",
+   "2026-11-08 ext vs Toluca 0-4",
+   "2026-11-01 dom vs Tijuana 3-3",
+   "2026-10-25 dom vs Guadalajara 0-1",
+   "2026-10-22 ext vs Puebla 4-1",
+   "2026-10-19 dom vs Pachuca 2-1",
+   "2026-10-11 ext vs América 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 15,
+  "GA": 10,
+  "o15": 7,
+  "o25": 3,
+  "o35": 2,
+  "u25": 7,
+  "u35": 8,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VDVNVVVNND",
+  "matches": [
+   "2026-11-30 dom vs Pachuca 4-1",
+   "2026-11-27 ext vs Pachuca 1-2",
+   "2026-11-23 dom vs Cruz Azul 1-0",
+   "2026-11-09 ext vs León 1-1",
+   "2026-11-01 dom vs Atlante 4-2",
+   "2026-10-25 ext vs Monterrey 1-0",
+   "2026-10-21 dom vs Necaxa 1-0",
+   "2026-10-18 dom vs Tigres UANL 1-1",
+   "2026-10-11 ext vs Atlas 1-1",
+   "2026-09-27 dom vs Querétaro 0-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 1,
+  "awayW": 3,
+  "o15": 4,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-10-25 Monterrey vs Guadalajara 0-1 (score dom de l'équipe qui reçoit)",
+   "2026-03-22 Monterrey vs Guadalajara 2-3 (score dom de l'équipe qui reçoit)",
+   "2025-11-09 Guadalajara vs Monterrey 2-4 (score ext de l'équipe qui reçoit)",
+   "2025-04-06 Monterrey vs Guadalajara 3-1 (score dom de l'équipe qui reçoit)",
+   "2024-09-29 Guadalajara vs Monterrey 1-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "427": {
+   "position": 1,
+   "points": 33,
+   "played": 17,
+   "home": {
+    "P": 9,
+    "W": 6,
+    "D": 1,
+    "L": 2,
+    "GF": 16,
+    "GA": 9
+   },
+   "away": {
+    "P": 8,
+    "W": 3,
+    "D": 5,
+    "L": 0,
+    "GF": 11,
+    "GA": 6
+   },
+   "nTeams": 18
+  },
+  "2662": {
+   "position": 6,
+   "points": 27,
+   "played": 17,
+   "home": {
+    "P": 8,
+    "W": 4,
+    "D": 2,
+    "L": 2,
+    "GF": 16,
+    "GA": 11
+   },
+   "away": {
+    "P": 9,
+    "W": 4,
+    "D": 1,
+    "L": 4,
+    "GF": 13,
+    "GA": 14
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Monterrey": {
+   "prev": "2026-11-29",
+   "next": "2026-12-07",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Guadalajara": {
+   "prev": "2026-11-30",
+   "next": "2026-12-07",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Monterrey seulement 2/5 victoires à domicile (NNDVV)",
+    "✔ Guadalajara 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Monterrey (1V-1N-3D)",
+    "✘ Monterrey 6e, moins bien classé que Guadalajara (1e)",
+    "✔ aucun absent clé chez Monterrey"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Guadalajara seulement 1/5 victoires à l'extérieur (DNVNN)",
+    "✘ Monterrey a gagné 2/5 à domicile",
+    "✔ H2H 3V-1N-1D pour Guadalajara",
+    "✔ Guadalajara 1e contre 6e",
+    "✔ aucun absent clé chez Guadalajara"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Monterrey 1 défaite(s) sur 5 à domicile (NNDVV)",
+    "✔ Guadalajara 1/5 victoires à l'extérieur",
+    "✘ H2H Guadalajara 3 victoires sur 5"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Guadalajara 1 défaite(s) sur 5 à l'extérieur (DNVNN)",
+    "✔ Monterrey 2/5 victoires à domicile",
+    "✔ H2H Monterrey 1 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Monterrey 2/5, Guadalajara 3/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 2/5 matchs de Monterrey à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Guadalajara à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Monterrey à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Guadalajara à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Monterrey à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Guadalajara à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Monterrey à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Guadalajara à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Monterrey à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Guadalajara à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Monterrey à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Guadalajara à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Monterrey à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Guadalajara à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19902654",
+ "summary": "2026-12-04 04:00 · Liga MX · Monterrey – Guadalajara (fixture SportMonks 19902654)\n  Monterrey à domicile (5 derniers) : 2V-2N-1D, buts 6-5 (NNDVV)\n  Guadalajara à l'extérieur (5 derniers) : 1V-3N-1D, buts 6-6 (DNVNN)\n  10 derniers toutes venues : Monterrey 5V-3N-2D, buts 15-11 (VNVVDNDVVN) | Guadalajara 5V-3N-2D, buts 15-10 (VDVNVVVNND)\n  H2H 5 derniers (SportMonks head-to-head) : 1V Monterrey / 1N / 3V Guadalajara — 2026-10-25 Monterrey vs Guadalajara 0-1 (score dom de l'équipe qui reçoit) | 2026-03-22 Monterrey vs Guadalajara 2-3 (score dom de l'équipe qui reçoit) | 2025-11-09 Guadalajara vs Monterrey 2-4 (score ext de l'équipe qui reçoit) | 2025-04-06 Monterrey vs Guadalajara 3-1 (score dom de l'équipe qui reçoit) | 2024-09-29 Guadalajara vs Monterrey 1-1 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Monterrey 6e (27 pts) | Guadalajara 1e (33 pts)\n  Absents clés (SportMonks) : aucun"
+}

@@ -1,0 +1,489 @@
+{
+ "fixtureId": 19714567,
+ "date": "2026-12-04",
+ "time": "20:00",
+ "league": "Eredivisie",
+ "leagueId": 72,
+ "home": "Telstar",
+ "away": "FC Groningen",
+ "homeId": 1550,
+ "awayId": 2345,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 12,
+  "GA": 13,
+  "o15": 5,
+  "o25": 5,
+  "o35": 5,
+  "u25": 0,
+  "u35": 0,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "DVDNN",
+  "matches": [
+   "2026-11-21 dom vs PEC Zwolle 1-3",
+   "2026-11-01 dom vs FC Utrecht 4-2",
+   "2026-10-17 dom vs Feyenoord 3-4",
+   "2026-10-11 dom vs ADO Den Haag 2-2",
+   "2026-09-06 dom vs SC Cambuur 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 12,
+  "GA": 13,
+  "o15": 5,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "DNVND",
+  "matches": [
+   "2026-11-08 ext vs AZ Alkmaar 3-4",
+   "2026-10-25 ext vs NEC Nijmegen 2-2",
+   "2026-10-11 ext vs Excelsior 5-1",
+   "2026-09-12 ext vs Go Ahead Eagles 1-1",
+   "2026-08-23 ext vs PSV 1-5"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 3,
+  "L": 6,
+  "GF": 14,
+  "GA": 19,
+  "o15": 6,
+  "o25": 6,
+  "o35": 6,
+  "u25": 4,
+  "u35": 4,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DDNVDDNDND",
+  "matches": [
+   "2026-11-28 ext vs Excelsior 0-1",
+   "2026-11-21 dom vs PEC Zwolle 1-3",
+   "2026-11-07 ext vs Fortuna Sittard 2-2",
+   "2026-11-01 dom vs FC Utrecht 4-2",
+   "2026-10-23 ext vs Go Ahead Eagles 2-3",
+   "2026-10-17 dom vs Feyenoord 3-4",
+   "2026-10-11 dom vs ADO Den Haag 2-2",
+   "2026-09-20 ext vs AZ Alkmaar 0-1",
+   "2026-09-13 ext vs SC Heerenveen 0-0",
+   "2026-09-09 ext vs FC Twente 0-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 4,
+  "L": 4,
+  "GF": 22,
+  "GA": 22,
+  "o15": 10,
+  "o25": 8,
+  "o35": 7,
+  "u25": 2,
+  "u35": 3,
+  "btts": 9,
+  "bttsNo": 1,
+  "seq": "NDDDNDVVNN",
+  "matches": [
+   "2026-11-27 dom vs Willem II 1-1",
+   "2026-11-21 dom vs SC Heerenveen 1-3",
+   "2026-11-08 ext vs AZ Alkmaar 3-4",
+   "2026-11-01 dom vs Sparta Rotterdam 2-3",
+   "2026-10-25 ext vs NEC Nijmegen 2-2",
+   "2026-10-18 dom vs Ajax 2-5",
+   "2026-10-11 ext vs Excelsior 5-1",
+   "2026-09-18 dom vs PEC Zwolle 3-0",
+   "2026-09-12 ext vs Go Ahead Eagles 1-1",
+   "2026-09-06 dom vs FC Twente 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 0,
+  "D": 1,
+  "awayW": 3,
+  "o15": 4,
+  "o25": 0,
+  "o35": 0,
+  "u25": 4,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-04-04 Telstar 0–2 Groningen",
+   "2025-09-20 Groningen 2–0 Telstar",
+   "2024-05-03 Telstar 1–1 Groningen",
+   "2023-12-08 Groningen 2–0 Telstar"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "2345": {
+   "position": 11,
+   "points": 16,
+   "played": 14,
+   "home": {
+    "P": 8,
+    "W": 2,
+    "D": 2,
+    "L": 4,
+    "GF": 15,
+    "GA": 18
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 2,
+    "L": 2,
+    "GF": 16,
+    "GA": 14
+   },
+   "nTeams": 18
+  },
+  "1550": {
+   "position": 16,
+   "points": 10,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 1,
+    "D": 2,
+    "L": 4,
+    "GF": 13,
+    "GA": 20
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 2,
+    "L": 4,
+    "GF": 6,
+    "GA": 9
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 27329,
+   "name": "Pelle Boevink",
+   "teamId": 2345,
+   "category": "suspended",
+   "reason": "Suspended",
+   "since": "2026-07-15",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37690867,
+   "name": "Malcolm Jeng",
+   "teamId": 2345,
+   "category": "injury",
+   "reason": "Achilles tendon rupture",
+   "since": "2026-08-12",
+   "until": "2027-05-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37356277,
+   "name": "Rijk Janse",
+   "teamId": 2345,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-28",
+   "until": "2027-07-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37654338,
+   "name": "Travis Hernes",
+   "teamId": 2345,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-10-29",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 50,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37908003,
+   "name": "Jelani Seedorf",
+   "teamId": 1550,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-18",
+   "until": null,
+   "lineups": 5,
+   "goals": null,
+   "assists": null,
+   "minutes": 507,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Telstar": {
+   "prev": "2026-11-28",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "FC Groningen": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Telstar",
+   "P": 7,
+   "W": 1,
+   "D": 2,
+   "L": 4,
+   "GF": 13,
+   "GA": 20
+  },
+  "awayAway": {
+   "team": "Groningen",
+   "P": 6,
+   "W": 2,
+   "D": 2,
+   "L": 2,
+   "GF": 16,
+   "GA": 14
+  },
+  "h2hList": [
+   {
+    "date": "4/4/26",
+    "match": "Telstar 0–2 Groningen"
+   },
+   {
+    "date": "20/9/25",
+    "match": "Groningen 2–0 Telstar"
+   },
+   {
+    "date": "3/5/24",
+    "match": "Telstar 1–1 Groningen"
+   },
+   {
+    "date": "8/12/23",
+    "match": "Groningen 2–0 Telstar"
+   }
+  ],
+  "recent": {
+   "Telstar": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Excelsior 1–0 Telstar"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Telstar 1–3 PEC Zwolle"
+    },
+    {
+     "res": "D",
+     "date": "7/11/26",
+     "match": "Fortuna Sittard 2–2 Telstar"
+    },
+    {
+     "res": "W",
+     "date": "1/11/26",
+     "match": "Telstar 4–2 Utrecht"
+    },
+    {
+     "res": "L",
+     "date": "23/10/26",
+     "match": "GO Ahead Eagles 3–2 Telstar"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Telstar": 6
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "SC Telstar",
+   "home": {
+    "seq": "DDLWL",
+    "ppg": 0.71
+   },
+   "away": {
+    "seq": "DLLDL",
+    "ppg": 0.71
+   },
+   "pos": "16 /18"
+  },
+  "away": {
+   "team": "FC Groningen",
+   "home": {
+    "seq": "WLLLD",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "LDWDL",
+    "ppg": 1.33
+   },
+   "pos": "11 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Telstar seulement 1/5 victoires à domicile (DVDNN)",
+    "✔ FC Groningen 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Telstar (0V-1N-3D)",
+    "✘ saison à domicile (football-stats) seulement 1V-2N-4D",
+    "✘ Telstar 16e, moins bien classé que FC Groningen (11e)",
+    "✔ aucun absent clé chez Telstar"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ FC Groningen seulement 1/5 victoires à l'extérieur (DNVND)",
+    "✔ Telstar 1/5 victoires à domicile",
+    "✔ H2H 3V-1N-0D pour FC Groningen",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-2N-2D",
+    "✔ FC Groningen 11e contre 16e",
+    "✔ aucun absent clé chez FC Groningen"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Telstar 2 défaites sur 5 à domicile (DVDNN)",
+    "✔ FC Groningen 1/5 victoires à l'extérieur",
+    "✘ H2H FC Groningen 3 victoires sur 4",
+    "✘ saison à domicile (football-stats) 4 défaites/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ FC Groningen 2 défaites sur 5 à l'extérieur (DNVND)",
+    "✔ Telstar 1/5 victoires à domicile",
+    "✔ H2H Telstar 0 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Telstar 2/5, FC Groningen 2/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Telstar à domicile",
+    "✔ +1,5 buts : 5/5 matchs de FC Groningen à l'extérieur",
+    "✔ H2H 4/4",
+    "✔ moyenne saison dom/ext (football-stats) 4.86 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 5/5 matchs de Telstar à domicile",
+    "✔ +2,5 buts : 4/5 matchs de FC Groningen à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✔ moyenne saison dom/ext (football-stats) 4.86 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +3,5 buts : 5/5 matchs de Telstar à domicile",
+    "✔ +3,5 buts : 4/5 matchs de FC Groningen à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✔ moyenne saison dom/ext (football-stats) 4.86 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 0/5 matchs de Telstar à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de FC Groningen à l'extérieur",
+    "✔ H2H 4/4",
+    "✘ moyenne saison dom/ext (football-stats) 4.86 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 0/5 matchs de Telstar à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de FC Groningen à l'extérieur",
+    "✔ H2H 4/4",
+    "✘ moyenne saison dom/ext (football-stats) 4.86 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 5/5 matchs de Telstar à domicile",
+    "✔ les 2 marquent : 5/5 matchs de FC Groningen à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de Telstar à domicile",
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de FC Groningen à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "telstar-groningen-2026-12-04",
+ "summary": "2026-12-04 20:00 · Eredivisie · Telstar – FC Groningen (fixture SportMonks 19714567)\n  Telstar à domicile (5 derniers) : 1V-2N-2D, buts 12-13 (DVDNN)\n  FC Groningen à l'extérieur (5 derniers) : 1V-2N-2D, buts 12-13 (DNVND)\n  10 derniers toutes venues : Telstar 1V-3N-6D, buts 14-19 (DDNVDDNDND) | FC Groningen 2V-4N-4D, buts 22-22 (NDDDNDVVNN)\n  H2H 4 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 0V Telstar / 1N / 3V FC Groningen — 2026-04-04 Telstar 0–2 Groningen | 2025-09-20 Groningen 2–0 Telstar | 2024-05-03 Telstar 1–1 Groningen | 2023-12-08 Groningen 2–0 Telstar\n  Saison (football-stats) : Telstar dom 1V-2N-4D 13-20 | FC Groningen ext 2V-2N-2D 16-14\n  Classement SportMonks : Telstar 16e (10 pts) | FC Groningen 11e (16 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Telstar 6\n  footystats : SC Telstar dom DDLWL (PPG 0.71) | FC Groningen ext LDWDL (PPG 1.33)"
+}

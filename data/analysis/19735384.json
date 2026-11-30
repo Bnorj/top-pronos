@@ -1,0 +1,486 @@
+{
+ "fixtureId": 19735384,
+ "date": "2026-12-05",
+ "time": "20:30",
+ "league": "2. Bundesliga",
+ "leagueId": 85,
+ "home": "Hannover 96",
+ "away": "Hertha BSC",
+ "homeId": 2554,
+ "awayId": 3317,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 2,
+  "L": 0,
+  "GF": 9,
+  "GA": 6,
+  "o15": 5,
+  "o25": 4,
+  "o35": 1,
+  "u25": 1,
+  "u35": 4,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "VVNVN",
+  "matches": [
+   "2026-11-21 dom vs SpVgg Greuther Fürth 2-1",
+   "2026-11-01 dom vs Dynamo Dresden 2-1",
+   "2026-10-17 dom vs St. Pauli 1-1",
+   "2026-09-20 dom vs VfL Bochum 1848 2-1",
+   "2026-09-04 dom vs Karlsruher SC 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 12,
+  "GA": 2,
+  "o15": 4,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVNVV",
+  "matches": [
+   "2026-11-22 ext vs Energie Cottbus 4-0",
+   "2026-10-31 ext vs Kaiserslautern 3-0",
+   "2026-10-16 ext vs Holstein Kiel 0-0",
+   "2026-09-19 ext vs Dynamo Dresden 2-1",
+   "2026-09-13 ext vs Osnabrück 3-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 3,
+  "L": 3,
+  "GF": 13,
+  "GA": 15,
+  "o15": 9,
+  "o25": 7,
+  "o35": 2,
+  "u25": 3,
+  "u35": 8,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VVNVDNDVDN",
+  "matches": [
+   "2026-11-28 ext vs Osnabrück 1-0",
+   "2026-11-21 dom vs SpVgg Greuther Fürth 2-1",
+   "2026-11-08 ext vs FC Heidenheim 2-2",
+   "2026-11-01 dom vs Dynamo Dresden 2-1",
+   "2026-10-25 ext vs Eintracht Braunschweig 0-2",
+   "2026-10-17 dom vs St. Pauli 1-1",
+   "2026-10-10 ext vs Magdeburg 0-3",
+   "2026-09-20 dom vs VfL Bochum 1848 2-1",
+   "2026-09-11 ext vs Nürnberg 1-2",
+   "2026-09-04 dom vs Karlsruher SC 2-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 9,
+  "D": 1,
+  "L": 0,
+  "GF": 23,
+  "GA": 5,
+  "o15": 8,
+  "o25": 8,
+  "o35": 3,
+  "u25": 2,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VVVVVNVVVV",
+  "matches": [
+   "2026-11-28 dom vs Karlsruher SC 4-0",
+   "2026-11-22 ext vs Energie Cottbus 4-0",
+   "2026-11-07 dom vs VfL Wolfsburg 2-1",
+   "2026-10-31 ext vs Kaiserslautern 3-0",
+   "2026-10-24 dom vs DSC Arminia Bielefeld 1-0",
+   "2026-10-16 ext vs Holstein Kiel 0-0",
+   "2026-10-11 dom vs SpVgg Greuther Fürth 2-1",
+   "2026-09-19 ext vs Dynamo Dresden 2-1",
+   "2026-09-13 ext vs Osnabrück 3-1",
+   "2026-09-06 dom vs Magdeburg 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 1,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-02-14 Hertha BSC vs Hannover 96 3-2 (score ext de l'équipe qui reçoit)",
+   "2025-09-13 Hannover 96 vs Hertha BSC 0-3 (score dom de l'équipe qui reçoit)",
+   "2025-05-18 Hertha BSC vs Hannover 96 1-1 (score ext de l'équipe qui reçoit)",
+   "2024-12-22 Hannover 96 vs Hertha BSC 0-0 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "3317": {
+   "position": 1,
+   "points": 37,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 6,
+    "D": 0,
+    "L": 0,
+    "GF": 15,
+    "GA": 4
+   },
+   "away": {
+    "P": 7,
+    "W": 6,
+    "D": 1,
+    "L": 0,
+    "GF": 18,
+    "GA": 5
+   },
+   "nTeams": 18
+  },
+  "2554": {
+   "position": 8,
+   "points": 18,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 2,
+    "L": 1,
+    "GF": 9,
+    "GA": 7
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 1,
+    "L": 4,
+    "GF": 6,
+    "GA": 12
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37779733,
+   "name": "Joschua Siewert",
+   "teamId": 2554,
+   "category": "injury",
+   "reason": "Inner Ligament Injury",
+   "since": "2026-10-10",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37649342,
+   "name": "Karl Steinmann",
+   "teamId": 2554,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-01",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 348324,
+   "name": "Benedikt Pichler",
+   "teamId": 2554,
+   "category": "injury",
+   "reason": "Calf Problems",
+   "since": "2026-10-22",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 251,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 338208,
+   "name": "Emir Sahiti",
+   "teamId": 2554,
+   "category": "injury",
+   "reason": "Calf Problems",
+   "since": "2026-11-03",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 160,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 92348,
+   "name": "Benjamin Källman",
+   "teamId": 2554,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-22",
+   "until": "2026-12-31",
+   "lineups": 8,
+   "goals": null,
+   "assists": 3,
+   "minutes": 655,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 13 matchs)"
+  }
+ ],
+ "congestion": {
+  "Hannover 96": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Hertha BSC": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Hannover 96",
+   "P": 6,
+   "W": 3,
+   "D": 2,
+   "L": 1,
+   "GF": 9,
+   "GA": 7
+  },
+  "awayAway": {
+   "team": "Hertha BSC",
+   "P": 7,
+   "W": 6,
+   "D": 1,
+   "L": 0,
+   "GF": 18,
+   "GA": 5
+  },
+  "h2hList": [
+   {
+    "date": "14/2/26",
+    "match": "Hertha BSC 2–3 Hannover 96"
+   },
+   {
+    "date": "13/9/25",
+    "match": "Hannover 96 0–3 Hertha BSC"
+   },
+   {
+    "date": "18/5/25",
+    "match": "Hertha BSC 1–1 Hannover 96"
+   },
+   {
+    "date": "22/12/24",
+    "match": "Hannover 96 0–0 Hertha BSC"
+   },
+   {
+    "date": "26/4/24",
+    "match": "Hertha Berlin 1–1 Hannover 96"
+   },
+   {
+    "date": "24/11/23",
+    "match": "Hannover 96 2–2 Hertha Berlin"
+   }
+  ],
+  "recent": {
+   "Hannover 96": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "VfL Osnabrück 0–1 Hannover 96"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Hannover 96 2–1 SpVgg Greuther Fürth"
+    },
+    {
+     "res": "D",
+     "date": "8/11/26",
+     "match": "1. FC Heidenheim 2–2 Hannover 96"
+    },
+    {
+     "res": "W",
+     "date": "1/11/26",
+     "match": "Hannover 96 2–1 Dynamo Dresden"
+    },
+    {
+     "res": "L",
+     "date": "25/10/26",
+     "match": "Eintracht Braunschweig 2–0 Hannover 96"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Hannover 96": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "Hertha BSC",
+   "home": {
+    "seq": "WWWWW",
+    "ppg": 3.0
+   },
+   "away": {
+    "seq": "WWDWW",
+    "ppg": 2.71
+   },
+   "pos": "1 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Hannover 96 seulement 3/5 victoires à domicile (VVNVN)",
+    "✘ Hertha BSC a gagné 4/5 à l'extérieur",
+    "✔ H2H 1V-2N-1D pour Hannover 96",
+    "✔ saison à domicile (football-stats) 3V-2N-1D",
+    "✘ Hannover 96 8e, moins bien classé que Hertha BSC (1e)",
+    "✘ absent(s) clé(s) chez Hannover 96 : Benjamin Källman (titulaire régulier (8 titularisations / 13 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✔ Hertha BSC 4/5 victoires à l'extérieur (VVNVV)",
+    "✘ Hannover 96 a gagné 3/5 à domicile",
+    "✔ H2H 1V-2N-1D pour Hertha BSC",
+    "✔ saison à l'extérieur (football-stats) 6V-1N-0D",
+    "✔ Hertha BSC 1e contre 8e",
+    "✔ aucun absent clé chez Hertha BSC"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Hannover 96 0 défaite(s) sur 5 à domicile (VVNVN)",
+    "✘ Hertha BSC 4/5 victoires à l'extérieur",
+    "✔ H2H Hertha BSC 1 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Hertha BSC 0 défaite(s) sur 5 à l'extérieur (VVNVV)",
+    "✘ Hannover 96 3/5 victoires à domicile",
+    "✔ H2H Hannover 96 1 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 0 défaite(s)/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Hannover 96 2/5, Hertha BSC 1/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Hannover 96 à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Hertha BSC à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.98 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Hannover 96 à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Hertha BSC à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.98 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Hannover 96 à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Hertha BSC à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.98 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Hannover 96 à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Hertha BSC à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.98 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Hannover 96 à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Hertha BSC à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.98 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 5/5 matchs de Hannover 96 à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Hertha BSC à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de Hannover 96 à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Hertha BSC à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "hannover-96-hertha-bsc-2026-12-05",
+ "summary": "2026-12-05 20:30 · 2. Bundesliga · Hannover 96 – Hertha BSC (fixture SportMonks 19735384)\n  Hannover 96 à domicile (5 derniers) : 3V-2N-0D, buts 9-6 (VVNVN)\n  Hertha BSC à l'extérieur (5 derniers) : 4V-1N-0D, buts 12-2 (VVNVV)\n  10 derniers toutes venues : Hannover 96 4V-3N-3D, buts 13-15 (VVNVDNDVDN) | Hertha BSC 9V-1N-0D, buts 23-5 (VVVVVNVVVV)\n  H2H 4 derniers (SportMonks head-to-head) : 1V Hannover 96 / 2N / 1V Hertha BSC — 2026-02-14 Hertha BSC vs Hannover 96 3-2 (score ext de l'équipe qui reçoit) | 2025-09-13 Hannover 96 vs Hertha BSC 0-3 (score dom de l'équipe qui reçoit) | 2025-05-18 Hertha BSC vs Hannover 96 1-1 (score ext de l'équipe qui reçoit) | 2024-12-22 Hannover 96 vs Hertha BSC 0-0 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Hannover 96 dom 3V-2N-1D 9-7 | Hertha BSC ext 6V-1N-0D 18-5\n  Classement SportMonks : Hannover 96 8e (18 pts) | Hertha BSC 1e (37 pts)\n  Absents clés (SportMonks) : Benjamin Källman (dom)\n  Repos (jours depuis le dernier match, football-stats) : Hannover 96 7"
+}

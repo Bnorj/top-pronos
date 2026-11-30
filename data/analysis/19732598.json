@@ -1,0 +1,455 @@
+{
+ "fixtureId": 19732598,
+ "date": "2026-12-06",
+ "time": "18:30",
+ "league": "La Liga",
+ "leagueId": 564,
+ "home": "Getafe",
+ "away": "Valencia",
+ "homeId": 106,
+ "awayId": 214,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 6,
+  "GA": 6,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DVNVN",
+  "matches": [
+   "2026-11-22 dom vs Atlético de Madrid 0-3",
+   "2026-11-01 dom vs Sevilla 3-1",
+   "2026-10-19 dom vs Rayo Vallecano 1-1",
+   "2026-09-20 dom vs Málaga 1-0",
+   "2026-09-13 dom vs Deportivo A Coruña 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 5,
+  "GA": 3,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VVNVD",
+  "matches": [
+   "2026-11-21 ext vs Rayo Vallecano 1-0",
+   "2026-11-01 ext vs Elche 1-0",
+   "2026-10-11 ext vs Racing Santander 2-2",
+   "2026-09-15 ext vs Deportivo Alavés 1-0",
+   "2026-09-11 ext vs Sevilla 0-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 3,
+  "L": 5,
+  "GF": 7,
+  "GA": 17,
+  "o15": 8,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DDVDNDVDNN",
+  "matches": [
+   "2026-11-22 dom vs Atlético de Madrid 0-3",
+   "2026-11-08 ext vs Villarreal 0-2",
+   "2026-11-01 dom vs Sevilla 3-1",
+   "2026-10-25 ext vs Athletic Club 0-4",
+   "2026-10-19 dom vs Rayo Vallecano 1-1",
+   "2026-10-10 ext vs FC Barcelona 0-3",
+   "2026-09-20 dom vs Málaga 1-0",
+   "2026-09-17 ext vs Real Betis 0-1",
+   "2026-09-13 dom vs Deportivo A Coruña 1-1",
+   "2026-09-07 dom vs Celta de Vigo 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 9,
+  "GA": 12,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "NVDVDNNDVD",
+  "matches": [
+   "2026-11-29 dom vs Osasuna 1-1",
+   "2026-11-21 ext vs Rayo Vallecano 1-0",
+   "2026-11-07 dom vs Real Madrid 0-3",
+   "2026-11-01 ext vs Elche 1-0",
+   "2026-10-24 dom vs Villarreal 1-2",
+   "2026-10-17 dom vs Athletic Club 0-0",
+   "2026-10-11 ext vs Racing Santander 2-2",
+   "2026-09-20 dom vs Real Sociedad 2-3",
+   "2026-09-15 ext vs Deportivo Alavés 1-0",
+   "2026-09-11 ext vs Sevilla 0-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 0,
+  "D": 1,
+  "awayW": 3,
+  "o15": 3,
+  "o25": 2,
+  "o35": 0,
+  "u25": 2,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-01-18 Getafe vs Valencia 0-1 (score dom de l'équipe qui reçoit)",
+   "2025-08-29 Valencia vs Getafe 0-3 (score ext de l'équipe qui reçoit)",
+   "2025-05-10 Valencia vs Getafe 0-3 (score ext de l'équipe qui reçoit)",
+   "2024-10-27 Getafe vs Valencia 1-1 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "214": {
+   "position": 16,
+   "points": 13,
+   "played": 14,
+   "home": {
+    "P": 8,
+    "W": 0,
+    "D": 3,
+    "L": 5,
+    "GF": 4,
+    "GA": 15
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 1,
+    "L": 2,
+    "GF": 6,
+    "GA": 6
+   },
+   "nTeams": 20
+  },
+  "106": {
+   "position": 18,
+   "points": 12,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 3,
+    "L": 1,
+    "GF": 8,
+    "GA": 7
+   },
+   "away": {
+    "P": 6,
+    "W": 0,
+    "D": 0,
+    "L": 6,
+    "GF": 0,
+    "GA": 14
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 5007,
+   "name": "Sergi Canós",
+   "teamId": 214,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-04-04",
+   "until": "2027-01-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37316483,
+   "name": "Diego López",
+   "teamId": 214,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-05-23",
+   "until": "2027-03-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37678216,
+   "name": "Christantus Uche",
+   "teamId": 106,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-08-08",
+   "until": "2027-06-30",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37571858,
+   "name": "Sebastián Boselli",
+   "teamId": 106,
+   "category": "injury",
+   "reason": "Leg Injury",
+   "since": "2026-11-20",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 335,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Getafe": {
+   "prev": "2026-11-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Valencia": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Getafe",
+   "P": 7,
+   "W": 3,
+   "D": 3,
+   "L": 1,
+   "GF": 8,
+   "GA": 7
+  },
+  "awayAway": {
+   "team": "Valencia",
+   "P": 6,
+   "W": 3,
+   "D": 1,
+   "L": 2,
+   "GF": 6,
+   "GA": 6
+  },
+  "h2hList": [
+   {
+    "date": "18/1/26",
+    "match": "Getafe 0–1 Valencia"
+   },
+   {
+    "date": "29/8/25",
+    "match": "Valencia 3–0 Getafe"
+   },
+   {
+    "date": "10/5/25",
+    "match": "Valencia 3–0 Getafe"
+   },
+   {
+    "date": "27/10/24",
+    "match": "Getafe 1–1 Valencia"
+   },
+   {
+    "date": "9/3/24",
+    "match": "Valencia 1–0 Getafe"
+   },
+   {
+    "date": "8/12/23",
+    "match": "Getafe 1–0 Valencia"
+   }
+  ],
+  "recent": {
+   "Getafe": [
+    {
+     "res": "L",
+     "date": "26/11/26",
+     "match": "FC Iberia 1999 1–0 Getafe"
+    },
+    {
+     "res": "L",
+     "date": "22/11/26",
+     "match": "Getafe 0–3 Atlético Madrid"
+    },
+    {
+     "res": "L",
+     "date": "8/11/26",
+     "match": "Villarreal 2–0 Getafe"
+    },
+    {
+     "res": "L",
+     "date": "5/11/26",
+     "match": "Getafe 0–1 Brighton"
+    },
+    {
+     "res": "W",
+     "date": "1/11/26",
+     "match": "Getafe 3–1 Sevilla"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Getafe": 10
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Getafe seulement 2/5 victoires à domicile (DVNVN)",
+    "✘ Valencia a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Getafe (0V-1N-3D)",
+    "✘ saison à domicile (football-stats) seulement 3V-3N-1D",
+    "✘ Getafe 18e, moins bien classé que Valencia (16e)",
+    "✔ aucun absent clé chez Getafe"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Valencia seulement 3/5 victoires à l'extérieur (VVNVD)",
+    "✘ Getafe a gagné 2/5 à domicile",
+    "✔ H2H 3V-1N-0D pour Valencia",
+    "✔ saison à l'extérieur (football-stats) 3V-1N-2D",
+    "✔ Valencia 16e contre 18e",
+    "✔ aucun absent clé chez Valencia"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Getafe 1 défaite(s) sur 5 à domicile (DVNVN)",
+    "✘ Valencia 3/5 victoires à l'extérieur",
+    "✘ H2H Valencia 3 victoires sur 4",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Valencia 1 défaite(s) sur 5 à l'extérieur (VVNVD)",
+    "✔ Getafe 2/5 victoires à domicile",
+    "✔ H2H Getafe 0 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Getafe 2/5, Valencia 1/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Getafe à domicile",
+    "✘ +1,5 buts : seulement 1/5 matchs de Valencia à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.07 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Getafe à domicile",
+    "✘ +2,5 buts : seulement 1/5 matchs de Valencia à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.07 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Getafe à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Valencia à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.07 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Getafe à domicile",
+    "✔ -2,5 buts : 4/5 matchs de Valencia à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.07 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Getafe à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Valencia à l'extérieur",
+    "✔ H2H 4/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.07 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Getafe à domicile",
+    "✘ les 2 marquent : seulement 1/5 matchs de Valencia à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Getafe à domicile",
+    "✔ les 2 ne marquent pas : 4/5 matchs de Valencia à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "getafe-valencia-2026-12-06",
+ "summary": "2026-12-06 18:30 · La Liga · Getafe – Valencia (fixture SportMonks 19732598)\n  Getafe à domicile (5 derniers) : 2V-2N-1D, buts 6-6 (DVNVN)\n  Valencia à l'extérieur (5 derniers) : 3V-1N-1D, buts 5-3 (VVNVD)\n  10 derniers toutes venues : Getafe 2V-3N-5D, buts 7-17 (DDVDNDVDNN) | Valencia 3V-3N-4D, buts 9-12 (NVDVDNNDVD)\n  H2H 4 derniers (SportMonks head-to-head) : 0V Getafe / 1N / 3V Valencia — 2026-01-18 Getafe vs Valencia 0-1 (score dom de l'équipe qui reçoit) | 2025-08-29 Valencia vs Getafe 0-3 (score ext de l'équipe qui reçoit) | 2025-05-10 Valencia vs Getafe 0-3 (score ext de l'équipe qui reçoit) | 2024-10-27 Getafe vs Valencia 1-1 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Getafe dom 3V-3N-1D 8-7 | Valencia ext 3V-1N-2D 6-6\n  Classement SportMonks : Getafe 18e (12 pts) | Valencia 16e (13 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Getafe 10"
+}

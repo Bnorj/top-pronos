@@ -1,0 +1,410 @@
+{
+ "fixtureId": 19735090,
+ "date": "2026-12-06",
+ "time": "17:30",
+ "league": "Bundesliga",
+ "leagueId": 82,
+ "home": "Elversberg",
+ "away": "VfB Stuttgart",
+ "homeId": 3588,
+ "awayId": 3319,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 12,
+  "GA": 9,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DVVDV",
+  "matches": [
+   "2026-11-21 dom vs SC Freiburg 0-1",
+   "2026-10-30 dom vs FSV Mainz 05 4-1",
+   "2026-10-17 dom vs FC Augsburg 4-3",
+   "2026-09-13 dom vs FC Bayern München 1-2",
+   "2026-08-29 dom vs Bayer 04 Leverkusen 3-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 7,
+  "GA": 5,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NVDVD",
+  "matches": [
+   "2026-11-21 ext vs Schalke 04 0-0",
+   "2026-10-31 ext vs Bayer 04 Leverkusen 4-2",
+   "2026-10-17 ext vs Hamburger SV 0-1",
+   "2026-10-10 ext vs Paderborn 2-0",
+   "2026-09-12 ext vs TSG Hoffenheim 1-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 1,
+  "L": 6,
+  "GF": 14,
+  "GA": 22,
+  "o15": 7,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DDDVDVDNDV",
+  "matches": [
+   "2026-11-28 ext vs FC Köln 0-5",
+   "2026-11-21 dom vs SC Freiburg 0-1",
+   "2026-11-07 ext vs Borussia Dortmund 1-2",
+   "2026-10-30 dom vs FSV Mainz 05 4-1",
+   "2026-10-24 ext vs RB Leipzig 0-4",
+   "2026-10-17 dom vs FC Augsburg 4-3",
+   "2026-10-10 ext vs FC Union Berlin 0-1",
+   "2026-09-20 ext vs Schalke 04 0-0",
+   "2026-09-13 dom vs FC Bayern München 1-2",
+   "2026-09-05 ext vs Borussia Mönchengladbach 4-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 16,
+  "GA": 12,
+  "o15": 6,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NNVVDDVDDV",
+  "matches": [
+   "2026-11-28 dom vs Eintracht Frankfurt 2-2",
+   "2026-11-21 ext vs Schalke 04 0-0",
+   "2026-11-07 dom vs Werder Bremen 1-0",
+   "2026-10-31 ext vs Bayer 04 Leverkusen 4-2",
+   "2026-10-23 dom vs Borussia Mönchengladbach 2-3",
+   "2026-10-17 ext vs Hamburger SV 0-1",
+   "2026-10-10 ext vs Paderborn 2-0",
+   "2026-09-19 dom vs Borussia Dortmund 0-1",
+   "2026-09-12 ext vs TSG Hoffenheim 1-2",
+   "2026-09-04 dom vs FC Köln 4-1"
+  ]
+ },
+ "h2h": {
+  "n": 0,
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "3319": {
+   "position": 9,
+   "points": 14,
+   "played": 11,
+   "home": {
+    "P": 5,
+    "W": 2,
+    "D": 1,
+    "L": 2,
+    "GF": 9,
+    "GA": 7
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 8,
+    "GA": 10
+   },
+   "nTeams": 18
+  },
+  "3588": {
+   "position": 13,
+   "points": 13,
+   "played": 11,
+   "home": {
+    "P": 5,
+    "W": 3,
+    "D": 0,
+    "L": 2,
+    "GF": 12,
+    "GA": 9
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 1,
+    "L": 4,
+    "GF": 5,
+    "GA": 15
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37582162,
+   "name": "Luis Seifert",
+   "teamId": 3588,
+   "category": "injury",
+   "reason": "Syndesmosis Ligament Tear",
+   "since": "2026-07-10",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 978897,
+   "name": "Nicholas Mickelson",
+   "teamId": 3588,
+   "category": "injury",
+   "reason": "Inner Ligament Injury",
+   "since": "2026-11-18",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": 1,
+   "minutes": 82,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37660961,
+   "name": "Yanik Spalt",
+   "teamId": 3319,
+   "category": "injury",
+   "reason": "Hip Flexor Problems",
+   "since": "2026-11-26",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 210,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37650324,
+   "name": "Noah Darvich",
+   "teamId": 3588,
+   "category": "injury",
+   "reason": "Muscular problems",
+   "since": "2026-11-21",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": 1,
+   "minutes": 261,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Elversberg": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "VfB Stuttgart": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "SV Elversberg",
+   "P": 5,
+   "W": 3,
+   "D": 0,
+   "L": 2,
+   "GF": 12,
+   "GA": 9
+  },
+  "awayAway": {
+   "team": "VfB Stuttgart",
+   "P": 6,
+   "W": 2,
+   "D": 1,
+   "L": 3,
+   "GF": 8,
+   "GA": 10
+  },
+  "recent": {
+   "SV Elversberg": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "1. FC Köln 5–0 SV Elversberg"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "SV Elversberg 0–1 SC Freiburg"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Borussia Dortmund 2–1 SV Elversberg"
+    },
+    {
+     "res": "W",
+     "date": "30/10/26",
+     "match": "SV Elversberg 4–1 FSV Mainz 05"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "RB Leipzig 4–0 SV Elversberg"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "SV Elversberg": 8
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Elversberg seulement 3/5 victoires à domicile (DVVDV)",
+    "✘ VfB Stuttgart a gagné 2/5 à l'extérieur",
+    "· H2H : aucun match dans SportMonks",
+    "✔ saison à domicile (football-stats) 3V-0N-2D",
+    "✘ Elversberg 13e, moins bien classé que VfB Stuttgart (9e)",
+    "✔ aucun absent clé chez Elversberg"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ VfB Stuttgart seulement 2/5 victoires à l'extérieur (NVDVD)",
+    "✘ Elversberg a gagné 3/5 à domicile",
+    "· H2H : aucun match dans SportMonks",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-1N-3D",
+    "✔ VfB Stuttgart 9e contre 13e",
+    "✔ aucun absent clé chez VfB Stuttgart"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Elversberg 2 défaites sur 5 à domicile (DVVDV)",
+    "✔ VfB Stuttgart 2/5 victoires à l'extérieur",
+    "✘ saison à domicile (football-stats) 2 défaites/5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ VfB Stuttgart 2 défaites sur 5 à l'extérieur (NVDVD)",
+    "✘ Elversberg 3/5 victoires à domicile",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Elversberg 0/5 dom, VfB Stuttgart 1/5 ext)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Elversberg à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de VfB Stuttgart à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 3.60 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Elversberg à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de VfB Stuttgart à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 3.60 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Elversberg à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de VfB Stuttgart à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 3.60 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Elversberg à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de VfB Stuttgart à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 3.60 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Elversberg à domicile",
+    "✔ -3,5 buts : 4/5 matchs de VfB Stuttgart à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 3.60 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Elversberg à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de VfB Stuttgart à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Elversberg à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de VfB Stuttgart à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sv-elversberg-vfb-stuttgart-2026-12-06",
+ "summary": "2026-12-06 17:30 · Bundesliga · Elversberg – VfB Stuttgart (fixture SportMonks 19735090)\n  Elversberg à domicile (5 derniers) : 3V-0N-2D, buts 12-9 (DVVDV)\n  VfB Stuttgart à l'extérieur (5 derniers) : 2V-1N-2D, buts 7-5 (NVDVD)\n  10 derniers toutes venues : Elversberg 3V-1N-6D, buts 14-22 (DDDVDVDNDV) | VfB Stuttgart 4V-2N-4D, buts 16-12 (NNVVDDVDDV)\n  H2H : aucun\n  Saison (football-stats) : Elversberg dom 3V-0N-2D 12-9 | VfB Stuttgart ext 2V-1N-3D 8-10\n  Classement SportMonks : Elversberg 13e (13 pts) | VfB Stuttgart 9e (14 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : SV Elversberg 8"
+}

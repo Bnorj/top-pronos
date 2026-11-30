@@ -1,0 +1,437 @@
+{
+ "fixtureId": 19728949,
+ "date": "2026-12-05",
+ "time": "13:30",
+ "league": "Championship",
+ "leagueId": 9,
+ "home": "Bristol City",
+ "away": "Swansea City",
+ "homeId": 122,
+ "awayId": 30,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 0,
+  "D": 1,
+  "L": 4,
+  "GF": 2,
+  "GA": 10,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NDDDD",
+  "matches": [
+   "2026-11-24 dom vs Wrexham 1-1",
+   "2026-11-07 dom vs Norwich City 0-5",
+   "2026-11-04 dom vs Wolverhampton Wanderers 1-2",
+   "2026-10-17 dom vs Sheffield United 0-1",
+   "2026-10-13 dom vs Blackburn Rovers 0-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 0,
+  "L": 4,
+  "GF": 4,
+  "GA": 12,
+  "o15": 4,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDDDV",
+  "matches": [
+   "2026-11-24 ext vs Middlesbrough 1-2",
+   "2026-11-07 ext vs Birmingham City 1-2",
+   "2026-11-03 ext vs Portsmouth 1-3",
+   "2026-10-24 ext vs Queens Park Rangers 0-5",
+   "2026-10-13 ext vs Millwall 1-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 3,
+  "L": 6,
+  "GF": 6,
+  "GA": 16,
+  "o15": 6,
+  "o25": 3,
+  "o35": 2,
+  "u25": 7,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DNDDDVNDDN",
+  "matches": [
+   "2026-11-28 ext vs West Bromwich Albion 0-1",
+   "2026-11-24 dom vs Wrexham 1-1",
+   "2026-11-21 ext vs Middlesbrough 0-2",
+   "2026-11-07 dom vs Norwich City 0-5",
+   "2026-11-04 dom vs Wolverhampton Wanderers 1-2",
+   "2026-10-31 ext vs Bolton Wanderers 3-2",
+   "2026-10-24 ext vs Stoke City 0-0",
+   "2026-10-17 dom vs Sheffield United 0-1",
+   "2026-10-13 dom vs Blackburn Rovers 0-1",
+   "2026-10-10 ext vs Charlton Athletic 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 1,
+  "L": 5,
+  "GF": 15,
+  "GA": 16,
+  "o15": 8,
+  "o25": 8,
+  "o35": 4,
+  "u25": 2,
+  "u35": 6,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDNDDVDDVV",
+  "matches": [
+   "2026-11-29 dom vs Cardiff City 3-0",
+   "2026-11-24 ext vs Middlesbrough 1-2",
+   "2026-11-21 dom vs West Bromwich Albion 2-2",
+   "2026-11-07 ext vs Birmingham City 1-2",
+   "2026-11-03 ext vs Portsmouth 1-3",
+   "2026-10-31 dom vs Blackburn Rovers 4-0",
+   "2026-10-24 ext vs Queens Park Rangers 0-5",
+   "2026-10-17 dom vs West Ham United 0-1",
+   "2026-10-13 ext vs Millwall 1-0",
+   "2026-10-10 dom vs Norwich City 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 1,
+  "D": 1,
+  "awayW": 2,
+  "o15": 2,
+  "o25": 1,
+  "o35": 0,
+  "u25": 3,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-02-21 Swansea City vs Bristol City 0-1 (score ext de l'équipe qui reçoit)",
+   "2025-11-22 Bristol City vs Swansea City 3-0 (score dom de l'équipe qui reçoit)",
+   "2025-02-09 Bristol City vs Swansea City 0-1 (score dom de l'équipe qui reçoit)",
+   "2024-09-29 Swansea City vs Bristol City 1-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "30": {
+   "position": 7,
+   "points": 30,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 5,
+    "D": 3,
+    "L": 1,
+    "GF": 16,
+    "GA": 5
+   },
+   "away": {
+    "P": 9,
+    "W": 4,
+    "D": 0,
+    "L": 5,
+    "GF": 12,
+    "GA": 17
+   },
+   "nTeams": 24
+  },
+  "122": {
+   "position": 17,
+   "points": 19,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 2,
+    "D": 1,
+    "L": 6,
+    "GF": 5,
+    "GA": 14
+   },
+   "away": {
+    "P": 9,
+    "W": 3,
+    "D": 3,
+    "L": 3,
+    "GF": 12,
+    "GA": 14
+   },
+   "nTeams": 24
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 5922,
+   "name": "Cameron Burgess",
+   "teamId": 30,
+   "category": "injury",
+   "reason": "Achilles tendon rupture",
+   "since": "2026-08-09",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Bristol City": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Swansea City": {
+   "prev": "2026-11-29",
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Bristol City",
+   "P": 9,
+   "W": 2,
+   "D": 1,
+   "L": 6,
+   "GF": 5,
+   "GA": 14
+  },
+  "awayAway": {
+   "team": "Swansea",
+   "P": 9,
+   "W": 4,
+   "D": 0,
+   "L": 5,
+   "GF": 12,
+   "GA": 17
+  },
+  "h2hList": [
+   {
+    "date": "21/2/26",
+    "match": "Swansea 1–0 Bristol City"
+   },
+   {
+    "date": "22/11/25",
+    "match": "Bristol City 3–0 Swansea"
+   },
+   {
+    "date": "9/2/25",
+    "match": "Bristol City 0–1 Swansea"
+   },
+   {
+    "date": "29/9/24",
+    "match": "Swansea 1–1 Bristol City"
+   },
+   {
+    "date": "10/3/24",
+    "match": "Bristol City 1–0 Swansea"
+   },
+   {
+    "date": "2/9/23",
+    "match": "Swansea 1–2 Bristol City"
+   }
+  ],
+  "recent": {
+   "Bristol City": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "West Brom 1–0 Bristol City"
+    },
+    {
+     "res": "D",
+     "date": "24/11/26",
+     "match": "Bristol City 1–1 Wrexham"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Middlesbrough 2–0 Bristol City"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Bristol City 0–5 Norwich"
+    },
+    {
+     "res": "L",
+     "date": "4/11/26",
+     "match": "Bristol City 1–2 Wolves"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Bristol City": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Bristol City FC",
+   "home": {
+    "seq": "LLLLD",
+    "ppg": 0.78
+   },
+   "away": {
+    "seq": "DDWLL",
+    "ppg": 1.33
+   },
+   "pos": "17 /24"
+  },
+  "away": {
+   "team": "Swansea City AFC",
+   "home": {
+    "seq": "WLWDW",
+    "ppg": 2.0
+   },
+   "away": {
+    "seq": "WLLLL",
+    "ppg": 1.33
+   },
+   "pos": "7 /24"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Bristol City seulement 0/5 victoires à domicile (NDDDD)",
+    "✔ Swansea City 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Bristol City (1V-1N-2D)",
+    "✘ saison à domicile (football-stats) seulement 2V-1N-6D",
+    "✘ Bristol City 17e, moins bien classé que Swansea City (7e)",
+    "✔ aucun absent clé chez Bristol City"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Swansea City seulement 1/5 victoires à l'extérieur (DDDDV)",
+    "✔ Bristol City 0/5 victoires à domicile",
+    "✔ H2H 2V-1N-1D pour Swansea City",
+    "✘ saison à l'extérieur (football-stats) seulement 4V-0N-5D",
+    "✔ Swansea City 7e contre 17e",
+    "✔ aucun absent clé chez Swansea City"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Bristol City 4 défaites sur 5 à domicile (NDDDD)",
+    "✔ Swansea City 1/5 victoires à l'extérieur",
+    "✔ H2H Swansea City 2 victoire(s) sur 4",
+    "✘ saison à domicile (football-stats) 6 défaites/9"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Swansea City 4 défaites sur 5 à l'extérieur (DDDDV)",
+    "✔ Bristol City 0/5 victoires à domicile",
+    "✔ H2H Bristol City 1 victoire(s) sur 4",
+    "✘ saison à l'extérieur (football-stats) 5 défaites/9"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Bristol City 1/5 dom, Swansea City 0/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Bristol City à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Swansea City à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Bristol City à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Swansea City à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Bristol City à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Swansea City à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Bristol City à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Swansea City à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Bristol City à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Swansea City à l'extérieur",
+    "✔ H2H 4/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Bristol City à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Swansea City à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Bristol City à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Swansea City à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "bristol-city-swansea-2026-12-05",
+ "summary": "2026-12-05 13:30 · Championship · Bristol City – Swansea City (fixture SportMonks 19728949)\n  Bristol City à domicile (5 derniers) : 0V-1N-4D, buts 2-10 (NDDDD)\n  Swansea City à l'extérieur (5 derniers) : 1V-0N-4D, buts 4-12 (DDDDV)\n  10 derniers toutes venues : Bristol City 1V-3N-6D, buts 6-16 (DNDDDVNDDN) | Swansea City 4V-1N-5D, buts 15-16 (VDNDDVDDVV)\n  H2H 4 derniers (SportMonks head-to-head) : 1V Bristol City / 1N / 2V Swansea City — 2026-02-21 Swansea City vs Bristol City 0-1 (score ext de l'équipe qui reçoit) | 2025-11-22 Bristol City vs Swansea City 3-0 (score dom de l'équipe qui reçoit) | 2025-02-09 Bristol City vs Swansea City 0-1 (score dom de l'équipe qui reçoit) | 2024-09-29 Swansea City vs Bristol City 1-1 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Bristol City dom 2V-1N-6D 5-14 | Swansea City ext 4V-0N-5D 12-17\n  Classement SportMonks : Bristol City 17e (19 pts) | Swansea City 7e (30 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Bristol City 7\n  footystats : Bristol City FC dom LLLLD (PPG 0.78) | Swansea City AFC ext WLLLL (PPG 1.33)"
+}

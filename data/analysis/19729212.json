@@ -1,0 +1,411 @@
+{
+ "fixtureId": 19729212,
+ "date": "2026-12-05",
+ "time": "17:00",
+ "league": "Admiral Bundesliga",
+ "leagueId": 181,
+ "home": "Hartberg",
+ "away": "Grazer AK",
+ "homeId": 5769,
+ "awayId": 5724,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 14,
+  "GA": 8,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVVNV",
+  "matches": [
+   "2026-11-08 dom vs Rheindorf Altach 3-0",
+   "2026-10-24 dom vs Wolfsberger AC 1-0",
+   "2026-10-11 dom vs Austria Lustenau 4-3",
+   "2026-09-20 dom vs LASK 3-3",
+   "2026-08-30 dom vs Ried 3-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 5,
+  "GA": 11,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DNDVD",
+  "matches": [
+   "2026-11-07 ext vs Austria Lustenau 1-2",
+   "2026-10-24 ext vs WSG Tirol 1-1",
+   "2026-10-18 ext vs Sturm Graz 1-6",
+   "2026-09-12 ext vs Rheindorf Altach 2-1",
+   "2026-08-21 ext vs Ried 0-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 22,
+  "GA": 15,
+  "o15": 8,
+  "o25": 8,
+  "o35": 6,
+  "u25": 2,
+  "u35": 4,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "NDVVVDVNNV",
+  "matches": [
+   "2026-11-29 ext vs Ried 0-0",
+   "2026-11-21 ext vs LASK 1-2",
+   "2026-11-08 dom vs Rheindorf Altach 3-0",
+   "2026-10-30 ext vs Grazer AK 4-0",
+   "2026-10-24 dom vs Wolfsberger AC 1-0",
+   "2026-10-16 ext vs SK Rapid 1-3",
+   "2026-10-11 dom vs Austria Lustenau 4-3",
+   "2026-09-20 dom vs LASK 3-3",
+   "2026-09-13 ext vs WSG Tirol 2-2",
+   "2026-08-30 dom vs Ried 3-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 4,
+  "L": 5,
+  "GF": 9,
+  "GA": 22,
+  "o15": 8,
+  "o25": 7,
+  "o35": 4,
+  "u25": 3,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DDDDNDNNVN",
+  "matches": [
+   "2026-11-27 dom vs Rheindorf Altach 2-3",
+   "2026-11-21 dom vs SK Rapid 0-3",
+   "2026-11-07 ext vs Austria Lustenau 1-2",
+   "2026-10-30 dom vs Hartberg 0-4",
+   "2026-10-24 ext vs WSG Tirol 1-1",
+   "2026-10-18 ext vs Sturm Graz 1-6",
+   "2026-10-10 dom vs Salzburg 0-0",
+   "2026-09-19 dom vs Austria Wien 2-2",
+   "2026-09-12 ext vs Rheindorf Altach 2-1",
+   "2026-08-29 dom vs Wolfsberger AC 0-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 3,
+  "D": 2,
+  "awayW": 0,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "matches": [
+   "2026-10-30 Grazer AK vs Hartberg 4-0 (score ext de l'équipe qui reçoit)",
+   "2026-02-21 Hartberg vs Grazer AK 1-0 (score dom de l'équipe qui reçoit)",
+   "2025-10-18 Grazer AK vs Hartberg 0-0 (score ext de l'équipe qui reçoit)",
+   "2025-04-25 Hartberg vs Grazer AK 1-1 (score dom de l'équipe qui reçoit)",
+   "2025-04-22 Grazer AK vs Hartberg 3-0 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "5769": {
+   "position": 4,
+   "points": 21,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 1,
+    "L": 2,
+    "GF": 14,
+    "GA": 12
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 2,
+    "L": 3,
+    "GF": 10,
+    "GA": 9
+   },
+   "nTeams": 12
+  },
+  "5724": {
+   "position": 11,
+   "points": 10,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 1,
+    "D": 3,
+    "L": 3,
+    "GF": 6,
+    "GA": 13
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 1,
+    "L": 5,
+    "GF": 5,
+    "GA": 22
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 55342,
+   "name": "Lukas Fridrikas",
+   "teamId": 5769,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-07-22",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37645171,
+   "name": "Chilohem Onuoha",
+   "teamId": 5769,
+   "category": "suspended",
+   "reason": "No Eligibility",
+   "since": "2026-08-05",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 32,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37634874,
+   "name": "Fabian Wilfinger",
+   "teamId": 5769,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-09-25",
+   "until": null,
+   "lineups": 7,
+   "goals": null,
+   "assists": 1,
+   "minutes": 624,
+   "key": true,
+   "keyReason": "titulaire régulier (7 titularisations / 14 matchs)"
+  },
+  {
+   "playerId": 37598324,
+   "name": "Beres Owusu",
+   "teamId": 5724,
+   "category": "injury",
+   "reason": "Syndesmosis Ligament Tear",
+   "since": "2026-10-23",
+   "until": null,
+   "lineups": 9,
+   "goals": null,
+   "assists": null,
+   "minutes": 803,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 14 matchs)"
+  },
+  {
+   "playerId": 37598749,
+   "name": "Ludwig William Vraa-Jensen",
+   "teamId": 5724,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-10-27",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 277,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 32810174,
+   "name": "Paul Komposch",
+   "teamId": 5769,
+   "category": "injury",
+   "reason": "Broken Fibula",
+   "since": "2026-10-31",
+   "until": null,
+   "lineups": 11,
+   "goals": null,
+   "assists": null,
+   "minutes": 901,
+   "key": true,
+   "keyReason": "titulaire régulier (11 titularisations / 14 matchs)"
+  },
+  {
+   "playerId": 16475640,
+   "name": "Tobias Koch",
+   "teamId": 5724,
+   "category": "injury",
+   "reason": "Calf Injury",
+   "since": "2026-11-20",
+   "until": null,
+   "lineups": 4,
+   "goals": null,
+   "assists": null,
+   "minutes": 388,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Hartberg": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Grazer AK": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Hartberg 4/5 victoires à domicile (VVVNV)",
+    "✔ Grazer AK 1/5 victoires à l'extérieur",
+    "✔ H2H 3V-2N-0D pour Hartberg",
+    "✔ Hartberg 4e contre 11e",
+    "✘ absent(s) clé(s) chez Hartberg : Fabian Wilfinger (titulaire régulier (7 titularisations / 14 matchs)), Paul Komposch (titulaire régulier (11 titularisations / 14 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Grazer AK seulement 1/5 victoires à l'extérieur (DNDVD)",
+    "✘ Hartberg a gagné 4/5 à domicile",
+    "✘ H2H négatif pour Grazer AK (0V-2N-3D)",
+    "✘ Grazer AK 11e, moins bien classé que Hartberg (4e)",
+    "✘ absent(s) clé(s) chez Grazer AK : Beres Owusu (titulaire régulier (9 titularisations / 14 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Hartberg 0 défaite(s) sur 5 à domicile (VVVNV)",
+    "✔ Grazer AK 1/5 victoires à l'extérieur",
+    "✔ H2H Grazer AK 0 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Grazer AK 3 défaites sur 5 à l'extérieur (DNDVD)",
+    "✘ Hartberg 4/5 victoires à domicile",
+    "✘ H2H Hartberg 3 victoires sur 5"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Hartberg 1/5 dom, Grazer AK 1/5 ext)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Hartberg à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Grazer AK à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Hartberg à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Grazer AK à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Hartberg à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Grazer AK à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Hartberg à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Grazer AK à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Hartberg à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Grazer AK à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Hartberg à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Grazer AK à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Hartberg à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Grazer AK à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19729212",
+ "summary": "2026-12-05 17:00 · Admiral Bundesliga · Hartberg – Grazer AK (fixture SportMonks 19729212)\n  Hartberg à domicile (5 derniers) : 4V-1N-0D, buts 14-8 (VVVNV)\n  Grazer AK à l'extérieur (5 derniers) : 1V-1N-3D, buts 5-11 (DNDVD)\n  10 derniers toutes venues : Hartberg 5V-3N-2D, buts 22-15 (NDVVVDVNNV) | Grazer AK 1V-4N-5D, buts 9-22 (DDDDNDNNVN)\n  H2H 5 derniers (SportMonks head-to-head) : 3V Hartberg / 2N / 0V Grazer AK — 2026-10-30 Grazer AK vs Hartberg 4-0 (score ext de l'équipe qui reçoit) | 2026-02-21 Hartberg vs Grazer AK 1-0 (score dom de l'équipe qui reçoit) | 2025-10-18 Grazer AK vs Hartberg 0-0 (score ext de l'équipe qui reçoit) | 2025-04-25 Hartberg vs Grazer AK 1-1 (score dom de l'équipe qui reçoit) | 2025-04-22 Grazer AK vs Hartberg 3-0 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Hartberg 4e (21 pts) | Grazer AK 11e (10 pts)\n  Absents clés (SportMonks) : Fabian Wilfinger (dom), Beres Owusu (ext), Paul Komposch (dom)"
+}

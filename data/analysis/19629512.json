@@ -1,0 +1,501 @@
+{
+ "fixtureId": 19629512,
+ "date": "2026-12-04",
+ "time": "19:00",
+ "league": "Eliteserien",
+ "leagueId": 444,
+ "home": "Molde",
+ "away": "Viking",
+ "homeId": 290,
+ "awayId": 321,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 16,
+  "GA": 8,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DVVDV",
+  "matches": [
+   "2026-11-20 dom vs Bodø / Glimt 2-4",
+   "2026-10-25 dom vs Fredrikstad 5-1",
+   "2026-10-18 dom vs Start 6-1",
+   "2026-09-19 dom vs Aalesund 1-2",
+   "2026-09-06 dom vs KFUM 2-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 8,
+  "GA": 9,
+  "o15": 5,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DDVND",
+  "matches": [
+   "2026-11-21 ext vs Tromsø 2-3",
+   "2026-10-30 ext vs Bodø / Glimt 2-3",
+   "2026-10-09 ext vs Brann 2-0",
+   "2026-09-04 ext vs Sandefjord 1-1",
+   "2026-08-14 ext vs Rosenborg 1-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 31,
+  "GA": 21,
+  "o15": 10,
+  "o25": 9,
+  "o35": 7,
+  "u25": 1,
+  "u35": 3,
+  "btts": 9,
+  "bttsNo": 1,
+  "seq": "DDNDVVNDVV",
+  "matches": [
+   "2026-11-28 ext vs Rosenborg 1-2",
+   "2026-11-20 dom vs Bodø / Glimt 2-4",
+   "2026-11-08 ext vs Sandefjord 5-5",
+   "2026-11-01 ext vs Brann 2-3",
+   "2026-10-25 dom vs Fredrikstad 5-1",
+   "2026-10-18 dom vs Start 6-1",
+   "2026-10-11 ext vs Lillestrøm 2-2",
+   "2026-09-19 dom vs Aalesund 1-2",
+   "2026-09-13 ext vs HamKam 5-1",
+   "2026-09-06 dom vs KFUM 2-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 36,
+  "GA": 14,
+  "o15": 10,
+  "o25": 8,
+  "o35": 7,
+  "u25": 2,
+  "u35": 3,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "VDVDVVVVVN",
+  "matches": [
+   "2026-11-29 dom vs Vålerenga 7-2",
+   "2026-11-21 ext vs Tromsø 2-3",
+   "2026-11-08 dom vs KFUM 5-1",
+   "2026-10-30 ext vs Bodø / Glimt 2-3",
+   "2026-10-25 dom vs Tromsø 3-1",
+   "2026-10-17 dom vs Fredrikstad 3-2",
+   "2026-10-09 ext vs Brann 2-0",
+   "2026-09-20 dom vs Lillestrøm 3-0",
+   "2026-09-13 dom vs Kristiansund 8-1",
+   "2026-09-04 ext vs Sandefjord 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 1,
+  "awayW": 4,
+  "o15": 2,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-03-21 Viking vs Molde 1-4 (score ext de l'équipe qui reçoit)",
+   "2025-09-21 Viking vs Molde 0-1 (score ext de l'équipe qui reçoit)",
+   "2025-06-01 Molde vs Viking 0-1 (score dom de l'équipe qui reçoit)",
+   "2024-07-28 Viking vs Molde 0-1 (score ext de l'équipe qui reçoit)",
+   "2024-06-02 Molde vs Viking 2-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "321": {
+   "position": 2,
+   "points": 65,
+   "played": 28,
+   "home": {
+    "P": 14,
+    "W": 14,
+    "D": 0,
+    "L": 0,
+    "GF": 56,
+    "GA": 16
+   },
+   "away": {
+    "P": 14,
+    "W": 7,
+    "D": 2,
+    "L": 5,
+    "GF": 22,
+    "GA": 16
+   },
+   "nTeams": 16
+  },
+  "290": {
+   "position": 5,
+   "points": 44,
+   "played": 28,
+   "home": {
+    "P": 14,
+    "W": 9,
+    "D": 1,
+    "L": 4,
+    "GF": 37,
+    "GA": 19
+   },
+   "away": {
+    "P": 14,
+    "W": 4,
+    "D": 4,
+    "L": 6,
+    "GF": 30,
+    "GA": 31
+   },
+   "nTeams": 16
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 151760,
+   "name": "Martin Ove Roseth",
+   "teamId": 321,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-02-01",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 5283380,
+   "name": "Mads Kikkenborg",
+   "teamId": 290,
+   "category": "injury",
+   "reason": "Achilles tendon rupture",
+   "since": "2026-04-12",
+   "until": null,
+   "lineups": 4,
+   "goals": null,
+   "assists": 1,
+   "minutes": 343,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 151268,
+   "name": "Vebjørn Hoff",
+   "teamId": 290,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-07-24",
+   "until": "2026-12-31",
+   "lineups": 11,
+   "goals": 1,
+   "assists": null,
+   "minutes": 910,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 24081698,
+   "name": "Anders Bærtelsen",
+   "teamId": 321,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-07-31",
+   "until": null,
+   "lineups": 4,
+   "goals": null,
+   "assists": null,
+   "minutes": 509,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37778944,
+   "name": "Seydina Diop",
+   "teamId": 290,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-08-13",
+   "until": "2026-12-31",
+   "lineups": null,
+   "goals": 1,
+   "assists": null,
+   "minutes": 54,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37347346,
+   "name": "Albert Posiadala",
+   "teamId": 290,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-06",
+   "until": null,
+   "lineups": 20,
+   "goals": null,
+   "assists": 1,
+   "minutes": 1817,
+   "key": true,
+   "keyReason": "titulaire régulier (20 titularisations / 28 matchs)"
+  },
+  {
+   "playerId": 37692747,
+   "name": "Sander Kilen",
+   "teamId": 290,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-11-30",
+   "until": "2026-12-05",
+   "lineups": 8,
+   "goals": 5,
+   "assists": 2,
+   "minutes": 613,
+   "key": true,
+   "keyReason": "5 buts + 2 passes déc."
+  }
+ ],
+ "congestion": {
+  "Molde": {
+   "prev": "2026-11-28",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Viking": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Molde",
+   "P": 14,
+   "W": 9,
+   "D": 1,
+   "L": 4,
+   "GF": 37,
+   "GA": 19
+  },
+  "awayAway": {
+   "team": "Viking",
+   "P": 14,
+   "W": 7,
+   "D": 2,
+   "L": 5,
+   "GF": 22,
+   "GA": 16
+  },
+  "h2hList": [
+   {
+    "date": "21/3/26",
+    "match": "Viking 4–1 Molde"
+   },
+   {
+    "date": "17/2/26",
+    "match": "Molde 2–2 Viking"
+   },
+   {
+    "date": "21/9/25",
+    "match": "Viking 1–0 Molde"
+   },
+   {
+    "date": "1/6/25",
+    "match": "Molde 0–1 Viking"
+   },
+   {
+    "date": "28/7/24",
+    "match": "Viking 1–0 Molde"
+   },
+   {
+    "date": "2/6/24",
+    "match": "Molde 2–2 Viking"
+   }
+  ],
+  "recent": {
+   "Molde": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Rosenborg 2–1 Molde"
+    },
+    {
+     "res": "L",
+     "date": "20/11/26",
+     "match": "Molde 2–4 Bodø/Glimt"
+    },
+    {
+     "res": "D",
+     "date": "8/11/26",
+     "match": "Sandefjord 5–5 Molde"
+    },
+    {
+     "res": "L",
+     "date": "1/11/26",
+     "match": "Brann 3–2 Molde"
+    },
+    {
+     "res": "W",
+     "date": "25/10/26",
+     "match": "Molde 5–1 Fredrikstad"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Molde": 6
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Molde seulement 3/5 victoires à domicile (DVVDV)",
+    "✔ Viking 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Molde (0V-1N-4D)",
+    "✔ saison à domicile (football-stats) 9V-1N-4D",
+    "✘ Molde 5e, moins bien classé que Viking (2e)",
+    "✘ absent(s) clé(s) chez Molde : Albert Posiadala (titulaire régulier (20 titularisations / 28 matchs)), Sander Kilen (5 buts + 2 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Viking seulement 1/5 victoires à l'extérieur (DDVND)",
+    "✘ Molde a gagné 3/5 à domicile",
+    "✔ H2H 4V-1N-0D pour Viking",
+    "✔ saison à l'extérieur (football-stats) 7V-2N-5D",
+    "✔ Viking 2e contre 5e",
+    "✔ aucun absent clé chez Viking"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Molde 2 défaites sur 5 à domicile (DVVDV)",
+    "✔ Viking 1/5 victoires à l'extérieur",
+    "✘ H2H Viking 4 victoires sur 5",
+    "✔ saison à domicile (football-stats) 4 défaite(s)/14"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Viking 3 défaites sur 5 à l'extérieur (DDVND)",
+    "✘ Molde 3/5 victoires à domicile",
+    "✔ H2H Molde 0 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 5 défaites/14"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Molde 0/5 dom, Viking 1/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Molde à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Viking à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.36 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Molde à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Viking à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.36 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Molde à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Viking à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.36 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Molde à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Viking à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.36 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Molde à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Viking à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.36 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Molde à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Viking à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Molde à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Viking à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "molde-viking-2026-12-04",
+ "summary": "2026-12-04 19:00 · Eliteserien · Molde – Viking (fixture SportMonks 19629512)\n  Molde à domicile (5 derniers) : 3V-0N-2D, buts 16-8 (DVVDV)\n  Viking à l'extérieur (5 derniers) : 1V-1N-3D, buts 8-9 (DDVND)\n  10 derniers toutes venues : Molde 4V-2N-4D, buts 31-21 (DDNDVVNDVV) | Viking 7V-1N-2D, buts 36-14 (VDVDVVVVVN)\n  H2H 5 derniers (SportMonks head-to-head) : 0V Molde / 1N / 4V Viking — 2026-03-21 Viking vs Molde 1-4 (score ext de l'équipe qui reçoit) | 2025-09-21 Viking vs Molde 0-1 (score ext de l'équipe qui reçoit) | 2025-06-01 Molde vs Viking 0-1 (score dom de l'équipe qui reçoit) | 2024-07-28 Viking vs Molde 0-1 (score ext de l'équipe qui reçoit) | 2024-06-02 Molde vs Viking 2-2 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Molde dom 9V-1N-4D 37-19 | Viking ext 7V-2N-5D 22-16\n  Classement SportMonks : Molde 5e (44 pts) | Viking 2e (65 pts)\n  Absents clés (SportMonks) : Albert Posiadala (dom), Sander Kilen (dom)\n  Repos (jours depuis le dernier match, football-stats) : Molde 6"
+}

@@ -1,0 +1,392 @@
+{
+ "fixtureId": 19621706,
+ "date": "2026-12-03",
+ "time": "01:30",
+ "league": "Serie A",
+ "leagueId": 648,
+ "home": "Palmeiras",
+ "away": "Coritiba",
+ "homeId": 3422,
+ "awayId": 6285,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 14,
+  "GA": 3,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VNVVV",
+  "matches": [
+   "2026-11-28 dom vs Estudiantes 1-0",
+   "2026-11-21 dom vs Flamengo 1-1",
+   "2026-11-05 dom vs Remo 6-1",
+   "2026-10-24 dom vs Bragantino 2-0",
+   "2026-10-11 dom vs Corinthians 4-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 0,
+  "L": 4,
+  "GF": 1,
+  "GA": 11,
+  "o15": 2,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 0,
+  "bttsNo": 5,
+  "seq": "VDDDD",
+  "matches": [
+   "2026-11-21 ext vs Bahia 1-0",
+   "2026-11-04 ext vs Internacional 0-1",
+   "2026-10-17 ext vs Atlético Mineiro 0-1",
+   "2026-10-09 ext vs Fluminense 0-4",
+   "2026-09-20 ext vs Vasco da Gama 0-5"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 2,
+  "L": 2,
+  "GF": 19,
+  "GA": 9,
+  "o15": 8,
+  "o25": 5,
+  "o35": 2,
+  "u25": 5,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDNDVNVVVV",
+  "matches": [
+   "2026-11-28 dom vs Estudiantes 1-0",
+   "2026-11-24 ext vs Chapecoense 0-3",
+   "2026-11-21 dom vs Flamengo 1-1",
+   "2026-11-19 ext vs Cruzeiro 1-2",
+   "2026-11-05 dom vs Remo 6-1",
+   "2026-10-28 ext vs Santos 0-0",
+   "2026-10-24 dom vs Bragantino 2-0",
+   "2026-10-18 ext vs Athletico PR 2-0",
+   "2026-10-15 ext vs Fluminense 2-1",
+   "2026-10-11 dom vs Corinthians 4-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 6,
+  "GA": 16,
+  "o15": 5,
+  "o25": 3,
+  "o35": 3,
+  "u25": 7,
+  "u35": 7,
+  "btts": 2,
+  "bttsNo": 8,
+  "seq": "NVDDVDDNDD",
+  "matches": [
+   "2026-11-29 dom vs Flamengo 2-2",
+   "2026-11-21 ext vs Bahia 1-0",
+   "2026-11-18 dom vs Santos 0-1",
+   "2026-11-04 ext vs Internacional 0-1",
+   "2026-10-31 dom vs Vitória 2-0",
+   "2026-10-26 dom vs Grêmio 0-1",
+   "2026-10-17 ext vs Atlético Mineiro 0-1",
+   "2026-10-12 dom vs Botafogo 1-1",
+   "2026-10-09 ext vs Fluminense 0-4",
+   "2026-09-20 ext vs Vasco da Gama 0-5"
+  ]
+ },
+ "h2h": {
+  "n": 1,
+  "homeW": 1,
+  "D": 0,
+  "awayW": 0,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 0,
+  "u35": 0,
+  "btts": 1,
+  "bttsNo": 0,
+  "matches": [
+   "2026-07-23 Coritiba vs Palmeiras 3-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "3422": {
+   "position": 2,
+   "points": 74,
+   "played": 37,
+   "home": {
+    "P": 18,
+    "W": 13,
+    "D": 4,
+    "L": 1,
+    "GF": 37,
+    "GA": 12
+   },
+   "away": {
+    "P": 19,
+    "W": 8,
+    "D": 7,
+    "L": 4,
+    "GF": 27,
+    "GA": 17
+   },
+   "nTeams": 20
+  },
+  "6285": {
+   "position": 12,
+   "points": 46,
+   "played": 37,
+   "home": {
+    "P": 19,
+    "W": 6,
+    "D": 6,
+    "L": 7,
+    "GF": 24,
+    "GA": 24
+   },
+   "away": {
+    "P": 18,
+    "W": 6,
+    "D": 4,
+    "L": 8,
+    "GF": 19,
+    "GA": 30
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37567289,
+   "name": "Jefté",
+   "teamId": 3422,
+   "category": "injury",
+   "reason": "Meniscus Tear",
+   "since": "2026-06-07",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": 1,
+   "minutes": 242,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37686417,
+   "name": "Lucas Ronier",
+   "teamId": 6285,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-08-08",
+   "until": null,
+   "lineups": 17,
+   "goals": 1,
+   "assists": 2,
+   "minutes": 1413,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 219554,
+   "name": "Keno",
+   "teamId": 6285,
+   "category": "injury",
+   "reason": "Knee Problems",
+   "since": "2026-08-16",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 124,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1452322,
+   "name": "Paulinho",
+   "teamId": 3422,
+   "category": "injury",
+   "reason": "Calf Injury",
+   "since": "2026-10-23",
+   "until": null,
+   "lineups": 1,
+   "goals": 2,
+   "assists": null,
+   "minutes": 157,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 109131,
+   "name": "Rodrigo Moledo",
+   "teamId": 6285,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-17",
+   "until": null,
+   "lineups": 3,
+   "goals": 3,
+   "assists": null,
+   "minutes": 519,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 240339,
+   "name": "Sebastián Gómez",
+   "teamId": 6285,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-11-30",
+   "until": "2026-12-04",
+   "lineups": 33,
+   "goals": null,
+   "assists": 1,
+   "minutes": 2686,
+   "key": true,
+   "keyReason": "titulaire régulier (33 titularisations / 37 matchs)"
+  }
+ ],
+ "congestion": {
+  "Palmeiras": {
+   "prev": "2026-11-28",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Coritiba": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": true,
+   "reasons": [
+    "✔ Palmeiras 4/5 victoires à domicile (VNVVV)",
+    "✔ Coritiba 1/5 victoires à l'extérieur",
+    "✔ H2H 1V-0N-0D pour Palmeiras",
+    "✔ Palmeiras 2e contre 12e",
+    "✔ aucun absent clé chez Palmeiras"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Coritiba seulement 1/5 victoires à l'extérieur (VDDDD)",
+    "✘ Palmeiras a gagné 4/5 à domicile",
+    "✘ H2H négatif pour Coritiba (0V-0N-1D)",
+    "✘ Coritiba 12e, moins bien classé que Palmeiras (2e)",
+    "✘ absent(s) clé(s) chez Coritiba : Sebastián Gómez (titulaire régulier (33 titularisations / 37 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Palmeiras 0 défaite(s) sur 5 à domicile (VNVVV)",
+    "✔ Coritiba 1/5 victoires à l'extérieur",
+    "✔ H2H Coritiba 0 victoire(s) sur 1"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Coritiba 4 défaites sur 5 à l'extérieur (VDDDD)",
+    "✘ Palmeiras 4/5 victoires à domicile",
+    "✘ H2H Palmeiras 1 victoires sur 1"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Palmeiras 1/5 dom, Coritiba 0/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Palmeiras à domicile",
+    "✘ +1,5 buts : seulement 2/5 matchs de Coritiba à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Palmeiras à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Coritiba à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Palmeiras à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Coritiba à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Palmeiras à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Coritiba à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Palmeiras à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Coritiba à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Palmeiras à domicile",
+    "✘ les 2 marquent : seulement 0/5 matchs de Coritiba à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Palmeiras à domicile",
+    "✔ les 2 ne marquent pas : 5/5 matchs de Coritiba à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19621706",
+ "summary": "2026-12-03 01:30 · Serie A · Palmeiras – Coritiba (fixture SportMonks 19621706)\n  Palmeiras à domicile (5 derniers) : 4V-1N-0D, buts 14-3 (VNVVV)\n  Coritiba à l'extérieur (5 derniers) : 1V-0N-4D, buts 1-11 (VDDDD)\n  10 derniers toutes venues : Palmeiras 6V-2N-2D, buts 19-9 (VDNDVNVVVV) | Coritiba 2V-2N-6D, buts 6-16 (NVDDVDDNDD)\n  H2H 1 derniers (SportMonks head-to-head) : 1V Palmeiras / 0N / 0V Coritiba — 2026-07-23 Coritiba vs Palmeiras 3-1 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Palmeiras 2e (74 pts) | Coritiba 12e (46 pts)\n  Absents clés (SportMonks) : Sebastián Gómez (ext)"
+}

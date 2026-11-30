@@ -1,0 +1,411 @@
+{
+ "fixtureId": 19717536,
+ "date": "2026-12-04",
+ "time": "20:00",
+ "league": "Ligue 2",
+ "leagueId": 304,
+ "home": "Dijon",
+ "away": "Sochaux",
+ "homeId": 6842,
+ "awayId": 1842,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 11,
+  "GA": 9,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VDVVD",
+  "matches": [
+   "2026-11-06 dom vs Red Star 1-0",
+   "2026-10-24 dom vs Rodez 1-2",
+   "2026-10-12 dom vs Metz 4-2",
+   "2026-09-11 dom vs Laval 3-2",
+   "2026-08-31 dom vs Saint-Étienne 2-3"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 2,
+  "L": 3,
+  "GF": 4,
+  "GA": 8,
+  "o15": 4,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDDNN",
+  "matches": [
+   "2026-11-06 ext vs Nancy 0-1",
+   "2026-11-02 ext vs Reims 0-2",
+   "2026-10-17 ext vs Metz 2-3",
+   "2026-09-18 ext vs Laval 1-1",
+   "2026-09-04 ext vs Pau 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 1,
+  "L": 4,
+  "GF": 19,
+  "GA": 17,
+  "o15": 8,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "DVVDDVVVND",
+  "matches": [
+   "2026-11-20 ext vs Nancy 0-1",
+   "2026-11-06 dom vs Red Star 1-0",
+   "2026-10-30 ext vs Grenoble Foot 38 3-1",
+   "2026-10-24 dom vs Rodez 1-2",
+   "2026-10-16 ext vs Reims 2-4",
+   "2026-10-12 dom vs Metz 4-2",
+   "2026-09-18 ext vs Annecy 2-1",
+   "2026-09-11 dom vs Laval 3-2",
+   "2026-09-04 ext vs Boulogne 1-1",
+   "2026-08-31 dom vs Saint-Étienne 2-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 4,
+  "L": 5,
+  "GF": 9,
+  "GA": 15,
+  "o15": 7,
+  "o25": 3,
+  "o35": 3,
+  "u25": 7,
+  "u35": 7,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DDDDDNNVNN",
+  "matches": [
+   "2026-11-23 dom vs Dunkerque 2-3",
+   "2026-11-06 ext vs Nancy 0-1",
+   "2026-11-02 ext vs Reims 0-2",
+   "2026-10-23 dom vs Annecy 1-3",
+   "2026-10-17 ext vs Metz 2-3",
+   "2026-10-09 dom vs Boulogne 1-1",
+   "2026-09-18 ext vs Laval 1-1",
+   "2026-09-12 dom vs Nantes 1-0",
+   "2026-09-04 ext vs Pau 1-1",
+   "2026-08-28 ext vs Clermont 0-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 4,
+  "D": 1,
+  "awayW": 0,
+  "o15": 3,
+  "o25": 3,
+  "o35": 0,
+  "u25": 2,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-07-25 Sochaux 0–3 Dijon",
+   "2026-04-17 Dijon 0–0 Sochaux",
+   "2025-11-21 Sochaux 0–1 Dijon",
+   "2025-07-23 Dijon 2–1 Sochaux",
+   "2025-04-25 Sochaux 1–2 Dijon"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "6842": {
+   "position": 9,
+   "points": 18,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 0,
+    "L": 3,
+    "GF": 11,
+    "GA": 10
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 3,
+    "L": 2,
+    "GF": 10,
+    "GA": 10
+   },
+   "nTeams": 18
+  },
+  "1842": {
+   "position": 17,
+   "points": 11,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 6,
+    "GA": 10
+   },
+   "away": {
+    "P": 7,
+    "W": 0,
+    "D": 4,
+    "L": 3,
+    "GF": 4,
+    "GA": 8
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37555542,
+   "name": "Tom Meynadier",
+   "teamId": 6842,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-10-18",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Dijon": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Sochaux": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Dijon",
+   "P": 6,
+   "W": 3,
+   "D": 0,
+   "L": 3,
+   "GF": 11,
+   "GA": 10
+  },
+  "awayAway": {
+   "team": "Sochaux",
+   "P": 7,
+   "W": 0,
+   "D": 4,
+   "L": 3,
+   "GF": 4,
+   "GA": 8
+  },
+  "h2hList": [
+   {
+    "date": "25/7/26",
+    "match": "Sochaux 0–3 Dijon"
+   },
+   {
+    "date": "17/4/26",
+    "match": "Dijon 0–0 Sochaux"
+   },
+   {
+    "date": "21/11/25",
+    "match": "Sochaux 0–1 Dijon"
+   },
+   {
+    "date": "23/7/25",
+    "match": "Dijon 2–1 Sochaux"
+   },
+   {
+    "date": "25/4/25",
+    "match": "Sochaux 1–2 Dijon"
+   },
+   {
+    "date": "13/12/24",
+    "match": "Dijon 0–0 Sochaux"
+   }
+  ],
+  "recent": {
+   "Dijon": [
+    {
+     "res": "L",
+     "date": "20/11/26",
+     "match": "Nancy 1–0 Dijon"
+    },
+    {
+     "res": "W",
+     "date": "6/11/26",
+     "match": "Dijon 1–0 RED Star FC 93"
+    },
+    {
+     "res": "W",
+     "date": "30/10/26",
+     "match": "Grenoble 1–3 Dijon"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "Dijon 1–2 Rodez"
+    },
+    {
+     "res": "L",
+     "date": "16/10/26",
+     "match": "Reims 4–2 Dijon"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Dijon": 14
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Dijon seulement 3/5 victoires à domicile (VDVVD)",
+    "✔ Sochaux 0/5 victoires à l'extérieur",
+    "✔ H2H 4V-1N-0D pour Dijon",
+    "✔ saison à domicile (football-stats) 3V-0N-3D",
+    "✔ Dijon 9e contre 17e",
+    "✔ aucun absent clé chez Dijon"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Sochaux seulement 0/5 victoires à l'extérieur (DDDNN)",
+    "✘ Dijon a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Sochaux (0V-1N-4D)",
+    "✘ saison à l'extérieur (football-stats) seulement 0V-4N-3D",
+    "✘ Sochaux 17e, moins bien classé que Dijon (9e)",
+    "✔ aucun absent clé chez Sochaux"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Dijon 2 défaites sur 5 à domicile (VDVVD)",
+    "✔ Sochaux 0/5 victoires à l'extérieur",
+    "✔ H2H Sochaux 0 victoire(s) sur 5",
+    "✘ saison à domicile (football-stats) 3 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Sochaux 3 défaites sur 5 à l'extérieur (DDDNN)",
+    "✘ Dijon 3/5 victoires à domicile",
+    "✘ H2H Dijon 4 victoires sur 5",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Dijon 0/5, Sochaux 2/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Dijon à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Sochaux à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Dijon à domicile",
+    "✘ +2,5 buts : seulement 1/5 matchs de Sochaux à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Dijon à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Sochaux à l'extérieur",
+    "✘ H2H seulement 0/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Dijon à domicile",
+    "✔ -2,5 buts : 4/5 matchs de Sochaux à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Dijon à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Sochaux à l'extérieur",
+    "✔ H2H 5/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Dijon à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Sochaux à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Dijon à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Sochaux à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "dijon-sochaux-2026-12-04",
+ "summary": "2026-12-04 20:00 · Ligue 2 · Dijon – Sochaux (fixture SportMonks 19717536)\n  Dijon à domicile (5 derniers) : 3V-0N-2D, buts 11-9 (VDVVD)\n  Sochaux à l'extérieur (5 derniers) : 0V-2N-3D, buts 4-8 (DDDNN)\n  10 derniers toutes venues : Dijon 5V-1N-4D, buts 19-17 (DVVDDVVVND) | Sochaux 1V-4N-5D, buts 9-15 (DDDDDNNVNN)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 4V Dijon / 1N / 0V Sochaux — 2026-07-25 Sochaux 0–3 Dijon | 2026-04-17 Dijon 0–0 Sochaux | 2025-11-21 Sochaux 0–1 Dijon | 2025-07-23 Dijon 2–1 Sochaux | 2025-04-25 Sochaux 1–2 Dijon\n  Saison (football-stats) : Dijon dom 3V-0N-3D 11-10 | Sochaux ext 0V-4N-3D 4-8\n  Classement SportMonks : Dijon 9e (18 pts) | Sochaux 17e (11 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Dijon 14"
+}

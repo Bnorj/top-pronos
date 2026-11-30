@@ -1,0 +1,275 @@
+{
+ "fixtureId": 19905200,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Grimsby Town",
+ "away": "Oldham Athletic",
+ "homeId": 198,
+ "awayId": 218,
+ "homeHomeForm": {
+  "n": 3,
+  "W": 2,
+  "D": 0,
+  "L": 1,
+  "GF": 7,
+  "GA": 3,
+  "o15": 2,
+  "o25": 2,
+  "o35": 2,
+  "u25": 1,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 2,
+  "seq": "DVV",
+  "matches": [
+   "2026-02-15 dom vs Wolverhampton Wanderers 0-1",
+   "2026-01-10 dom vs Weston-super-Mare 3-2",
+   "2025-12-06 dom vs Wealdstone 4-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 1,
+  "W": 0,
+  "D": 0,
+  "L": 1,
+  "GF": 1,
+  "GA": 3,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 0,
+  "u35": 0,
+  "btts": 1,
+  "bttsNo": 0,
+  "seq": "D",
+  "matches": [
+   "2025-12-06 ext vs Milton Keynes Dons 1-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 3,
+  "W": 2,
+  "D": 0,
+  "L": 1,
+  "GF": 7,
+  "GA": 3,
+  "o15": 2,
+  "o25": 2,
+  "o35": 2,
+  "u25": 1,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 2,
+  "seq": "DVV",
+  "matches": [
+   "2026-02-15 dom vs Wolverhampton Wanderers 0-1",
+   "2026-01-10 dom vs Weston-super-Mare 3-2",
+   "2025-12-06 dom vs Wealdstone 4-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 2,
+  "W": 1,
+  "D": 0,
+  "L": 1,
+  "GF": 3,
+  "GA": 4,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 0,
+  "u35": 1,
+  "btts": 2,
+  "bttsNo": 0,
+  "seq": "VD",
+  "matches": [
+   "2026-11-08 dom vs Sheffield Wednesday 2-1",
+   "2025-12-06 ext vs Milton Keynes Dons 1-3"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 3,
+  "awayW": 1,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-03-14 Oldham 1–0 Grimsby",
+   "2025-12-26 Grimsby 0–0 Oldham",
+   "2021-04-24 Oldham 1–2 Grimsby",
+   "2020-12-29 Grimsby 0–0 Oldham",
+   "2019-09-14 Oldham 2–2 Grimsby"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {},
+ "absentees": [],
+ "congestion": {
+  "Grimsby Town": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Oldham Athletic": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "h2hList": [
+   {
+    "date": "14/3/26",
+    "match": "Oldham 1–0 Grimsby"
+   },
+   {
+    "date": "26/12/25",
+    "match": "Grimsby 0–0 Oldham"
+   },
+   {
+    "date": "24/4/21",
+    "match": "Oldham 1–2 Grimsby"
+   },
+   {
+    "date": "29/12/20",
+    "match": "Grimsby 0–0 Oldham"
+   },
+   {
+    "date": "14/9/19",
+    "match": "Oldham 2–2 Grimsby"
+   },
+   {
+    "date": "30/3/19",
+    "match": "Oldham 2–0 Grimsby"
+   }
+  ],
+  "recent": {
+   "Grimsby": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Crewe 2–3 Grimsby"
+    },
+    {
+     "res": "D",
+     "date": "21/11/26",
+     "match": "Grimsby 0–0 Rotherham"
+    },
+    {
+     "res": "W",
+     "date": "14/11/26",
+     "match": "Swindon Town 1–4 Grimsby"
+    },
+    {
+     "res": "W",
+     "date": "31/10/26",
+     "match": "Grimsby 5–2 York"
+    },
+    {
+     "res": "W",
+     "date": "24/10/26",
+     "match": "Gillingham 1–4 Grimsby"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Grimsby": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Grimsby Town 3 matchs à domicile, Oldham Athletic 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "grimsby-oldham-2026-12-05",
+ "summary": "2026-12-05 16:00 · FA Cup · Grimsby Town – Oldham Athletic (fixture SportMonks 19905200)\n  Grimsby Town à domicile (5 derniers) : 2V-0N-1D, buts 7-3 (DVV)\n  Oldham Athletic à l'extérieur (5 derniers) : 0V-0N-1D, buts 1-3 (D)\n  10 derniers toutes venues : Grimsby Town 2V-0N-1D, buts 7-3 (DVV) | Oldham Athletic 1V-0N-1D, buts 3-4 (VD)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Grimsby Town / 3N / 1V Oldham Athletic — 2026-03-14 Oldham 1–0 Grimsby | 2025-12-26 Grimsby 0–0 Oldham | 2021-04-24 Oldham 1–2 Grimsby | 2020-12-29 Grimsby 0–0 Oldham | 2019-09-14 Oldham 2–2 Grimsby\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Grimsby 7"
+}

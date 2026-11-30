@@ -1,0 +1,470 @@
+{
+ "fixtureId": 19722067,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Manchester United",
+ "away": "Coventry City",
+ "homeId": 14,
+ "awayId": 117,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 0,
+  "D": 2,
+  "L": 3,
+  "GF": 5,
+  "GA": 13,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DNDND",
+  "matches": [
+   "2026-11-28 dom vs Brentford 0-4",
+   "2026-11-08 dom vs Aston Villa 4-4",
+   "2026-10-25 dom vs AFC Bournemouth 0-3",
+   "2026-10-10 dom vs Tottenham Hotspur 1-1",
+   "2026-09-13 dom vs Manchester City 0-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 0,
+  "L": 4,
+  "GF": 3,
+  "GA": 10,
+  "o15": 3,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DDDVD",
+  "matches": [
+   "2026-11-28 ext vs Leeds United 0-3",
+   "2026-11-06 ext vs Everton 1-3",
+   "2026-10-19 ext vs Tottenham Hotspur 1-3",
+   "2026-09-19 ext vs Nottingham Forest 1-0",
+   "2026-09-05 ext vs Manchester City 0-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 0,
+  "D": 5,
+  "L": 5,
+  "GF": 9,
+  "GA": 23,
+  "o15": 9,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DDNDDNNNDN",
+  "matches": [
+   "2026-11-28 dom vs Brentford 0-4",
+   "2026-11-22 ext vs Liverpool 0-4",
+   "2026-11-08 dom vs Aston Villa 4-4",
+   "2026-10-31 ext vs Chelsea 0-2",
+   "2026-10-25 dom vs AFC Bournemouth 0-3",
+   "2026-10-18 ext vs Leeds United 1-1",
+   "2026-10-10 dom vs Tottenham Hotspur 1-1",
+   "2026-09-20 ext vs Fulham 1-1",
+   "2026-09-13 dom vs Manchester City 0-1",
+   "2026-09-06 ext vs Everton 2-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 0,
+  "L": 6,
+  "GF": 13,
+  "GA": 20,
+  "o15": 7,
+  "o25": 7,
+  "o35": 6,
+  "u25": 3,
+  "u35": 4,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DVDVDDVVDD",
+  "matches": [
+   "2026-11-28 ext vs Leeds United 0-3",
+   "2026-11-21 dom vs Crystal Palace 3-2",
+   "2026-11-06 ext vs Everton 1-3",
+   "2026-10-31 dom vs Sunderland 3-1",
+   "2026-10-24 dom vs Fulham 0-1",
+   "2026-10-19 ext vs Tottenham Hotspur 1-3",
+   "2026-10-12 dom vs Newcastle United 4-1",
+   "2026-09-19 ext vs Nottingham Forest 1-0",
+   "2026-09-13 dom vs Brighton & Hove Albion 0-5",
+   "2026-09-05 ext vs Manchester City 0-1"
+  ]
+ },
+ "h2h": {
+  "n": 1,
+  "homeW": 0,
+  "D": 1,
+  "awayW": 0,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 0,
+  "u35": 0,
+  "btts": 1,
+  "bttsNo": 0,
+  "matches": [
+   "2024-04-21 Coventry 3–3 Manchester United"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "117": {
+   "position": 16,
+   "points": 12,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 0,
+    "L": 3,
+    "GF": 10,
+    "GA": 11
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 0,
+    "L": 5,
+    "GF": 3,
+    "GA": 13
+   },
+   "nTeams": 20
+  },
+  "14": {
+   "position": 19,
+   "points": 8,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 2,
+    "L": 3,
+    "GF": 10,
+    "GA": 15
+   },
+   "away": {
+    "P": 6,
+    "W": 0,
+    "D": 3,
+    "L": 3,
+    "GF": 4,
+    "GA": 12
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 893705,
+   "name": "Manuel Ugarte",
+   "teamId": 14,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-06-28",
+   "until": "2027-04-03",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37328095,
+   "name": "Aurèle Amenda",
+   "teamId": 117,
+   "category": "injury",
+   "reason": "Calf Injury",
+   "since": "2026-09-17",
+   "until": "2026-12-18",
+   "lineups": 4,
+   "goals": null,
+   "assists": null,
+   "minutes": 360,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 24818280,
+   "name": "Benjamin Sesko",
+   "teamId": 14,
+   "category": "injury",
+   "reason": "Shin Injury",
+   "since": "2026-09-16",
+   "until": "2027-01-02",
+   "lineups": null,
+   "goals": 1,
+   "assists": null,
+   "minutes": 76,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Manchester United": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Coventry City": {
+   "prev": "2026-12-01",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Manchester United",
+   "P": 6,
+   "W": 1,
+   "D": 2,
+   "L": 3,
+   "GF": 10,
+   "GA": 15
+  },
+  "awayAway": {
+   "team": "Coventry",
+   "P": 6,
+   "W": 1,
+   "D": 0,
+   "L": 5,
+   "GF": 3,
+   "GA": 13
+  },
+  "h2hList": [
+   {
+    "date": "21/4/24",
+    "match": "Coventry 3–3 Manchester United"
+   }
+  ],
+  "recent": {
+   "Manchester United": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Manchester United 0–4 Brentford"
+    },
+    {
+     "res": "D",
+     "date": "25/11/26",
+     "match": "Sporting CP 2–2 Manchester United"
+    },
+    {
+     "res": "L",
+     "date": "22/11/26",
+     "match": "Liverpool 4–0 Manchester United"
+    },
+    {
+     "res": "D",
+     "date": "8/11/26",
+     "match": "Manchester United 4–4 Aston Villa"
+    },
+    {
+     "res": "W",
+     "date": "3/11/26",
+     "match": "Manchester United 3–2 AS Roma"
+    }
+   ]
+  },
+  "absences": {
+   "Manchester United": [
+    {
+     "player": "B. Šeško",
+     "status": "absence · will miss the match"
+    }
+   ],
+   "Coventry": [
+    {
+     "player": "H. Wright",
+     "status": "absence · will miss the match"
+    }
+   ]
+  }
+ },
+ "restDays": {
+  "Manchester United": 7
+ },
+ "fsAbsences": {
+  "Manchester United": [
+   {
+    "player": "B. Šeško",
+    "status": "absence · will miss the match"
+   }
+  ],
+  "Coventry": [
+   {
+    "player": "H. Wright",
+    "status": "absence · will miss the match"
+   }
+  ]
+ },
+ "footystats": {
+  "home": {
+   "team": "Manchester United FC",
+   "home": {
+    "seq": "LDLDL",
+    "ppg": 0.83
+   },
+   "away": {
+    "seq": "DDDLL",
+    "ppg": 0.5
+   },
+   "pos": "19 /20"
+  },
+  "away": {
+   "team": "Coventry City FC",
+   "home": {
+    "seq": "LWLWW",
+    "ppg": 1.5
+   },
+   "away": {
+    "seq": "LWLLL",
+    "ppg": 0.5
+   },
+   "pos": "16 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Manchester United seulement 0/5 victoires à domicile (DNDND)",
+    "✔ Coventry City 1/5 victoires à l'extérieur",
+    "✔ H2H 0V-1N-0D pour Manchester United",
+    "✘ saison à domicile (football-stats) seulement 1V-2N-3D",
+    "✘ Manchester United 19e, moins bien classé que Coventry City (16e)",
+    "✔ aucun absent clé chez Manchester United"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Coventry City seulement 1/5 victoires à l'extérieur (DDDVD)",
+    "✔ Manchester United 0/5 victoires à domicile",
+    "✔ H2H 0V-1N-0D pour Coventry City",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-0N-5D",
+    "✔ Coventry City 16e contre 19e",
+    "✔ aucun absent clé chez Coventry City"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Manchester United 3 défaites sur 5 à domicile (DNDND)",
+    "✔ Coventry City 1/5 victoires à l'extérieur",
+    "✔ H2H Coventry City 0 victoire(s) sur 1",
+    "✘ saison à domicile (football-stats) 3 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Coventry City 4 défaites sur 5 à l'extérieur (DDDVD)",
+    "✔ Manchester United 0/5 victoires à domicile",
+    "✔ H2H Manchester United 0 victoire(s) sur 1",
+    "✘ saison à l'extérieur (football-stats) 5 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Manchester United 2/5, Coventry City 0/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Manchester United à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Manchester United à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Manchester United à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Manchester United à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Manchester United à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Manchester United à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Manchester United à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 1 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "manchester-united-coventry-2026-12-05",
+ "summary": "2026-12-05 16:00 · Premier League · Manchester United – Coventry City (fixture SportMonks 19722067)\n  Manchester United à domicile (5 derniers) : 0V-2N-3D, buts 5-13 (DNDND)\n  Coventry City à l'extérieur (5 derniers) : 1V-0N-4D, buts 3-10 (DDDVD)\n  10 derniers toutes venues : Manchester United 0V-5N-5D, buts 9-23 (DDNDDNNNDN) | Coventry City 4V-0N-6D, buts 13-20 (DVDVDDVVDD)\n  H2H 1 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 0V Manchester United / 1N / 0V Coventry City — 2024-04-21 Coventry 3–3 Manchester United\n  Saison (football-stats) : Manchester United dom 1V-2N-3D 10-15 | Coventry City ext 1V-0N-5D 3-13\n  Classement SportMonks : Manchester United 19e (8 pts) | Coventry City 16e (12 pts)\n  Absents clés (SportMonks) : aucun\n  Absents annoncés (football-stats) : Manchester United : B. Šeško (absent) | Coventry : H. Wright (absent)\n  Repos (jours depuis le dernier match, football-stats) : Manchester United 7\n  footystats : Manchester United FC dom LDLDL (PPG 0.83) | Coventry City FC ext LWLLL (PPG 0.5)"
+}

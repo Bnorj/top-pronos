@@ -1,0 +1,453 @@
+{
+ "fixtureId": 19768774,
+ "date": "2026-12-05",
+ "time": "19:30",
+ "league": "Serie B",
+ "leagueId": 387,
+ "home": "Juve Stabia",
+ "away": "Benevento",
+ "homeId": 6947,
+ "awayId": 563,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 6,
+  "GA": 5,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVDVN",
+  "matches": [
+   "2026-11-24 dom vs Catanzaro 1-3",
+   "2026-11-07 dom vs Arezzo 1-0",
+   "2026-10-28 dom vs Hellas Verona 0-1",
+   "2026-10-18 dom vs Südtirol 3-0",
+   "2026-09-18 dom vs Cesena 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 5,
+  "GA": 8,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "DDDVV",
+  "matches": [
+   "2026-11-28 ext vs Palermo 0-3",
+   "2026-11-21 ext vs Sampdoria 1-3",
+   "2026-10-31 ext vs Cremonese 0-2",
+   "2026-10-24 ext vs Arezzo 3-0",
+   "2026-09-19 ext vs Carrarese 1-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 11,
+  "GA": 13,
+  "o15": 7,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DDDVNDVVNN",
+  "matches": [
+   "2026-11-28 ext vs Carrarese 1-3",
+   "2026-11-24 dom vs Catanzaro 1-3",
+   "2026-11-21 ext vs Modena 0-2",
+   "2026-11-07 dom vs Arezzo 1-0",
+   "2026-11-01 ext vs Empoli 2-2",
+   "2026-10-28 dom vs Hellas Verona 0-1",
+   "2026-10-24 ext vs Cremonese 1-0",
+   "2026-10-18 dom vs Südtirol 3-0",
+   "2026-10-10 ext vs Virtus Entella 1-1",
+   "2026-09-18 dom vs Cesena 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 3,
+  "L": 3,
+  "GF": 16,
+  "GA": 12,
+  "o15": 9,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DVDNDNVNVV",
+  "matches": [
+   "2026-11-28 ext vs Palermo 0-3",
+   "2026-11-24 dom vs Empoli 5-0",
+   "2026-11-21 ext vs Sampdoria 1-3",
+   "2026-11-07 dom vs Avellino 1-1",
+   "2026-10-31 ext vs Cremonese 0-2",
+   "2026-10-27 dom vs Catanzaro 1-1",
+   "2026-10-24 ext vs Arezzo 3-0",
+   "2026-10-17 dom vs Vicenza 2-2",
+   "2026-10-10 dom vs Cesena 2-0",
+   "2026-09-19 ext vs Carrarese 1-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 2,
+  "awayW": 1,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2024-04-08 Benevento 0–0 Juve Stabia",
+   "2023-12-03 Juve Stabia 1–0 Benevento",
+   "2020-06-29 Benevento 1–0 Juve Stabia",
+   "2019-11-09 Juve Stabia 1–1 Benevento",
+   "2026-11-28 Carrarese 3–1 Juve Stabia"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "563": {
+   "position": 8,
+   "points": 19,
+   "played": 14,
+   "home": {
+    "P": 8,
+    "W": 3,
+    "D": 4,
+    "L": 1,
+    "GF": 16,
+    "GA": 8
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 0,
+    "L": 4,
+    "GF": 5,
+    "GA": 9
+   },
+   "nTeams": 20
+  },
+  "6947": {
+   "position": 16,
+   "points": 14,
+   "played": 14,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 6,
+    "GA": 8
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 3,
+    "L": 3,
+    "GF": 8,
+    "GA": 11
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 21054910,
+   "name": "Nicola Pietrangeli",
+   "teamId": 6947,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-09-19",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 165,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37756304,
+   "name": "Romeo Sandrucci",
+   "teamId": 6947,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-10-29",
+   "until": null,
+   "lineups": 1,
+   "goals": 1,
+   "assists": null,
+   "minutes": 59,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Juve Stabia": {
+   "prev": null,
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Benevento": {
+   "prev": null,
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Juve Stabia",
+   "P": 6,
+   "W": 2,
+   "D": 1,
+   "L": 3,
+   "GF": 6,
+   "GA": 8
+  },
+  "awayAway": {
+   "team": "Benevento",
+   "P": 6,
+   "W": 2,
+   "D": 0,
+   "L": 4,
+   "GF": 5,
+   "GA": 9
+  },
+  "h2hList": [
+   {
+    "date": "8/4/24",
+    "match": "Benevento 0–0 Juve Stabia"
+   },
+   {
+    "date": "3/12/23",
+    "match": "Juve Stabia 1–0 Benevento"
+   },
+   {
+    "date": "29/6/20",
+    "match": "Benevento 1–0 Juve Stabia"
+   },
+   {
+    "date": "9/11/19",
+    "match": "Juve Stabia 1–1 Benevento"
+   },
+   {
+    "date": "28/11/26",
+    "match": "Carrarese 3–1 Juve Stabia"
+   },
+   {
+    "date": "24/11/26",
+    "match": "Juve Stabia 1–3 Catanzaro"
+   }
+  ],
+  "recent": {
+   "Juve Stabia": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Carrarese 3–1 Juve Stabia"
+    },
+    {
+     "res": "L",
+     "date": "24/11/26",
+     "match": "Juve Stabia 1–3 Catanzaro"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Modena 2–0 Juve Stabia"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Juve Stabia 1–0 Arezzo"
+    },
+    {
+     "res": "D",
+     "date": "1/11/26",
+     "match": "Empoli 2–2 Juve Stabia"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Juve Stabia": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "SS Juve Stabia",
+   "home": {
+    "seq": "DWLWL",
+    "ppg": 1.17
+   },
+   "away": {
+    "seq": "DWDLL",
+    "ppg": 1.13
+   },
+   "pos": "15 /20"
+  },
+  "away": {
+   "team": "Benevento Calcio",
+   "home": {
+    "seq": "WDDDW",
+    "ppg": 1.63
+   },
+   "away": {
+    "seq": "WWLLL",
+    "ppg": 1.0
+   },
+   "pos": "8 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Juve Stabia seulement 2/5 victoires à domicile (DVDVN)",
+    "✘ Benevento a gagné 2/5 à l'extérieur",
+    "✔ H2H 2V-2N-1D pour Juve Stabia",
+    "✘ saison à domicile (football-stats) seulement 2V-1N-3D",
+    "✘ Juve Stabia 16e, moins bien classé que Benevento (8e)",
+    "✔ aucun absent clé chez Juve Stabia"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Benevento seulement 2/5 victoires à l'extérieur (DDDVV)",
+    "✘ Juve Stabia a gagné 2/5 à domicile",
+    "✘ H2H négatif pour Benevento (1V-2N-2D)",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-0N-4D",
+    "✔ Benevento 8e contre 16e",
+    "✔ aucun absent clé chez Benevento"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Juve Stabia 2 défaites sur 5 à domicile (DVDVN)",
+    "✔ Benevento 2/5 victoires à l'extérieur",
+    "✔ H2H Benevento 1 victoire(s) sur 5",
+    "✘ saison à domicile (football-stats) 3 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Benevento 3 défaites sur 5 à l'extérieur (DDDVV)",
+    "✔ Juve Stabia 2/5 victoires à domicile",
+    "✔ H2H Juve Stabia 2 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 4 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Juve Stabia 1/5 dom, Benevento 0/5 ext)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Juve Stabia à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Benevento à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Juve Stabia à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Benevento à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Juve Stabia à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Benevento à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Juve Stabia à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Benevento à l'extérieur",
+    "✔ H2H 4/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Juve Stabia à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Benevento à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Juve Stabia à domicile",
+    "✘ les 2 marquent : seulement 1/5 matchs de Benevento à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Juve Stabia à domicile",
+    "✔ les 2 ne marquent pas : 4/5 matchs de Benevento à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "juve-stabia-benevento-2026-12-05",
+ "summary": "2026-12-05 19:30 · Serie B · Juve Stabia – Benevento (fixture SportMonks 19768774)\n  Juve Stabia à domicile (5 derniers) : 2V-1N-2D, buts 6-5 (DVDVN)\n  Benevento à l'extérieur (5 derniers) : 2V-0N-3D, buts 5-8 (DDDVV)\n  10 derniers toutes venues : Juve Stabia 3V-3N-4D, buts 11-13 (DDDVNDVVNN) | Benevento 4V-3N-3D, buts 16-12 (DVDNDNVNVV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 2V Juve Stabia / 2N / 1V Benevento — 2024-04-08 Benevento 0–0 Juve Stabia | 2023-12-03 Juve Stabia 1–0 Benevento | 2020-06-29 Benevento 1–0 Juve Stabia | 2019-11-09 Juve Stabia 1–1 Benevento | 2026-11-28 Carrarese 3–1 Juve Stabia\n  Saison (football-stats) : Juve Stabia dom 2V-1N-3D 6-8 | Benevento ext 2V-0N-4D 5-9\n  Classement SportMonks : Juve Stabia 16e (14 pts) | Benevento 8e (19 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Juve Stabia 7\n  footystats : SS Juve Stabia dom DWLWL (PPG 1.17) | Benevento Calcio ext WWLLL (PPG 1.0)"
+}

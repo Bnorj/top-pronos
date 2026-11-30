@@ -1,0 +1,257 @@
+{
+ "fixtureId": 19905212,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Wigan Athletic",
+ "away": "Barnsley",
+ "homeId": 17,
+ "awayId": 54,
+ "homeHomeForm": null,
+ "awayAwayForm": {
+  "n": 2,
+  "W": 1,
+  "D": 0,
+  "L": 1,
+  "GF": 2,
+  "GA": 4,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 1,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 1,
+  "seq": "DV",
+  "matches": [
+   "2026-01-12 ext vs Liverpool 1-4",
+   "2025-12-06 ext vs Peterborough United 1-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 3,
+  "W": 2,
+  "D": 0,
+  "L": 1,
+  "GF": 4,
+  "GA": 4,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 1,
+  "u35": 2,
+  "btts": 0,
+  "bttsNo": 3,
+  "seq": "VDV",
+  "matches": [
+   "2026-11-07 ext vs Boreham Wood 3-0",
+   "2026-02-15 ext vs Arsenal 0-4",
+   "2026-01-09 ext vs Preston North End 1-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 3,
+  "W": 2,
+  "D": 0,
+  "L": 1,
+  "GF": 9,
+  "GA": 6,
+  "o15": 2,
+  "o25": 2,
+  "o35": 2,
+  "u25": 1,
+  "u35": 1,
+  "btts": 2,
+  "bttsNo": 1,
+  "seq": "VDV",
+  "matches": [
+   "2026-11-07 dom vs Aldershot Town 7-2",
+   "2026-01-12 ext vs Liverpool 1-4",
+   "2025-12-06 ext vs Peterborough United 1-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 4,
+  "awayW": 0,
+  "o15": 5,
+  "o25": 1,
+  "o35": 0,
+  "u25": 4,
+  "u35": 5,
+  "btts": 5,
+  "bttsNo": 0,
+  "matches": [
+   "2026-11-14 Wigan 2–1 Barnsley",
+   "2026-08-08 Barnsley 1–1 Wigan",
+   "2026-03-17 Barnsley 1–1 Wigan",
+   "2026-01-01 Wigan 1–1 Barnsley",
+   "2025-03-29 Wigan 1–1 Barnsley"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {},
+ "absentees": [],
+ "congestion": {
+  "Wigan Athletic": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Barnsley": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "h2hList": [
+   {
+    "date": "14/11/26",
+    "match": "Wigan 2–1 Barnsley"
+   },
+   {
+    "date": "8/8/26",
+    "match": "Barnsley 1–1 Wigan"
+   },
+   {
+    "date": "17/3/26",
+    "match": "Barnsley 1–1 Wigan"
+   },
+   {
+    "date": "1/1/26",
+    "match": "Wigan 1–1 Barnsley"
+   },
+   {
+    "date": "29/3/25",
+    "match": "Wigan 1–1 Barnsley"
+   },
+   {
+    "date": "23/11/24",
+    "match": "Barnsley 0–1 Wigan"
+   }
+  ],
+  "recent": {
+   "Wigan": [
+    {
+     "res": "D",
+     "date": "28/11/26",
+     "match": "Wigan 1–1 Plymouth"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Blackpool 1–2 Wigan"
+    },
+    {
+     "res": "W",
+     "date": "14/11/26",
+     "match": "Wigan 2–1 Barnsley"
+    },
+    {
+     "res": "D",
+     "date": "3/11/26",
+     "match": "Wigan 0–0 Mansfield Town"
+    },
+    {
+     "res": "W",
+     "date": "31/10/26",
+     "match": "Wigan 3–2 Bromley"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Wigan": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Wigan Athletic 0 matchs à domicile, Barnsley 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "wigan-barnsley-2026-12-05",
+ "summary": "2026-12-05 16:00 · FA Cup · Wigan Athletic – Barnsley (fixture SportMonks 19905212)\n  Wigan Athletic à domicile (5 derniers) : n.d.\n  Barnsley à l'extérieur (5 derniers) : 1V-0N-1D, buts 2-4 (DV)\n  10 derniers toutes venues : Wigan Athletic 2V-0N-1D, buts 4-4 (VDV) | Barnsley 2V-0N-1D, buts 9-6 (VDV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Wigan Athletic / 4N / 0V Barnsley — 2026-11-14 Wigan 2–1 Barnsley | 2026-08-08 Barnsley 1–1 Wigan | 2026-03-17 Barnsley 1–1 Wigan | 2026-01-01 Wigan 1–1 Barnsley | 2025-03-29 Wigan 1–1 Barnsley\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Wigan 7"
+}

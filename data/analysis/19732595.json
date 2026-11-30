@@ -1,0 +1,483 @@
+{
+ "fixtureId": 19732595,
+ "date": "2026-12-05",
+ "time": "16:15",
+ "league": "La Liga",
+ "leagueId": 564,
+ "home": "Rayo Vallecano",
+ "away": "Levante",
+ "homeId": 377,
+ "awayId": 3457,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 8,
+  "GA": 7,
+  "o15": 4,
+  "o25": 4,
+  "o35": 1,
+  "u25": 1,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVDVV",
+  "matches": [
+   "2026-11-21 dom vs Valencia 0-1",
+   "2026-10-31 dom vs Celta de Vigo 3-0",
+   "2026-10-24 dom vs Elche 0-3",
+   "2026-09-15 dom vs Espanyol 2-1",
+   "2026-09-05 dom vs Racing Santander 3-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 3,
+  "L": 2,
+  "GF": 3,
+  "GA": 6,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NDNDN",
+  "matches": [
+   "2026-11-08 ext vs Celta de Vigo 0-0",
+   "2026-10-25 ext vs Real Sociedad 1-2",
+   "2026-10-16 ext vs Deportivo A Coruña 1-1",
+   "2026-09-20 ext vs Villarreal 1-3",
+   "2026-09-06 ext vs Málaga 0-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 12,
+  "GA": 14,
+  "o15": 7,
+  "o25": 5,
+  "o35": 2,
+  "u25": 5,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDDVDNNVDV",
+  "matches": [
+   "2026-11-28 ext vs Real Betis 1-0",
+   "2026-11-21 dom vs Valencia 0-1",
+   "2026-11-08 ext vs Real Sociedad 0-1",
+   "2026-10-31 dom vs Celta de Vigo 3-0",
+   "2026-10-24 dom vs Elche 0-3",
+   "2026-10-19 ext vs Getafe 1-1",
+   "2026-09-19 ext vs Osasuna 1-1",
+   "2026-09-15 dom vs Espanyol 2-1",
+   "2026-09-12 ext vs Real Madrid 1-4",
+   "2026-09-05 dom vs Racing Santander 3-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 4,
+  "L": 5,
+  "GF": 13,
+  "GA": 20,
+  "o15": 9,
+  "o25": 6,
+  "o35": 5,
+  "u25": 4,
+  "u35": 5,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "DNNDDVNNDD",
+  "matches": [
+   "2026-11-27 dom vs Racing Santander 1-3",
+   "2026-11-23 dom vs Elche 1-1",
+   "2026-11-08 ext vs Celta de Vigo 0-0",
+   "2026-10-31 dom vs Atlético de Madrid 0-2",
+   "2026-10-25 ext vs Real Sociedad 1-2",
+   "2026-10-21 dom vs Athletic Club 3-1",
+   "2026-10-16 ext vs Deportivo A Coruña 1-1",
+   "2026-10-12 dom vs Sevilla 3-3",
+   "2026-09-20 ext vs Villarreal 1-3",
+   "2026-09-13 dom vs FC Barcelona 2-4"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 2,
+  "o15": 5,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-03-16 Rayo Vallecano 1–1 Levante",
+   "2025-10-19 Levante 0–3 Rayo Vallecano",
+   "2022-05-20 Rayo Vallecano 2–4 Levante",
+   "2021-09-11 Levante 1–1 Rayo Vallecano",
+   "2019-05-04 Levante 4–1 Rayo Vallecano"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "377": {
+   "position": 14,
+   "points": 15,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 1,
+    "L": 2,
+    "GF": 9,
+    "GA": 8
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 2,
+    "L": 4,
+    "GF": 7,
+    "GA": 14
+   },
+   "nTeams": 20
+  },
+  "3457": {
+   "position": 17,
+   "points": 12,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 2,
+    "D": 2,
+    "L": 3,
+    "GF": 15,
+    "GA": 16
+   },
+   "away": {
+    "P": 7,
+    "W": 0,
+    "D": 4,
+    "L": 3,
+    "GF": 3,
+    "GA": 9
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 186560,
+   "name": "Raúl de Tomás",
+   "teamId": 377,
+   "category": "injury",
+   "reason": "Fitness",
+   "since": "2026-01-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 333778,
+   "name": "Augusto Batalla",
+   "teamId": 377,
+   "category": "injury",
+   "reason": "Lower Leg Fracture",
+   "since": "2026-08-21",
+   "until": "2026-12-07",
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 150,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 132577,
+   "name": "Luiz Felipe",
+   "teamId": 377,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-10-16",
+   "until": "2027-06-30",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 23269641,
+   "name": "Manu Sánchez",
+   "teamId": 3457,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-11-23",
+   "until": "2027-05-31",
+   "lineups": 11,
+   "goals": null,
+   "assists": null,
+   "minutes": 937,
+   "key": true,
+   "keyReason": "titulaire régulier (11 titularisations / 14 matchs)"
+  }
+ ],
+ "congestion": {
+  "Rayo Vallecano": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Levante": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Rayo Vallecano",
+   "P": 6,
+   "W": 3,
+   "D": 1,
+   "L": 2,
+   "GF": 9,
+   "GA": 8
+  },
+  "awayAway": {
+   "team": "Levante",
+   "P": 7,
+   "W": 0,
+   "D": 4,
+   "L": 3,
+   "GF": 3,
+   "GA": 9
+  },
+  "h2hList": [
+   {
+    "date": "16/3/26",
+    "match": "Rayo Vallecano 1–1 Levante"
+   },
+   {
+    "date": "19/10/25",
+    "match": "Levante 0–3 Rayo Vallecano"
+   },
+   {
+    "date": "20/5/22",
+    "match": "Rayo Vallecano 2–4 Levante"
+   },
+   {
+    "date": "11/9/21",
+    "match": "Levante 1–1 Rayo Vallecano"
+   },
+   {
+    "date": "4/5/19",
+    "match": "Levante 4–1 Rayo Vallecano"
+   },
+   {
+    "date": "23/12/18",
+    "match": "Rayo Vallecano 2–1 Levante"
+   }
+  ],
+  "recent": {
+   "Rayo Vallecano": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Real Betis 0–1 Rayo Vallecano"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Rayo Vallecano 0–1 Valencia"
+    },
+    {
+     "res": "L",
+     "date": "8/11/26",
+     "match": "Real Sociedad 1–0 Rayo Vallecano"
+    },
+    {
+     "res": "W",
+     "date": "31/10/26",
+     "match": "Rayo Vallecano 3–0 Celta Vigo"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "Rayo Vallecano 0–3 Elche"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Rayo Vallecano": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Rayo Vallecano",
+   "home": {
+    "seq": "WWLWL",
+    "ppg": 1.67
+   },
+   "away": {
+    "seq": "LDDLW",
+    "ppg": 0.71
+   },
+   "pos": "14 /20"
+  },
+  "away": {
+   "team": "Levante UD",
+   "home": {
+    "seq": "DWLDL",
+    "ppg": 1.14
+   },
+   "away": {
+    "seq": "DLDLD",
+    "ppg": 0.57
+   },
+   "pos": "17 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Rayo Vallecano seulement 3/5 victoires à domicile (DVDVV)",
+    "✔ Levante 0/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Rayo Vallecano (1V-2N-2D)",
+    "✔ saison à domicile (football-stats) 3V-1N-2D",
+    "✔ Rayo Vallecano 14e contre 17e",
+    "✔ aucun absent clé chez Rayo Vallecano"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Levante seulement 0/5 victoires à l'extérieur (NDNDN)",
+    "✘ Rayo Vallecano a gagné 3/5 à domicile",
+    "✔ H2H 2V-2N-1D pour Levante",
+    "✘ saison à l'extérieur (football-stats) seulement 0V-4N-3D",
+    "✘ Levante 17e, moins bien classé que Rayo Vallecano (14e)",
+    "✘ absent(s) clé(s) chez Levante : Manu Sánchez (titulaire régulier (11 titularisations / 14 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Rayo Vallecano 2 défaites sur 5 à domicile (DVDVV)",
+    "✔ Levante 0/5 victoires à l'extérieur",
+    "✔ H2H Levante 2 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Levante 2 défaites sur 5 à l'extérieur (NDNDN)",
+    "✘ Rayo Vallecano 3/5 victoires à domicile",
+    "✔ H2H Rayo Vallecano 1 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Rayo Vallecano 0/5, Levante 3/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Rayo Vallecano à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Levante à l'extérieur",
+    "✔ H2H 5/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.27 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Rayo Vallecano à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Levante à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.27 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Rayo Vallecano à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Levante à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.27 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Rayo Vallecano à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Levante à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.27 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Rayo Vallecano à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Levante à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.27 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Rayo Vallecano à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Levante à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Rayo Vallecano à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Levante à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "rayo-vallecano-levante-2026-12-05",
+ "summary": "2026-12-05 16:15 · La Liga · Rayo Vallecano – Levante (fixture SportMonks 19732595)\n  Rayo Vallecano à domicile (5 derniers) : 3V-0N-2D, buts 8-7 (DVDVV)\n  Levante à l'extérieur (5 derniers) : 0V-3N-2D, buts 3-6 (NDNDN)\n  10 derniers toutes venues : Rayo Vallecano 4V-2N-4D, buts 12-14 (VDDVDNNVDV) | Levante 1V-4N-5D, buts 13-20 (DNNDDVNNDD)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Rayo Vallecano / 2N / 2V Levante — 2026-03-16 Rayo Vallecano 1–1 Levante | 2025-10-19 Levante 0–3 Rayo Vallecano | 2022-05-20 Rayo Vallecano 2–4 Levante | 2021-09-11 Levante 1–1 Rayo Vallecano | 2019-05-04 Levante 4–1 Rayo Vallecano\n  Saison (football-stats) : Rayo Vallecano dom 3V-1N-2D 9-8 | Levante ext 0V-4N-3D 3-9\n  Classement SportMonks : Rayo Vallecano 14e (15 pts) | Levante 17e (12 pts)\n  Absents clés (SportMonks) : Manu Sánchez (ext)\n  Repos (jours depuis le dernier match, football-stats) : Rayo Vallecano 7\n  footystats : Rayo Vallecano dom WWLWL (PPG 1.67) | Levante UD ext DLDLD (PPG 0.57)"
+}

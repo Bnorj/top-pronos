@@ -1,0 +1,320 @@
+{
+ "fixtureId": 19905204,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Colchester United",
+ "away": "Mansfield Town",
+ "homeId": 74,
+ "awayId": 225,
+ "homeHomeForm": {
+  "n": 1,
+  "W": 1,
+  "D": 0,
+  "L": 0,
+  "GF": 1,
+  "GA": 0,
+  "o15": 0,
+  "o25": 0,
+  "o35": 0,
+  "u25": 1,
+  "u35": 1,
+  "btts": 0,
+  "bttsNo": 1,
+  "seq": "V",
+  "matches": [
+   "2026-11-07 dom vs Worcester City 1-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 2,
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "GF": 6,
+  "GA": 4,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 0,
+  "u35": 1,
+  "btts": 2,
+  "bttsNo": 0,
+  "seq": "VV",
+  "matches": [
+   "2026-02-14 ext vs Burnley 2-1",
+   "2026-01-11 ext vs Sheffield United 4-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 1,
+  "W": 1,
+  "D": 0,
+  "L": 0,
+  "GF": 1,
+  "GA": 0,
+  "o15": 0,
+  "o25": 0,
+  "o35": 0,
+  "u25": 1,
+  "u35": 1,
+  "btts": 0,
+  "bttsNo": 1,
+  "seq": "V",
+  "matches": [
+   "2026-11-07 dom vs Worcester City 1-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 4,
+  "W": 3,
+  "D": 0,
+  "L": 1,
+  "GF": 10,
+  "GA": 6,
+  "o15": 4,
+  "o25": 4,
+  "o35": 1,
+  "u25": 0,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 1,
+  "seq": "VDVV",
+  "matches": [
+   "2026-11-07 dom vs Macclesfield 3-0",
+   "2026-03-07 dom vs Arsenal 1-2",
+   "2026-02-14 ext vs Burnley 2-1",
+   "2026-01-11 ext vs Sheffield United 4-3"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 2,
+  "awayW": 3,
+  "o15": 5,
+  "o25": 2,
+  "o35": 0,
+  "u25": 3,
+  "u35": 5,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2024-03-23 Mansfield Town 1–1 Colchester",
+   "2023-09-16 Colchester 1–1 Mansfield Town",
+   "2023-05-08 Colchester 0–2 Mansfield Town",
+   "2022-12-03 Mansfield Town 2–1 Colchester",
+   "2022-02-08 Mansfield Town 2–1 Colchester"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {},
+ "absentees": [
+  {
+   "playerId": 37559850,
+   "name": "Kylian Kouassi",
+   "teamId": 74,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-09",
+   "until": "2026-12-31",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37649397,
+   "name": "Leon Chiwome",
+   "teamId": 74,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-31",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 6985,
+   "name": "Rob Hunt",
+   "teamId": 74,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-10",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Colchester United": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Mansfield Town": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "h2hList": [
+   {
+    "date": "23/3/24",
+    "match": "Mansfield Town 1–1 Colchester"
+   },
+   {
+    "date": "16/9/23",
+    "match": "Colchester 1–1 Mansfield Town"
+   },
+   {
+    "date": "8/5/23",
+    "match": "Colchester 0–2 Mansfield Town"
+   },
+   {
+    "date": "3/12/22",
+    "match": "Mansfield Town 2–1 Colchester"
+   },
+   {
+    "date": "8/2/22",
+    "match": "Mansfield Town 2–1 Colchester"
+   },
+   {
+    "date": "17/8/21",
+    "match": "Colchester 1–1 Mansfield Town"
+   }
+  ],
+  "recent": {
+   "Colchester": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Colchester 2–1 York"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Tranmere 2–1 Colchester"
+    },
+    {
+     "res": "W",
+     "date": "14/11/26",
+     "match": "Colchester 2–0 Gillingham"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Colchester 1–3 Walsall"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "Northampton 2–0 Colchester"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Colchester": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Colchester United 1 matchs à domicile, Mansfield Town 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "colchester-mansfield-town-2026-12-05",
+ "summary": "2026-12-05 16:00 · FA Cup · Colchester United – Mansfield Town (fixture SportMonks 19905204)\n  Colchester United à domicile (5 derniers) : 1V-0N-0D, buts 1-0 (V)\n  Mansfield Town à l'extérieur (5 derniers) : 2V-0N-0D, buts 6-4 (VV)\n  10 derniers toutes venues : Colchester United 1V-0N-0D, buts 1-0 (V) | Mansfield Town 3V-0N-1D, buts 10-6 (VDVV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 0V Colchester United / 2N / 3V Mansfield Town — 2024-03-23 Mansfield Town 1–1 Colchester | 2023-09-16 Colchester 1–1 Mansfield Town | 2023-05-08 Colchester 0–2 Mansfield Town | 2022-12-03 Mansfield Town 2–1 Colchester | 2022-02-08 Mansfield Town 2–1 Colchester\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Colchester 7"
+}

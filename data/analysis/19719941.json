@@ -1,0 +1,393 @@
+{
+ "fixtureId": 19719941,
+ "date": "2026-12-05",
+ "time": "20:30",
+ "league": "Super League",
+ "leagueId": 591,
+ "home": "Zürich",
+ "away": "Lugano",
+ "homeId": 389,
+ "awayId": 13775,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 12,
+  "GA": 10,
+  "o15": 5,
+  "o25": 5,
+  "o35": 3,
+  "u25": 0,
+  "u35": 2,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "NVVVD",
+  "matches": [
+   "2026-11-22 dom vs St. Gallen 2-2",
+   "2026-10-24 dom vs Luzern 2-1",
+   "2026-10-10 dom vs Thun 4-2",
+   "2026-09-13 dom vs Vaduz 2-1",
+   "2026-09-01 dom vs Young Boys 2-4"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 12,
+  "GA": 10,
+  "o15": 5,
+  "o25": 5,
+  "o35": 5,
+  "u25": 0,
+  "u35": 0,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NDVVV",
+  "matches": [
+   "2026-11-29 ext vs Luzern 2-2",
+   "2026-11-08 ext vs St. Gallen 0-5",
+   "2026-10-25 ext vs Thun 3-2",
+   "2026-09-20 ext vs Lausanne Sport 4-0",
+   "2026-09-06 ext vs Basel 3-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 5,
+  "L": 1,
+  "GF": 22,
+  "GA": 18,
+  "o15": 9,
+  "o25": 8,
+  "o35": 6,
+  "u25": 2,
+  "u35": 4,
+  "btts": 9,
+  "bttsNo": 1,
+  "seq": "NNNVVVNVND",
+  "matches": [
+   "2026-11-28 ext vs Vaduz 2-2",
+   "2026-11-22 dom vs St. Gallen 2-2",
+   "2026-11-08 ext vs Servette 0-0",
+   "2026-11-01 ext vs Young Boys 5-3",
+   "2026-10-24 dom vs Luzern 2-1",
+   "2026-10-10 dom vs Thun 4-2",
+   "2026-09-19 ext vs Sion 1-1",
+   "2026-09-13 dom vs Vaduz 2-1",
+   "2026-09-05 ext vs Grasshopper 2-2",
+   "2026-09-01 dom vs Young Boys 2-4"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 2,
+  "L": 1,
+  "GF": 26,
+  "GA": 15,
+  "o15": 10,
+  "o25": 10,
+  "o35": 8,
+  "u25": 0,
+  "u35": 2,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NVDVVVVVNV",
+  "matches": [
+   "2026-11-29 ext vs Luzern 2-2",
+   "2026-11-21 dom vs Grasshopper 2-1",
+   "2026-11-08 ext vs St. Gallen 0-5",
+   "2026-11-01 dom vs Basel 2-1",
+   "2026-10-25 ext vs Thun 3-2",
+   "2026-10-10 dom vs Luzern 4-0",
+   "2026-09-20 ext vs Lausanne Sport 4-0",
+   "2026-09-16 dom vs St. Gallen 4-1",
+   "2026-09-12 dom vs Young Boys 2-2",
+   "2026-09-06 ext vs Basel 3-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 0,
+  "awayW": 4,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 0,
+  "bttsNo": 5,
+  "matches": [
+   "2026-08-09 Lugano vs Zürich 0-5 (score ext de l'équipe qui reçoit)",
+   "2026-04-11 Zürich vs Lugano 0-1 (score dom de l'équipe qui reçoit)",
+   "2025-12-17 Zürich vs Lugano 0-1 (score dom de l'équipe qui reçoit)",
+   "2025-10-18 Lugano vs Zürich 0-1 (score ext de l'équipe qui reçoit)",
+   "2025-03-02 Lugano vs Zürich 3-0 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "13775": {
+   "position": 1,
+   "points": 38,
+   "played": 15,
+   "home": {
+    "P": 8,
+    "W": 7,
+    "D": 1,
+    "L": 0,
+    "GF": 22,
+    "GA": 6
+   },
+   "away": {
+    "P": 7,
+    "W": 5,
+    "D": 1,
+    "L": 1,
+    "GF": 18,
+    "GA": 12
+   },
+   "nTeams": 12
+  },
+  "389": {
+   "position": 5,
+   "points": 23,
+   "played": 15,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 1,
+    "L": 2,
+    "GF": 15,
+    "GA": 13
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 4,
+    "L": 2,
+    "GF": 14,
+    "GA": 17
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 1484229,
+   "name": "Chris Kablan",
+   "teamId": 389,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-09-01",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 44,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 64296,
+   "name": "Hannes Delcroix",
+   "teamId": 13775,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-06",
+   "until": null,
+   "lineups": 8,
+   "goals": 3,
+   "assists": 2,
+   "minutes": 688,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 15 matchs) ; 3 buts + 2 passes déc."
+  },
+  {
+   "playerId": 37723745,
+   "name": "Neil Volken",
+   "teamId": 389,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-18",
+   "until": null,
+   "lineups": 6,
+   "goals": null,
+   "assists": null,
+   "minutes": 512,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 23233053,
+   "name": "Bledian Krasniqi",
+   "teamId": 389,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-18",
+   "until": null,
+   "lineups": 10,
+   "goals": 2,
+   "assists": 1,
+   "minutes": 759,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 15 matchs)"
+  }
+ ],
+ "congestion": {
+  "Zürich": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Lugano": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "footystats": {
+  "home": {
+   "team": "Grasshopper Club Zürich",
+   "home": {
+    "seq": "LLDDW",
+    "ppg": 1.13
+   },
+   "away": {
+    "seq": "LWLDL",
+    "ppg": 0.71
+   },
+   "pos": "10 /12"
+  },
+  "away": {
+   "team": "FC Lugano",
+   "home": {
+    "seq": "DWWWW",
+    "ppg": 2.75
+   },
+   "away": {
+    "seq": "WWWLD",
+    "ppg": 2.29
+   },
+   "pos": "1 /12"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Zürich seulement 3/5 victoires à domicile (NVVVD)",
+    "✘ Lugano a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Zürich (1V-0N-4D)",
+    "✘ Zürich 5e, moins bien classé que Lugano (1e)",
+    "✘ absent(s) clé(s) chez Zürich : Bledian Krasniqi (titulaire régulier (10 titularisations / 15 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Lugano seulement 3/5 victoires à l'extérieur (NDVVV)",
+    "✘ Zürich a gagné 3/5 à domicile",
+    "✔ H2H 4V-0N-1D pour Lugano",
+    "✔ Lugano 1e contre 5e",
+    "✘ absent(s) clé(s) chez Lugano : Hannes Delcroix (titulaire régulier (8 titularisations / 15 matchs) ; 3 buts + 2 passes déc.)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Zürich 1 défaite(s) sur 5 à domicile (NVVVD)",
+    "✘ Lugano 3/5 victoires à l'extérieur",
+    "✘ H2H Lugano 4 victoires sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Lugano 1 défaite(s) sur 5 à l'extérieur (NDVVV)",
+    "✘ Zürich 3/5 victoires à domicile",
+    "✔ H2H Zürich 1 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Zürich 1/5 dom, Lugano 1/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Zürich à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Lugano à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 5/5 matchs de Zürich à domicile",
+    "✔ +2,5 buts : 5/5 matchs de Lugano à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Zürich à domicile",
+    "✔ +3,5 buts : 5/5 matchs de Lugano à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 0/5 matchs de Zürich à domicile",
+    "✘ -2,5 buts : seulement 0/5 matchs de Lugano à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Zürich à domicile",
+    "✘ -3,5 buts : seulement 0/5 matchs de Lugano à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 5/5 matchs de Zürich à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Lugano à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de Zürich à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Lugano à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19719941",
+ "summary": "2026-12-05 20:30 · Super League · Zürich – Lugano (fixture SportMonks 19719941)\n  Zürich à domicile (5 derniers) : 3V-1N-1D, buts 12-10 (NVVVD)\n  Lugano à l'extérieur (5 derniers) : 3V-1N-1D, buts 12-10 (NDVVV)\n  10 derniers toutes venues : Zürich 4V-5N-1D, buts 22-18 (NNNVVVNVND) | Lugano 7V-2N-1D, buts 26-15 (NVDVVVVVNV)\n  H2H 5 derniers (SportMonks head-to-head) : 1V Zürich / 0N / 4V Lugano — 2026-08-09 Lugano vs Zürich 0-5 (score ext de l'équipe qui reçoit) | 2026-04-11 Zürich vs Lugano 0-1 (score dom de l'équipe qui reçoit) | 2025-12-17 Zürich vs Lugano 0-1 (score dom de l'équipe qui reçoit) | 2025-10-18 Lugano vs Zürich 0-1 (score ext de l'équipe qui reçoit) | 2025-03-02 Lugano vs Zürich 3-0 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Zürich 5e (23 pts) | Lugano 1e (38 pts)\n  Absents clés (SportMonks) : Hannes Delcroix (ext), Bledian Krasniqi (dom)\n  footystats : Grasshopper Club Zürich dom LLDDW (PPG 1.13) | FC Lugano ext WWWLD (PPG 2.29)"
+}

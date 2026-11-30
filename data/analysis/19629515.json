@@ -1,0 +1,397 @@
+{
+ "fixtureId": 19629515,
+ "date": "2026-12-06",
+ "time": "19:15",
+ "league": "Eliteserien",
+ "leagueId": 444,
+ "home": "HamKam",
+ "away": "Sandefjord",
+ "homeId": 8661,
+ "awayId": 617,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 4,
+  "GA": 10,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "NVDDD",
+  "matches": [
+   "2026-11-21 dom vs Fredrikstad 0-0",
+   "2026-11-08 dom vs Sarpsborg 08 3-0",
+   "2026-10-24 dom vs Rosenborg 0-3",
+   "2026-10-17 dom vs Bodø / Glimt 0-2",
+   "2026-09-13 dom vs Molde 1-5"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 9,
+  "GA": 10,
+  "o15": 4,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NVDND",
+  "matches": [
+   "2026-11-22 ext vs Kristiansund 2-2",
+   "2026-10-31 ext vs Aalesund 4-3",
+   "2026-10-25 ext vs Start 0-1",
+   "2026-10-10 ext vs Rosenborg 1-1",
+   "2026-09-14 ext vs Bodø / Glimt 2-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 12,
+  "GA": 23,
+  "o15": 9,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DNVNDDVDDD",
+  "matches": [
+   "2026-11-30 ext vs Lillestrøm 0-2",
+   "2026-11-21 dom vs Fredrikstad 0-0",
+   "2026-11-08 dom vs Sarpsborg 08 3-0",
+   "2026-11-01 ext vs KFUM 2-2",
+   "2026-10-24 dom vs Rosenborg 0-3",
+   "2026-10-17 dom vs Bodø / Glimt 0-2",
+   "2026-10-11 ext vs Start 4-2",
+   "2026-09-20 ext vs Tromsø 2-3",
+   "2026-09-13 dom vs Molde 1-5",
+   "2026-09-05 ext vs Rosenborg 0-4"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 5,
+  "L": 3,
+  "GF": 20,
+  "GA": 20,
+  "o15": 9,
+  "o25": 6,
+  "o35": 5,
+  "u25": 4,
+  "u35": 5,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NNNVDDNVDN",
+  "matches": [
+   "2026-11-29 dom vs Tromsø 2-2",
+   "2026-11-22 ext vs Kristiansund 2-2",
+   "2026-11-08 dom vs Molde 5-5",
+   "2026-10-31 ext vs Aalesund 4-3",
+   "2026-10-25 ext vs Start 0-1",
+   "2026-10-18 dom vs Lillestrøm 0-2",
+   "2026-10-10 ext vs Rosenborg 1-1",
+   "2026-09-20 dom vs Start 3-0",
+   "2026-09-14 ext vs Bodø / Glimt 2-3",
+   "2026-09-04 dom vs Viking 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 2,
+  "awayW": 1,
+  "o15": 5,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-07-12 Sandefjord vs HamKam 2-2 (score ext de l'équipe qui reçoit)",
+   "2025-11-02 HamKam vs Sandefjord 3-1 (score dom de l'équipe qui reçoit)",
+   "2025-04-27 Sandefjord vs HamKam 0-2 (score ext de l'équipe qui reçoit)",
+   "2024-09-01 HamKam vs Sandefjord 1-1 (score dom de l'équipe qui reçoit)",
+   "2024-06-27 Sandefjord vs HamKam 2-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "8661": {
+   "position": 11,
+   "points": 31,
+   "played": 28,
+   "home": {
+    "P": 14,
+    "W": 6,
+    "D": 3,
+    "L": 5,
+    "GF": 20,
+    "GA": 24
+   },
+   "away": {
+    "P": 14,
+    "W": 2,
+    "D": 4,
+    "L": 8,
+    "GF": 18,
+    "GA": 31
+   },
+   "nTeams": 16
+  },
+  "617": {
+   "position": 13,
+   "points": 30,
+   "played": 28,
+   "home": {
+    "P": 14,
+    "W": 3,
+    "D": 7,
+    "L": 4,
+    "GF": 17,
+    "GA": 19
+   },
+   "away": {
+    "P": 14,
+    "W": 4,
+    "D": 2,
+    "L": 8,
+    "GF": 18,
+    "GA": 24
+   },
+   "nTeams": 16
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37539290,
+   "name": "Devon Koswal",
+   "teamId": 617,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-07-20",
+   "until": "2026-12-31",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 16228771,
+   "name": "Marcus Melchior",
+   "teamId": 617,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-08-01",
+   "until": "2026-12-31",
+   "lineups": 9,
+   "goals": null,
+   "assists": null,
+   "minutes": 711,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37544319,
+   "name": "Nikolaj Möller",
+   "teamId": 617,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-07-29",
+   "until": null,
+   "lineups": 14,
+   "goals": 3,
+   "assists": null,
+   "minutes": 1066,
+   "key": true,
+   "keyReason": "titulaire régulier (14 titularisations / 28 matchs)"
+  },
+  {
+   "playerId": 37609539,
+   "name": "Filip Loftesnes-Bjune",
+   "teamId": 617,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-04-14",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 24,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1497301,
+   "name": "M. Johnsgård",
+   "teamId": 8661,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-10-04",
+   "until": null,
+   "lineups": 7,
+   "goals": 2,
+   "assists": 1,
+   "minutes": 873,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "HamKam": {
+   "prev": "2026-11-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Sandefjord": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "Sandefjord Fotball",
+   "home": {
+    "seq": "DWLDD",
+    "ppg": 1.14
+   },
+   "away": {
+    "seq": "LDLWD",
+    "ppg": 1.0
+   },
+   "pos": "13 /16"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ HamKam seulement 1/5 victoires à domicile (NVDDD)",
+    "✔ Sandefjord 1/5 victoires à l'extérieur",
+    "✔ H2H 2V-2N-1D pour HamKam",
+    "✔ HamKam 11e contre 13e",
+    "✔ aucun absent clé chez HamKam"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Sandefjord seulement 1/5 victoires à l'extérieur (NVDND)",
+    "✔ HamKam 1/5 victoires à domicile",
+    "✘ H2H négatif pour Sandefjord (1V-2N-2D)",
+    "✘ Sandefjord 13e, moins bien classé que HamKam (11e)",
+    "✘ absent(s) clé(s) chez Sandefjord : Nikolaj Möller (titulaire régulier (14 titularisations / 28 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ HamKam 3 défaites sur 5 à domicile (NVDDD)",
+    "✔ Sandefjord 1/5 victoires à l'extérieur",
+    "✔ H2H Sandefjord 1 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Sandefjord 2 défaites sur 5 à l'extérieur (NVDND)",
+    "✔ HamKam 1/5 victoires à domicile",
+    "✔ H2H HamKam 2 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (HamKam 1/5, Sandefjord 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de HamKam à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Sandefjord à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de HamKam à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Sandefjord à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de HamKam à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de Sandefjord à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de HamKam à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Sandefjord à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de HamKam à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de Sandefjord à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de HamKam à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Sandefjord à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de HamKam à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Sandefjord à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19629515",
+ "summary": "2026-12-06 19:15 · Eliteserien · HamKam – Sandefjord (fixture SportMonks 19629515)\n  HamKam à domicile (5 derniers) : 1V-1N-3D, buts 4-10 (NVDDD)\n  Sandefjord à l'extérieur (5 derniers) : 1V-2N-2D, buts 9-10 (NVDND)\n  10 derniers toutes venues : HamKam 2V-2N-6D, buts 12-23 (DNVNDDVDDD) | Sandefjord 2V-5N-3D, buts 20-20 (NNNVDDNVDN)\n  H2H 5 derniers (SportMonks head-to-head) : 2V HamKam / 2N / 1V Sandefjord — 2026-07-12 Sandefjord vs HamKam 2-2 (score ext de l'équipe qui reçoit) | 2025-11-02 HamKam vs Sandefjord 3-1 (score dom de l'équipe qui reçoit) | 2025-04-27 Sandefjord vs HamKam 0-2 (score ext de l'équipe qui reçoit) | 2024-09-01 HamKam vs Sandefjord 1-1 (score dom de l'équipe qui reçoit) | 2024-06-27 Sandefjord vs HamKam 2-1 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : HamKam 11e (31 pts) | Sandefjord 13e (30 pts)\n  Absents clés (SportMonks) : Nikolaj Möller (ext)"
+}

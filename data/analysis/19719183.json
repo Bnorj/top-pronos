@@ -1,0 +1,380 @@
+{
+ "fixtureId": 19719183,
+ "date": "2026-12-06",
+ "time": "06:00",
+ "league": "J1 League",
+ "leagueId": 968,
+ "home": "Sanfrecce Hiroshima",
+ "away": "Vissel Kobe",
+ "homeId": 14738,
+ "awayId": 3867,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 18,
+  "GA": 3,
+  "o15": 5,
+  "o25": 5,
+  "o35": 3,
+  "u25": 0,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NVVVV",
+  "matches": [
+   "2026-11-21 dom vs Yokohama F. Marinos 2-2",
+   "2026-10-24 dom vs Shimizu S-Pulse 4-0",
+   "2026-10-17 dom vs Kyoto Sanga 3-0",
+   "2026-09-12 dom vs Cerezo Osaka 6-1",
+   "2026-09-02 dom vs Nagoya Grampus 3-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 9,
+  "GA": 6,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVDVV",
+  "matches": [
+   "2026-10-21 ext vs Kawasaki Frontale 1-2",
+   "2026-10-18 ext vs Fagiano Okayama 3-0",
+   "2026-10-09 ext vs Kashiwa Reysol 2-4",
+   "2026-09-20 ext vs Gamba Osaka 1-0",
+   "2026-09-02 ext vs Tokyo Verdy 2-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 18,
+  "GA": 11,
+  "o15": 8,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "DNNNVVDVVV",
+  "matches": [
+   "2026-11-28 ext vs Kashiwa Reysol 1-3",
+   "2026-11-25 ext vs FC Tokyo 2-2",
+   "2026-11-21 dom vs Yokohama F. Marinos 2-2",
+   "2026-11-08 ext vs Machida Zelvia 0-0",
+   "2026-10-31 ext vs Mito Hollyhock 3-0",
+   "2026-10-24 dom vs Shimizu S-Pulse 4-0",
+   "2026-10-21 ext vs V-Varen Nagasaki 0-4",
+   "2026-10-17 dom vs Kyoto Sanga 3-0",
+   "2026-10-11 ext vs Tokyo Verdy 2-0",
+   "2026-09-19 ext vs Avispa Fukuoka 1-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 18,
+  "GA": 13,
+  "o15": 8,
+  "o25": 8,
+  "o35": 4,
+  "u25": 2,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VDNVNDVDVV",
+  "matches": [
+   "2026-11-28 dom vs JEF United 3-1",
+   "2026-11-20 dom vs Mito Hollyhock 1-2",
+   "2026-11-08 dom vs Urawa Reds 2-2",
+   "2026-10-31 dom vs Nagoya Grampus 3-1",
+   "2026-10-24 dom vs Machida Zelvia 0-0",
+   "2026-10-21 ext vs Kawasaki Frontale 1-2",
+   "2026-10-18 ext vs Fagiano Okayama 3-0",
+   "2026-10-09 ext vs Kashiwa Reysol 2-4",
+   "2026-09-20 ext vs Gamba Osaka 1-0",
+   "2026-09-11 dom vs Kashima Antlers 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 0,
+  "D": 1,
+  "awayW": 3,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2025-08-20 Sanfrecce Hiroshima vs Vissel Kobe 0-1 (score dom de l'équipe qui reçoit)",
+   "2025-07-02 Vissel Kobe vs Sanfrecce Hiroshima 0-1 (score ext de l'équipe qui reçoit)",
+   "2024-07-05 Sanfrecce Hiroshima vs Vissel Kobe 1-3 (score dom de l'équipe qui reçoit)",
+   "2024-03-16 Vissel Kobe vs Sanfrecce Hiroshima 0-0 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "14738": {
+   "position": 4,
+   "points": 32,
+   "played": 17,
+   "home": {
+    "P": 7,
+    "W": 5,
+    "D": 2,
+    "L": 0,
+    "GF": 22,
+    "GA": 4
+   },
+   "away": {
+    "P": 10,
+    "W": 4,
+    "D": 3,
+    "L": 3,
+    "GF": 15,
+    "GA": 13
+   },
+   "nTeams": 20
+  },
+  "3867": {
+   "position": 5,
+   "points": 30,
+   "played": 16,
+   "home": {
+    "P": 9,
+    "W": 5,
+    "D": 3,
+    "L": 1,
+    "GF": 17,
+    "GA": 10
+   },
+   "away": {
+    "P": 7,
+    "W": 4,
+    "D": 0,
+    "L": 3,
+    "GF": 10,
+    "GA": 7
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37647026,
+   "name": "Niina Tominaga",
+   "teamId": 3867,
+   "category": "injury",
+   "reason": "Patellar Tendon Rupture",
+   "since": "2026-04-01",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 309368,
+   "name": "Takahiro Ogihara",
+   "teamId": 3867,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-04-30",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 5666482,
+   "name": "Taichi Yamasaki",
+   "teamId": 14738,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-08-26",
+   "until": "2027-06-26",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 13,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37429209,
+   "name": "Mutsuki Kato",
+   "teamId": 14738,
+   "category": "injury",
+   "reason": "Knee Medial Ligament Tear",
+   "since": "2026-10-24",
+   "until": null,
+   "lineups": 10,
+   "goals": 3,
+   "assists": 3,
+   "minutes": 760,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 17 matchs) ; 3 buts + 3 passes déc."
+  },
+  {
+   "playerId": 11323009,
+   "name": "Takumu Kawamura",
+   "teamId": 14738,
+   "category": "injury",
+   "reason": "Knee Medial Ligament Tear",
+   "since": "2026-10-24",
+   "until": null,
+   "lineups": 2,
+   "goals": 1,
+   "assists": null,
+   "minutes": 250,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Sanfrecce Hiroshima": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Vissel Kobe": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Sanfrecce Hiroshima 4/5 victoires à domicile (NVVVV)",
+    "✘ Vissel Kobe a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Sanfrecce Hiroshima (0V-1N-3D)",
+    "✔ Sanfrecce Hiroshima 4e contre 5e",
+    "✘ absent(s) clé(s) chez Sanfrecce Hiroshima : Mutsuki Kato (titulaire régulier (10 titularisations / 17 matchs) ; 3 buts + 3 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Vissel Kobe seulement 3/5 victoires à l'extérieur (DVDVV)",
+    "✘ Sanfrecce Hiroshima a gagné 4/5 à domicile",
+    "✔ H2H 3V-1N-0D pour Vissel Kobe",
+    "✘ Vissel Kobe 5e, moins bien classé que Sanfrecce Hiroshima (4e)",
+    "✔ aucun absent clé chez Vissel Kobe"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Sanfrecce Hiroshima 0 défaite(s) sur 5 à domicile (NVVVV)",
+    "✘ Vissel Kobe 3/5 victoires à l'extérieur",
+    "✘ H2H Vissel Kobe 3 victoires sur 4"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Vissel Kobe 2 défaites sur 5 à l'extérieur (DVDVV)",
+    "✘ Sanfrecce Hiroshima 4/5 victoires à domicile",
+    "✔ H2H Sanfrecce Hiroshima 0 victoire(s) sur 4"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Sanfrecce Hiroshima 1/5 dom, Vissel Kobe 0/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Sanfrecce Hiroshima à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Vissel Kobe à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 5/5 matchs de Sanfrecce Hiroshima à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Vissel Kobe à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Sanfrecce Hiroshima à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Vissel Kobe à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 0/5 matchs de Sanfrecce Hiroshima à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Vissel Kobe à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Sanfrecce Hiroshima à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Vissel Kobe à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Sanfrecce Hiroshima à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Vissel Kobe à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Sanfrecce Hiroshima à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Vissel Kobe à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19719183",
+ "summary": "2026-12-06 06:00 · J1 League · Sanfrecce Hiroshima – Vissel Kobe (fixture SportMonks 19719183)\n  Sanfrecce Hiroshima à domicile (5 derniers) : 4V-1N-0D, buts 18-3 (NVVVV)\n  Vissel Kobe à l'extérieur (5 derniers) : 3V-0N-2D, buts 9-6 (DVDVV)\n  10 derniers toutes venues : Sanfrecce Hiroshima 5V-3N-2D, buts 18-11 (DNNNVVDVVV) | Vissel Kobe 5V-2N-3D, buts 18-13 (VDNVNDVDVV)\n  H2H 4 derniers (SportMonks head-to-head) : 0V Sanfrecce Hiroshima / 1N / 3V Vissel Kobe — 2025-08-20 Sanfrecce Hiroshima vs Vissel Kobe 0-1 (score dom de l'équipe qui reçoit) | 2025-07-02 Vissel Kobe vs Sanfrecce Hiroshima 0-1 (score ext de l'équipe qui reçoit) | 2024-07-05 Sanfrecce Hiroshima vs Vissel Kobe 1-3 (score dom de l'équipe qui reçoit) | 2024-03-16 Vissel Kobe vs Sanfrecce Hiroshima 0-0 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Sanfrecce Hiroshima 4e (32 pts) | Vissel Kobe 5e (30 pts)\n  Absents clés (SportMonks) : Mutsuki Kato (dom)"
+}

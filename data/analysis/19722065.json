@@ -1,0 +1,515 @@
+{
+ "fixtureId": 19722065,
+ "date": "2026-12-05",
+ "time": "18:30",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Nottingham Forest",
+ "away": "Brighton & Hove Albion",
+ "homeId": 63,
+ "awayId": 78,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 6,
+  "GA": 5,
+  "o15": 2,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVDDN",
+  "matches": [
+   "2026-11-27 dom vs Chelsea 3-2",
+   "2026-11-07 dom vs Manchester City 3-1",
+   "2026-10-18 dom vs Arsenal 0-1",
+   "2026-09-19 dom vs Coventry City 0-1",
+   "2026-09-05 dom vs Tottenham Hotspur 0-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 8,
+  "GA": 4,
+  "o15": 4,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 0,
+  "bttsNo": 5,
+  "seq": "DVDVV",
+  "matches": [
+   "2026-11-22 ext vs Hull City 0-2",
+   "2026-10-31 ext vs Manchester City 1-0",
+   "2026-10-25 ext vs Liverpool 0-2",
+   "2026-10-10 ext vs Sunderland 2-0",
+   "2026-09-13 ext vs Coventry City 5-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 2,
+  "L": 5,
+  "GF": 10,
+  "GA": 14,
+  "o15": 7,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDVDNDDDVN",
+  "matches": [
+   "2026-11-27 dom vs Chelsea 3-2",
+   "2026-11-21 ext vs AFC Bournemouth 0-2",
+   "2026-11-07 dom vs Manchester City 3-1",
+   "2026-10-31 ext vs Brentford 0-2",
+   "2026-10-23 ext vs Ipswich Town 1-1",
+   "2026-10-18 dom vs Arsenal 0-1",
+   "2026-10-11 ext vs Crystal Palace 1-3",
+   "2026-09-19 dom vs Coventry City 0-1",
+   "2026-09-12 ext vs Aston Villa 2-1",
+   "2026-09-05 dom vs Tottenham Hotspur 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 1,
+  "L": 3,
+  "GF": 19,
+  "GA": 6,
+  "o15": 8,
+  "o25": 3,
+  "o35": 2,
+  "u25": 7,
+  "u35": 8,
+  "btts": 1,
+  "bttsNo": 9,
+  "seq": "DDVVDVVVVN",
+  "matches": [
+   "2026-11-29 dom vs Newcastle United 0-1",
+   "2026-11-22 ext vs Hull City 0-2",
+   "2026-11-08 dom vs Brentford 2-0",
+   "2026-10-31 ext vs Manchester City 1-0",
+   "2026-10-25 ext vs Liverpool 0-2",
+   "2026-10-18 dom vs Crystal Palace 5-0",
+   "2026-10-10 ext vs Sunderland 2-0",
+   "2026-09-19 dom vs Arsenal 3-0",
+   "2026-09-13 ext vs Coventry City 5-0",
+   "2026-09-05 dom vs Leeds United 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 2,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-03-01 Brighton & Hove Albion vs Nottingham Forest 1-2 (score ext de l'équipe qui reçoit)",
+   "2025-11-30 Nottingham Forest vs Brighton & Hove Albion 0-2 (score dom de l'équipe qui reçoit)",
+   "2025-03-29 Brighton & Hove Albion vs Nottingham Forest 0-0 (score ext de l'équipe qui reçoit)",
+   "2025-02-01 Nottingham Forest vs Brighton & Hove Albion 7-0 (score dom de l'équipe qui reçoit)",
+   "2024-09-22 Brighton & Hove Albion vs Nottingham Forest 2-2 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "78": {
+   "position": 3,
+   "points": 22,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 4,
+    "D": 1,
+    "L": 1,
+    "GF": 15,
+    "GA": 2
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 0,
+    "L": 3,
+    "GF": 11,
+    "GA": 8
+   },
+   "nTeams": 20
+  },
+  "63": {
+   "position": 14,
+   "points": 12,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 6,
+    "GA": 6
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 2,
+    "L": 3,
+    "GF": 6,
+    "GA": 11
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 335653,
+   "name": "Nicolás Domínguez",
+   "teamId": 63,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-05",
+   "until": "2027-01-02",
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 75,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37530791,
+   "name": "Jaouen Hadjam",
+   "teamId": 78,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-21",
+   "until": null,
+   "lineups": null,
+   "goals": 1,
+   "assists": null,
+   "minutes": 37,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37682332,
+   "name": "Malick Yalcouyé",
+   "teamId": 78,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-11-21",
+   "until": null,
+   "lineups": 3,
+   "goals": 2,
+   "assists": null,
+   "minutes": 324,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Nottingham Forest": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Brighton & Hove Albion": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Nottingham Forest",
+   "P": 6,
+   "W": 2,
+   "D": 1,
+   "L": 3,
+   "GF": 6,
+   "GA": 6
+  },
+  "awayAway": {
+   "team": "Brighton",
+   "P": 6,
+   "W": 3,
+   "D": 0,
+   "L": 3,
+   "GF": 11,
+   "GA": 8
+  },
+  "h2hList": [
+   {
+    "date": "1/3/26",
+    "match": "Brighton 2–1 Nottingham Forest"
+   },
+   {
+    "date": "30/11/25",
+    "match": "Nottingham Forest 0–2 Brighton"
+   },
+   {
+    "date": "29/3/25",
+    "match": "Brighton 0–0 Nottingham Forest"
+   },
+   {
+    "date": "1/2/25",
+    "match": "Nottingham Forest 7–0 Brighton"
+   },
+   {
+    "date": "22/9/24",
+    "match": "Brighton 2–2 Nottingham Forest"
+   },
+   {
+    "date": "10/3/24",
+    "match": "Brighton 1–0 Nottingham Forest"
+   }
+  ],
+  "recent": {
+   "Nottingham Forest": [
+    {
+     "res": "W",
+     "date": "27/11/26",
+     "match": "Nottingham Forest 3–2 Chelsea"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Bournemouth 2–0 Nottingham Forest"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Nottingham Forest 3–1 Manchester City"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Brentford 2–0 Nottingham Forest"
+    },
+    {
+     "res": "D",
+     "date": "23/10/26",
+     "match": "Ipswich 1–1 Nottingham Forest"
+    }
+   ]
+  },
+  "absences": {
+   "Nottingham Forest": [
+    {
+     "player": "N. Savona",
+     "status": "absence · will miss the match"
+    }
+   ],
+   "Brighton": [
+    {
+     "player": "K. Mitoma",
+     "status": "hamstring injury · will miss the match"
+    },
+    {
+     "player": "Z. Yohanna",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "O. Azeez",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "E. Ferguson",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "S. Tzimas",
+     "status": "absence · will miss the match"
+    }
+   ]
+  }
+ },
+ "restDays": {
+  "Nottingham Forest": 8
+ },
+ "fsAbsences": {
+  "Nottingham Forest": [
+   {
+    "player": "N. Savona",
+    "status": "absence · will miss the match"
+   }
+  ],
+  "Brighton": [
+   {
+    "player": "K. Mitoma",
+    "status": "hamstring injury · will miss the match"
+   },
+   {
+    "player": "Z. Yohanna",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "O. Azeez",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "E. Ferguson",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "S. Tzimas",
+    "status": "absence · will miss the match"
+   }
+  ]
+ },
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "Brighton & Hove Albion FC",
+   "home": {
+    "seq": "DWWWL",
+    "ppg": 2.17
+   },
+   "away": {
+    "seq": "WWLWL",
+    "ppg": 1.5
+   },
+   "pos": "3 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Nottingham Forest seulement 2/5 victoires à domicile (VVDDN)",
+    "✘ Brighton & Hove Albion a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Nottingham Forest (1V-2N-2D)",
+    "✘ saison à domicile (football-stats) seulement 2V-1N-3D",
+    "✘ Nottingham Forest 14e, moins bien classé que Brighton & Hove Albion (3e)",
+    "✔ aucun absent clé chez Nottingham Forest"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Brighton & Hove Albion seulement 3/5 victoires à l'extérieur (DVDVV)",
+    "✘ Nottingham Forest a gagné 2/5 à domicile",
+    "✔ H2H 2V-2N-1D pour Brighton & Hove Albion",
+    "✔ saison à l'extérieur (football-stats) 3V-0N-3D",
+    "✔ Brighton & Hove Albion 3e contre 14e",
+    "✔ aucun absent clé chez Brighton & Hove Albion"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Nottingham Forest 2 défaites sur 5 à domicile (VVDDN)",
+    "✘ Brighton & Hove Albion 3/5 victoires à l'extérieur",
+    "✔ H2H Brighton & Hove Albion 2 victoire(s) sur 5",
+    "✘ saison à domicile (football-stats) 3 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Brighton & Hove Albion 2 défaites sur 5 à l'extérieur (DVDVV)",
+    "✔ Nottingham Forest 2/5 victoires à domicile",
+    "✔ H2H Nottingham Forest 1 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Nottingham Forest 1/5 dom, Brighton & Hove Albion 0/5 ext)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 2/5 matchs de Nottingham Forest à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Nottingham Forest à domicile",
+    "✘ +2,5 buts : seulement 1/5 matchs de Brighton & Hove Albion à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Nottingham Forest à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Brighton & Hove Albion à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Nottingham Forest à domicile",
+    "✔ -2,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Nottingham Forest à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Nottingham Forest à domicile",
+    "✘ les 2 marquent : seulement 0/5 matchs de Brighton & Hove Albion à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Nottingham Forest à domicile",
+    "✔ les 2 ne marquent pas : 5/5 matchs de Brighton & Hove Albion à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "nottingham-forest-brighton-2026-12-05",
+ "summary": "2026-12-05 18:30 · Premier League · Nottingham Forest – Brighton & Hove Albion (fixture SportMonks 19722065)\n  Nottingham Forest à domicile (5 derniers) : 2V-1N-2D, buts 6-5 (VVDDN)\n  Brighton & Hove Albion à l'extérieur (5 derniers) : 3V-0N-2D, buts 8-4 (DVDVV)\n  10 derniers toutes venues : Nottingham Forest 3V-2N-5D, buts 10-14 (VDVDNDDDVN) | Brighton & Hove Albion 6V-1N-3D, buts 19-6 (DDVVDVVVVN)\n  H2H 5 derniers (SportMonks head-to-head) : 1V Nottingham Forest / 2N / 2V Brighton & Hove Albion — 2026-03-01 Brighton & Hove Albion vs Nottingham Forest 1-2 (score ext de l'équipe qui reçoit) | 2025-11-30 Nottingham Forest vs Brighton & Hove Albion 0-2 (score dom de l'équipe qui reçoit) | 2025-03-29 Brighton & Hove Albion vs Nottingham Forest 0-0 (score ext de l'équipe qui reçoit) | 2025-02-01 Nottingham Forest vs Brighton & Hove Albion 7-0 (score dom de l'équipe qui reçoit) | 2024-09-22 Brighton & Hove Albion vs Nottingham Forest 2-2 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Nottingham Forest dom 2V-1N-3D 6-6 | Brighton & Hove Albion ext 3V-0N-3D 11-8\n  Classement SportMonks : Nottingham Forest 14e (12 pts) | Brighton & Hove Albion 3e (22 pts)\n  Absents clés (SportMonks) : aucun\n  Absents annoncés (football-stats) : Nottingham Forest : N. Savona (absent) | Brighton : K. Mitoma (absent), Z. Yohanna (absent), O. Azeez (absent), E. Ferguson (absent), S. Tzimas (absent)\n  Repos (jours depuis le dernier match, football-stats) : Nottingham Forest 8"
+}

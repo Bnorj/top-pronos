@@ -1,0 +1,438 @@
+{
+ "fixtureId": 19722727,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "Premiership",
+ "leagueId": 501,
+ "home": "Aberdeen",
+ "away": "Dundee United",
+ "homeId": 273,
+ "awayId": 282,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 5,
+  "GA": 7,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VDDVD",
+  "matches": [
+   "2026-11-28 dom vs Dundee 2-0",
+   "2026-11-07 dom vs Hibernian 0-4",
+   "2026-10-28 dom vs Falkirk 0-1",
+   "2026-10-17 dom vs St. Mirren 3-1",
+   "2026-10-11 dom vs St. Johnstone 0-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 10,
+  "GA": 6,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VNNVD",
+  "matches": [
+   "2026-11-21 ext vs Hibernian 4-0",
+   "2026-10-28 ext vs Celtic 2-2",
+   "2026-10-17 ext vs St. Johnstone 1-1",
+   "2026-09-19 ext vs St. Mirren 3-0",
+   "2026-09-02 ext vs Motherwell 0-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 1,
+  "L": 5,
+  "GF": 18,
+  "GA": 16,
+  "o15": 8,
+  "o25": 6,
+  "o35": 6,
+  "u25": 4,
+  "u35": 4,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDVDDDVDNV",
+  "matches": [
+   "2026-11-28 dom vs Dundee 2-0",
+   "2026-11-24 ext vs Rangers 2-3",
+   "2026-11-21 ext vs Kilmarnock 4-2",
+   "2026-11-07 dom vs Hibernian 0-4",
+   "2026-10-28 dom vs Falkirk 0-1",
+   "2026-10-24 ext vs Dundee United 2-3",
+   "2026-10-17 dom vs St. Mirren 3-1",
+   "2026-10-11 dom vs St. Johnstone 0-1",
+   "2026-09-19 ext vs Hibernian 1-1",
+   "2026-09-15 ext vs Motherwell 4-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 4,
+  "L": 2,
+  "GF": 18,
+  "GA": 17,
+  "o15": 9,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DVNNVNVVND",
+  "matches": [
+   "2026-11-28 dom vs St. Johnstone 2-7",
+   "2026-11-21 ext vs Hibernian 4-0",
+   "2026-11-07 dom vs Motherwell 1-1",
+   "2026-10-28 ext vs Celtic 2-2",
+   "2026-10-24 dom vs Aberdeen 3-2",
+   "2026-10-17 ext vs St. Johnstone 1-1",
+   "2026-10-10 dom vs Hibernian 1-0",
+   "2026-09-19 ext vs St. Mirren 3-0",
+   "2026-09-05 dom vs Falkirk 1-1",
+   "2026-09-02 ext vs Motherwell 0-3"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 2,
+  "o15": 4,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-10-24 Dundee United vs Aberdeen 2-3 (score ext de l'équipe qui reçoit)",
+   "2026-05-09 Aberdeen vs Dundee United 2-0 (score dom de l'équipe qui reçoit)",
+   "2026-02-24 Dundee United vs Aberdeen 0-0 (score ext de l'équipe qui reçoit)",
+   "2025-12-27 Aberdeen vs Dundee United 1-1 (score dom de l'équipe qui reçoit)",
+   "2025-09-23 Dundee United vs Aberdeen 0-2 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "282": {
+   "position": 6,
+   "points": 20,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 2,
+    "D": 3,
+    "L": 2,
+    "GF": 9,
+    "GA": 14
+   },
+   "away": {
+    "P": 7,
+    "W": 3,
+    "D": 2,
+    "L": 2,
+    "GF": 14,
+    "GA": 10
+   },
+   "nTeams": 12
+  },
+  "273": {
+   "position": 7,
+   "points": 17,
+   "played": 15,
+   "home": {
+    "P": 8,
+    "W": 3,
+    "D": 1,
+    "L": 4,
+    "GF": 7,
+    "GA": 9
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 1,
+    "L": 4,
+    "GF": 13,
+    "GA": 14
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 455498,
+   "name": "Will Ferry",
+   "teamId": 282,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-10-01",
+   "until": null,
+   "lineups": 5,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 441,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Aberdeen": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Dundee United": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Aberdeen",
+   "P": 8,
+   "W": 3,
+   "D": 1,
+   "L": 4,
+   "GF": 7,
+   "GA": 9
+  },
+  "awayAway": {
+   "team": "Dundee United",
+   "P": 7,
+   "W": 3,
+   "D": 2,
+   "L": 2,
+   "GF": 14,
+   "GA": 10
+  },
+  "h2hList": [
+   {
+    "date": "24/10/26",
+    "match": "Dundee United 3–2 Aberdeen"
+   },
+   {
+    "date": "9/5/26",
+    "match": "Aberdeen 2–0 Dundee United"
+   },
+   {
+    "date": "24/2/26",
+    "match": "Dundee United 0–0 Aberdeen"
+   },
+   {
+    "date": "27/12/25",
+    "match": "Aberdeen 1–1 Dundee United"
+   },
+   {
+    "date": "23/9/25",
+    "match": "Dundee United 2–0 Aberdeen"
+   },
+   {
+    "date": "17/5/25",
+    "match": "Dundee United 2–1 Aberdeen"
+   }
+  ],
+  "recent": {
+   "Aberdeen": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Aberdeen 2–0 Dundee"
+    },
+    {
+     "res": "L",
+     "date": "24/11/26",
+     "match": "Rangers 3–2 Aberdeen"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Kilmarnock 2–4 Aberdeen"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Aberdeen 0–4 Hibernian"
+    },
+    {
+     "res": "L",
+     "date": "28/10/26",
+     "match": "Aberdeen 0–1 Falkirk"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Aberdeen": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Aberdeen FC",
+   "home": {
+    "seq": "LWLLW",
+    "ppg": 1.25
+   },
+   "away": {
+    "seq": "WDLWL",
+    "ppg": 1.0
+   },
+   "pos": "7 /12"
+  },
+  "away": {
+   "team": "Dundee United FC",
+   "home": {
+    "seq": "DWWDL",
+    "ppg": 1.29
+   },
+   "away": {
+    "seq": "LWDDW",
+    "ppg": 1.57
+   },
+   "pos": "6 /12"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Aberdeen seulement 2/5 victoires à domicile (VDDVD)",
+    "✘ Dundee United a gagné 2/5 à l'extérieur",
+    "✘ H2H négatif pour Aberdeen (1V-2N-2D)",
+    "✘ saison à domicile (football-stats) seulement 3V-1N-4D",
+    "✘ Aberdeen 7e, moins bien classé que Dundee United (6e)",
+    "✔ aucun absent clé chez Aberdeen"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Dundee United seulement 2/5 victoires à l'extérieur (VNNVD)",
+    "✘ Aberdeen a gagné 2/5 à domicile",
+    "✔ H2H 2V-2N-1D pour Dundee United",
+    "✘ saison à l'extérieur (football-stats) seulement 3V-2N-2D",
+    "✔ Dundee United 6e contre 7e",
+    "✔ aucun absent clé chez Dundee United"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Aberdeen 3 défaites sur 5 à domicile (VDDVD)",
+    "✔ Dundee United 2/5 victoires à l'extérieur",
+    "✔ H2H Dundee United 2 victoire(s) sur 5",
+    "✘ saison à domicile (football-stats) 4 défaites/8"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Dundee United 1 défaite(s) sur 5 à l'extérieur (VNNVD)",
+    "✔ Aberdeen 2/5 victoires à domicile",
+    "✔ H2H Aberdeen 1 victoire(s) sur 5",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Aberdeen 0/5, Dundee United 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Aberdeen à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Dundee United à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Aberdeen à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Dundee United à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Aberdeen à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Dundee United à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Aberdeen à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Dundee United à l'extérieur",
+    "✔ H2H 4/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Aberdeen à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Dundee United à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Aberdeen à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Dundee United à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Aberdeen à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Dundee United à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "aberdeen-dundee-utd-2026-12-05",
+ "summary": "2026-12-05 16:00 · Premiership · Aberdeen – Dundee United (fixture SportMonks 19722727)\n  Aberdeen à domicile (5 derniers) : 2V-0N-3D, buts 5-7 (VDDVD)\n  Dundee United à l'extérieur (5 derniers) : 2V-2N-1D, buts 10-6 (VNNVD)\n  10 derniers toutes venues : Aberdeen 4V-1N-5D, buts 18-16 (VDVDDDVDNV) | Dundee United 4V-4N-2D, buts 18-17 (DVNNVNVVND)\n  H2H 5 derniers (SportMonks head-to-head) : 1V Aberdeen / 2N / 2V Dundee United — 2026-10-24 Dundee United vs Aberdeen 2-3 (score ext de l'équipe qui reçoit) | 2026-05-09 Aberdeen vs Dundee United 2-0 (score dom de l'équipe qui reçoit) | 2026-02-24 Dundee United vs Aberdeen 0-0 (score ext de l'équipe qui reçoit) | 2025-12-27 Aberdeen vs Dundee United 1-1 (score dom de l'équipe qui reçoit) | 2025-09-23 Dundee United vs Aberdeen 0-2 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Aberdeen dom 3V-1N-4D 7-9 | Dundee United ext 3V-2N-2D 14-10\n  Classement SportMonks : Aberdeen 7e (17 pts) | Dundee United 6e (20 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Aberdeen 7\n  footystats : Aberdeen FC dom LWLLW (PPG 1.25) | Dundee United FC ext LWDDW (PPG 1.57)"
+}

@@ -1,0 +1,558 @@
+{
+ "fixtureId": 19715528,
+ "date": "2026-12-05",
+ "time": "17:15",
+ "league": "Ligue 1",
+ "leagueId": 301,
+ "home": "LOSC Lille",
+ "away": "Auxerre",
+ "homeId": 690,
+ "awayId": 3682,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 5,
+  "GA": 2,
+  "o15": 2,
+  "o25": 0,
+  "o35": 0,
+  "u25": 5,
+  "u35": 5,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "DVNVV",
+  "matches": [
+   "2026-11-21 dom vs Olympique Lyonnais 0-1",
+   "2026-10-30 dom vs Lens 1-0",
+   "2026-10-17 dom vs Brest 1-1",
+   "2026-10-10 dom vs Le Havre 1-0",
+   "2026-09-13 dom vs Troyes 2-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 7,
+  "GA": 14,
+  "o15": 5,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "NDVDD",
+  "matches": [
+   "2026-11-21 ext vs Monaco 1-1",
+   "2026-11-01 ext vs Strasbourg 1-5",
+   "2026-10-18 ext vs Le Havre 3-1",
+   "2026-10-11 ext vs Rennes 1-4",
+   "2026-09-04 ext vs Olympique Lyonnais 1-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 11,
+  "GA": 8,
+  "o15": 6,
+  "o25": 3,
+  "o35": 0,
+  "u25": 7,
+  "u35": 10,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DDVVNNVDVV",
+  "matches": [
+   "2026-11-28 ext vs Le Mans 1-2",
+   "2026-11-21 dom vs Olympique Lyonnais 0-1",
+   "2026-11-08 ext vs Rennes 2-1",
+   "2026-10-30 dom vs Lens 1-0",
+   "2026-10-25 ext vs Monaco 1-1",
+   "2026-10-17 dom vs Brest 1-1",
+   "2026-10-10 dom vs Le Havre 1-0",
+   "2026-09-20 ext vs Nice 1-2",
+   "2026-09-13 dom vs Troyes 2-0",
+   "2026-09-03 ext vs Toulouse 1-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 2,
+  "L": 5,
+  "GF": 11,
+  "GA": 19,
+  "o15": 8,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DNDDNVDVVD",
+  "matches": [
+   "2026-11-29 dom vs Olympique Marseille 0-2",
+   "2026-11-21 ext vs Monaco 1-1",
+   "2026-11-07 dom vs Paris 0-1",
+   "2026-11-01 ext vs Strasbourg 1-5",
+   "2026-10-25 dom vs Le Mans 1-1",
+   "2026-10-18 ext vs Le Havre 3-1",
+   "2026-10-11 ext vs Rennes 1-4",
+   "2026-09-20 dom vs Brest 2-1",
+   "2026-09-12 dom vs Nice 1-0",
+   "2026-09-04 ext vs Olympique Lyonnais 1-3"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 1,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 2,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-05-17 LOSC Lille vs Auxerre 0-2 (score dom de l'équipe qui reçoit)",
+   "2025-12-14 Auxerre vs LOSC Lille 4-3 (score ext de l'équipe qui reçoit)",
+   "2025-04-20 LOSC Lille vs Auxerre 3-1 (score dom de l'équipe qui reçoit)",
+   "2025-01-10 Auxerre vs LOSC Lille 0-0 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "690": {
+   "position": 5,
+   "points": 21,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 2,
+    "L": 1,
+    "GF": 7,
+    "GA": 4
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 1,
+    "L": 2,
+    "GF": 8,
+    "GA": 6
+   },
+   "nTeams": 18
+  },
+  "3682": {
+   "position": 16,
+   "points": 11,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 5,
+    "GA": 8
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 1,
+    "L": 4,
+    "GF": 9,
+    "GA": 19
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37562510,
+   "name": "Hamza Igamane",
+   "teamId": 690,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-01-19",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37259630,
+   "name": "Bryan Okoh",
+   "teamId": 3682,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-05-13",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 129735,
+   "name": "Assane Dioussé",
+   "teamId": 3682,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-16",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37646962,
+   "name": "Tiago Santos",
+   "teamId": 690,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-10-12",
+   "until": null,
+   "lineups": 6,
+   "goals": 2,
+   "assists": null,
+   "minutes": 472,
+   "key": true,
+   "keyReason": "titulaire régulier (6 titularisations / 12 matchs)"
+  },
+  {
+   "playerId": 580971,
+   "name": "Danny Namaso",
+   "teamId": 3682,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-11-19",
+   "until": null,
+   "lineups": 10,
+   "goals": 3,
+   "assists": 3,
+   "minutes": 796,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 12 matchs) ; 3 buts + 3 passes déc."
+  },
+  {
+   "playerId": 23269646,
+   "name": "Tanguy Nianzou",
+   "teamId": 690,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-11-22",
+   "until": null,
+   "lineups": 5,
+   "goals": null,
+   "assists": 1,
+   "minutes": 388,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37374560,
+   "name": "Lamine Sy",
+   "teamId": 3682,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-11-25",
+   "until": null,
+   "lineups": 9,
+   "goals": 1,
+   "assists": null,
+   "minutes": 804,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 12 matchs)"
+  }
+ ],
+ "congestion": {
+  "LOSC Lille": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Auxerre": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Lille",
+   "P": 6,
+   "W": 3,
+   "D": 2,
+   "L": 1,
+   "GF": 7,
+   "GA": 4
+  },
+  "awayAway": {
+   "team": "Auxerre",
+   "P": 6,
+   "W": 1,
+   "D": 1,
+   "L": 4,
+   "GF": 9,
+   "GA": 19
+  },
+  "h2hList": [
+   {
+    "date": "17/5/26",
+    "match": "Lille 0–2 Auxerre"
+   },
+   {
+    "date": "14/12/25",
+    "match": "Auxerre 3–4 Lille"
+   },
+   {
+    "date": "20/4/25",
+    "match": "Lille 3–1 Auxerre"
+   },
+   {
+    "date": "10/1/25",
+    "match": "Auxerre 0–0 Lille"
+   },
+   {
+    "date": "22/4/23",
+    "match": "Auxerre 1–1 Lille"
+   },
+   {
+    "date": "7/8/22",
+    "match": "Lille 4–1 Auxerre"
+   }
+  ],
+  "recent": {
+   "Lille": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Le Mans 2–1 Lille"
+    },
+    {
+     "res": "W",
+     "date": "25/11/26",
+     "match": "Lille 2–1 Bayern München"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Lille 0–1 Lyon"
+    },
+    {
+     "res": "W",
+     "date": "8/11/26",
+     "match": "Rennes 1–2 Lille"
+    },
+    {
+     "res": "D",
+     "date": "3/11/26",
+     "match": "Bodø/Glimt 0–0 Lille"
+    }
+   ]
+  },
+  "absences": {
+   "Lille": [
+    {
+     "player": "A. Ueda",
+     "status": "foot injury · will miss the match"
+    },
+    {
+     "player": "Tiago Santos",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "H. Igamane",
+     "status": "absence · will miss the match"
+    }
+   ],
+   "Auxerre": [
+    {
+     "player": "B. Okoh",
+     "status": "absence · will miss the match"
+    }
+   ]
+  }
+ },
+ "restDays": {
+  "Lille": 7
+ },
+ "fsAbsences": {
+  "Lille": [
+   {
+    "player": "A. Ueda",
+    "status": "foot injury · will miss the match"
+   },
+   {
+    "player": "Tiago Santos",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "H. Igamane",
+    "status": "absence · will miss the match"
+   }
+  ],
+  "Auxerre": [
+   {
+    "player": "B. Okoh",
+    "status": "absence · will miss the match"
+   }
+  ]
+ },
+ "footystats": {
+  "home": {
+   "team": "Lille OSC Métropole",
+   "home": {
+    "seq": "WWDWL",
+    "ppg": 1.83
+   },
+   "away": {
+    "seq": "WLDWL",
+    "ppg": 1.67
+   },
+   "pos": "5 /18"
+  },
+  "away": null
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ LOSC Lille seulement 3/5 victoires à domicile (DVNVV)",
+    "✔ Auxerre 1/5 victoires à l'extérieur",
+    "✔ H2H 2V-1N-1D pour LOSC Lille",
+    "✔ saison à domicile (football-stats) 3V-2N-1D",
+    "✔ LOSC Lille 5e contre 16e",
+    "✘ absent(s) clé(s) chez LOSC Lille : Tiago Santos (titulaire régulier (6 titularisations / 12 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Auxerre seulement 1/5 victoires à l'extérieur (NDVDD)",
+    "✘ LOSC Lille a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Auxerre (1V-1N-2D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-1N-4D",
+    "✘ Auxerre 16e, moins bien classé que LOSC Lille (5e)",
+    "✘ absent(s) clé(s) chez Auxerre : Danny Namaso (titulaire régulier (10 titularisations / 12 matchs) ; 3 buts + 3 passes déc.), Lamine Sy (titulaire régulier (9 titularisations / 12 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ LOSC Lille 1 défaite(s) sur 5 à domicile (DVNVV)",
+    "✔ Auxerre 1/5 victoires à l'extérieur",
+    "✔ H2H Auxerre 1 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Auxerre 3 défaites sur 5 à l'extérieur (NDVDD)",
+    "✘ LOSC Lille 3/5 victoires à domicile",
+    "✔ H2H LOSC Lille 2 victoire(s) sur 4",
+    "✘ saison à l'extérieur (football-stats) 4 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (LOSC Lille 1/5 dom, Auxerre 1/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 2/5 matchs de LOSC Lille à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Auxerre à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 0/5 matchs de LOSC Lille à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Auxerre à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de LOSC Lille à domicile",
+    "✔ +3,5 buts : 4/5 matchs de Auxerre à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -2,5 buts : 5/5 matchs de LOSC Lille à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Auxerre à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de LOSC Lille à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de Auxerre à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de LOSC Lille à domicile",
+    "✔ les 2 marquent : 5/5 matchs de Auxerre à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de LOSC Lille à domicile",
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de Auxerre à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "lille-auxerre-2026-12-05",
+ "summary": "2026-12-05 17:15 · Ligue 1 · LOSC Lille – Auxerre (fixture SportMonks 19715528)\n  LOSC Lille à domicile (5 derniers) : 3V-1N-1D, buts 5-2 (DVNVV)\n  Auxerre à l'extérieur (5 derniers) : 1V-1N-3D, buts 7-14 (NDVDD)\n  10 derniers toutes venues : LOSC Lille 5V-2N-3D, buts 11-8 (DDVVNNVDVV) | Auxerre 3V-2N-5D, buts 11-19 (DNDDNVDVVD)\n  H2H 4 derniers (SportMonks head-to-head) : 2V LOSC Lille / 1N / 1V Auxerre — 2026-05-17 LOSC Lille vs Auxerre 0-2 (score dom de l'équipe qui reçoit) | 2025-12-14 Auxerre vs LOSC Lille 4-3 (score ext de l'équipe qui reçoit) | 2025-04-20 LOSC Lille vs Auxerre 3-1 (score dom de l'équipe qui reçoit) | 2025-01-10 Auxerre vs LOSC Lille 0-0 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : LOSC Lille dom 3V-2N-1D 7-4 | Auxerre ext 1V-1N-4D 9-19\n  Classement SportMonks : LOSC Lille 5e (21 pts) | Auxerre 16e (11 pts)\n  Absents clés (SportMonks) : Tiago Santos (dom), Danny Namaso (ext), Lamine Sy (ext)\n  Absents annoncés (football-stats) : Lille : A. Ueda (absent), Tiago Santos (absent), H. Igamane (absent) | Auxerre : B. Okoh (absent)\n  Repos (jours depuis le dernier match, football-stats) : Lille 7\n  footystats : Lille OSC Métropole dom WWDWL (PPG 1.83)"
+}

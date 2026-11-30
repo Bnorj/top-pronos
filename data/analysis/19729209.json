@@ -1,0 +1,412 @@
+{
+ "fixtureId": 19729209,
+ "date": "2026-12-04",
+ "time": "19:30",
+ "league": "Admiral Bundesliga",
+ "leagueId": 181,
+ "home": "Rheindorf Altach",
+ "away": "Salzburg",
+ "homeId": 3949,
+ "awayId": 49,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 8,
+  "GA": 4,
+  "o15": 4,
+  "o25": 3,
+  "o35": 0,
+  "u25": 2,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VNVVD",
+  "matches": [
+   "2026-11-22 dom vs Sturm Graz 1-0",
+   "2026-10-31 dom vs Ried 1-1",
+   "2026-10-23 dom vs Austria Wien 2-1",
+   "2026-10-11 dom vs Wolfsberger AC 3-0",
+   "2026-09-12 dom vs Grazer AK 1-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 8,
+  "GA": 6,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DVVNN",
+  "matches": [
+   "2026-11-22 ext vs Austria Wien 0-1",
+   "2026-11-08 ext vs Sturm Graz 4-3",
+   "2026-10-25 ext vs LASK 3-1",
+   "2026-10-10 ext vs Grazer AK 0-0",
+   "2026-09-11 ext vs Ried 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 1,
+  "L": 5,
+  "GF": 11,
+  "GA": 17,
+  "o15": 9,
+  "o25": 7,
+  "o35": 1,
+  "u25": 3,
+  "u35": 9,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VVDNVDVDDD",
+  "matches": [
+   "2026-11-27 ext vs Grazer AK 3-2",
+   "2026-11-22 dom vs Sturm Graz 1-0",
+   "2026-11-08 ext vs Hartberg 0-3",
+   "2026-10-31 dom vs Ried 1-1",
+   "2026-10-23 dom vs Austria Wien 2-1",
+   "2026-10-18 ext vs Salzburg 0-3",
+   "2026-10-11 dom vs Wolfsberger AC 3-0",
+   "2026-09-19 ext vs Austria Lustenau 0-2",
+   "2026-09-12 dom vs Grazer AK 1-2",
+   "2026-08-29 ext vs LASK 0-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 3,
+  "L": 1,
+  "GF": 25,
+  "GA": 9,
+  "o15": 8,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "NDVVVVNVNV",
+  "matches": [
+   "2026-11-29 dom vs LASK 1-1",
+   "2026-11-22 ext vs Austria Wien 0-1",
+   "2026-11-08 ext vs Sturm Graz 4-3",
+   "2026-11-01 dom vs Austria Lustenau 5-1",
+   "2026-10-25 ext vs LASK 3-1",
+   "2026-10-18 dom vs Rheindorf Altach 3-0",
+   "2026-10-10 ext vs Grazer AK 0-0",
+   "2026-09-20 dom vs Sturm Graz 3-0",
+   "2026-09-11 ext vs Ried 1-1",
+   "2026-09-02 dom vs SK Rapid 5-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 3,
+  "awayW": 2,
+  "o15": 5,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-10-18 Salzburg vs Rheindorf Altach 0-3 (score ext de l'équipe qui reçoit)",
+   "2025-11-30 Rheindorf Altach vs Salzburg 1-1 (score dom de l'équipe qui reçoit)",
+   "2025-10-19 Salzburg vs Rheindorf Altach 2-2 (score ext de l'équipe qui reçoit)",
+   "2025-03-09 Rheindorf Altach vs Salzburg 1-1 (score dom de l'équipe qui reçoit)",
+   "2024-10-19 Salzburg vs Rheindorf Altach 1-2 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "49": {
+   "position": 2,
+   "points": 31,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 6,
+    "D": 1,
+    "L": 0,
+    "GF": 22,
+    "GA": 4
+   },
+   "away": {
+    "P": 7,
+    "W": 3,
+    "D": 3,
+    "L": 1,
+    "GF": 12,
+    "GA": 7
+   },
+   "nTeams": 12
+  },
+  "3949": {
+   "position": 7,
+   "points": 16,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 1,
+    "L": 2,
+    "GF": 12,
+    "GA": 7
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 0,
+    "L": 6,
+    "GF": 3,
+    "GA": 15
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 55429,
+   "name": "Marko Raguz",
+   "teamId": 3949,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-09-04",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 143,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37327905,
+   "name": "Justin Omoregie",
+   "teamId": 49,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-09-29",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37544512,
+   "name": "Sota Kitano",
+   "teamId": 49,
+   "category": "injury",
+   "reason": "Ankle Ligament Tear",
+   "since": "2026-10-26",
+   "until": null,
+   "lineups": 6,
+   "goals": 1,
+   "assists": 4,
+   "minutes": 528,
+   "key": true,
+   "keyReason": "1 buts + 4 passes déc."
+  },
+  {
+   "playerId": 37668386,
+   "name": "John Mellberg",
+   "teamId": 49,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-28",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 10,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 36084461,
+   "name": "Kévin Boma",
+   "teamId": 49,
+   "category": "injury",
+   "reason": "Calf Injury",
+   "since": "2026-11-04",
+   "until": null,
+   "lineups": 10,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 845,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 14 matchs)"
+  },
+  {
+   "playerId": 197836,
+   "name": "Haris Tabakovic",
+   "teamId": 49,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-11-15",
+   "until": null,
+   "lineups": 9,
+   "goals": 8,
+   "assists": null,
+   "minutes": 784,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 14 matchs) ; 8 buts + 0 passes déc."
+  },
+  {
+   "playerId": 522612,
+   "name": "Dominik Schmid",
+   "teamId": 49,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-11-25",
+   "until": null,
+   "lineups": 8,
+   "goals": null,
+   "assists": 2,
+   "minutes": 742,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 14 matchs)"
+  }
+ ],
+ "congestion": {
+  "Rheindorf Altach": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Salzburg": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Rheindorf Altach seulement 3/5 victoires à domicile (VNVVD)",
+    "✘ Salzburg a gagné 2/5 à l'extérieur",
+    "✘ H2H négatif pour Rheindorf Altach (0V-3N-2D)",
+    "✘ Rheindorf Altach 7e, moins bien classé que Salzburg (2e)",
+    "✔ aucun absent clé chez Rheindorf Altach"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Salzburg seulement 2/5 victoires à l'extérieur (DVVNN)",
+    "✘ Rheindorf Altach a gagné 3/5 à domicile",
+    "✔ H2H 2V-3N-0D pour Salzburg",
+    "✔ Salzburg 2e contre 7e",
+    "✘ absent(s) clé(s) chez Salzburg : Sota Kitano (1 buts + 4 passes déc.), Kévin Boma (titulaire régulier (10 titularisations / 14 matchs)), Haris Tabakovic (titulaire régulier (9 titularisations / 14 matchs) ; 8 buts + 0 passes déc.), Dominik Schmid (titulaire régulier (8 titularisations / 14 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Rheindorf Altach 1 défaite(s) sur 5 à domicile (VNVVD)",
+    "✔ Salzburg 2/5 victoires à l'extérieur",
+    "✔ H2H Salzburg 2 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Salzburg 1 défaite(s) sur 5 à l'extérieur (DVVNN)",
+    "✘ Rheindorf Altach 3/5 victoires à domicile",
+    "✔ H2H Rheindorf Altach 0 victoire(s) sur 5",
+    "✘ 4 absents clés chez Salzburg"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Rheindorf Altach 1/5, Salzburg 2/5)",
+    "✘ H2H 3 nuls sur 5"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Rheindorf Altach à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Salzburg à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Rheindorf Altach à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Salzburg à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de Rheindorf Altach à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Salzburg à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Rheindorf Altach à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Salzburg à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de Rheindorf Altach à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Salzburg à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Rheindorf Altach à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Salzburg à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Rheindorf Altach à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Salzburg à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19729209",
+ "summary": "2026-12-04 19:30 · Admiral Bundesliga · Rheindorf Altach – Salzburg (fixture SportMonks 19729209)\n  Rheindorf Altach à domicile (5 derniers) : 3V-1N-1D, buts 8-4 (VNVVD)\n  Salzburg à l'extérieur (5 derniers) : 2V-2N-1D, buts 8-6 (DVVNN)\n  10 derniers toutes venues : Rheindorf Altach 4V-1N-5D, buts 11-17 (VVDNVDVDDD) | Salzburg 6V-3N-1D, buts 25-9 (NDVVVVNVNV)\n  H2H 5 derniers (SportMonks head-to-head) : 0V Rheindorf Altach / 3N / 2V Salzburg — 2026-10-18 Salzburg vs Rheindorf Altach 0-3 (score ext de l'équipe qui reçoit) | 2025-11-30 Rheindorf Altach vs Salzburg 1-1 (score dom de l'équipe qui reçoit) | 2025-10-19 Salzburg vs Rheindorf Altach 2-2 (score ext de l'équipe qui reçoit) | 2025-03-09 Rheindorf Altach vs Salzburg 1-1 (score dom de l'équipe qui reçoit) | 2024-10-19 Salzburg vs Rheindorf Altach 1-2 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Rheindorf Altach 7e (16 pts) | Salzburg 2e (31 pts)\n  Absents clés (SportMonks) : Sota Kitano (ext), Kévin Boma (ext), Haris Tabakovic (ext), Dominik Schmid (ext)"
+}

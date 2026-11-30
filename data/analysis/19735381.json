@@ -1,0 +1,486 @@
+{
+ "fixtureId": 19735381,
+ "date": "2026-12-05",
+ "time": "13:00",
+ "league": "2. Bundesliga",
+ "leagueId": 85,
+ "home": "Nürnberg",
+ "away": "VfL Bochum 1848",
+ "homeId": 956,
+ "awayId": 999,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 9,
+  "GA": 8,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DVDNV",
+  "matches": [
+   "2026-11-21 dom vs Eintracht Braunschweig 1-2",
+   "2026-11-07 dom vs Darmstadt 98 2-0",
+   "2026-10-24 dom vs Kaiserslautern 0-1",
+   "2026-10-10 dom vs VfL Wolfsburg 4-4",
+   "2026-09-11 dom vs Hannover 96 2-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 5,
+  "GA": 8,
+  "o15": 5,
+  "o25": 3,
+  "o35": 0,
+  "u25": 2,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DVDDV",
+  "matches": [
+   "2026-11-21 ext vs St. Pauli 0-2",
+   "2026-10-30 ext vs Energie Cottbus 2-1",
+   "2026-10-17 ext vs Kaiserslautern 0-2",
+   "2026-09-20 ext vs Hannover 96 1-2",
+   "2026-09-05 ext vs Dynamo Dresden 2-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 3,
+  "L": 3,
+  "GF": 17,
+  "GA": 15,
+  "o15": 8,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DDVVDNNVVN",
+  "matches": [
+   "2026-11-27 ext vs FC Heidenheim 1-3",
+   "2026-11-21 dom vs Eintracht Braunschweig 1-2",
+   "2026-11-07 dom vs Darmstadt 98 2-0",
+   "2026-11-01 ext vs St. Pauli 3-1",
+   "2026-10-24 dom vs Kaiserslautern 0-1",
+   "2026-10-16 ext vs Energie Cottbus 1-1",
+   "2026-10-10 dom vs VfL Wolfsburg 4-4",
+   "2026-09-19 ext vs Karlsruher SC 1-0",
+   "2026-09-11 dom vs Hannover 96 2-1",
+   "2026-09-05 ext vs Holstein Kiel 2-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 12,
+  "GA": 13,
+  "o15": 9,
+  "o25": 4,
+  "o35": 1,
+  "u25": 6,
+  "u35": 9,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VDVVNDDDNV",
+  "matches": [
+   "2026-11-27 dom vs Darmstadt 98 2-0",
+   "2026-11-21 ext vs St. Pauli 0-2",
+   "2026-11-08 dom vs Karlsruher SC 3-2",
+   "2026-10-30 ext vs Energie Cottbus 2-1",
+   "2026-10-23 dom vs VfL Wolfsburg 1-1",
+   "2026-10-17 ext vs Kaiserslautern 0-2",
+   "2026-10-11 dom vs DSC Arminia Bielefeld 0-1",
+   "2026-09-20 ext vs Hannover 96 1-2",
+   "2026-09-12 dom vs SpVgg Greuther Fürth 1-1",
+   "2026-09-05 ext vs Dynamo Dresden 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 3,
+  "awayW": 1,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-02-20 VfL Bochum 1–1 1. FC Nürnberg",
+   "2025-09-20 1. FC Nürnberg 2–1 VfL Bochum",
+   "2021-05-16 FC Nurnberg 1–1 Vfl Bochum",
+   "2021-01-16 Vfl Bochum 3–1 FC Nurnberg",
+   "2020-05-30 FC Nurnberg 0–0 Vfl Bochum"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "956": {
+   "position": 3,
+   "points": 24,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 1,
+    "L": 2,
+    "GF": 16,
+    "GA": 9
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 2,
+    "L": 1,
+    "GF": 12,
+    "GA": 9
+   },
+   "nTeams": 18
+  },
+  "999": {
+   "position": 9,
+   "points": 17,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 2,
+    "D": 2,
+    "L": 3,
+    "GF": 7,
+    "GA": 7
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 0,
+    "L": 3,
+    "GF": 6,
+    "GA": 8
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37538062,
+   "name": "Babis Drakas",
+   "teamId": 999,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-08-19",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 3861642,
+   "name": "Finn Becker",
+   "teamId": 956,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-09-22",
+   "until": null,
+   "lineups": 6,
+   "goals": null,
+   "assists": 3,
+   "minutes": 444,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 31876,
+   "name": "Adriano Grimaldi",
+   "teamId": 956,
+   "category": "injury",
+   "reason": "Knee Problems",
+   "since": "2026-10-02",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 7,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37595692,
+   "name": "Mohamed Alì Zoma",
+   "teamId": 956,
+   "category": "injury",
+   "reason": "Shoulder Injury",
+   "since": "2026-10-17",
+   "until": "2026-12-31",
+   "lineups": 8,
+   "goals": 7,
+   "assists": 1,
+   "minutes": 646,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 13 matchs) ; 7 buts + 1 passes déc."
+  },
+  {
+   "playerId": 37684888,
+   "name": "Javier Fernández",
+   "teamId": 956,
+   "category": "injury",
+   "reason": "Capsular Injury",
+   "since": "2026-11-28",
+   "until": null,
+   "lineups": 13,
+   "goals": null,
+   "assists": 4,
+   "minutes": 1135,
+   "key": true,
+   "keyReason": "titulaire régulier (13 titularisations / 13 matchs) ; 0 buts + 4 passes déc."
+  },
+  {
+   "playerId": 88119,
+   "name": "Karol Mets",
+   "teamId": 999,
+   "category": "injury",
+   "reason": "Facial Fracture",
+   "since": "2026-11-28",
+   "until": null,
+   "lineups": 12,
+   "goals": null,
+   "assists": 1,
+   "minutes": 1124,
+   "key": true,
+   "keyReason": "titulaire régulier (12 titularisations / 13 matchs)"
+  }
+ ],
+ "congestion": {
+  "Nürnberg": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "VfL Bochum 1848": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "1. FC Nürnberg",
+   "P": 7,
+   "W": 4,
+   "D": 1,
+   "L": 2,
+   "GF": 16,
+   "GA": 9
+  },
+  "awayAway": {
+   "team": "VfL Bochum",
+   "P": 6,
+   "W": 3,
+   "D": 0,
+   "L": 3,
+   "GF": 6,
+   "GA": 8
+  },
+  "h2hList": [
+   {
+    "date": "20/2/26",
+    "match": "VfL Bochum 1–1 1. FC Nürnberg"
+   },
+   {
+    "date": "20/9/25",
+    "match": "1. FC Nürnberg 2–1 VfL Bochum"
+   },
+   {
+    "date": "16/5/21",
+    "match": "FC Nurnberg 1–1 Vfl Bochum"
+   },
+   {
+    "date": "16/1/21",
+    "match": "Vfl Bochum 3–1 FC Nurnberg"
+   },
+   {
+    "date": "30/5/20",
+    "match": "FC Nurnberg 0–0 Vfl Bochum"
+   },
+   {
+    "date": "4/11/19",
+    "match": "Vfl Bochum 3–1 FC Nurnberg"
+   }
+  ],
+  "recent": {
+   "1. FC Nürnberg": [
+    {
+     "res": "L",
+     "date": "27/11/26",
+     "match": "1. FC Heidenheim 3–1 1. FC Nürnberg"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "1. FC Nürnberg 1–2 Eintracht Braunschweig"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "1. FC Nürnberg 2–0 SV Darmstadt 98"
+    },
+    {
+     "res": "W",
+     "date": "1/11/26",
+     "match": "FC St. Pauli 1–3 1. FC Nürnberg"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "1. FC Nürnberg 0–1 1. FC Kaiserslautern"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "1. FC Nürnberg": 8
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Nürnberg seulement 2/5 victoires à domicile (DVDNV)",
+    "✘ VfL Bochum 1848 a gagné 2/5 à l'extérieur",
+    "✔ H2H 1V-3N-1D pour Nürnberg",
+    "✔ saison à domicile (football-stats) 4V-1N-2D",
+    "✔ Nürnberg 3e contre 9e",
+    "✘ absent(s) clé(s) chez Nürnberg : Mohamed Alì Zoma (titulaire régulier (8 titularisations / 13 matchs) ; 7 buts + 1 passes déc.), Javier Fernández (titulaire régulier (13 titularisations / 13 matchs) ; 0 buts + 4 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ VfL Bochum 1848 seulement 2/5 victoires à l'extérieur (DVDDV)",
+    "✘ Nürnberg a gagné 2/5 à domicile",
+    "✔ H2H 1V-3N-1D pour VfL Bochum 1848",
+    "✔ saison à l'extérieur (football-stats) 3V-0N-3D",
+    "✘ VfL Bochum 1848 9e, moins bien classé que Nürnberg (3e)",
+    "✘ absent(s) clé(s) chez VfL Bochum 1848 : Karol Mets (titulaire régulier (12 titularisations / 13 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Nürnberg 2 défaites sur 5 à domicile (DVDNV)",
+    "✔ VfL Bochum 1848 2/5 victoires à l'extérieur",
+    "✔ H2H VfL Bochum 1848 1 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ VfL Bochum 1848 3 défaites sur 5 à l'extérieur (DVDDV)",
+    "✔ Nürnberg 2/5 victoires à domicile",
+    "✔ H2H Nürnberg 1 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✔ peu de nuls (Nürnberg 1/5 dom, VfL Bochum 1848 0/5 ext)",
+    "✘ H2H 3 nuls sur 5"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Nürnberg à domicile",
+    "✔ +1,5 buts : 5/5 matchs de VfL Bochum 1848 à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.95 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Nürnberg à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de VfL Bochum 1848 à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.95 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Nürnberg à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de VfL Bochum 1848 à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.95 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Nürnberg à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de VfL Bochum 1848 à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.95 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Nürnberg à domicile",
+    "✔ -3,5 buts : 5/5 matchs de VfL Bochum 1848 à l'extérieur",
+    "✔ H2H 4/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.95 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Nürnberg à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de VfL Bochum 1848 à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Nürnberg à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de VfL Bochum 1848 à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "1-fc-nurnberg-vfl-bochum-2026-12-05",
+ "summary": "2026-12-05 13:00 · 2. Bundesliga · Nürnberg – VfL Bochum 1848 (fixture SportMonks 19735381)\n  Nürnberg à domicile (5 derniers) : 2V-1N-2D, buts 9-8 (DVDNV)\n  VfL Bochum 1848 à l'extérieur (5 derniers) : 2V-0N-3D, buts 5-8 (DVDDV)\n  10 derniers toutes venues : Nürnberg 4V-3N-3D, buts 17-15 (DDVVDNNVVN) | VfL Bochum 1848 4V-2N-4D, buts 12-13 (VDVVNDDDNV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Nürnberg / 3N / 1V VfL Bochum 1848 — 2026-02-20 VfL Bochum 1–1 1. FC Nürnberg | 2025-09-20 1. FC Nürnberg 2–1 VfL Bochum | 2021-05-16 FC Nurnberg 1–1 Vfl Bochum | 2021-01-16 Vfl Bochum 3–1 FC Nurnberg | 2020-05-30 FC Nurnberg 0–0 Vfl Bochum\n  Saison (football-stats) : Nürnberg dom 4V-1N-2D 16-9 | VfL Bochum 1848 ext 3V-0N-3D 6-8\n  Classement SportMonks : Nürnberg 3e (24 pts) | VfL Bochum 1848 9e (17 pts)\n  Absents clés (SportMonks) : Mohamed Alì Zoma (dom), Javier Fernández (dom), Karol Mets (ext)\n  Repos (jours depuis le dernier match, football-stats) : 1. FC Nürnberg 8"
+}

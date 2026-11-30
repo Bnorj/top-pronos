@@ -1,0 +1,472 @@
+{
+ "fixtureId": 19621705,
+ "date": "2026-12-03",
+ "time": "01:30",
+ "league": "Serie A",
+ "leagueId": 648,
+ "home": "Bragantino",
+ "away": "Fluminense",
+ "homeId": 7808,
+ "awayId": 1095,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 11,
+  "GA": 4,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVVVN",
+  "matches": [
+   "2026-11-22 dom vs Vasco da Gama 1-0",
+   "2026-11-03 dom vs Santos 2-1",
+   "2026-10-28 dom vs Chapecoense 3-0",
+   "2026-10-13 dom vs Cruzeiro 4-2",
+   "2026-10-08 dom vs Mirassol 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 8,
+  "GA": 4,
+  "o15": 3,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVDDV",
+  "matches": [
+   "2026-11-20 ext vs São Paulo 1-0",
+   "2026-11-07 ext vs Vitória 3-0",
+   "2026-10-25 ext vs Chapecoense 1-2",
+   "2026-10-11 ext vs Flamengo 0-1",
+   "2026-09-20 ext vs Corinthians 3-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 13,
+  "GA": 11,
+  "o15": 7,
+  "o25": 4,
+  "o35": 1,
+  "u25": 6,
+  "u35": 9,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DVDVVDNVND",
+  "matches": [
+   "2026-11-29 ext vs Internacional 0-1",
+   "2026-11-22 dom vs Vasco da Gama 1-0",
+   "2026-11-19 ext vs Vitória 1-2",
+   "2026-11-03 dom vs Santos 2-1",
+   "2026-10-28 dom vs Chapecoense 3-0",
+   "2026-10-24 ext vs Palmeiras 0-2",
+   "2026-10-19 ext vs Remo 1-1",
+   "2026-10-13 dom vs Cruzeiro 4-2",
+   "2026-10-08 dom vs Mirassol 1-1",
+   "2026-10-03 ext vs Atlético Mineiro 0-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 0,
+  "L": 5,
+  "GF": 14,
+  "GA": 9,
+  "o15": 6,
+  "o25": 6,
+  "o35": 1,
+  "u25": 4,
+  "u35": 9,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DVVVVDDDDV",
+  "matches": [
+   "2026-11-28 dom vs Cruzeiro 0-1",
+   "2026-11-22 dom vs Mirassol 1-0",
+   "2026-11-20 ext vs São Paulo 1-0",
+   "2026-11-07 ext vs Vitória 3-0",
+   "2026-10-28 dom vs Internacional 2-1",
+   "2026-10-25 ext vs Chapecoense 1-2",
+   "2026-10-18 dom vs Santos 1-2",
+   "2026-10-15 dom vs Palmeiras 1-2",
+   "2026-10-11 ext vs Flamengo 0-1",
+   "2026-10-09 dom vs Coritiba 4-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 2,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-07-18 Fluminense vs Bragantino 1-1 (score ext de l'équipe qui reçoit)",
+   "2025-08-23 Bragantino vs Fluminense 4-2 (score dom de l'équipe qui reçoit)",
+   "2025-04-06 Fluminense vs Bragantino 1-2 (score ext de l'équipe qui reçoit)",
+   "2024-07-28 Bragantino vs Fluminense 0-1 (score dom de l'équipe qui reçoit)",
+   "2024-04-14 Fluminense vs Bragantino 2-2 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "1095": {
+   "position": 4,
+   "points": 63,
+   "played": 37,
+   "home": {
+    "P": 19,
+    "W": 13,
+    "D": 3,
+    "L": 3,
+    "GF": 32,
+    "GA": 18
+   },
+   "away": {
+    "P": 18,
+    "W": 5,
+    "D": 6,
+    "L": 7,
+    "GF": 25,
+    "GA": 25
+   },
+   "nTeams": 20
+  },
+  "7808": {
+   "position": 9,
+   "points": 50,
+   "played": 37,
+   "home": {
+    "P": 18,
+    "W": 10,
+    "D": 3,
+    "L": 5,
+    "GF": 30,
+    "GA": 18
+   },
+   "away": {
+    "P": 19,
+    "W": 4,
+    "D": 5,
+    "L": 10,
+    "GF": 16,
+    "GA": 24
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 29328370,
+   "name": "Fabrício",
+   "teamId": 7808,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-01-26",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37689568,
+   "name": "Matheus Reis",
+   "teamId": 1095,
+   "category": "injury",
+   "reason": "Inflammation Of Ligaments In The Knee",
+   "since": "2026-03-02",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37752598,
+   "name": "Davi Gomes",
+   "teamId": 7808,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-03-22",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 23,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37553543,
+   "name": "John Kennedy",
+   "teamId": 1095,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-07",
+   "until": "2027-06-30",
+   "lineups": 13,
+   "goals": 9,
+   "assists": 1,
+   "minutes": 1127,
+   "key": true,
+   "keyReason": "9 buts + 1 passes déc."
+  },
+  {
+   "playerId": 218489,
+   "name": "Alisson",
+   "teamId": 1095,
+   "category": "injury",
+   "reason": "Hip Flexor Problems",
+   "since": "2026-08-03",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": 1,
+   "minutes": 254,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37691584,
+   "name": "Patrick",
+   "teamId": 7808,
+   "category": "injury",
+   "reason": "Tonsillitis",
+   "since": "2026-10-11",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 50,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 262283,
+   "name": "Luciano Acosta",
+   "teamId": 1095,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-11-29",
+   "until": "2026-12-04",
+   "lineups": 24,
+   "goals": 6,
+   "assists": 5,
+   "minutes": 1824,
+   "key": true,
+   "keyReason": "titulaire régulier (24 titularisations / 37 matchs) ; 6 buts + 5 passes déc."
+  },
+  {
+   "playerId": 37908203,
+   "name": "Riquelme",
+   "teamId": 1095,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-11-29",
+   "until": "2026-12-04",
+   "lineups": null,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 169,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1503030,
+   "name": "Rodrigo Castillo",
+   "teamId": 1095,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-11-29",
+   "until": "2026-12-04",
+   "lineups": 9,
+   "goals": 6,
+   "assists": 1,
+   "minutes": 1021,
+   "key": true,
+   "keyReason": "6 buts + 1 passes déc."
+  },
+  {
+   "playerId": 219422,
+   "name": "Samuel Xavier",
+   "teamId": 1095,
+   "category": "suspended",
+   "reason": "Red Card Suspension",
+   "since": "2026-11-29",
+   "until": "2026-12-04",
+   "lineups": 17,
+   "goals": null,
+   "assists": null,
+   "minutes": 1452,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37554375,
+   "name": "Alix",
+   "teamId": 7808,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-11-30",
+   "until": "2026-12-04",
+   "lineups": 22,
+   "goals": null,
+   "assists": null,
+   "minutes": 2026,
+   "key": true,
+   "keyReason": "titulaire régulier (22 titularisations / 37 matchs)"
+  }
+ ],
+ "congestion": {
+  "Bragantino": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Fluminense": {
+   "prev": "2026-11-28",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Bragantino 4/5 victoires à domicile (VVVVN)",
+    "✘ Fluminense a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Bragantino (1V-2N-2D)",
+    "✘ Bragantino 9e, moins bien classé que Fluminense (4e)",
+    "✘ absent(s) clé(s) chez Bragantino : Alix (titulaire régulier (22 titularisations / 37 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Fluminense seulement 3/5 victoires à l'extérieur (VVDDV)",
+    "✘ Bragantino a gagné 4/5 à domicile",
+    "✔ H2H 2V-2N-1D pour Fluminense",
+    "✔ Fluminense 4e contre 9e",
+    "✘ absent(s) clé(s) chez Fluminense : John Kennedy (9 buts + 1 passes déc.), Luciano Acosta (titulaire régulier (24 titularisations / 37 matchs) ; 6 buts + 5 passes déc.), Rodrigo Castillo (6 buts + 1 passes déc.)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Bragantino 0 défaite(s) sur 5 à domicile (VVVVN)",
+    "✘ Fluminense 3/5 victoires à l'extérieur",
+    "✔ H2H Fluminense 2 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Fluminense 2 défaites sur 5 à l'extérieur (VVDDV)",
+    "✘ Bragantino 4/5 victoires à domicile",
+    "✔ H2H Bragantino 1 victoire(s) sur 5",
+    "✘ 3 absents clés chez Fluminense"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Bragantino 1/5 dom, Fluminense 0/5 ext)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Bragantino à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Fluminense à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Bragantino à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Fluminense à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Bragantino à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Fluminense à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Bragantino à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Fluminense à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Bragantino à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Fluminense à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Bragantino à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Fluminense à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Bragantino à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Fluminense à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19621705",
+ "summary": "2026-12-03 01:30 · Serie A · Bragantino – Fluminense (fixture SportMonks 19621705)\n  Bragantino à domicile (5 derniers) : 4V-1N-0D, buts 11-4 (VVVVN)\n  Fluminense à l'extérieur (5 derniers) : 3V-0N-2D, buts 8-4 (VVDDV)\n  10 derniers toutes venues : Bragantino 4V-2N-4D, buts 13-11 (DVDVVDNVND) | Fluminense 5V-0N-5D, buts 14-9 (DVVVVDDDDV)\n  H2H 5 derniers (SportMonks head-to-head) : 1V Bragantino / 2N / 2V Fluminense — 2026-07-18 Fluminense vs Bragantino 1-1 (score ext de l'équipe qui reçoit) | 2025-08-23 Bragantino vs Fluminense 4-2 (score dom de l'équipe qui reçoit) | 2025-04-06 Fluminense vs Bragantino 1-2 (score ext de l'équipe qui reçoit) | 2024-07-28 Bragantino vs Fluminense 0-1 (score dom de l'équipe qui reçoit) | 2024-04-14 Fluminense vs Bragantino 2-2 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Bragantino 9e (50 pts) | Fluminense 4e (63 pts)\n  Absents clés (SportMonks) : John Kennedy (ext), Luciano Acosta (ext), Rodrigo Castillo (ext), Alix (dom)"
+}

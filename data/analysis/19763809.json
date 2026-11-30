@@ -1,0 +1,455 @@
+{
+ "fixtureId": 19763809,
+ "date": "2026-12-06",
+ "time": "18:30",
+ "league": "Super League",
+ "leagueId": 325,
+ "home": "PAOK",
+ "away": "Volos NFC",
+ "homeId": 649,
+ "awayId": 134582,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 0,
+  "L": 1,
+  "GF": 11,
+  "GA": 5,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVVDV",
+  "matches": [
+   "2026-11-22 dom vs Kifisia 4-0",
+   "2026-11-01 dom vs Asteras Tripolis 2-1",
+   "2026-10-18 dom vs Iraklis 1908 FC 2-1",
+   "2026-10-12 dom vs Kalamata 1-3",
+   "2026-09-13 dom vs Aris 2-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 1,
+  "L": 4,
+  "GF": 3,
+  "GA": 10,
+  "o15": 3,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DDNDD",
+  "matches": [
+   "2026-11-22 ext vs Panaitolikos 0-1",
+   "2026-11-02 ext vs Atromitos 0-3",
+   "2026-10-17 ext vs Levadiakos 0-0",
+   "2026-10-11 ext vs Aris 2-3",
+   "2026-09-13 ext vs Kalamata 1-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 1,
+  "L": 4,
+  "GF": 19,
+  "GA": 15,
+  "o15": 10,
+  "o25": 8,
+  "o35": 5,
+  "u25": 2,
+  "u35": 5,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "DVNVDVDVVD",
+  "matches": [
+   "2026-11-29 ext vs AEK Athens 2-3",
+   "2026-11-22 dom vs Kifisia 4-0",
+   "2026-11-08 ext vs Olympiacos F.C. 1-1",
+   "2026-11-01 dom vs Asteras Tripolis 2-1",
+   "2026-10-25 ext vs OFI 1-2",
+   "2026-10-18 dom vs Iraklis 1908 FC 2-1",
+   "2026-10-12 dom vs Kalamata 1-3",
+   "2026-09-20 ext vs Panaitolikos 3-1",
+   "2026-09-13 dom vs Aris 2-0",
+   "2026-09-06 ext vs Panathinaikos 1-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 0,
+  "D": 3,
+  "L": 7,
+  "GF": 6,
+  "GA": 17,
+  "o15": 6,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NDDDDNDDDN",
+  "matches": [
+   "2026-11-28 dom vs Asteras Tripolis 0-0",
+   "2026-11-22 ext vs Panaitolikos 0-1",
+   "2026-11-07 dom vs Kifisia 1-3",
+   "2026-11-02 ext vs Atromitos 0-3",
+   "2026-10-25 dom vs Panathinaikos 0-1",
+   "2026-10-17 ext vs Levadiakos 0-0",
+   "2026-10-11 ext vs Aris 2-3",
+   "2026-09-20 dom vs AEK Athens 1-2",
+   "2026-09-13 ext vs Kalamata 1-3",
+   "2026-09-05 dom vs Olympiacos F.C. 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 2,
+  "o15": 4,
+  "o25": 4,
+  "o35": 1,
+  "u25": 0,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 1,
+  "matches": [
+   "2026-03-22 Volos NFC vs PAOK 1-2 (score ext de l'équipe qui reçoit)",
+   "2025-10-26 PAOK vs Volos NFC 3-0 (score dom de l'équipe qui reçoit)",
+   "2025-01-12 PAOK vs Volos NFC 1-2 (score dom de l'équipe qui reçoit)",
+   "2024-09-21 Volos NFC vs PAOK 4-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "649": {
+   "position": 4,
+   "points": 22,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 5,
+    "D": 0,
+    "L": 1,
+    "GF": 15,
+    "GA": 5
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 10,
+    "GA": 11
+   },
+   "nTeams": 14
+  },
+  "134582": {
+   "position": 14,
+   "points": 1,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 0,
+    "D": 3,
+    "L": 3,
+    "GF": 4,
+    "GA": 8
+   },
+   "away": {
+    "P": 6,
+    "W": 0,
+    "D": 1,
+    "L": 5,
+    "GF": 3,
+    "GA": 12
+   },
+   "nTeams": 14
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 171966,
+   "name": "Fedor Chalov",
+   "teamId": 649,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-07-02",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 62890,
+   "name": "Soualiho Meïté",
+   "teamId": 649,
+   "category": "injury",
+   "reason": "Hip Injury",
+   "since": "2026-05-15",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 80271,
+   "name": "Jiri Pavlenka",
+   "teamId": 649,
+   "category": "injury",
+   "reason": "Shoulder Injury",
+   "since": "2026-09-20",
+   "until": null,
+   "lineups": 5,
+   "goals": null,
+   "assists": null,
+   "minutes": 433,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37251788,
+   "name": "Taha Ali",
+   "teamId": 649,
+   "category": "injury",
+   "reason": "Shoulder Injury",
+   "since": "2026-09-20",
+   "until": null,
+   "lineups": 3,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 194,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 108293,
+   "name": "Dimitrios Pelkas",
+   "teamId": 649,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-10-16",
+   "until": null,
+   "lineups": 6,
+   "goals": 3,
+   "assists": 1,
+   "minutes": 388,
+   "key": true,
+   "keyReason": "titulaire régulier (6 titularisations / 12 matchs) ; 3 buts + 1 passes déc."
+  },
+  {
+   "playerId": 37336769,
+   "name": "Lefteris Tasiouras",
+   "teamId": 134582,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-01",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 80,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 74121,
+   "name": "Kristijan Jakic",
+   "teamId": 649,
+   "category": "injury",
+   "reason": "Inner Ligament Injury",
+   "since": "2026-11-08",
+   "until": "2026-12-21",
+   "lineups": 5,
+   "goals": null,
+   "assists": 1,
+   "minutes": 355,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 27422646,
+   "name": "Shola Shoretire",
+   "teamId": 649,
+   "category": "injury",
+   "reason": "Ill",
+   "since": "2026-11-21",
+   "until": null,
+   "lineups": 2,
+   "goals": 2,
+   "assists": null,
+   "minutes": 192,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 162041,
+   "name": "Joca",
+   "teamId": 134582,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-22",
+   "until": null,
+   "lineups": 8,
+   "goals": null,
+   "assists": 2,
+   "minutes": 488,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 12 matchs)"
+  },
+  {
+   "playerId": 37556820,
+   "name": "Gustavo Furtado",
+   "teamId": 134582,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-12-04",
+   "until": "2026-12-08",
+   "lineups": 4,
+   "goals": null,
+   "assists": 1,
+   "minutes": 407,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "PAOK": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Volos NFC": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ PAOK 4/5 victoires à domicile (VVVDV)",
+    "✔ Volos NFC 0/5 victoires à l'extérieur",
+    "✔ H2H 2V-0N-2D pour PAOK",
+    "✔ PAOK 4e contre 14e",
+    "✘ absent(s) clé(s) chez PAOK : Dimitrios Pelkas (titulaire régulier (6 titularisations / 12 matchs) ; 3 buts + 1 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Volos NFC seulement 0/5 victoires à l'extérieur (DDNDD)",
+    "✘ PAOK a gagné 4/5 à domicile",
+    "✔ H2H 2V-0N-2D pour Volos NFC",
+    "✘ Volos NFC 14e, moins bien classé que PAOK (4e)",
+    "✘ absent(s) clé(s) chez Volos NFC : Joca (titulaire régulier (8 titularisations / 12 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ PAOK 1 défaite(s) sur 5 à domicile (VVVDV)",
+    "✔ Volos NFC 0/5 victoires à l'extérieur",
+    "✔ H2H Volos NFC 2 victoire(s) sur 4"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Volos NFC 4 défaites sur 5 à l'extérieur (DDNDD)",
+    "✘ PAOK 4/5 victoires à domicile",
+    "✔ H2H PAOK 2 victoire(s) sur 4"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (PAOK 0/5 dom, Volos NFC 1/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de PAOK à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Volos NFC à l'extérieur",
+    "✔ H2H 4/4"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de PAOK à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Volos NFC à l'extérieur",
+    "✔ H2H 4/4"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de PAOK à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Volos NFC à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de PAOK à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Volos NFC à l'extérieur",
+    "✘ H2H seulement 0/4"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de PAOK à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Volos NFC à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de PAOK à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Volos NFC à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de PAOK à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Volos NFC à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19763809",
+ "summary": "2026-12-06 18:30 · Super League · PAOK – Volos NFC (fixture SportMonks 19763809)\n  PAOK à domicile (5 derniers) : 4V-0N-1D, buts 11-5 (VVVDV)\n  Volos NFC à l'extérieur (5 derniers) : 0V-1N-4D, buts 3-10 (DDNDD)\n  10 derniers toutes venues : PAOK 5V-1N-4D, buts 19-15 (DVNVDVDVVD) | Volos NFC 0V-3N-7D, buts 6-17 (NDDDDNDDDN)\n  H2H 4 derniers (SportMonks head-to-head) : 2V PAOK / 0N / 2V Volos NFC — 2026-03-22 Volos NFC vs PAOK 1-2 (score ext de l'équipe qui reçoit) | 2025-10-26 PAOK vs Volos NFC 3-0 (score dom de l'équipe qui reçoit) | 2025-01-12 PAOK vs Volos NFC 1-2 (score dom de l'équipe qui reçoit) | 2024-09-21 Volos NFC vs PAOK 4-1 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : PAOK 4e (22 pts) | Volos NFC 14e (1 pts)\n  Absents clés (SportMonks) : Dimitrios Pelkas (dom), Joca (ext)"
+}

@@ -1,0 +1,348 @@
+{
+ "fixtureId": 19719186,
+ "date": "2026-12-06",
+ "time": "08:00",
+ "league": "J1 League",
+ "leagueId": 968,
+ "home": "Machida Zelvia",
+ "away": "Fagiano Okayama",
+ "homeId": 9180,
+ "awayId": 5915,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 3,
+  "L": 0,
+  "GF": 7,
+  "GA": 1,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VNNNV",
+  "matches": [
+   "2026-11-29 dom vs Tokyo Verdy 4-1",
+   "2026-11-21 dom vs V-Varen Nagasaki 0-0",
+   "2026-11-08 dom vs Sanfrecce Hiroshima 0-0",
+   "2026-11-01 dom vs Gamba Osaka 0-0",
+   "2026-10-18 dom vs Avispa Fukuoka 3-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 5,
+  "GA": 6,
+  "o15": 4,
+  "o25": 2,
+  "o35": 0,
+  "u25": 3,
+  "u35": 5,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NVNDD",
+  "matches": [
+   "2026-11-28 ext vs Kashima Antlers 1-1",
+   "2026-11-21 ext vs Gamba Osaka 1-0",
+   "2026-11-07 ext vs Yokohama F. Marinos 1-1",
+   "2026-10-25 ext vs Kawasaki Frontale 1-2",
+   "2026-10-10 ext vs Avispa Fukuoka 1-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 5,
+  "L": 1,
+  "GF": 16,
+  "GA": 6,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "VNNNNVVVDN",
+  "matches": [
+   "2026-11-29 dom vs Tokyo Verdy 4-1",
+   "2026-11-21 dom vs V-Varen Nagasaki 0-0",
+   "2026-11-08 dom vs Sanfrecce Hiroshima 0-0",
+   "2026-11-01 dom vs Gamba Osaka 0-0",
+   "2026-10-24 ext vs Vissel Kobe 0-0",
+   "2026-10-21 ext vs Shimizu S-Pulse 5-0",
+   "2026-10-18 dom vs Avispa Fukuoka 3-0",
+   "2026-10-10 ext vs Kyoto Sanga 1-0",
+   "2026-09-20 dom vs Kashiwa Reysol 2-4",
+   "2026-09-12 dom vs Yokohama F. Marinos 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 2,
+  "L": 5,
+  "GF": 10,
+  "GA": 15,
+  "o15": 9,
+  "o25": 5,
+  "o35": 1,
+  "u25": 5,
+  "u35": 9,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NVVNDDVDDD",
+  "matches": [
+   "2026-11-28 ext vs Kashima Antlers 1-1",
+   "2026-11-25 dom vs Shimizu S-Pulse 2-0",
+   "2026-11-21 ext vs Gamba Osaka 1-0",
+   "2026-11-07 ext vs Yokohama F. Marinos 1-1",
+   "2026-10-31 dom vs FC Tokyo 0-4",
+   "2026-10-25 ext vs Kawasaki Frontale 1-2",
+   "2026-10-21 dom vs Mito Hollyhock 2-0",
+   "2026-10-18 dom vs Vissel Kobe 0-3",
+   "2026-10-10 ext vs Avispa Fukuoka 1-2",
+   "2026-09-19 dom vs Kyoto Sanga 1-2"
+  ]
+ },
+ "h2h": {
+  "n": 2,
+  "homeW": 1,
+  "D": 1,
+  "awayW": 0,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 1,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 1,
+  "matches": [
+   "2025-09-27 Machida Zelvia vs Fagiano Okayama 1-0 (score dom de l'équipe qui reçoit)",
+   "2025-05-25 Fagiano Okayama vs Machida Zelvia 2-2 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "9180": {
+   "position": 3,
+   "points": 33,
+   "played": 16,
+   "home": {
+    "P": 9,
+    "W": 4,
+    "D": 4,
+    "L": 1,
+    "GF": 15,
+    "GA": 8
+   },
+   "away": {
+    "P": 7,
+    "W": 5,
+    "D": 2,
+    "L": 0,
+    "GF": 19,
+    "GA": 3
+   },
+   "nTeams": 20
+  },
+  "5915": {
+   "position": 9,
+   "points": 24,
+   "played": 17,
+   "home": {
+    "P": 8,
+    "W": 4,
+    "D": 1,
+    "L": 3,
+    "GF": 9,
+    "GA": 11
+   },
+   "away": {
+    "P": 9,
+    "W": 3,
+    "D": 2,
+    "L": 4,
+    "GF": 11,
+    "GA": 12
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37757755,
+   "name": "Kosei Ogura",
+   "teamId": 5915,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-06-15",
+   "until": "2026-12-15",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 319242,
+   "name": "Daichi Tagami",
+   "teamId": 5915,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-10-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 3,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37556426,
+   "name": "Takaya Kimura",
+   "teamId": 5915,
+   "category": "injury",
+   "reason": "Broken Foot",
+   "since": "2026-11-10",
+   "until": "2027-02-10",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Machida Zelvia": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Fagiano Okayama": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Machida Zelvia seulement 2/5 victoires à domicile (VNNNV)",
+    "✔ Fagiano Okayama 1/5 victoires à l'extérieur",
+    "✔ H2H 1V-1N-0D pour Machida Zelvia",
+    "✔ Machida Zelvia 3e contre 9e",
+    "✔ aucun absent clé chez Machida Zelvia"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Fagiano Okayama seulement 1/5 victoires à l'extérieur (NVNDD)",
+    "✘ Machida Zelvia a gagné 2/5 à domicile",
+    "✘ H2H négatif pour Fagiano Okayama (0V-1N-1D)",
+    "✘ Fagiano Okayama 9e, moins bien classé que Machida Zelvia (3e)",
+    "✔ aucun absent clé chez Fagiano Okayama"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Machida Zelvia 0 défaite(s) sur 5 à domicile (VNNNV)",
+    "✔ Fagiano Okayama 1/5 victoires à l'extérieur",
+    "✔ H2H Fagiano Okayama 0 victoire(s) sur 2"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Fagiano Okayama 2 défaites sur 5 à l'extérieur (NVNDD)",
+    "✔ Machida Zelvia 2/5 victoires à domicile",
+    "✔ H2H Machida Zelvia 1 victoire(s) sur 2"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Machida Zelvia 3/5, Fagiano Okayama 2/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 2/5 matchs de Machida Zelvia à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Fagiano Okayama à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Machida Zelvia à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Fagiano Okayama à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Machida Zelvia à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Fagiano Okayama à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Machida Zelvia à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Fagiano Okayama à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Machida Zelvia à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Fagiano Okayama à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Machida Zelvia à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Fagiano Okayama à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Machida Zelvia à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Fagiano Okayama à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19719186",
+ "summary": "2026-12-06 08:00 · J1 League · Machida Zelvia – Fagiano Okayama (fixture SportMonks 19719186)\n  Machida Zelvia à domicile (5 derniers) : 2V-3N-0D, buts 7-1 (VNNNV)\n  Fagiano Okayama à l'extérieur (5 derniers) : 1V-2N-2D, buts 5-6 (NVNDD)\n  10 derniers toutes venues : Machida Zelvia 4V-5N-1D, buts 16-6 (VNNNNVVVDN) | Fagiano Okayama 3V-2N-5D, buts 10-15 (NVVNDDVDDD)\n  H2H 2 derniers (SportMonks head-to-head) : 1V Machida Zelvia / 1N / 0V Fagiano Okayama — 2025-09-27 Machida Zelvia vs Fagiano Okayama 1-0 (score dom de l'équipe qui reçoit) | 2025-05-25 Fagiano Okayama vs Machida Zelvia 2-2 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Machida Zelvia 3e (33 pts) | Fagiano Okayama 9e (24 pts)\n  Absents clés (SportMonks) : aucun"
+}

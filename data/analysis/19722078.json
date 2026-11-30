@@ -1,0 +1,589 @@
+{
+ "fixtureId": 19722078,
+ "date": "2026-12-02",
+ "time": "20:30",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Hull City",
+ "away": "Nottingham Forest",
+ "homeId": 22,
+ "awayId": 63,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 4,
+  "L": 0,
+  "GF": 7,
+  "GA": 5,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VNNNN",
+  "matches": [
+   "2026-11-22 dom vs Brighton & Hove Albion 2-0",
+   "2026-10-31 dom vs Ipswich Town 2-2",
+   "2026-10-25 dom vs Brentford 1-1",
+   "2026-10-11 dom vs Everton 2-2",
+   "2026-09-05 dom vs Aston Villa 0-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 4,
+  "GA": 9,
+  "o15": 5,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDNDV",
+  "matches": [
+   "2026-11-21 ext vs AFC Bournemouth 0-2",
+   "2026-10-31 ext vs Brentford 0-2",
+   "2026-10-23 ext vs Ipswich Town 1-1",
+   "2026-10-11 ext vs Crystal Palace 1-3",
+   "2026-09-12 ext vs Aston Villa 2-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 5,
+  "L": 3,
+  "GF": 13,
+  "GA": 13,
+  "o15": 7,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VVDNNDNDNN",
+  "matches": [
+   "2026-11-29 ext vs Crystal Palace 3-2",
+   "2026-11-22 dom vs Brighton & Hove Albion 2-0",
+   "2026-11-07 ext vs Arsenal 0-1",
+   "2026-10-31 dom vs Ipswich Town 2-2",
+   "2026-10-25 dom vs Brentford 1-1",
+   "2026-10-17 ext vs Fulham 0-1",
+   "2026-10-11 dom vs Everton 2-2",
+   "2026-09-19 ext vs Newcastle United 1-2",
+   "2026-09-12 ext vs Chelsea 2-2",
+   "2026-09-05 dom vs Aston Villa 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 2,
+  "L": 5,
+  "GF": 10,
+  "GA": 14,
+  "o15": 7,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDVDNDDDVN",
+  "matches": [
+   "2026-11-27 dom vs Chelsea 3-2",
+   "2026-11-21 ext vs AFC Bournemouth 0-2",
+   "2026-11-07 dom vs Manchester City 3-1",
+   "2026-10-31 ext vs Brentford 0-2",
+   "2026-10-23 ext vs Ipswich Town 1-1",
+   "2026-10-18 dom vs Arsenal 0-1",
+   "2026-10-11 ext vs Crystal Palace 1-3",
+   "2026-09-19 dom vs Coventry City 0-1",
+   "2026-09-12 ext vs Aston Villa 2-1",
+   "2026-09-05 dom vs Tottenham Hotspur 0-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 1,
+  "awayW": 3,
+  "o15": 5,
+  "o25": 3,
+  "o35": 0,
+  "u25": 2,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2022-05-07 Hull City 1–1 Nottingham Forest",
+   "2021-12-18 Nottingham Forest 2–1 Hull City",
+   "2019-12-26 Hull City 0–2 Nottingham Forest",
+   "2019-10-23 Nottingham Forest 1–2 Hull City",
+   "2019-03-09 Nottingham Forest 3–0 Hull City"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "22": {
+   "position": 9,
+   "points": 17,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 4,
+    "L": 0,
+    "GF": 9,
+    "GA": 5
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 7,
+    "GA": 8
+   },
+   "nTeams": 20
+  },
+  "63": {
+   "position": 14,
+   "points": 12,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 6,
+    "GA": 6
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 2,
+    "L": 3,
+    "GF": 6,
+    "GA": 11
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 21412837,
+   "name": "Eliot Matazo",
+   "teamId": 22,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-04-25",
+   "until": "2027-02-19",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1387,
+   "name": "Matt Targett",
+   "teamId": 22,
+   "category": "injury",
+   "reason": "Ankle Problems",
+   "since": "2026-10-09",
+   "until": "2026-12-19",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 5,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 4892,
+   "name": "Kieran Dowell",
+   "teamId": 22,
+   "category": "suspended",
+   "reason": "No Eligibility",
+   "since": "2026-09-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37595365,
+   "name": "Óscar Zambrano",
+   "teamId": 22,
+   "category": "suspended",
+   "reason": "No Eligibility",
+   "since": "2026-09-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 335653,
+   "name": "Nicolás Domínguez",
+   "teamId": 63,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-05",
+   "until": "2027-01-02",
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 75,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Hull City": {
+   "prev": "2026-11-29",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Nottingham Forest": {
+   "prev": "2026-11-27",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Hull City",
+   "P": 6,
+   "W": 2,
+   "D": 4,
+   "L": 0,
+   "GF": 9,
+   "GA": 5
+  },
+  "awayAway": {
+   "team": "Nottingham Forest",
+   "P": 6,
+   "W": 1,
+   "D": 2,
+   "L": 3,
+   "GF": 6,
+   "GA": 11
+  },
+  "table": {
+   "home": {
+    "pos": 9,
+    "pts": 17
+   },
+   "away": {
+    "pos": 14,
+    "pts": 12
+   }
+  },
+  "h2hAll": {
+   "n": 15,
+   "team": "Hull City",
+   "W": 7,
+   "D": 2,
+   "L": 6,
+   "GF": 18,
+   "GA": 20
+  },
+  "h2hList": [
+   {
+    "date": "7/5/22",
+    "match": "Hull City 1–1 Nottingham Forest"
+   },
+   {
+    "date": "18/12/21",
+    "match": "Nottingham Forest 2–1 Hull City"
+   },
+   {
+    "date": "26/12/19",
+    "match": "Hull City 0–2 Nottingham Forest"
+   },
+   {
+    "date": "23/10/19",
+    "match": "Nottingham Forest 1–2 Hull City"
+   },
+   {
+    "date": "9/3/19",
+    "match": "Nottingham Forest 3–0 Hull City"
+   },
+   {
+    "date": "24/11/18",
+    "match": "Hull City 0–2 Nottingham Forest"
+   }
+  ],
+  "recent": {
+   "Hull City": [
+    {
+     "res": "W",
+     "date": "29/11/26",
+     "match": "Crystal Palace 2–3 Hull City"
+    },
+    {
+     "res": "W",
+     "date": "22/11/26",
+     "match": "Hull City 2–0 Brighton"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Arsenal 1–0 Hull City"
+    },
+    {
+     "res": "D",
+     "date": "31/10/26",
+     "match": "Hull City 2–2 Ipswich"
+    },
+    {
+     "res": "D",
+     "date": "25/10/26",
+     "match": "Hull City 1–1 Brentford"
+    }
+   ]
+  },
+  "absences": {
+   "Hull City": [
+    {
+     "player": "J. Gelhardt",
+     "status": "muscle injury · will miss the match"
+    },
+    {
+     "player": "T. Iroegbunam",
+     "status": "hamstring injury · will miss the match"
+    },
+    {
+     "player": "E. Matazo",
+     "status": "knee injury · will miss the match"
+    },
+    {
+     "player": "H. Morita",
+     "status": "muscle injury · will miss the match"
+    },
+    {
+     "player": "M. Targett",
+     "status": "ankle injury · will miss the match"
+    },
+    {
+     "player": "R. Vaz",
+     "status": "not in the squad · will miss the match"
+    },
+    {
+     "player": "C. Hughes",
+     "status": "groin injury · doubtful"
+    }
+   ],
+   "Nottingham Forest": [
+    {
+     "player": "N. Dominguez",
+     "status": "muscle injury · will miss the match"
+    },
+    {
+     "player": "N. Savona",
+     "status": "knee injury · will miss the match"
+    }
+   ]
+  },
+  "likely": "Hull City 1–1 Nottingham Forest, roughly 3 goals in total."
+ },
+ "restDays": {
+  "Hull City": 3
+ },
+ "fsAbsences": {
+  "Hull City": [
+   {
+    "player": "J. Gelhardt",
+    "status": "muscle injury · will miss the match"
+   },
+   {
+    "player": "T. Iroegbunam",
+    "status": "hamstring injury · will miss the match"
+   },
+   {
+    "player": "E. Matazo",
+    "status": "knee injury · will miss the match"
+   },
+   {
+    "player": "H. Morita",
+    "status": "muscle injury · will miss the match"
+   },
+   {
+    "player": "M. Targett",
+    "status": "ankle injury · will miss the match"
+   },
+   {
+    "player": "R. Vaz",
+    "status": "not in the squad · will miss the match"
+   },
+   {
+    "player": "C. Hughes",
+    "status": "groin injury · doubtful"
+   }
+  ],
+  "Nottingham Forest": [
+   {
+    "player": "N. Dominguez",
+    "status": "muscle injury · will miss the match"
+   },
+   {
+    "player": "N. Savona",
+    "status": "knee injury · will miss the match"
+   }
+  ]
+ },
+ "footystats": {
+  "home": {
+   "team": "Manchester City FC",
+   "home": {
+    "seq": "WWWLD",
+    "ppg": 2.17
+   },
+   "away": {
+    "seq": "WWLLD",
+    "ppg": 1.67
+   },
+   "pos": "2 /20"
+  },
+  "away": null
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Hull City seulement 1/5 victoires à domicile (VNNNN)",
+    "✔ Nottingham Forest 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Hull City (1V-1N-3D)",
+    "✘ saison à domicile (football-stats) seulement 2V-4N-0D",
+    "✔ Hull City 9e contre 14e",
+    "✔ aucun absent clé chez Hull City"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Nottingham Forest seulement 1/5 victoires à l'extérieur (DDNDV)",
+    "✔ Hull City 1/5 victoires à domicile",
+    "✔ H2H 3V-1N-1D pour Nottingham Forest",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-2N-3D",
+    "✘ Nottingham Forest 14e, moins bien classé que Hull City (9e)",
+    "✔ aucun absent clé chez Nottingham Forest"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Hull City 0 défaite(s) sur 5 à domicile (VNNNN)",
+    "✔ Nottingham Forest 1/5 victoires à l'extérieur",
+    "✘ H2H Nottingham Forest 3 victoires sur 5",
+    "✔ saison à domicile (football-stats) 0 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Nottingham Forest 3 défaites sur 5 à l'extérieur (DDNDV)",
+    "✔ Hull City 1/5 victoires à domicile",
+    "✔ H2H Hull City 1 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Hull City 4/5, Nottingham Forest 1/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Hull City à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Nottingham Forest à l'extérieur",
+    "✔ H2H 5/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Hull City à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Nottingham Forest à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Hull City à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Nottingham Forest à l'extérieur",
+    "✘ H2H seulement 0/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Hull City à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Nottingham Forest à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Hull City à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Nottingham Forest à l'extérieur",
+    "✔ H2H 5/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.58 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Hull City à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Nottingham Forest à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Hull City à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Nottingham Forest à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "hull-city-nottingham-forest-2026-12-02",
+ "summary": "2026-12-02 20:30 · Premier League · Hull City – Nottingham Forest (fixture SportMonks 19722078)\n  Hull City à domicile (5 derniers) : 1V-4N-0D, buts 7-5 (VNNNN)\n  Nottingham Forest à l'extérieur (5 derniers) : 1V-1N-3D, buts 4-9 (DDNDV)\n  10 derniers toutes venues : Hull City 2V-5N-3D, buts 13-13 (VVDNNDNDNN) | Nottingham Forest 3V-2N-5D, buts 10-14 (VDVDNDDDVN)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Hull City / 1N / 3V Nottingham Forest — 2022-05-07 Hull City 1–1 Nottingham Forest | 2021-12-18 Nottingham Forest 2–1 Hull City | 2019-12-26 Hull City 0–2 Nottingham Forest | 2019-10-23 Nottingham Forest 1–2 Hull City | 2019-03-09 Nottingham Forest 3–0 Hull City\n  H2H toutes époques (football-stats) : 15 matchs, Hull City 7V-2N-6D\n  Saison (football-stats) : Hull City dom 2V-4N-0D 9-5 | Nottingham Forest ext 1V-2N-3D 6-11\n  Classement SportMonks : Hull City 9e (17 pts) | Nottingham Forest 14e (12 pts)\n  Classement football-stats : 9e / 14e\n  Absents clés (SportMonks) : aucun\n  Absents annoncés (football-stats) : Hull City : J. Gelhardt (absent), T. Iroegbunam (absent), E. Matazo (absent), H. Morita (absent), M. Targett (absent), R. Vaz (absent), C. Hughes (incertain) | Nottingham Forest : N. Dominguez (absent), N. Savona (absent)\n  Repos (jours depuis le dernier match, football-stats) : Hull City 3\n  footystats : Manchester City FC dom WWWLD (PPG 2.17)"
+}

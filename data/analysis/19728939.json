@@ -1,0 +1,453 @@
+{
+ "fixtureId": 19728939,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "Championship",
+ "leagueId": 9,
+ "home": "Wolverhampton Wanderers",
+ "away": "Southampton",
+ "homeId": 29,
+ "awayId": 65,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 10,
+  "GA": 2,
+  "o15": 4,
+  "o25": 3,
+  "o35": 0,
+  "u25": 2,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVVVN",
+  "matches": [
+   "2026-11-24 dom vs Derby County 3-0",
+   "2026-11-21 dom vs Charlton Athletic 2-1",
+   "2026-10-31 dom vs Cardiff City 3-0",
+   "2026-10-24 dom vs Watford 1-0",
+   "2026-10-20 dom vs Portsmouth 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 6,
+  "GA": 5,
+  "o15": 3,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NDNVV",
+  "matches": [
+   "2026-11-24 ext vs Sheffield United 1-1",
+   "2026-11-07 ext vs Preston North End 0-1",
+   "2026-11-03 ext vs West Bromwich Albion 1-1",
+   "2026-10-24 ext vs West Ham United 3-2",
+   "2026-10-14 ext vs Norwich City 1-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 3,
+  "L": 1,
+  "GF": 16,
+  "GA": 8,
+  "o15": 8,
+  "o25": 6,
+  "o35": 1,
+  "u25": 4,
+  "u35": 9,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "NVVNVVVNVD",
+  "matches": [
+   "2026-11-28 ext vs Lincoln City 0-0",
+   "2026-11-24 dom vs Derby County 3-0",
+   "2026-11-21 dom vs Charlton Athletic 2-1",
+   "2026-11-07 ext vs Wrexham 1-1",
+   "2026-11-04 ext vs Bristol City 2-1",
+   "2026-10-31 dom vs Cardiff City 3-0",
+   "2026-10-24 dom vs Watford 1-0",
+   "2026-10-20 dom vs Portsmouth 1-1",
+   "2026-10-16 ext vs Burnley 2-1",
+   "2026-10-13 dom vs Bolton Wanderers 1-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 3,
+  "L": 1,
+  "GF": 15,
+  "GA": 6,
+  "o15": 6,
+  "o25": 2,
+  "o35": 2,
+  "u25": 8,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VNVDNVVNVV",
+  "matches": [
+   "2026-11-27 dom vs Middlesbrough 2-0",
+   "2026-11-24 ext vs Sheffield United 1-1",
+   "2026-11-21 dom vs Derby County 2-0",
+   "2026-11-07 ext vs Preston North End 0-1",
+   "2026-11-03 ext vs West Bromwich Albion 1-1",
+   "2026-10-31 dom vs Queens Park Rangers 4-1",
+   "2026-10-24 ext vs West Ham United 3-2",
+   "2026-10-17 dom vs Bolton Wanderers 0-0",
+   "2026-10-14 ext vs Norwich City 1-0",
+   "2026-10-11 dom vs Portsmouth 1-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 5,
+  "D": 0,
+  "awayW": 0,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2025-03-15 Southampton 1–2 Wolves",
+   "2024-11-09 Wolves 2–0 Southampton",
+   "2023-02-11 Southampton 1–2 Wolves",
+   "2022-09-03 Wolves 1–0 Southampton",
+   "2022-01-15 Wolves 3–1 Southampton"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "29": {
+   "position": 2,
+   "points": 35,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 6,
+    "D": 2,
+    "L": 1,
+    "GF": 18,
+    "GA": 8
+   },
+   "away": {
+    "P": 9,
+    "W": 4,
+    "D": 3,
+    "L": 2,
+    "GF": 13,
+    "GA": 11
+   },
+   "nTeams": 24
+  },
+  "65": {
+   "position": 6,
+   "points": 31,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 8,
+    "D": 1,
+    "L": 0,
+    "GF": 24,
+    "GA": 5
+   },
+   "away": {
+    "P": 9,
+    "W": 2,
+    "D": 4,
+    "L": 3,
+    "GF": 10,
+    "GA": 11
+   },
+   "nTeams": 24
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 161197,
+   "name": "Ghislain Konan",
+   "teamId": 29,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-10-22",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 97,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37539823,
+   "name": "Caspar Jander",
+   "teamId": 65,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-10-30",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 184,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Wolverhampton Wanderers": {
+   "prev": null,
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Southampton": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Wolves",
+   "P": 9,
+   "W": 6,
+   "D": 2,
+   "L": 1,
+   "GF": 18,
+   "GA": 8
+  },
+  "awayAway": {
+   "team": "Southampton",
+   "P": 9,
+   "W": 2,
+   "D": 4,
+   "L": 3,
+   "GF": 10,
+   "GA": 11
+  },
+  "h2hList": [
+   {
+    "date": "15/3/25",
+    "match": "Southampton 1–2 Wolves"
+   },
+   {
+    "date": "9/11/24",
+    "match": "Wolves 2–0 Southampton"
+   },
+   {
+    "date": "11/2/23",
+    "match": "Southampton 1–2 Wolves"
+   },
+   {
+    "date": "3/9/22",
+    "match": "Wolves 1–0 Southampton"
+   },
+   {
+    "date": "15/1/22",
+    "match": "Wolves 3–1 Southampton"
+   },
+   {
+    "date": "26/9/21",
+    "match": "Southampton 0–1 Wolves"
+   }
+  ],
+  "recent": {
+   "Wolves": [
+    {
+     "res": "D",
+     "date": "28/11/26",
+     "match": "Lincoln 0–0 Wolves"
+    },
+    {
+     "res": "W",
+     "date": "24/11/26",
+     "match": "Wolves 3–0 Derby"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Wolves 2–1 Charlton"
+    },
+    {
+     "res": "D",
+     "date": "7/11/26",
+     "match": "Wrexham 1–1 Wolves"
+    },
+    {
+     "res": "W",
+     "date": "4/11/26",
+     "match": "Bristol City 1–2 Wolves"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Wolves": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Wolverhampton Wanderers FC",
+   "home": {
+    "seq": "DWWWW",
+    "ppg": 2.22
+   },
+   "away": {
+    "seq": "LWWDD",
+    "ppg": 1.67
+   },
+   "pos": "2 /24"
+  },
+  "away": {
+   "team": "Southampton FC",
+   "home": {
+    "seq": "WDWWW",
+    "ppg": 2.78
+   },
+   "away": {
+    "seq": "WWDLD",
+    "ppg": 1.11
+   },
+   "pos": "1 /24"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Wolverhampton Wanderers 4/5 victoires à domicile (VVVVN)",
+    "✘ Southampton a gagné 2/5 à l'extérieur",
+    "✔ H2H 5V-0N-0D pour Wolverhampton Wanderers",
+    "✔ saison à domicile (football-stats) 6V-2N-1D",
+    "✔ Wolverhampton Wanderers 2e contre 6e",
+    "✔ aucun absent clé chez Wolverhampton Wanderers"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Southampton seulement 2/5 victoires à l'extérieur (NDNVV)",
+    "✘ Wolverhampton Wanderers a gagné 4/5 à domicile",
+    "✘ H2H négatif pour Southampton (0V-0N-5D)",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-4N-3D",
+    "✘ Southampton 6e, moins bien classé que Wolverhampton Wanderers (2e)",
+    "✔ aucun absent clé chez Southampton"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Wolverhampton Wanderers 0 défaite(s) sur 5 à domicile (VVVVN)",
+    "✔ Southampton 2/5 victoires à l'extérieur",
+    "✔ H2H Southampton 0 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/9"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Southampton 1 défaite(s) sur 5 à l'extérieur (NDNVV)",
+    "✘ Wolverhampton Wanderers 4/5 victoires à domicile",
+    "✘ H2H Wolverhampton Wanderers 5 victoires sur 5",
+    "✔ saison à l'extérieur (football-stats) 3 défaite(s)/9"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Wolverhampton Wanderers 1/5, Southampton 2/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Wolverhampton Wanderers à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Southampton à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Wolverhampton Wanderers à domicile",
+    "✘ +2,5 buts : seulement 1/5 matchs de Southampton à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de Wolverhampton Wanderers à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Southampton à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Wolverhampton Wanderers à domicile",
+    "✔ -2,5 buts : 4/5 matchs de Southampton à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de Wolverhampton Wanderers à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Southampton à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.61 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Wolverhampton Wanderers à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Southampton à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Wolverhampton Wanderers à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Southampton à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "wolves-southampton-2026-12-05",
+ "summary": "2026-12-05 16:00 · Championship · Wolverhampton Wanderers – Southampton (fixture SportMonks 19728939)\n  Wolverhampton Wanderers à domicile (5 derniers) : 4V-1N-0D, buts 10-2 (VVVVN)\n  Southampton à l'extérieur (5 derniers) : 2V-2N-1D, buts 6-5 (NDNVV)\n  10 derniers toutes venues : Wolverhampton Wanderers 6V-3N-1D, buts 16-8 (NVVNVVVNVD) | Southampton 6V-3N-1D, buts 15-6 (VNVDNVVNVV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 5V Wolverhampton Wanderers / 0N / 0V Southampton — 2025-03-15 Southampton 1–2 Wolves | 2024-11-09 Wolves 2–0 Southampton | 2023-02-11 Southampton 1–2 Wolves | 2022-09-03 Wolves 1–0 Southampton | 2022-01-15 Wolves 3–1 Southampton\n  Saison (football-stats) : Wolverhampton Wanderers dom 6V-2N-1D 18-8 | Southampton ext 2V-4N-3D 10-11\n  Classement SportMonks : Wolverhampton Wanderers 2e (35 pts) | Southampton 6e (31 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Wolves 7\n  footystats : Wolverhampton Wanderers FC dom DWWWW (PPG 2.22) | Southampton FC ext WWDLD (PPG 1.11)"
+}

@@ -1,0 +1,422 @@
+{
+ "fixtureId": 19717538,
+ "date": "2026-12-04",
+ "time": "20:00",
+ "league": "Ligue 2",
+ "leagueId": 304,
+ "home": "Boulogne",
+ "away": "Pau",
+ "homeId": 1461,
+ "awayId": 1838,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 7,
+  "GA": 5,
+  "o15": 5,
+  "o25": 2,
+  "o35": 0,
+  "u25": 3,
+  "u35": 5,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VNDNN",
+  "matches": [
+   "2026-11-06 dom vs Annecy 3-0",
+   "2026-10-26 dom vs Reims 1-1",
+   "2026-09-19 dom vs Nantes 1-2",
+   "2026-09-04 dom vs Dijon 1-1",
+   "2026-08-21 dom vs Red Star 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 8,
+  "GA": 7,
+  "o15": 4,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DVVDN",
+  "matches": [
+   "2026-11-20 ext vs Red Star 1-2",
+   "2026-10-30 ext vs Metz 3-1",
+   "2026-10-16 ext vs Guingamp 2-1",
+   "2026-09-11 ext vs Montpellier 0-1",
+   "2026-08-28 ext vs Rodez 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 5,
+  "L": 3,
+  "GF": 10,
+  "GA": 8,
+  "o15": 7,
+  "o25": 3,
+  "o35": 0,
+  "u25": 7,
+  "u35": 10,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DVDNVNDNNN",
+  "matches": [
+   "2026-11-20 ext vs Metz 1-2",
+   "2026-11-06 dom vs Annecy 3-0",
+   "2026-10-30 ext vs Laval 0-1",
+   "2026-10-26 dom vs Reims 1-1",
+   "2026-10-16 ext vs Grenoble Foot 38 2-0",
+   "2026-10-09 ext vs Sochaux 1-1",
+   "2026-09-19 dom vs Nantes 1-2",
+   "2026-09-11 ext vs Clermont 0-0",
+   "2026-09-04 dom vs Dijon 1-1",
+   "2026-08-28 ext vs Montpellier 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 16,
+  "GA": 13,
+  "o15": 9,
+  "o25": 6,
+  "o35": 3,
+  "u25": 4,
+  "u35": 7,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DDVVVVVDNN",
+  "matches": [
+   "2026-11-20 ext vs Red Star 1-2",
+   "2026-11-07 dom vs Nantes 0-2",
+   "2026-10-30 ext vs Metz 3-1",
+   "2026-10-23 dom vs Grenoble Foot 38 2-1",
+   "2026-10-16 ext vs Guingamp 2-1",
+   "2026-10-09 dom vs Laval 3-2",
+   "2026-09-18 dom vs Dunkerque 2-0",
+   "2026-09-11 ext vs Montpellier 0-1",
+   "2026-09-04 dom vs Sochaux 1-1",
+   "2026-08-28 ext vs Rodez 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 2,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2026-02-13 PAU 1–2 Boulogne",
+   "2025-09-19 Boulogne 0–3 PAU",
+   "2019-12-20 Boulogne 0–0 PAU",
+   "2019-03-21 Boulogne 1–1 PAU",
+   "2018-10-19 PAU 3–1 Boulogne"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "1838": {
+   "position": 6,
+   "points": 20,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 1,
+    "L": 3,
+    "GF": 8,
+    "GA": 8
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 1,
+    "L": 2,
+    "GF": 9,
+    "GA": 7
+   },
+   "nTeams": 18
+  },
+  "1461": {
+   "position": 14,
+   "points": 13,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 4,
+    "L": 1,
+    "GF": 7,
+    "GA": 5
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 3,
+    "L": 3,
+    "GF": 4,
+    "GA": 5
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Boulogne": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Pau": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Boulogne",
+   "P": 6,
+   "W": 1,
+   "D": 4,
+   "L": 1,
+   "GF": 7,
+   "GA": 5
+  },
+  "awayAway": {
+   "team": "PAU",
+   "P": 6,
+   "W": 3,
+   "D": 1,
+   "L": 2,
+   "GF": 9,
+   "GA": 7
+  },
+  "h2hList": [
+   {
+    "date": "13/2/26",
+    "match": "PAU 1–2 Boulogne"
+   },
+   {
+    "date": "19/9/25",
+    "match": "Boulogne 0–3 PAU"
+   },
+   {
+    "date": "20/12/19",
+    "match": "Boulogne 0–0 PAU"
+   },
+   {
+    "date": "21/3/19",
+    "match": "Boulogne 1–1 PAU"
+   },
+   {
+    "date": "19/10/18",
+    "match": "PAU 3–1 Boulogne"
+   },
+   {
+    "date": "20/4/18",
+    "match": "Boulogne 1–1 PAU"
+   }
+  ],
+  "recent": {
+   "Boulogne": [
+    {
+     "res": "L",
+     "date": "20/11/26",
+     "match": "Metz 2–1 Boulogne"
+    },
+    {
+     "res": "W",
+     "date": "6/11/26",
+     "match": "Boulogne 3–0 Annecy"
+    },
+    {
+     "res": "L",
+     "date": "30/10/26",
+     "match": "Laval 1–0 Boulogne"
+    },
+    {
+     "res": "D",
+     "date": "26/10/26",
+     "match": "Boulogne 1–1 Reims"
+    },
+    {
+     "res": "W",
+     "date": "16/10/26",
+     "match": "Grenoble 0–2 Boulogne"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Boulogne": 14
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "US Boulogne-sur-Mer Côte d'Opale",
+   "home": {
+    "seq": "DDLDW",
+    "ppg": 1.17
+   },
+   "away": {
+    "seq": "DDWLL",
+    "ppg": 0.86
+   },
+   "pos": "14 /18"
+  },
+  "away": {
+   "team": "Pau FC",
+   "home": {
+    "seq": "DWWWL",
+    "ppg": 1.43
+   },
+   "away": {
+    "seq": "DLWWL",
+    "ppg": 1.67
+   },
+   "pos": "5 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Boulogne seulement 1/5 victoires à domicile (VNDNN)",
+    "✘ Pau a gagné 2/5 à l'extérieur",
+    "✘ H2H négatif pour Boulogne (1V-2N-2D)",
+    "✘ saison à domicile (football-stats) seulement 1V-4N-1D",
+    "✘ Boulogne 14e, moins bien classé que Pau (6e)",
+    "✔ aucun absent clé chez Boulogne"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Pau seulement 2/5 victoires à l'extérieur (DVVDN)",
+    "✔ Boulogne 1/5 victoires à domicile",
+    "✔ H2H 2V-2N-1D pour Pau",
+    "✔ saison à l'extérieur (football-stats) 3V-1N-2D",
+    "✔ Pau 6e contre 14e",
+    "✔ aucun absent clé chez Pau"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Boulogne 1 défaite(s) sur 5 à domicile (VNDNN)",
+    "✔ Pau 2/5 victoires à l'extérieur",
+    "✔ H2H Pau 2 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Pau 2 défaites sur 5 à l'extérieur (DVVDN)",
+    "✔ Boulogne 1/5 victoires à domicile",
+    "✔ H2H Boulogne 1 victoire(s) sur 5",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Boulogne 3/5, Pau 1/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Boulogne à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Pau à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Boulogne à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Pau à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de Boulogne à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Pau à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Boulogne à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Pau à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de Boulogne à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Pau à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.33 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": true,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Boulogne à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Pau à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Boulogne à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Pau à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "boulogne-pau-2026-12-04",
+ "summary": "2026-12-04 20:00 · Ligue 2 · Boulogne – Pau (fixture SportMonks 19717538)\n  Boulogne à domicile (5 derniers) : 1V-3N-1D, buts 7-5 (VNDNN)\n  Pau à l'extérieur (5 derniers) : 2V-1N-2D, buts 8-7 (DVVDN)\n  10 derniers toutes venues : Boulogne 2V-5N-3D, buts 10-8 (DVDNVNDNNN) | Pau 5V-2N-3D, buts 16-13 (DDVVVVVDNN)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Boulogne / 2N / 2V Pau — 2026-02-13 PAU 1–2 Boulogne | 2025-09-19 Boulogne 0–3 PAU | 2019-12-20 Boulogne 0–0 PAU | 2019-03-21 Boulogne 1–1 PAU | 2018-10-19 PAU 3–1 Boulogne\n  Saison (football-stats) : Boulogne dom 1V-4N-1D 7-5 | Pau ext 3V-1N-2D 9-7\n  Classement SportMonks : Boulogne 14e (13 pts) | Pau 6e (20 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Boulogne 14\n  footystats : US Boulogne-sur-Mer Côte d'Opale dom DDLDW (PPG 1.17) | Pau FC ext DLWWL (PPG 1.67)"
+}

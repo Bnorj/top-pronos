@@ -1,0 +1,426 @@
+{
+ "fixtureId": 19717531,
+ "date": "2026-12-05",
+ "time": "20:45",
+ "league": "Ligue 2",
+ "leagueId": 304,
+ "home": "Saint-Étienne",
+ "away": "Nancy",
+ "homeId": 108,
+ "awayId": 3520,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 5,
+  "D": 0,
+  "L": 0,
+  "GF": 12,
+  "GA": 1,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VVVVV",
+  "matches": [
+   "2026-11-07 dom vs Laval 2-0",
+   "2026-10-24 dom vs Nantes 1-0",
+   "2026-10-10 dom vs Rodez 2-0",
+   "2026-09-05 dom vs Montpellier 3-1",
+   "2026-08-22 dom vs Grenoble Foot 38 4-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 4,
+  "D": 0,
+  "L": 1,
+  "GF": 11,
+  "GA": 6,
+  "o15": 3,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVVDV",
+  "matches": [
+   "2026-11-02 ext vs Red Star 4-1",
+   "2026-10-16 ext vs Annecy 2-1",
+   "2026-09-18 ext vs Rodez 4-3",
+   "2026-09-07 ext vs Nantes 0-1",
+   "2026-08-21 ext vs Pau 1-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 16,
+  "GA": 10,
+  "o15": 7,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VVDVVVNDVV",
+  "matches": [
+   "2026-11-21 ext vs Reims 1-0",
+   "2026-11-07 dom vs Laval 2-0",
+   "2026-10-31 ext vs Guingamp 0-3",
+   "2026-10-24 dom vs Nantes 1-0",
+   "2026-10-17 ext vs Red Star 1-0",
+   "2026-10-10 dom vs Rodez 2-0",
+   "2026-09-19 ext vs Metz 2-2",
+   "2026-09-12 ext vs Dunkerque 1-2",
+   "2026-09-05 dom vs Montpellier 3-1",
+   "2026-08-31 ext vs Dijon 3-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 8,
+  "D": 0,
+  "L": 2,
+  "GF": 17,
+  "GA": 8,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VVVVVVVDDV",
+  "matches": [
+   "2026-11-20 dom vs Dijon 1-0",
+   "2026-11-06 dom vs Sochaux 1-0",
+   "2026-11-02 ext vs Red Star 4-1",
+   "2026-10-23 dom vs Laval 1-0",
+   "2026-10-16 ext vs Annecy 2-1",
+   "2026-10-09 dom vs Guingamp 1-0",
+   "2026-09-18 ext vs Rodez 4-3",
+   "2026-09-11 dom vs Reims 1-2",
+   "2026-09-07 ext vs Nantes 0-1",
+   "2026-08-28 dom vs Dunkerque 2-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 2,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2026-04-04 Nancy 1–1 Saint-Étienne",
+   "2025-11-22 Saint-Étienne 2–1 Nancy",
+   "2017-05-20 Nancy 3–1 Saint-Étienne",
+   "2016-12-21 Saint-Étienne 0–0 Nancy",
+   "2016-12-14 Saint-Étienne 0–1 Nancy"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "108": {
+   "position": 1,
+   "points": 31,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 6,
+    "D": 0,
+    "L": 0,
+    "GF": 15,
+    "GA": 2
+   },
+   "away": {
+    "P": 7,
+    "W": 4,
+    "D": 1,
+    "L": 2,
+    "GF": 11,
+    "GA": 9
+   },
+   "nTeams": 18
+  },
+  "3520": {
+   "position": 2,
+   "points": 28,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 5,
+    "D": 0,
+    "L": 2,
+    "GF": 7,
+    "GA": 3
+   },
+   "away": {
+    "P": 6,
+    "W": 4,
+    "D": 1,
+    "L": 1,
+    "GF": 11,
+    "GA": 6
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37788588,
+   "name": "Paul Eymard",
+   "teamId": 108,
+   "category": "injury",
+   "reason": "Broken Foot",
+   "since": "2026-04-20",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 99073,
+   "name": "Gautier Larsonneur",
+   "teamId": 108,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-10-11",
+   "until": null,
+   "lineups": 8,
+   "goals": null,
+   "assists": null,
+   "minutes": 718,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 13 matchs)"
+  }
+ ],
+ "congestion": {
+  "Saint-Étienne": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Nancy": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Saint-Étienne",
+   "P": 6,
+   "W": 6,
+   "D": 0,
+   "L": 0,
+   "GF": 15,
+   "GA": 2
+  },
+  "awayAway": {
+   "team": "Nancy",
+   "P": 6,
+   "W": 4,
+   "D": 1,
+   "L": 1,
+   "GF": 11,
+   "GA": 6
+  },
+  "h2hList": [
+   {
+    "date": "4/4/26",
+    "match": "Nancy 1–1 Saint-Étienne"
+   },
+   {
+    "date": "22/11/25",
+    "match": "Saint-Étienne 2–1 Nancy"
+   },
+   {
+    "date": "20/5/17",
+    "match": "Nancy 3–1 Saint-Étienne"
+   },
+   {
+    "date": "21/12/16",
+    "match": "Saint-Étienne 0–0 Nancy"
+   },
+   {
+    "date": "14/12/16",
+    "match": "Saint-Étienne 0–1 Nancy"
+   },
+   {
+    "date": "4/1/15",
+    "match": "Saint-Étienne 1–0 Nancy"
+   }
+  ],
+  "recent": {
+   "Saint-Étienne": [
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Reims 0–1 Saint-Étienne"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Saint-Étienne 2–0 Laval"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Guingamp 3–0 Saint-Étienne"
+    },
+    {
+     "res": "W",
+     "date": "24/10/26",
+     "match": "Saint-Étienne 1–0 Nantes"
+    },
+    {
+     "res": "W",
+     "date": "17/10/26",
+     "match": "RED Star FC 93 0–1 Saint-Étienne"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Saint-Étienne": 14
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Saint-Étienne 5/5 victoires à domicile (VVVVV)",
+    "✘ Nancy a gagné 4/5 à l'extérieur",
+    "✘ H2H négatif pour Saint-Étienne (1V-2N-2D)",
+    "✔ saison à domicile (football-stats) 6V-0N-0D",
+    "✔ Saint-Étienne 1e contre 2e",
+    "✘ absent(s) clé(s) chez Saint-Étienne : Gautier Larsonneur (titulaire régulier (8 titularisations / 13 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✔ Nancy 4/5 victoires à l'extérieur (VVVDV)",
+    "✘ Saint-Étienne a gagné 5/5 à domicile",
+    "✔ H2H 2V-2N-1D pour Nancy",
+    "✔ saison à l'extérieur (football-stats) 4V-1N-1D",
+    "✘ Nancy 2e, moins bien classé que Saint-Étienne (1e)",
+    "✔ aucun absent clé chez Nancy"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Saint-Étienne 0 défaite(s) sur 5 à domicile (VVVVV)",
+    "✘ Nancy 4/5 victoires à l'extérieur",
+    "✔ H2H Nancy 2 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 0 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Nancy 1 défaite(s) sur 5 à l'extérieur (VVVDV)",
+    "✘ Saint-Étienne 5/5 victoires à domicile",
+    "✔ H2H Saint-Étienne 1 victoire(s) sur 5",
+    "✔ saison à l'extérieur (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Saint-Étienne 0/5 dom, Nancy 0/5 ext)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Saint-Étienne à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Nancy à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.83 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Saint-Étienne à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Nancy à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.83 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Saint-Étienne à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Nancy à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.83 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Saint-Étienne à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Nancy à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.83 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Saint-Étienne à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Nancy à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.83 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Saint-Étienne à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Nancy à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Saint-Étienne à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Nancy à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "saint-etienne-nancy-2026-12-05",
+ "summary": "2026-12-05 20:45 · Ligue 2 · Saint-Étienne – Nancy (fixture SportMonks 19717531)\n  Saint-Étienne à domicile (5 derniers) : 5V-0N-0D, buts 12-1 (VVVVV)\n  Nancy à l'extérieur (5 derniers) : 4V-0N-1D, buts 11-6 (VVVDV)\n  10 derniers toutes venues : Saint-Étienne 7V-1N-2D, buts 16-10 (VVDVVVNDVV) | Nancy 8V-0N-2D, buts 17-8 (VVVVVVVDDV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Saint-Étienne / 2N / 2V Nancy — 2026-04-04 Nancy 1–1 Saint-Étienne | 2025-11-22 Saint-Étienne 2–1 Nancy | 2017-05-20 Nancy 3–1 Saint-Étienne | 2016-12-21 Saint-Étienne 0–0 Nancy | 2016-12-14 Saint-Étienne 0–1 Nancy\n  Saison (football-stats) : Saint-Étienne dom 6V-0N-0D 15-2 | Nancy ext 4V-1N-1D 11-6\n  Classement SportMonks : Saint-Étienne 1e (31 pts) | Nancy 2e (28 pts)\n  Absents clés (SportMonks) : Gautier Larsonneur (dom)\n  Repos (jours depuis le dernier match, football-stats) : Saint-Étienne 14"
+}

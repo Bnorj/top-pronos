@@ -1,0 +1,437 @@
+{
+ "fixtureId": 19732596,
+ "date": "2026-12-05",
+ "time": "14:00",
+ "league": "La Liga",
+ "leagueId": 564,
+ "home": "Racing Santander",
+ "away": "Deportivo A Coruña",
+ "homeId": 9818,
+ "awayId": 429,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 9,
+  "GA": 9,
+  "o15": 5,
+  "o25": 5,
+  "o35": 2,
+  "u25": 0,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VDVNV",
+  "matches": [
+   "2026-11-22 dom vs Real Sociedad 3-2",
+   "2026-11-01 dom vs Real Madrid 0-3",
+   "2026-10-24 dom vs Espanyol 2-1",
+   "2026-10-11 dom vs Valencia 2-2",
+   "2026-09-12 dom vs Deportivo Alavés 2-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 2,
+  "L": 3,
+  "GF": 4,
+  "GA": 8,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DNDDN",
+  "matches": [
+   "2026-11-21 ext vs Deportivo Alavés 1-3",
+   "2026-11-07 ext vs Espanyol 0-0",
+   "2026-10-24 ext vs Atlético de Madrid 0-1",
+   "2026-10-11 ext vs Real Sociedad 2-3",
+   "2026-09-13 ext vs Getafe 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 1,
+  "L": 4,
+  "GF": 16,
+  "GA": 25,
+  "o15": 10,
+  "o25": 9,
+  "o35": 5,
+  "u25": 1,
+  "u35": 5,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VVVDVDNDDV",
+  "matches": [
+   "2026-11-27 ext vs Levante 3-1",
+   "2026-11-22 dom vs Real Sociedad 3-2",
+   "2026-11-07 ext vs Málaga 2-1",
+   "2026-11-01 dom vs Real Madrid 0-3",
+   "2026-10-24 dom vs Espanyol 2-1",
+   "2026-10-18 ext vs Osasuna 0-2",
+   "2026-10-11 dom vs Valencia 2-2",
+   "2026-09-19 ext vs Celta de Vigo 0-5",
+   "2026-09-16 ext vs FC Barcelona 2-7",
+   "2026-09-12 dom vs Deportivo Alavés 2-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 4,
+  "L": 5,
+  "GF": 9,
+  "GA": 17,
+  "o15": 7,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DDNVDNDNDN",
+  "matches": [
+   "2026-11-29 dom vs FC Barcelona 1-5",
+   "2026-11-21 ext vs Deportivo Alavés 1-3",
+   "2026-11-07 ext vs Espanyol 0-0",
+   "2026-11-02 dom vs Osasuna 2-1",
+   "2026-10-24 ext vs Atlético de Madrid 0-1",
+   "2026-10-16 dom vs Levante 1-1",
+   "2026-10-11 ext vs Real Sociedad 2-3",
+   "2026-09-20 dom vs Real Betis 1-1",
+   "2026-09-16 dom vs Sevilla 0-1",
+   "2026-09-13 ext vs Getafe 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 4,
+  "D": 0,
+  "awayW": 0,
+  "o15": 3,
+  "o25": 3,
+  "o35": 0,
+  "u25": 1,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 1,
+  "matches": [
+   "2026-01-25 Deportivo La Coruña vs Racing Santander 1-0 (score ext de l'équipe qui reçoit)",
+   "2025-10-19 Racing Santander vs Deportivo La Coruña 2-1 (score dom de l'équipe qui reçoit)",
+   "2025-04-27 Racing Santander vs Deportivo La Coruña 2-1 (score dom de l'équipe qui reçoit)",
+   "2024-10-27 Deportivo La Coruña vs Racing Santander 2-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "9818": {
+   "position": 7,
+   "points": 20,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 2,
+    "L": 1,
+    "GF": 14,
+    "GA": 13
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 0,
+    "L": 5,
+    "GF": 9,
+    "GA": 20
+   },
+   "nTeams": 20
+  },
+  "429": {
+   "position": 13,
+   "points": 15,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 2,
+    "D": 3,
+    "L": 2,
+    "GF": 9,
+    "GA": 11
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 3,
+    "L": 3,
+    "GF": 8,
+    "GA": 11
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37316661,
+   "name": "Álvaro Mantilla",
+   "teamId": 9818,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-11-02",
+   "until": "2027-06-30",
+   "lineups": 10,
+   "goals": null,
+   "assists": 1,
+   "minutes": 839,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 14 matchs)"
+  }
+ ],
+ "congestion": {
+  "Racing Santander": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Deportivo A Coruña": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Racing Santander",
+   "P": 7,
+   "W": 4,
+   "D": 2,
+   "L": 1,
+   "GF": 14,
+   "GA": 13
+  },
+  "awayAway": {
+   "team": "Deportivo La Coruña",
+   "P": 7,
+   "W": 1,
+   "D": 3,
+   "L": 3,
+   "GF": 8,
+   "GA": 11
+  },
+  "h2hList": [
+   {
+    "date": "25/1/26",
+    "match": "Deportivo La Coruña 0–1 Racing Santander"
+   },
+   {
+    "date": "19/10/25",
+    "match": "Racing Santander 2–1 Deportivo La Coruña"
+   },
+   {
+    "date": "27/4/25",
+    "match": "Racing Santander 2–1 Deportivo La Coruña"
+   },
+   {
+    "date": "27/10/24",
+    "match": "Deportivo La Coruña 1–2 Racing Santander"
+   },
+   {
+    "date": "16/2/22",
+    "match": "Deportivo La Coruña 0–1 Racing Santander"
+   },
+   {
+    "date": "24/10/21",
+    "match": "Racing Santander 0–0 Deportivo La Coruña"
+   }
+  ],
+  "recent": {
+   "Racing Santander": [
+    {
+     "res": "W",
+     "date": "27/11/26",
+     "match": "Levante 1–3 Racing Santander"
+    },
+    {
+     "res": "W",
+     "date": "22/11/26",
+     "match": "Racing Santander 3–2 Real Sociedad"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Málaga 1–2 Racing Santander"
+    },
+    {
+     "res": "L",
+     "date": "1/11/26",
+     "match": "Racing Santander 0–3 Real Madrid"
+    },
+    {
+     "res": "W",
+     "date": "24/10/26",
+     "match": "Racing Santander 2–1 Espanyol"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Racing Santander": 8
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Real Racing Club de Santander",
+   "home": {
+    "seq": "WDWLW",
+    "ppg": 2.0
+   },
+   "away": {
+    "seq": "LLLWW",
+    "ppg": 0.86
+   },
+   "pos": "7 /20"
+  },
+  "away": {
+   "team": "Real Club Deportivo de La Coruña",
+   "home": {
+    "seq": "LDDWL",
+    "ppg": 1.29
+   },
+   "away": {
+    "seq": "DLLDL",
+    "ppg": 0.86
+   },
+   "pos": "13 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Racing Santander seulement 3/5 victoires à domicile (VDVNV)",
+    "✔ Deportivo A Coruña 0/5 victoires à l'extérieur",
+    "✔ H2H 4V-0N-0D pour Racing Santander",
+    "✔ saison à domicile (football-stats) 4V-2N-1D",
+    "✔ Racing Santander 7e contre 13e",
+    "✘ absent(s) clé(s) chez Racing Santander : Álvaro Mantilla (titulaire régulier (10 titularisations / 14 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Deportivo A Coruña seulement 0/5 victoires à l'extérieur (DNDDN)",
+    "✘ Racing Santander a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Deportivo A Coruña (0V-0N-4D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-3N-3D",
+    "✘ Deportivo A Coruña 13e, moins bien classé que Racing Santander (7e)",
+    "✔ aucun absent clé chez Deportivo A Coruña"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Racing Santander 1 défaite(s) sur 5 à domicile (VDVNV)",
+    "✔ Deportivo A Coruña 0/5 victoires à l'extérieur",
+    "✔ H2H Deportivo A Coruña 0 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Deportivo A Coruña 3 défaites sur 5 à l'extérieur (DNDDN)",
+    "✘ Racing Santander 3/5 victoires à domicile",
+    "✘ H2H Racing Santander 4 victoires sur 4",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Racing Santander 1/5, Deportivo A Coruña 2/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Racing Santander à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Deportivo A Coruña à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.29 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 5/5 matchs de Racing Santander à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Deportivo A Coruña à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.29 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Racing Santander à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Deportivo A Coruña à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.29 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 0/5 matchs de Racing Santander à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Deportivo A Coruña à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.29 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Racing Santander à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Deportivo A Coruña à l'extérieur",
+    "✔ H2H 4/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.29 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Racing Santander à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Deportivo A Coruña à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Racing Santander à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Deportivo A Coruña à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "racing-santander-deportivo-la-coruna-2026-12-05",
+ "summary": "2026-12-05 14:00 · La Liga · Racing Santander – Deportivo A Coruña (fixture SportMonks 19732596)\n  Racing Santander à domicile (5 derniers) : 3V-1N-1D, buts 9-9 (VDVNV)\n  Deportivo A Coruña à l'extérieur (5 derniers) : 0V-2N-3D, buts 4-8 (DNDDN)\n  10 derniers toutes venues : Racing Santander 5V-1N-4D, buts 16-25 (VVVDVDNDDV) | Deportivo A Coruña 1V-4N-5D, buts 9-17 (DDNVDNDNDN)\n  H2H 4 derniers (SportMonks head-to-head) : 4V Racing Santander / 0N / 0V Deportivo A Coruña — 2026-01-25 Deportivo La Coruña vs Racing Santander 1-0 (score ext de l'équipe qui reçoit) | 2025-10-19 Racing Santander vs Deportivo La Coruña 2-1 (score dom de l'équipe qui reçoit) | 2025-04-27 Racing Santander vs Deportivo La Coruña 2-1 (score dom de l'équipe qui reçoit) | 2024-10-27 Deportivo La Coruña vs Racing Santander 2-1 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Racing Santander dom 4V-2N-1D 14-13 | Deportivo A Coruña ext 1V-3N-3D 8-11\n  Classement SportMonks : Racing Santander 7e (20 pts) | Deportivo A Coruña 13e (15 pts)\n  Absents clés (SportMonks) : Álvaro Mantilla (dom)\n  Repos (jours depuis le dernier match, football-stats) : Racing Santander 8\n  footystats : Real Racing Club de Santander dom WDWLW (PPG 2.0) | Real Club Deportivo de La Coruña ext DLLDL (PPG 0.86)"
+}

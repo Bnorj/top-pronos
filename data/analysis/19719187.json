@@ -1,0 +1,410 @@
+{
+ "fixtureId": 19719187,
+ "date": "2026-12-05",
+ "time": "06:00",
+ "league": "J1 League",
+ "leagueId": 968,
+ "home": "Tokyo Verdy",
+ "away": "Kyoto Sanga",
+ "homeId": 2691,
+ "awayId": 3509,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 4,
+  "GA": 8,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NVDDN",
+  "matches": [
+   "2026-11-21 dom vs Nagoya Grampus 0-0",
+   "2026-10-24 dom vs Avispa Fukuoka 3-1",
+   "2026-10-17 dom vs FC Tokyo 0-4",
+   "2026-10-11 dom vs Sanfrecce Hiroshima 0-2",
+   "2026-09-13 dom vs JEF United 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 6,
+  "GA": 8,
+  "o15": 5,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VNDVD",
+  "matches": [
+   "2026-11-07 ext vs Nagoya Grampus 2-0",
+   "2026-10-24 ext vs Gamba Osaka 2-2",
+   "2026-10-17 ext vs Sanfrecce Hiroshima 0-3",
+   "2026-09-19 ext vs Fagiano Okayama 2-1",
+   "2026-09-06 ext vs FC Tokyo 0-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 2,
+  "L": 5,
+  "GF": 10,
+  "GA": 18,
+  "o15": 7,
+  "o25": 6,
+  "o35": 5,
+  "u25": 4,
+  "u35": 5,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DDNVVVNDDD",
+  "matches": [
+   "2026-11-29 ext vs Machida Zelvia 1-4",
+   "2026-11-25 ext vs Mito Hollyhock 0-1",
+   "2026-11-21 dom vs Nagoya Grampus 0-0",
+   "2026-11-07 ext vs Shimizu S-Pulse 1-0",
+   "2026-11-01 ext vs V-Varen Nagasaki 2-1",
+   "2026-10-24 dom vs Avispa Fukuoka 3-1",
+   "2026-10-21 ext vs Yokohama F. Marinos 2-2",
+   "2026-10-17 dom vs FC Tokyo 0-4",
+   "2026-10-11 dom vs Sanfrecce Hiroshima 0-2",
+   "2026-09-19 ext vs Urawa Reds 1-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 18,
+  "GA": 14,
+  "o15": 9,
+  "o25": 7,
+  "o35": 4,
+  "u25": 3,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VVVVNNDDVD",
+  "matches": [
+   "2026-11-28 dom vs Cerezo Osaka 4-1",
+   "2026-11-21 dom vs Urawa Reds 2-1",
+   "2026-11-07 ext vs Nagoya Grampus 2-0",
+   "2026-10-31 dom vs Shimizu S-Pulse 2-0",
+   "2026-10-24 ext vs Gamba Osaka 2-2",
+   "2026-10-21 dom vs Kashima Antlers 2-2",
+   "2026-10-17 ext vs Sanfrecce Hiroshima 0-3",
+   "2026-10-10 dom vs Machida Zelvia 0-1",
+   "2026-09-19 ext vs Fagiano Okayama 2-1",
+   "2026-09-11 dom vs Kashiwa Reysol 2-3"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 1,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2025-08-16 Kyoto Sanga vs Tokyo Verdy 0-1 (score ext de l'équipe qui reçoit)",
+   "2025-05-25 Tokyo Verdy vs Kyoto Sanga 1-0 (score dom de l'équipe qui reçoit)",
+   "2024-12-08 Kyoto Sanga vs Tokyo Verdy 0-0 (score ext de l'équipe qui reçoit)",
+   "2024-03-29 Tokyo Verdy vs Kyoto Sanga 2-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "3509": {
+   "position": 11,
+   "points": 22,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 4,
+    "D": 1,
+    "L": 3,
+    "GF": 15,
+    "GA": 12
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 3,
+    "L": 3,
+    "GF": 10,
+    "GA": 13
+   },
+   "nTeams": 20
+  },
+  "2691": {
+   "position": 18,
+   "points": 15,
+   "played": 17,
+   "home": {
+    "P": 9,
+    "W": 1,
+    "D": 3,
+    "L": 5,
+    "GF": 6,
+    "GA": 16
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 3,
+    "L": 3,
+    "GF": 7,
+    "GA": 11
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 38213240,
+   "name": "Ko Sakai",
+   "teamId": 3509,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-04-18",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 310231,
+   "name": "Mitsuki Saito",
+   "teamId": 3509,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-08-17",
+   "until": "2027-06-17",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 309689,
+   "name": "Kazuya Miyahara",
+   "teamId": 2691,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-09-10",
+   "until": "2027-05-10",
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 266,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 752560,
+   "name": "Akira Fantini",
+   "teamId": 3509,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-10-21",
+   "until": "2027-02-21",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 219416,
+   "name": "Henrique Trevisan",
+   "teamId": 3509,
+   "category": "injury",
+   "reason": "Tibia And Fibula Fracture",
+   "since": "2026-11-05",
+   "until": "2027-02-05",
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 46,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37616209,
+   "name": "Ren Kato",
+   "teamId": 3509,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-11-11",
+   "until": "2027-07-11",
+   "lineups": 4,
+   "goals": null,
+   "assists": 1,
+   "minutes": 399,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37619409,
+   "name": "Yuta Arai",
+   "teamId": 2691,
+   "category": "suspended",
+   "reason": "Red Card Suspension",
+   "since": "2026-11-26",
+   "until": "2026-12-07",
+   "lineups": 12,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 1080,
+   "key": true,
+   "keyReason": "titulaire régulier (12 titularisations / 17 matchs)"
+  }
+ ],
+ "congestion": {
+  "Tokyo Verdy": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Kyoto Sanga": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Tokyo Verdy seulement 1/5 victoires à domicile (NVDDN)",
+    "✘ Kyoto Sanga a gagné 2/5 à l'extérieur",
+    "✔ H2H 1V-2N-1D pour Tokyo Verdy",
+    "✘ Tokyo Verdy 18e, moins bien classé que Kyoto Sanga (11e)",
+    "✘ absent(s) clé(s) chez Tokyo Verdy : Yuta Arai (titulaire régulier (12 titularisations / 17 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Kyoto Sanga seulement 2/5 victoires à l'extérieur (VNDVD)",
+    "✔ Tokyo Verdy 1/5 victoires à domicile",
+    "✔ H2H 1V-2N-1D pour Kyoto Sanga",
+    "✔ Kyoto Sanga 11e contre 18e",
+    "✔ aucun absent clé chez Kyoto Sanga"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Tokyo Verdy 2 défaites sur 5 à domicile (NVDDN)",
+    "✔ Kyoto Sanga 2/5 victoires à l'extérieur",
+    "✔ H2H Kyoto Sanga 1 victoire(s) sur 4"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Kyoto Sanga 2 défaites sur 5 à l'extérieur (VNDVD)",
+    "✔ Tokyo Verdy 1/5 victoires à domicile",
+    "✔ H2H Tokyo Verdy 1 victoire(s) sur 4"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Tokyo Verdy 2/5, Kyoto Sanga 1/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Tokyo Verdy à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Kyoto Sanga à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Tokyo Verdy à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Kyoto Sanga à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Tokyo Verdy à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Kyoto Sanga à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Tokyo Verdy à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Kyoto Sanga à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Tokyo Verdy à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Kyoto Sanga à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Tokyo Verdy à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Kyoto Sanga à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Tokyo Verdy à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Kyoto Sanga à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19719187",
+ "summary": "2026-12-05 06:00 · J1 League · Tokyo Verdy – Kyoto Sanga (fixture SportMonks 19719187)\n  Tokyo Verdy à domicile (5 derniers) : 1V-2N-2D, buts 4-8 (NVDDN)\n  Kyoto Sanga à l'extérieur (5 derniers) : 2V-1N-2D, buts 6-8 (VNDVD)\n  10 derniers toutes venues : Tokyo Verdy 3V-2N-5D, buts 10-18 (DDNVVVNDDD) | Kyoto Sanga 5V-2N-3D, buts 18-14 (VVVVNNDDVD)\n  H2H 4 derniers (SportMonks head-to-head) : 1V Tokyo Verdy / 2N / 1V Kyoto Sanga — 2025-08-16 Kyoto Sanga vs Tokyo Verdy 0-1 (score ext de l'équipe qui reçoit) | 2025-05-25 Tokyo Verdy vs Kyoto Sanga 1-0 (score dom de l'équipe qui reçoit) | 2024-12-08 Kyoto Sanga vs Tokyo Verdy 0-0 (score ext de l'équipe qui reçoit) | 2024-03-29 Tokyo Verdy vs Kyoto Sanga 2-2 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Tokyo Verdy 18e (15 pts) | Kyoto Sanga 11e (22 pts)\n  Absents clés (SportMonks) : Yuta Arai (dom)"
+}

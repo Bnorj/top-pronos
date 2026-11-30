@@ -1,0 +1,438 @@
+{
+ "fixtureId": 19768776,
+ "date": "2026-12-06",
+ "time": "15:00",
+ "league": "Serie B",
+ "leagueId": 387,
+ "home": "Cremonese",
+ "away": "Catanzaro",
+ "homeId": 10722,
+ "awayId": 7471,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 5,
+  "GA": 3,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "DVDNV",
+  "matches": [
+   "2026-11-25 dom vs Avellino 0-1",
+   "2026-10-31 dom vs Benevento 2-0",
+   "2026-10-24 dom vs Juve Stabia 0-1",
+   "2026-09-19 dom vs Virtus Entella 0-0",
+   "2026-09-06 dom vs Calcio Padova 3-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 7,
+  "GA": 7,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VDNND",
+  "matches": [
+   "2026-11-24 ext vs Juve Stabia 3-1",
+   "2026-11-07 ext vs Cesena 0-1",
+   "2026-10-27 ext vs Benevento 1-1",
+   "2026-10-16 ext vs Hellas Verona 2-2",
+   "2026-09-19 ext vs Sampdoria 1-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 11,
+  "GA": 8,
+  "o15": 5,
+  "o25": 3,
+  "o35": 2,
+  "u25": 7,
+  "u35": 8,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "VDDVVVDDNN",
+  "matches": [
+   "2026-11-29 ext vs Sampdoria 2-1",
+   "2026-11-25 dom vs Avellino 0-1",
+   "2026-11-21 ext vs Südtirol 0-1",
+   "2026-11-08 ext vs Vicenza 4-1",
+   "2026-10-31 dom vs Benevento 2-0",
+   "2026-10-27 ext vs Mantova 2-0",
+   "2026-10-24 dom vs Juve Stabia 0-1",
+   "2026-10-17 ext vs Pisa 1-3",
+   "2026-10-10 ext vs Arezzo 0-0",
+   "2026-09-19 dom vs Virtus Entella 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 14,
+  "GA": 18,
+  "o15": 8,
+  "o25": 6,
+  "o35": 5,
+  "u25": 4,
+  "u35": 5,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "VVDNNDNDDV",
+  "matches": [
+   "2026-11-24 ext vs Juve Stabia 3-1",
+   "2026-11-21 dom vs Palermo 3-1",
+   "2026-11-07 ext vs Cesena 0-1",
+   "2026-10-31 dom vs Calcio Padova 1-1",
+   "2026-10-27 ext vs Benevento 1-1",
+   "2026-10-24 dom vs Ascoli 1-6",
+   "2026-10-16 ext vs Hellas Verona 2-2",
+   "2026-10-11 dom vs Mantova 1-3",
+   "2026-09-19 ext vs Sampdoria 1-2",
+   "2026-09-12 dom vs Carrarese 1-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 3,
+  "D": 2,
+  "awayW": 0,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2025-03-08 Cremonese 4–0 Catanzaro",
+   "2024-09-20 Catanzaro 1–2 Cremonese",
+   "2024-05-25 Cremonese 4–1 Catanzaro",
+   "2024-05-21 Catanzaro 2–2 Cremonese",
+   "2024-04-20 Catanzaro 0–0 Cremonese"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "10722": {
+   "position": 10,
+   "points": 18,
+   "played": 14,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 5,
+    "GA": 6
+   },
+   "away": {
+    "P": 8,
+    "W": 3,
+    "D": 2,
+    "L": 3,
+    "GF": 11,
+    "GA": 9
+   },
+   "nTeams": 20
+  },
+  "7471": {
+   "position": 18,
+   "points": 12,
+   "played": 13,
+   "home": {
+    "P": 5,
+    "W": 2,
+    "D": 1,
+    "L": 2,
+    "GF": 7,
+    "GA": 11
+   },
+   "away": {
+    "P": 8,
+    "W": 1,
+    "D": 2,
+    "L": 5,
+    "GF": 10,
+    "GA": 14
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37631801,
+   "name": "Simone Pafundi",
+   "teamId": 7471,
+   "category": "injury",
+   "reason": "Calf Injury",
+   "since": "2026-11-17",
+   "until": null,
+   "lineups": 4,
+   "goals": null,
+   "assists": 1,
+   "minutes": 362,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Cremonese": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Catanzaro": {
+   "prev": "2026-11-30",
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Cremonese",
+   "P": 6,
+   "W": 2,
+   "D": 1,
+   "L": 3,
+   "GF": 5,
+   "GA": 6
+  },
+  "awayAway": {
+   "team": "Catanzaro",
+   "P": 8,
+   "W": 1,
+   "D": 2,
+   "L": 5,
+   "GF": 10,
+   "GA": 14
+  },
+  "h2hList": [
+   {
+    "date": "8/3/25",
+    "match": "Cremonese 4–0 Catanzaro"
+   },
+   {
+    "date": "20/9/24",
+    "match": "Catanzaro 1–2 Cremonese"
+   },
+   {
+    "date": "25/5/24",
+    "match": "Cremonese 4–1 Catanzaro"
+   },
+   {
+    "date": "21/5/24",
+    "match": "Catanzaro 2–2 Cremonese"
+   },
+   {
+    "date": "20/4/24",
+    "match": "Catanzaro 0–0 Cremonese"
+   },
+   {
+    "date": "19/8/23",
+    "match": "Cremonese 0–0 Catanzaro"
+   }
+  ],
+  "recent": {
+   "Cremonese": [
+    {
+     "res": "W",
+     "date": "29/11/26",
+     "match": "Sampdoria 1–2 Cremonese"
+    },
+    {
+     "res": "L",
+     "date": "25/11/26",
+     "match": "Cremonese 0–1 Avellino"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Südtirol 1–0 Cremonese"
+    },
+    {
+     "res": "W",
+     "date": "8/11/26",
+     "match": "Vicenza Virtus 1–4 Cremonese"
+    },
+    {
+     "res": "W",
+     "date": "31/10/26",
+     "match": "Cremonese 2–0 Benevento"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Cremonese": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "US Cremonese",
+   "home": {
+    "seq": "WDLWL",
+    "ppg": 1.17
+   },
+   "away": {
+    "seq": "LWWLW",
+    "ppg": 1.38
+   },
+   "pos": "10 /20"
+  },
+  "away": {
+   "team": "Catanzaro Calcio 2011",
+   "home": {
+    "seq": "WLLDW",
+    "ppg": 1.4
+   },
+   "away": {
+    "seq": "LDDLW",
+    "ppg": 0.63
+   },
+   "pos": "18 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Cremonese seulement 2/5 victoires à domicile (DVDNV)",
+    "✔ Catanzaro 1/5 victoires à l'extérieur",
+    "✔ H2H 3V-2N-0D pour Cremonese",
+    "✘ saison à domicile (football-stats) seulement 2V-1N-3D",
+    "✔ Cremonese 10e contre 18e",
+    "✔ aucun absent clé chez Cremonese"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Catanzaro seulement 1/5 victoires à l'extérieur (VDNND)",
+    "✘ Cremonese a gagné 2/5 à domicile",
+    "✘ H2H négatif pour Catanzaro (0V-2N-3D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-2N-5D",
+    "✘ Catanzaro 18e, moins bien classé que Cremonese (10e)",
+    "✔ aucun absent clé chez Catanzaro"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Cremonese 2 défaites sur 5 à domicile (DVDNV)",
+    "✔ Catanzaro 1/5 victoires à l'extérieur",
+    "✔ H2H Catanzaro 0 victoire(s) sur 5",
+    "✘ saison à domicile (football-stats) 3 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Catanzaro 2 défaites sur 5 à l'extérieur (VDNND)",
+    "✔ Cremonese 2/5 victoires à domicile",
+    "✘ H2H Cremonese 3 victoires sur 5",
+    "✘ saison à l'extérieur (football-stats) 5 défaites/8"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Cremonese 1/5, Catanzaro 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 2/5 matchs de Cremonese à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Catanzaro à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.42 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 1/5 matchs de Cremonese à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Catanzaro à l'extérieur",
+    "✔ H2H 4/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.42 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Cremonese à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Catanzaro à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.42 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -2,5 buts : 4/5 matchs de Cremonese à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Catanzaro à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.42 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Cremonese à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Catanzaro à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.42 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Cremonese à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Catanzaro à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Cremonese à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Catanzaro à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "cremonese-catanzaro-2026-12-05",
+ "summary": "2026-12-06 15:00 · Serie B · Cremonese – Catanzaro (fixture SportMonks 19768776)\n  Cremonese à domicile (5 derniers) : 2V-1N-2D, buts 5-3 (DVDNV)\n  Catanzaro à l'extérieur (5 derniers) : 1V-2N-2D, buts 7-7 (VDNND)\n  10 derniers toutes venues : Cremonese 4V-2N-4D, buts 11-8 (VDDVVVDDNN) | Catanzaro 3V-3N-4D, buts 14-18 (VVDNNDNDDV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 3V Cremonese / 2N / 0V Catanzaro — 2025-03-08 Cremonese 4–0 Catanzaro | 2024-09-20 Catanzaro 1–2 Cremonese | 2024-05-25 Cremonese 4–1 Catanzaro | 2024-05-21 Catanzaro 2–2 Cremonese | 2024-04-20 Catanzaro 0–0 Cremonese\n  Saison (football-stats) : Cremonese dom 2V-1N-3D 5-6 | Catanzaro ext 1V-2N-5D 10-14\n  Classement SportMonks : Cremonese 10e (18 pts) | Catanzaro 18e (12 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Cremonese 7\n  footystats : US Cremonese dom WDLWL (PPG 1.17) | Catanzaro Calcio 2011 ext LDDLW (PPG 0.63)"
+}

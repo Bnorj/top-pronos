@@ -1,0 +1,434 @@
+{
+ "fixtureId": 19722732,
+ "date": "2026-12-02",
+ "time": "20:45",
+ "league": "Premiership",
+ "leagueId": 501,
+ "home": "Falkirk",
+ "away": "Motherwell",
+ "homeId": 770,
+ "awayId": 309,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 0,
+  "L": 1,
+  "GF": 10,
+  "GA": 4,
+  "o15": 5,
+  "o25": 4,
+  "o35": 0,
+  "u25": 1,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVVDV",
+  "matches": [
+   "2026-11-21 dom vs St. Johnstone 2-1",
+   "2026-11-01 dom vs Celtic 2-0",
+   "2026-10-24 dom vs Kilmarnock 3-0",
+   "2026-10-10 dom vs Dundee 1-2",
+   "2026-09-15 dom vs Hearts 2-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 2,
+  "L": 3,
+  "GF": 6,
+  "GA": 9,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NNDDD",
+  "matches": [
+   "2026-11-07 ext vs Dundee United 1-1",
+   "2026-10-28 ext vs St. Johnstone 2-2",
+   "2026-10-17 ext vs Kilmarnock 2-3",
+   "2026-09-19 ext vs Dundee 1-2",
+   "2026-09-05 ext vs Rangers 0-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 20,
+  "GA": 10,
+  "o15": 9,
+  "o25": 7,
+  "o35": 1,
+  "u25": 3,
+  "u35": 9,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DVVVVVVDNV",
+  "matches": [
+   "2026-11-28 ext vs Rangers 1-2",
+   "2026-11-21 dom vs St. Johnstone 2-1",
+   "2026-11-08 ext vs Hearts 5-2",
+   "2026-11-01 dom vs Celtic 2-0",
+   "2026-10-28 ext vs Aberdeen 1-0",
+   "2026-10-24 dom vs Kilmarnock 3-0",
+   "2026-10-17 ext vs Hibernian 2-1",
+   "2026-10-10 dom vs Dundee 1-2",
+   "2026-09-19 ext vs St. Johnstone 1-1",
+   "2026-09-15 dom vs Hearts 2-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 11,
+  "GA": 18,
+  "o15": 9,
+  "o25": 6,
+  "o35": 3,
+  "u25": 4,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDNVNDDDDD",
+  "matches": [
+   "2026-11-28 dom vs Hibernian 3-0",
+   "2026-11-21 dom vs Rangers 1-2",
+   "2026-11-07 ext vs Dundee United 1-1",
+   "2026-10-31 dom vs St. Mirren 1-0",
+   "2026-10-28 ext vs St. Johnstone 2-2",
+   "2026-10-25 dom vs Hearts 0-2",
+   "2026-10-17 ext vs Kilmarnock 2-3",
+   "2026-10-11 dom vs Celtic 0-2",
+   "2026-09-19 ext vs Dundee 1-2",
+   "2026-09-15 dom vs Aberdeen 0-4"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 3,
+  "D": 2,
+  "awayW": 0,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-08-09 Motherwell vs Falkirk 0-0 (score ext de l'équipe qui reçoit)",
+   "2026-05-02 Falkirk vs Motherwell 1-0 (score dom de l'équipe qui reçoit)",
+   "2026-04-04 Motherwell vs Falkirk 3-2 (score ext de l'équipe qui reçoit)",
+   "2025-12-03 Falkirk vs Motherwell 0-0 (score dom de l'équipe qui reçoit)",
+   "2025-10-18 Motherwell vs Falkirk 2-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "770": {
+   "position": 4,
+   "points": 24,
+   "played": 15,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 0,
+    "L": 3,
+    "GF": 11,
+    "GA": 8
+   },
+   "away": {
+    "P": 8,
+    "W": 3,
+    "D": 3,
+    "L": 2,
+    "GF": 12,
+    "GA": 9
+   },
+   "nTeams": 12
+  },
+  "309": {
+   "position": 9,
+   "points": 16,
+   "played": 15,
+   "home": {
+    "P": 8,
+    "W": 3,
+    "D": 1,
+    "L": 4,
+    "GF": 8,
+    "GA": 10
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 3,
+    "L": 3,
+    "GF": 11,
+    "GA": 13
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 9510,
+   "name": "Paul McGinn",
+   "teamId": 309,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-06-19",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 1,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Falkirk": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Motherwell": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Falkirk",
+   "P": 7,
+   "W": 4,
+   "D": 0,
+   "L": 3,
+   "GF": 11,
+   "GA": 8
+  },
+  "awayAway": {
+   "team": "Motherwell",
+   "P": 7,
+   "W": 1,
+   "D": 3,
+   "L": 3,
+   "GF": 11,
+   "GA": 13
+  },
+  "h2hList": [
+   {
+    "date": "9/8/26",
+    "match": "Motherwell 0–0 Falkirk"
+   },
+   {
+    "date": "2/5/26",
+    "match": "Falkirk 1–0 Motherwell"
+   },
+   {
+    "date": "4/4/26",
+    "match": "Motherwell 2–3 Falkirk"
+   },
+   {
+    "date": "3/12/25",
+    "match": "Falkirk 0–0 Motherwell"
+   },
+   {
+    "date": "18/10/25",
+    "match": "Motherwell 1–2 Falkirk"
+   }
+  ],
+  "recent": {
+   "Falkirk": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Rangers 2–1 Falkirk"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Falkirk 2–1 ST Johnstone"
+    },
+    {
+     "res": "W",
+     "date": "8/11/26",
+     "match": "Heart Of Midlothian 2–5 Falkirk"
+    },
+    {
+     "res": "W",
+     "date": "1/11/26",
+     "match": "Falkirk 2–0 Celtic"
+    },
+    {
+     "res": "W",
+     "date": "28/10/26",
+     "match": "Aberdeen 0–1 Falkirk"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Falkirk": 4
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Falkirk FC",
+   "home": {
+    "seq": "WLWWW",
+    "ppg": 1.71
+   },
+   "away": {
+    "seq": "DWWWL",
+    "ppg": 1.5
+   },
+   "pos": "4 /12"
+  },
+  "away": {
+   "team": "Motherwell FC",
+   "home": {
+    "seq": "LLWLW",
+    "ppg": 1.25
+   },
+   "away": {
+    "seq": "LLLDD",
+    "ppg": 0.86
+   },
+   "pos": "9 /12"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": true,
+   "reasons": [
+    "✔ Falkirk 4/5 victoires à domicile (VVVDV)",
+    "✔ Motherwell 0/5 victoires à l'extérieur",
+    "✔ H2H 3V-2N-0D pour Falkirk",
+    "✔ saison à domicile (football-stats) 4V-0N-3D",
+    "✔ Falkirk 4e contre 9e",
+    "✔ aucun absent clé chez Falkirk"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Motherwell seulement 0/5 victoires à l'extérieur (NNDDD)",
+    "✘ Falkirk a gagné 4/5 à domicile",
+    "✘ H2H négatif pour Motherwell (0V-2N-3D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-3N-3D",
+    "✘ Motherwell 9e, moins bien classé que Falkirk (4e)",
+    "✔ aucun absent clé chez Motherwell"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Falkirk 1 défaite(s) sur 5 à domicile (VVVDV)",
+    "✔ Motherwell 0/5 victoires à l'extérieur",
+    "✔ H2H Motherwell 0 victoire(s) sur 5",
+    "✘ saison à domicile (football-stats) 3 défaites/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Motherwell 3 défaites sur 5 à l'extérieur (NNDDD)",
+    "✘ Falkirk 4/5 victoires à domicile",
+    "✘ H2H Falkirk 3 victoires sur 5",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Falkirk 0/5, Motherwell 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Falkirk à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Motherwell à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.07 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Falkirk à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Motherwell à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.07 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de Falkirk à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Motherwell à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.07 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Falkirk à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Motherwell à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.07 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de Falkirk à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Motherwell à l'extérieur",
+    "✔ H2H 4/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.07 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Falkirk à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Motherwell à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Falkirk à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Motherwell à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "falkirk-motherwell-2026-12-02",
+ "summary": "2026-12-02 20:45 · Premiership · Falkirk – Motherwell (fixture SportMonks 19722732)\n  Falkirk à domicile (5 derniers) : 4V-0N-1D, buts 10-4 (VVVDV)\n  Motherwell à l'extérieur (5 derniers) : 0V-2N-3D, buts 6-9 (NNDDD)\n  10 derniers toutes venues : Falkirk 7V-1N-2D, buts 20-10 (DVVVVVVDNV) | Motherwell 2V-2N-6D, buts 11-18 (VDNVNDDDDD)\n  H2H 5 derniers (SportMonks head-to-head) : 3V Falkirk / 2N / 0V Motherwell — 2026-08-09 Motherwell vs Falkirk 0-0 (score ext de l'équipe qui reçoit) | 2026-05-02 Falkirk vs Motherwell 1-0 (score dom de l'équipe qui reçoit) | 2026-04-04 Motherwell vs Falkirk 3-2 (score ext de l'équipe qui reçoit) | 2025-12-03 Falkirk vs Motherwell 0-0 (score dom de l'équipe qui reçoit) | 2025-10-18 Motherwell vs Falkirk 2-1 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Falkirk dom 4V-0N-3D 11-8 | Motherwell ext 1V-3N-3D 11-13\n  Classement SportMonks : Falkirk 4e (24 pts) | Motherwell 9e (16 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Falkirk 4\n  footystats : Falkirk FC dom WLWWW (PPG 1.71) | Motherwell FC ext LLLDD (PPG 0.86)"
+}

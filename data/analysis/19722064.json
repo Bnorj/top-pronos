@@ -1,0 +1,486 @@
+{
+ "fixtureId": 19722064,
+ "date": "2026-12-06",
+ "time": "17:30",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Tottenham Hotspur",
+ "away": "Arsenal",
+ "homeId": 6,
+ "awayId": 19,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 9,
+  "GA": 4,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVVDN",
+  "matches": [
+   "2026-11-21 dom vs Ipswich Town 2-0",
+   "2026-10-31 dom vs Crystal Palace 2-0",
+   "2026-10-19 dom vs Coventry City 3-1",
+   "2026-09-19 dom vs Aston Villa 2-3",
+   "2026-09-12 dom vs Everton 0-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 6,
+  "GA": 5,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "NVVDV",
+  "matches": [
+   "2026-11-21 ext vs Newcastle United 2-2",
+   "2026-11-01 ext vs Liverpool 1-0",
+   "2026-10-18 ext vs Nottingham Forest 1-0",
+   "2026-09-19 ext vs Brighton & Hove Albion 0-3",
+   "2026-09-12 ext vs Sunderland 2-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 14,
+  "GA": 6,
+  "o15": 7,
+  "o25": 2,
+  "o35": 2,
+  "u25": 8,
+  "u35": 8,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "VVDVVVNDNN",
+  "matches": [
+   "2026-11-29 ext vs Sunderland 2-0",
+   "2026-11-21 dom vs Ipswich Town 2-0",
+   "2026-11-07 ext vs Leeds United 0-1",
+   "2026-10-31 dom vs Crystal Palace 2-0",
+   "2026-10-24 ext vs Chelsea 2-0",
+   "2026-10-19 dom vs Coventry City 3-1",
+   "2026-10-10 ext vs Manchester United 1-1",
+   "2026-09-19 dom vs Aston Villa 2-3",
+   "2026-09-12 dom vs Everton 0-0",
+   "2026-09-05 ext vs Nottingham Forest 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 2,
+  "L": 1,
+  "GF": 15,
+  "GA": 9,
+  "o15": 7,
+  "o25": 5,
+  "o35": 2,
+  "u25": 5,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "NNVVVVVDVV",
+  "matches": [
+   "2026-11-29 dom vs Manchester City 2-2",
+   "2026-11-21 ext vs Newcastle United 2-2",
+   "2026-11-07 dom vs Hull City 1-0",
+   "2026-11-01 ext vs Liverpool 1-0",
+   "2026-10-24 dom vs Everton 2-0",
+   "2026-10-18 ext vs Nottingham Forest 1-0",
+   "2026-10-10 dom vs Leeds United 2-1",
+   "2026-09-19 ext vs Brighton & Hove Albion 0-3",
+   "2026-09-12 ext vs Sunderland 2-0",
+   "2026-09-06 dom vs Chelsea 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 0,
+  "D": 0,
+  "awayW": 4,
+  "o15": 3,
+  "o25": 3,
+  "o35": 2,
+  "u25": 1,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 1,
+  "matches": [
+   "2026-02-22 Tottenham Hotspur vs Arsenal 1-4 (score dom de l'équipe qui reçoit)",
+   "2025-11-23 Arsenal vs Tottenham Hotspur 1-4 (score ext de l'équipe qui reçoit)",
+   "2025-01-15 Arsenal vs Tottenham Hotspur 1-2 (score ext de l'équipe qui reçoit)",
+   "2024-09-15 Tottenham Hotspur vs Arsenal 0-1 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "19": {
+   "position": 1,
+   "points": 29,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 5,
+    "D": 1,
+    "L": 0,
+    "GF": 12,
+    "GA": 4
+   },
+   "away": {
+    "P": 6,
+    "W": 4,
+    "D": 1,
+    "L": 1,
+    "GF": 7,
+    "GA": 5
+   },
+   "nTeams": 20
+  },
+  "6": {
+   "position": 8,
+   "points": 18,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 1,
+    "L": 2,
+    "GF": 9,
+    "GA": 6
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 2,
+    "L": 2,
+    "GF": 5,
+    "GA": 5
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37593240,
+   "name": "Wilson Odobert",
+   "teamId": 6,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-02-10",
+   "until": "2027-02-06",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37317392,
+   "name": "Xavi Simons",
+   "teamId": 6,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-04-25",
+   "until": "2027-02-20",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37531504,
+   "name": "Mathys Tel",
+   "teamId": 6,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-11-08",
+   "until": null,
+   "lineups": 6,
+   "goals": 1,
+   "assists": null,
+   "minutes": 482,
+   "key": true,
+   "keyReason": "titulaire régulier (6 titularisations / 12 matchs)"
+  },
+  {
+   "playerId": 16827155,
+   "name": "Bukayo Saka",
+   "teamId": 19,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-23",
+   "until": "2026-12-18",
+   "lineups": 7,
+   "goals": 3,
+   "assists": null,
+   "minutes": 599,
+   "key": true,
+   "keyReason": "titulaire régulier (7 titularisations / 12 matchs)"
+  },
+  {
+   "playerId": 530762,
+   "name": "Martín Zubimendi",
+   "teamId": 19,
+   "category": "injury",
+   "reason": "Thigh Problems",
+   "since": "2026-11-16",
+   "until": "2026-12-11",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 100,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Tottenham Hotspur": {
+   "prev": "2026-12-03",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Arsenal": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Tottenham",
+   "P": 6,
+   "W": 3,
+   "D": 1,
+   "L": 2,
+   "GF": 9,
+   "GA": 6
+  },
+  "awayAway": {
+   "team": "Arsenal",
+   "P": 6,
+   "W": 4,
+   "D": 1,
+   "L": 1,
+   "GF": 7,
+   "GA": 5
+  },
+  "h2hList": [
+   {
+    "date": "22/2/26",
+    "match": "Tottenham 1–4 Arsenal"
+   },
+   {
+    "date": "23/11/25",
+    "match": "Arsenal 4–1 Tottenham"
+   },
+   {
+    "date": "31/7/25",
+    "match": "Arsenal 0–1 Tottenham"
+   },
+   {
+    "date": "15/1/25",
+    "match": "Arsenal 2–1 Tottenham"
+   },
+   {
+    "date": "15/9/24",
+    "match": "Tottenham 0–1 Arsenal"
+   },
+   {
+    "date": "28/4/24",
+    "match": "Tottenham 2–3 Arsenal"
+   }
+  ],
+  "recent": {
+   "Tottenham": [
+    {
+     "res": "W",
+     "date": "29/11/26",
+     "match": "Sunderland 0–2 Tottenham"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Tottenham 2–0 Ipswich"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Leeds 1–0 Tottenham"
+    },
+    {
+     "res": "W",
+     "date": "31/10/26",
+     "match": "Tottenham 2–0 Crystal Palace"
+    },
+    {
+     "res": "W",
+     "date": "24/10/26",
+     "match": "Chelsea 0–2 Tottenham"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Tottenham": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "Arsenal FC",
+   "home": {
+    "seq": "WWWWD",
+    "ppg": 2.67
+   },
+   "away": {
+    "seq": "WLWWD",
+    "ppg": 2.17
+   },
+   "pos": "1 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Tottenham Hotspur seulement 3/5 victoires à domicile (VVVDN)",
+    "✘ Arsenal a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Tottenham Hotspur (0V-0N-4D)",
+    "✔ saison à domicile (football-stats) 3V-1N-2D",
+    "✘ Tottenham Hotspur 8e, moins bien classé que Arsenal (1e)",
+    "✘ absent(s) clé(s) chez Tottenham Hotspur : Mathys Tel (titulaire régulier (6 titularisations / 12 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Arsenal seulement 3/5 victoires à l'extérieur (NVVDV)",
+    "✘ Tottenham Hotspur a gagné 3/5 à domicile",
+    "✔ H2H 4V-0N-0D pour Arsenal",
+    "✔ saison à l'extérieur (football-stats) 4V-1N-1D",
+    "✔ Arsenal 1e contre 8e",
+    "✘ absent(s) clé(s) chez Arsenal : Bukayo Saka (titulaire régulier (7 titularisations / 12 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Tottenham Hotspur 1 défaite(s) sur 5 à domicile (VVVDN)",
+    "✘ Arsenal 3/5 victoires à l'extérieur",
+    "✘ H2H Arsenal 4 victoires sur 4",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Arsenal 1 défaite(s) sur 5 à l'extérieur (NVVDV)",
+    "✘ Tottenham Hotspur 3/5 victoires à domicile",
+    "✔ H2H Tottenham Hotspur 0 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Tottenham Hotspur 1/5 dom, Arsenal 1/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Tottenham Hotspur à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Arsenal à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.25 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Tottenham Hotspur à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Arsenal à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.25 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Tottenham Hotspur à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Arsenal à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.25 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Tottenham Hotspur à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Arsenal à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.25 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Tottenham Hotspur à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Arsenal à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.25 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Tottenham Hotspur à domicile",
+    "✘ les 2 marquent : seulement 1/5 matchs de Arsenal à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Tottenham Hotspur à domicile",
+    "✔ les 2 ne marquent pas : 4/5 matchs de Arsenal à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "tottenham-arsenal-2026-12-06",
+ "summary": "2026-12-06 17:30 · Premier League · Tottenham Hotspur – Arsenal (fixture SportMonks 19722064)\n  Tottenham Hotspur à domicile (5 derniers) : 3V-1N-1D, buts 9-4 (VVVDN)\n  Arsenal à l'extérieur (5 derniers) : 3V-1N-1D, buts 6-5 (NVVDV)\n  10 derniers toutes venues : Tottenham Hotspur 5V-3N-2D, buts 14-6 (VVDVVVNDNN) | Arsenal 7V-2N-1D, buts 15-9 (NNVVVVVDVV)\n  H2H 4 derniers (SportMonks head-to-head) : 0V Tottenham Hotspur / 0N / 4V Arsenal — 2026-02-22 Tottenham Hotspur vs Arsenal 1-4 (score dom de l'équipe qui reçoit) | 2025-11-23 Arsenal vs Tottenham Hotspur 1-4 (score ext de l'équipe qui reçoit) | 2025-01-15 Arsenal vs Tottenham Hotspur 1-2 (score ext de l'équipe qui reçoit) | 2024-09-15 Tottenham Hotspur vs Arsenal 0-1 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Tottenham Hotspur dom 3V-1N-2D 9-6 | Arsenal ext 4V-1N-1D 7-5\n  Classement SportMonks : Tottenham Hotspur 8e (18 pts) | Arsenal 1e (29 pts)\n  Absents clés (SportMonks) : Mathys Tel (dom), Bukayo Saka (ext)\n  Repos (jours depuis le dernier match, football-stats) : Tottenham 7"
+}

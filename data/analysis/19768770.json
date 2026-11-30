@@ -1,0 +1,538 @@
+{
+ "fixtureId": 19768770,
+ "date": "2026-12-04",
+ "time": "20:30",
+ "league": "Serie B",
+ "leagueId": 387,
+ "home": "Pisa",
+ "away": "Sampdoria",
+ "homeId": 1072,
+ "awayId": 522,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 10,
+  "GA": 11,
+  "o15": 5,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "NNNVD",
+  "matches": [
+   "2026-11-25 dom vs Modena 1-1",
+   "2026-11-07 dom vs Südtirol 2-2",
+   "2026-10-28 dom vs Palermo 3-3",
+   "2026-10-17 dom vs Cremonese 3-1",
+   "2026-09-11 dom vs Virtus Entella 1-4"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 5,
+  "GA": 8,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVDND",
+  "matches": [
+   "2026-11-25 ext vs Calcio Padova 2-1",
+   "2026-11-08 ext vs Carrarese 1-0",
+   "2026-10-27 ext vs Ascoli 0-2",
+   "2026-10-24 ext vs Südtirol 1-1",
+   "2026-10-09 ext vs Avellino 1-4"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 5,
+  "L": 2,
+  "GF": 16,
+  "GA": 13,
+  "o15": 8,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DNVNDNNVVN",
+  "matches": [
+   "2026-11-29 ext vs Arezzo 0-1",
+   "2026-11-25 dom vs Modena 1-1",
+   "2026-11-21 ext vs Empoli 1-0",
+   "2026-11-07 dom vs Südtirol 2-2",
+   "2026-11-01 ext vs Avellino 0-2",
+   "2026-10-28 dom vs Palermo 3-3",
+   "2026-10-25 ext vs Hellas Verona 1-1",
+   "2026-10-17 dom vs Cremonese 3-1",
+   "2026-10-10 ext vs Vicenza 3-0",
+   "2026-09-20 ext vs Mantova 2-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 1,
+  "L": 4,
+  "GF": 14,
+  "GA": 14,
+  "o15": 9,
+  "o25": 6,
+  "o35": 2,
+  "u25": 4,
+  "u35": 8,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DVVVVDNDDV",
+  "matches": [
+   "2026-11-29 dom vs Cremonese 1-2",
+   "2026-11-25 ext vs Calcio Padova 2-1",
+   "2026-11-21 dom vs Benevento 3-1",
+   "2026-11-08 ext vs Carrarese 1-0",
+   "2026-10-31 dom vs Virtus Entella 2-0",
+   "2026-10-27 ext vs Ascoli 0-2",
+   "2026-10-24 ext vs Südtirol 1-1",
+   "2026-10-18 dom vs Arezzo 1-2",
+   "2026-10-09 ext vs Avellino 1-4",
+   "2026-09-19 dom vs Catanzaro 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 4,
+  "D": 0,
+  "awayW": 0,
+  "o15": 3,
+  "o25": 1,
+  "o35": 0,
+  "u25": 3,
+  "u35": 4,
+  "btts": 0,
+  "bttsNo": 4,
+  "matches": [
+   "2024-12-29 Sampdoria 0–1 Pisa",
+   "2024-11-09 Pisa 3–0 Sampdoria",
+   "2024-02-10 Pisa 2–0 Sampdoria",
+   "2023-08-25 Sampdoria 0–2 Pisa"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "1072": {
+   "position": 7,
+   "points": 20,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 2,
+    "D": 3,
+    "L": 2,
+    "GF": 12,
+    "GA": 13
+   },
+   "away": {
+    "P": 7,
+    "W": 3,
+    "D": 2,
+    "L": 2,
+    "GF": 10,
+    "GA": 6
+   },
+   "nTeams": 20
+  },
+  "522": {
+   "position": 13,
+   "points": 17,
+   "played": 14,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 0,
+    "L": 3,
+    "GF": 10,
+    "GA": 8
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 2,
+    "L": 4,
+    "GF": 7,
+    "GA": 14
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 9939004,
+   "name": "Nikola Sekulov",
+   "teamId": 522,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-07-20",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37714126,
+   "name": "Mateus Lusuardi",
+   "teamId": 1072,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-07-22",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37371200,
+   "name": "Mattia Viti",
+   "teamId": 522,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-31",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 180,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 141099,
+   "name": "Danel Sinani",
+   "teamId": 522,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-10-03",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 268,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 8417251,
+   "name": "Salvatore Esposito",
+   "teamId": 522,
+   "category": "injury",
+   "reason": "Muscular problems",
+   "since": "2026-11-01",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 160,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 133031,
+   "name": "Manuel Cicconi",
+   "teamId": 522,
+   "category": "injury",
+   "reason": "Adductor Pain",
+   "since": "2026-11-23",
+   "until": null,
+   "lineups": 9,
+   "goals": null,
+   "assists": null,
+   "minutes": 919,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 14 matchs)"
+  },
+  {
+   "playerId": 37908535,
+   "name": "Karim Diop",
+   "teamId": 522,
+   "category": "injury",
+   "reason": "Adductor Pain",
+   "since": "2026-11-24",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 1,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 84889,
+   "name": "Peter Vindahl",
+   "teamId": 522,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-28",
+   "until": null,
+   "lineups": 7,
+   "goals": null,
+   "assists": null,
+   "minutes": 630,
+   "key": true,
+   "keyReason": "titulaire régulier (7 titularisations / 14 matchs)"
+  },
+  {
+   "playerId": 37629354,
+   "name": "Francesco Conti",
+   "teamId": 522,
+   "category": "injury",
+   "reason": "Muscular problems",
+   "since": "2026-11-28",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 59,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Pisa": {
+   "prev": "2026-11-29",
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Sampdoria": {
+   "prev": "2026-11-29",
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Pisa",
+   "P": 7,
+   "W": 2,
+   "D": 3,
+   "L": 2,
+   "GF": 12,
+   "GA": 13
+  },
+  "awayAway": {
+   "team": "Sampdoria",
+   "P": 8,
+   "W": 2,
+   "D": 2,
+   "L": 4,
+   "GF": 7,
+   "GA": 14
+  },
+  "h2hList": [
+   {
+    "date": "29/12/24",
+    "match": "Sampdoria 0–1 Pisa"
+   },
+   {
+    "date": "9/11/24",
+    "match": "Pisa 3–0 Sampdoria"
+   },
+   {
+    "date": "10/2/24",
+    "match": "Pisa 2–0 Sampdoria"
+   },
+   {
+    "date": "25/8/23",
+    "match": "Sampdoria 0–2 Pisa"
+   }
+  ],
+  "recent": {
+   "Pisa": [
+    {
+     "res": "L",
+     "date": "29/11/26",
+     "match": "Arezzo 1–0 Pisa"
+    },
+    {
+     "res": "D",
+     "date": "25/11/26",
+     "match": "Pisa 1–1 Modena"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Empoli 0–1 Pisa"
+    },
+    {
+     "res": "D",
+     "date": "7/11/26",
+     "match": "Pisa 2–2 Südtirol"
+    },
+    {
+     "res": "L",
+     "date": "1/11/26",
+     "match": "Avellino 2–0 Pisa"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Pisa": 5
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "UC Sampdoria",
+   "home": {
+    "seq": "WLWWL",
+    "ppg": 1.5
+   },
+   "away": {
+    "seq": "LDLWW",
+    "ppg": 1.0
+   },
+   "pos": "13 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Pisa seulement 1/5 victoires à domicile (NNNVD)",
+    "✘ Sampdoria a gagné 2/5 à l'extérieur",
+    "✔ H2H 4V-0N-0D pour Pisa",
+    "✘ saison à domicile (football-stats) seulement 2V-3N-2D",
+    "✔ Pisa 7e contre 13e",
+    "✔ aucun absent clé chez Pisa"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Sampdoria seulement 2/5 victoires à l'extérieur (VVDND)",
+    "✔ Pisa 1/5 victoires à domicile",
+    "✘ H2H négatif pour Sampdoria (0V-0N-4D)",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-2N-4D",
+    "✘ Sampdoria 13e, moins bien classé que Pisa (7e)",
+    "✘ absent(s) clé(s) chez Sampdoria : Manuel Cicconi (titulaire régulier (9 titularisations / 14 matchs)), Peter Vindahl (titulaire régulier (7 titularisations / 14 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Pisa 1 défaite(s) sur 5 à domicile (NNNVD)",
+    "✔ Sampdoria 2/5 victoires à l'extérieur",
+    "✔ H2H Sampdoria 0 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Sampdoria 2 défaites sur 5 à l'extérieur (VVDND)",
+    "✔ Pisa 1/5 victoires à domicile",
+    "✘ H2H Pisa 4 victoires sur 4",
+    "✘ saison à l'extérieur (football-stats) 4 défaites/8"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Pisa 3/5, Sampdoria 1/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Pisa à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Sampdoria à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.10 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Pisa à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Sampdoria à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.10 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +3,5 buts : 4/5 matchs de Pisa à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Sampdoria à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.10 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Pisa à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Sampdoria à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.10 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 1/5 matchs de Pisa à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Sampdoria à l'extérieur",
+    "✔ H2H 4/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.10 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 5/5 matchs de Pisa à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Sampdoria à l'extérieur",
+    "✘ H2H seulement 0/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de Pisa à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Sampdoria à l'extérieur",
+    "✔ H2H 4/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "pisa-sampdoria-2026-12-05",
+ "summary": "2026-12-04 20:30 · Serie B · Pisa – Sampdoria (fixture SportMonks 19768770)\n  Pisa à domicile (5 derniers) : 1V-3N-1D, buts 10-11 (NNNVD)\n  Sampdoria à l'extérieur (5 derniers) : 2V-1N-2D, buts 5-8 (VVDND)\n  10 derniers toutes venues : Pisa 3V-5N-2D, buts 16-13 (DNVNDNNVVN) | Sampdoria 5V-1N-4D, buts 14-14 (DVVVVDNDDV)\n  H2H 4 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 4V Pisa / 0N / 0V Sampdoria — 2024-12-29 Sampdoria 0–1 Pisa | 2024-11-09 Pisa 3–0 Sampdoria | 2024-02-10 Pisa 2–0 Sampdoria | 2023-08-25 Sampdoria 0–2 Pisa\n  Saison (football-stats) : Pisa dom 2V-3N-2D 12-13 | Sampdoria ext 2V-2N-4D 7-14\n  Classement SportMonks : Pisa 7e (20 pts) | Sampdoria 13e (17 pts)\n  Absents clés (SportMonks) : Manuel Cicconi (ext), Peter Vindahl (ext)\n  Repos (jours depuis le dernier match, football-stats) : Pisa 5"
+}

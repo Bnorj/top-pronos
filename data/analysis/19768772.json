@@ -1,0 +1,468 @@
+{
+ "fixtureId": 19768772,
+ "date": "2026-12-05",
+ "time": "15:00",
+ "league": "Serie B",
+ "leagueId": 387,
+ "home": "Modena",
+ "away": "Arezzo",
+ "homeId": 1000,
+ "awayId": 7253,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 12,
+  "GA": 3,
+  "o15": 5,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVNVV",
+  "matches": [
+   "2026-11-29 dom vs Calcio Padova 3-0",
+   "2026-11-21 dom vs Juve Stabia 2-0",
+   "2026-10-31 dom vs Mantova 1-1",
+   "2026-10-24 dom vs Cesena 3-0",
+   "2026-10-11 dom vs Hellas Verona 3-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 4,
+  "GA": 7,
+  "o15": 3,
+  "o25": 3,
+  "o35": 0,
+  "u25": 2,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DDDVV",
+  "matches": [
+   "2026-11-25 ext vs Mantova 0-3",
+   "2026-11-07 ext vs Juve Stabia 0-1",
+   "2026-10-28 ext vs Carrarese 1-2",
+   "2026-10-18 ext vs Sampdoria 2-1",
+   "2026-09-11 ext vs Empoli 1-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 2,
+  "L": 1,
+  "GF": 20,
+  "GA": 8,
+  "o15": 10,
+  "o25": 6,
+  "o35": 1,
+  "u25": 4,
+  "u35": 9,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VNVVNVVDVV",
+  "matches": [
+   "2026-11-29 dom vs Calcio Padova 3-0",
+   "2026-11-25 ext vs Pisa 1-1",
+   "2026-11-21 dom vs Juve Stabia 2-0",
+   "2026-11-08 ext vs Virtus Entella 2-0",
+   "2026-10-31 dom vs Mantova 1-1",
+   "2026-10-27 ext vs Vicenza 2-1",
+   "2026-10-24 dom vs Cesena 3-0",
+   "2026-10-17 ext vs Carrarese 1-2",
+   "2026-10-11 dom vs Hellas Verona 3-2",
+   "2026-09-20 dom vs Empoli 2-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 3,
+  "L": 5,
+  "GF": 6,
+  "GA": 15,
+  "o15": 6,
+  "o25": 5,
+  "o35": 1,
+  "u25": 5,
+  "u35": 9,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VDNDNDDVND",
+  "matches": [
+   "2026-11-29 dom vs Pisa 1-0",
+   "2026-11-25 ext vs Mantova 0-3",
+   "2026-11-22 dom vs Calcio Padova 1-1",
+   "2026-11-07 ext vs Juve Stabia 0-1",
+   "2026-11-01 dom vs Ascoli 0-0",
+   "2026-10-28 ext vs Carrarese 1-2",
+   "2026-10-24 dom vs Benevento 0-3",
+   "2026-10-18 ext vs Sampdoria 2-1",
+   "2026-10-10 dom vs Cremonese 0-0",
+   "2026-09-20 dom vs Südtirol 1-4"
+  ]
+ },
+ "h2h": {
+  "n": 2,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 0,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 1,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 1,
+  "matches": [
+   "2021-04-03 Modena 3–1 Arezzo",
+   "2020-12-13 Arezzo 0–1 Modena"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "1000": {
+   "position": 2,
+   "points": 30,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 5,
+    "D": 1,
+    "L": 1,
+    "GF": 14,
+    "GA": 5
+   },
+   "away": {
+    "P": 7,
+    "W": 4,
+    "D": 2,
+    "L": 1,
+    "GF": 12,
+    "GA": 6
+   },
+   "nTeams": 20
+  },
+  "7253": {
+   "position": 15,
+   "points": 15,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 1,
+    "D": 3,
+    "L": 3,
+    "GF": 5,
+    "GA": 11
+   },
+   "away": {
+    "P": 7,
+    "W": 3,
+    "D": 0,
+    "L": 4,
+    "GF": 6,
+    "GA": 13
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 25954329,
+   "name": "Alessandro Sersanti",
+   "teamId": 1000,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-09",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37445075,
+   "name": "Daniel Tonoli",
+   "teamId": 1000,
+   "category": "injury",
+   "reason": "Hamstring Strain",
+   "since": "2026-10-28",
+   "until": null,
+   "lineups": 8,
+   "goals": null,
+   "assists": 3,
+   "minutes": 676,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 14 matchs)"
+  },
+  {
+   "playerId": 21782243,
+   "name": "Giuseppe Caso",
+   "teamId": 1000,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-10-28",
+   "until": null,
+   "lineups": 8,
+   "goals": 3,
+   "assists": 2,
+   "minutes": 625,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 14 matchs) ; 3 buts + 2 passes déc."
+  },
+  {
+   "playerId": 37750003,
+   "name": "Joris Manquant",
+   "teamId": 1000,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-07-18",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37527149,
+   "name": "Stênio",
+   "teamId": 1000,
+   "category": "injury",
+   "reason": "Tendon Rupture",
+   "since": "2026-09-20",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 34,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 130066,
+   "name": "Francesco Zampano",
+   "teamId": 1000,
+   "category": "injury",
+   "reason": "Tendon Tear",
+   "since": "2026-10-28",
+   "until": null,
+   "lineups": 7,
+   "goals": null,
+   "assists": null,
+   "minutes": 482,
+   "key": true,
+   "keyReason": "titulaire régulier (7 titularisations / 14 matchs)"
+  }
+ ],
+ "congestion": {
+  "Modena": {
+   "prev": "2026-11-29",
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Arezzo": {
+   "prev": "2026-11-29",
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Modena",
+   "P": 7,
+   "W": 5,
+   "D": 1,
+   "L": 1,
+   "GF": 14,
+   "GA": 5
+  },
+  "awayAway": {
+   "team": "Arezzo",
+   "P": 7,
+   "W": 3,
+   "D": 0,
+   "L": 4,
+   "GF": 6,
+   "GA": 13
+  },
+  "h2hList": [
+   {
+    "date": "3/4/21",
+    "match": "Modena 3–1 Arezzo"
+   },
+   {
+    "date": "13/12/20",
+    "match": "Arezzo 0–1 Modena"
+   }
+  ],
+  "recent": {
+   "Arezzo": [
+    {
+     "res": "W",
+     "date": "29/11/26",
+     "match": "Arezzo 1–0 Pisa"
+    },
+    {
+     "res": "L",
+     "date": "25/11/26",
+     "match": "Mantova 3–0 Arezzo"
+    },
+    {
+     "res": "D",
+     "date": "22/11/26",
+     "match": "Arezzo 1–1 Padova"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Juve Stabia 1–0 Arezzo"
+    },
+    {
+     "res": "D",
+     "date": "1/11/26",
+     "match": "Arezzo 0–0 Ascoli"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Arezzo": 6
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Modena 4/5 victoires à domicile (VVNVV)",
+    "✘ Arezzo a gagné 2/5 à l'extérieur",
+    "✔ H2H 2V-0N-0D pour Modena",
+    "✔ saison à domicile (football-stats) 5V-1N-1D",
+    "✔ Modena 2e contre 15e",
+    "✘ absent(s) clé(s) chez Modena : Daniel Tonoli (titulaire régulier (8 titularisations / 14 matchs)), Giuseppe Caso (titulaire régulier (8 titularisations / 14 matchs) ; 3 buts + 2 passes déc.), Francesco Zampano (titulaire régulier (7 titularisations / 14 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Arezzo seulement 2/5 victoires à l'extérieur (DDDVV)",
+    "✘ Modena a gagné 4/5 à domicile",
+    "✘ H2H négatif pour Arezzo (0V-0N-2D)",
+    "✘ saison à l'extérieur (football-stats) seulement 3V-0N-4D",
+    "✘ Arezzo 15e, moins bien classé que Modena (2e)",
+    "✔ aucun absent clé chez Arezzo"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Modena 0 défaite(s) sur 5 à domicile (VVNVV)",
+    "✔ Arezzo 2/5 victoires à l'extérieur",
+    "✔ H2H Arezzo 0 victoire(s) sur 2",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/7",
+    "✘ 3 absents clés chez Modena"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Arezzo 3 défaites sur 5 à l'extérieur (DDDVV)",
+    "✘ Modena 4/5 victoires à domicile",
+    "✘ H2H Modena 2 victoires sur 2",
+    "✘ saison à l'extérieur (football-stats) 4 défaites/7"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Modena 1/5 dom, Arezzo 0/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Modena à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Arezzo à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Modena à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Arezzo à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Modena à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Arezzo à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Modena à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Arezzo à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Modena à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Arezzo à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 2.71 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Modena à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Arezzo à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Modena à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Arezzo à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "modena-arezzo-2026-12-05",
+ "summary": "2026-12-05 15:00 · Serie B · Modena – Arezzo (fixture SportMonks 19768772)\n  Modena à domicile (5 derniers) : 4V-1N-0D, buts 12-3 (VVNVV)\n  Arezzo à l'extérieur (5 derniers) : 2V-0N-3D, buts 4-7 (DDDVV)\n  10 derniers toutes venues : Modena 7V-2N-1D, buts 20-8 (VNVVNVVDVV) | Arezzo 2V-3N-5D, buts 6-15 (VDNDNDDVND)\n  H2H 2 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 2V Modena / 0N / 0V Arezzo — 2021-04-03 Modena 3–1 Arezzo | 2020-12-13 Arezzo 0–1 Modena\n  Saison (football-stats) : Modena dom 5V-1N-1D 14-5 | Arezzo ext 3V-0N-4D 6-13\n  Classement SportMonks : Modena 2e (30 pts) | Arezzo 15e (15 pts)\n  Absents clés (SportMonks) : Daniel Tonoli (dom), Giuseppe Caso (dom), Francesco Zampano (dom)\n  Repos (jours depuis le dernier match, football-stats) : Arezzo 6"
+}

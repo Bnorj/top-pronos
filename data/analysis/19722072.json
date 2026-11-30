@@ -1,0 +1,484 @@
+{
+ "fixtureId": 19722072,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Aston Villa",
+ "away": "Crystal Palace",
+ "homeId": 15,
+ "awayId": 51,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 6,
+  "GA": 6,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NNVND",
+  "matches": [
+   "2026-11-21 dom vs Sunderland 0-0",
+   "2026-10-31 dom vs Fulham 1-1",
+   "2026-10-24 dom vs Manchester City 2-1",
+   "2026-10-10 dom vs Brentford 2-2",
+   "2026-09-12 dom vs Nottingham Forest 1-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 5,
+  "GA": 12,
+  "o15": 4,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DDDNV",
+  "matches": [
+   "2026-11-21 ext vs Coventry City 2-3",
+   "2026-10-31 ext vs Tottenham Hotspur 0-2",
+   "2026-10-18 ext vs Brighton & Hove Albion 0-5",
+   "2026-09-20 ext vs Leeds United 0-0",
+   "2026-09-05 ext vs Fulham 3-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 6,
+  "L": 1,
+  "GF": 16,
+  "GA": 14,
+  "o15": 7,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NNNNVVNVDN",
+  "matches": [
+   "2026-11-28 ext vs Ipswich Town 2-2",
+   "2026-11-21 dom vs Sunderland 0-0",
+   "2026-11-08 ext vs Manchester United 4-4",
+   "2026-10-31 dom vs Fulham 1-1",
+   "2026-10-24 dom vs Manchester City 2-1",
+   "2026-10-17 ext vs Newcastle United 1-0",
+   "2026-10-10 dom vs Brentford 2-2",
+   "2026-09-19 ext vs Tottenham Hotspur 3-2",
+   "2026-09-12 dom vs Nottingham Forest 1-2",
+   "2026-09-05 ext vs Hull City 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 1,
+  "L": 7,
+  "GF": 13,
+  "GA": 24,
+  "o15": 9,
+  "o25": 7,
+  "o35": 7,
+  "u25": 3,
+  "u35": 3,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DDDDDDVNDV",
+  "matches": [
+   "2026-11-29 dom vs Hull City 2-3",
+   "2026-11-21 ext vs Coventry City 2-3",
+   "2026-11-08 dom vs Liverpool 1-3",
+   "2026-10-31 ext vs Tottenham Hotspur 0-2",
+   "2026-10-25 dom vs Newcastle United 0-2",
+   "2026-10-18 ext vs Brighton & Hove Albion 0-5",
+   "2026-10-11 dom vs Nottingham Forest 3-1",
+   "2026-09-20 ext vs Leeds United 0-0",
+   "2026-09-12 dom vs Ipswich Town 2-3",
+   "2026-09-05 ext vs Fulham 3-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 2,
+  "awayW": 3,
+  "o15": 4,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-01-07 Crystal Palace vs Aston Villa 0-0 (score ext de l'équipe qui reçoit)",
+   "2025-08-31 Aston Villa vs Crystal Palace 0-3 (score dom de l'équipe qui reçoit)",
+   "2025-04-26 Crystal Palace vs Aston Villa 0-3 (score ext de l'équipe qui reçoit)",
+   "2025-02-25 Crystal Palace vs Aston Villa 1-4 (score ext de l'équipe qui reçoit)",
+   "2024-11-23 Aston Villa vs Crystal Palace 2-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "15": {
+   "position": 13,
+   "points": 15,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 3,
+    "L": 2,
+    "GF": 6,
+    "GA": 7
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 3,
+    "L": 1,
+    "GF": 10,
+    "GA": 12
+   },
+   "nTeams": 20
+  },
+  "51": {
+   "position": 20,
+   "points": 7,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 0,
+    "L": 5,
+    "GF": 9,
+    "GA": 16
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 1,
+    "L": 4,
+    "GF": 5,
+    "GA": 14
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 22878573,
+   "name": "Amadou Onana",
+   "teamId": 15,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-07-07",
+   "until": "2027-06-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37537937,
+   "name": "Chadi Riad",
+   "teamId": 51,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-23",
+   "until": "2027-06-07",
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 72,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Aston Villa": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Crystal Palace": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Aston Villa",
+   "P": 6,
+   "W": 1,
+   "D": 3,
+   "L": 2,
+   "GF": 6,
+   "GA": 7
+  },
+  "awayAway": {
+   "team": "Crystal Palace",
+   "P": 6,
+   "W": 1,
+   "D": 1,
+   "L": 4,
+   "GF": 5,
+   "GA": 14
+  },
+  "h2hList": [
+   {
+    "date": "7/1/26",
+    "match": "Crystal Palace 0–0 Aston Villa"
+   },
+   {
+    "date": "31/8/25",
+    "match": "Aston Villa 0–3 Crystal Palace"
+   },
+   {
+    "date": "26/4/25",
+    "match": "Crystal Palace 3–0 Aston Villa"
+   },
+   {
+    "date": "25/2/25",
+    "match": "Crystal Palace 4–1 Aston Villa"
+   },
+   {
+    "date": "23/11/24",
+    "match": "Aston Villa 2–2 Crystal Palace"
+   },
+   {
+    "date": "30/10/24",
+    "match": "Aston Villa 1–2 Crystal Palace"
+   }
+  ],
+  "recent": {
+   "Aston Villa": [
+    {
+     "res": "D",
+     "date": "28/11/26",
+     "match": "Ipswich 2–2 Aston Villa"
+    },
+    {
+     "res": "L",
+     "date": "24/11/26",
+     "match": "Galatasaray 1–0 Aston Villa"
+    },
+    {
+     "res": "D",
+     "date": "21/11/26",
+     "match": "Aston Villa 0–0 Sunderland"
+    },
+    {
+     "res": "D",
+     "date": "8/11/26",
+     "match": "Manchester United 4–4 Aston Villa"
+    },
+    {
+     "res": "L",
+     "date": "3/11/26",
+     "match": "Barcelona 3–0 Aston Villa"
+    }
+   ]
+  },
+  "absences": {
+   "Aston Villa": [
+    {
+     "player": "A. Onana",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "M. Ruggeri",
+     "status": "absence · will miss the match"
+    }
+   ],
+   "Crystal Palace": [
+    {
+     "player": "T. Tomiyasu",
+     "status": "calf injury · will miss the match"
+    },
+    {
+     "player": "C. Riad",
+     "status": "absence · will miss the match"
+    }
+   ]
+  }
+ },
+ "restDays": {
+  "Aston Villa": 7
+ },
+ "fsAbsences": {
+  "Aston Villa": [
+   {
+    "player": "A. Onana",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "M. Ruggeri",
+    "status": "absence · will miss the match"
+   }
+  ],
+  "Crystal Palace": [
+   {
+    "player": "T. Tomiyasu",
+    "status": "calf injury · will miss the match"
+   },
+   {
+    "player": "C. Riad",
+    "status": "absence · will miss the match"
+   }
+  ]
+ },
+ "footystats": {
+  "home": {
+   "team": "Aston Villa FC",
+   "home": {
+    "seq": "LDWDD",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "DWWDD",
+    "ppg": 1.5
+   },
+   "pos": "13 /20"
+  },
+  "away": null
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Aston Villa seulement 1/5 victoires à domicile (NNVND)",
+    "✔ Crystal Palace 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Aston Villa (0V-2N-3D)",
+    "✘ saison à domicile (football-stats) seulement 1V-3N-2D",
+    "✔ Aston Villa 13e contre 20e",
+    "✔ aucun absent clé chez Aston Villa"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Crystal Palace seulement 1/5 victoires à l'extérieur (DDDNV)",
+    "✔ Aston Villa 1/5 victoires à domicile",
+    "✔ H2H 3V-2N-0D pour Crystal Palace",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-1N-4D",
+    "✘ Crystal Palace 20e, moins bien classé que Aston Villa (13e)",
+    "✔ aucun absent clé chez Crystal Palace"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Aston Villa 1 défaite(s) sur 5 à domicile (NNVND)",
+    "✔ Crystal Palace 1/5 victoires à l'extérieur",
+    "✘ H2H Crystal Palace 3 victoires sur 5",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Crystal Palace 3 défaites sur 5 à l'extérieur (DDDNV)",
+    "✔ Aston Villa 1/5 victoires à domicile",
+    "✔ H2H Aston Villa 0 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 4 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Aston Villa 3/5, Crystal Palace 1/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Aston Villa à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Crystal Palace à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Aston Villa à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Crystal Palace à l'extérieur",
+    "✔ H2H 4/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Aston Villa à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de Crystal Palace à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Aston Villa à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Crystal Palace à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Aston Villa à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de Crystal Palace à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Aston Villa à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Crystal Palace à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Aston Villa à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Crystal Palace à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "aston-villa-crystal-palace-2026-12-05",
+ "summary": "2026-12-05 16:00 · Premier League · Aston Villa – Crystal Palace (fixture SportMonks 19722072)\n  Aston Villa à domicile (5 derniers) : 1V-3N-1D, buts 6-6 (NNVND)\n  Crystal Palace à l'extérieur (5 derniers) : 1V-1N-3D, buts 5-12 (DDDNV)\n  10 derniers toutes venues : Aston Villa 3V-6N-1D, buts 16-14 (NNNNVVNVDN) | Crystal Palace 2V-1N-7D, buts 13-24 (DDDDDDVNDV)\n  H2H 5 derniers (SportMonks head-to-head) : 0V Aston Villa / 2N / 3V Crystal Palace — 2026-01-07 Crystal Palace vs Aston Villa 0-0 (score ext de l'équipe qui reçoit) | 2025-08-31 Aston Villa vs Crystal Palace 0-3 (score dom de l'équipe qui reçoit) | 2025-04-26 Crystal Palace vs Aston Villa 0-3 (score ext de l'équipe qui reçoit) | 2025-02-25 Crystal Palace vs Aston Villa 1-4 (score ext de l'équipe qui reçoit) | 2024-11-23 Aston Villa vs Crystal Palace 2-2 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Aston Villa dom 1V-3N-2D 6-7 | Crystal Palace ext 1V-1N-4D 5-14\n  Classement SportMonks : Aston Villa 13e (15 pts) | Crystal Palace 20e (7 pts)\n  Absents clés (SportMonks) : aucun\n  Absents annoncés (football-stats) : Aston Villa : A. Onana (absent), M. Ruggeri (absent) | Crystal Palace : T. Tomiyasu (absent), C. Riad (absent)\n  Repos (jours depuis le dernier match, football-stats) : Aston Villa 7\n  footystats : Aston Villa FC dom LDWDD (PPG 1.0)"
+}

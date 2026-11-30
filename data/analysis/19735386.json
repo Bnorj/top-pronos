@@ -1,0 +1,497 @@
+{
+ "fixtureId": 19735386,
+ "date": "2026-12-06",
+ "time": "13:30",
+ "league": "2. Bundesliga",
+ "leagueId": 85,
+ "home": "VfL Wolfsburg",
+ "away": "Magdeburg",
+ "homeId": 510,
+ "awayId": 3527,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 17,
+  "GA": 6,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVVVN",
+  "matches": [
+   "2026-11-21 dom vs Holstein Kiel 3-0",
+   "2026-10-31 dom vs Osnabrück 2-0",
+   "2026-10-17 dom vs FC Heidenheim 3-1",
+   "2026-09-18 dom vs Darmstadt 98 5-1",
+   "2026-09-05 dom vs Energie Cottbus 4-4"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 5,
+  "GA": 7,
+  "o15": 5,
+  "o25": 2,
+  "o35": 0,
+  "u25": 3,
+  "u35": 5,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VNDND",
+  "matches": [
+   "2026-11-20 ext vs DSC Arminia Bielefeld 2-1",
+   "2026-10-31 ext vs Darmstadt 98 1-1",
+   "2026-10-18 ext vs Dynamo Dresden 0-2",
+   "2026-09-18 ext vs SpVgg Greuther Fürth 1-1",
+   "2026-09-06 ext vs Hertha BSC 1-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 4,
+  "L": 2,
+  "GF": 24,
+  "GA": 15,
+  "o15": 9,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NVDVNVNVDN",
+  "matches": [
+   "2026-11-29 ext vs Eintracht Braunschweig 1-1",
+   "2026-11-21 dom vs Holstein Kiel 3-0",
+   "2026-11-07 ext vs Hertha BSC 1-2",
+   "2026-10-31 dom vs Osnabrück 2-0",
+   "2026-10-23 ext vs VfL Bochum 1848 1-1",
+   "2026-10-17 dom vs FC Heidenheim 3-1",
+   "2026-10-10 ext vs Nürnberg 4-4",
+   "2026-09-18 dom vs Darmstadt 98 5-1",
+   "2026-09-12 ext vs St. Pauli 0-1",
+   "2026-09-05 dom vs Energie Cottbus 4-4"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 2,
+  "L": 2,
+  "GF": 23,
+  "GA": 10,
+  "o15": 10,
+  "o25": 7,
+  "o35": 2,
+  "u25": 3,
+  "u35": 8,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VVVNVDVNVD",
+  "matches": [
+   "2026-11-29 dom vs Energie Cottbus 2-1",
+   "2026-11-20 ext vs DSC Arminia Bielefeld 2-1",
+   "2026-11-08 dom vs St. Pauli 4-1",
+   "2026-10-31 ext vs Darmstadt 98 1-1",
+   "2026-10-24 dom vs Karlsruher SC 6-1",
+   "2026-10-18 ext vs Dynamo Dresden 0-2",
+   "2026-10-10 dom vs Hannover 96 3-0",
+   "2026-09-18 ext vs SpVgg Greuther Fürth 1-1",
+   "2026-09-12 dom vs Kaiserslautern 3-0",
+   "2026-09-06 ext vs Hertha BSC 1-2"
+  ]
+ },
+ "h2h": {
+  "n": 0,
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "3527": {
+   "position": 2,
+   "points": 26,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 6,
+    "D": 0,
+    "L": 1,
+    "GF": 21,
+    "GA": 9
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 2,
+    "L": 2,
+    "GF": 8,
+    "GA": 7
+   },
+   "nTeams": 18
+  },
+  "510": {
+   "position": 4,
+   "points": 23,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 4,
+    "D": 2,
+    "L": 0,
+    "GF": 17,
+    "GA": 6
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 3,
+    "L": 2,
+    "GF": 13,
+    "GA": 11
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 540217,
+   "name": "Rogério",
+   "teamId": 510,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2025-08-14",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37252523,
+   "name": "Aster Vranckx",
+   "teamId": 510,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-05-15",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37650957,
+   "name": "Trevor Benedict",
+   "teamId": 510,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-05-01",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 50509,
+   "name": "Lubambo Musonda",
+   "teamId": 3527,
+   "category": "injury",
+   "reason": "Achilles tendon rupture",
+   "since": "2026-07-25",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1122903,
+   "name": "Torben Müsel",
+   "teamId": 3527,
+   "category": "injury",
+   "reason": "Torn Muscle Fiber",
+   "since": "2026-11-09",
+   "until": null,
+   "lineups": 6,
+   "goals": null,
+   "assists": 3,
+   "minutes": 599,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 191367,
+   "name": "Mattias Svanberg",
+   "teamId": 510,
+   "category": "injury",
+   "reason": "Syndesmotic Ligament Tear",
+   "since": "2026-09-16",
+   "until": null,
+   "lineups": 2,
+   "goals": 1,
+   "assists": null,
+   "minutes": 177,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37699370,
+   "name": "Kento Shiogai",
+   "teamId": 510,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-22",
+   "until": null,
+   "lineups": 2,
+   "goals": 1,
+   "assists": null,
+   "minutes": 320,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 32031212,
+   "name": "Vinicius de Souza Costa",
+   "teamId": 510,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-11-30",
+   "until": "2026-12-07",
+   "lineups": 13,
+   "goals": 2,
+   "assists": 2,
+   "minutes": 1072,
+   "key": true,
+   "keyReason": "titulaire régulier (13 titularisations / 13 matchs) ; 2 buts + 2 passes déc."
+  }
+ ],
+ "congestion": {
+  "VfL Wolfsburg": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Magdeburg": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "VfL Wolfsburg",
+   "P": 6,
+   "W": 4,
+   "D": 2,
+   "L": 0,
+   "GF": 17,
+   "GA": 6
+  },
+  "awayAway": {
+   "team": "1. FC Magdeburg",
+   "P": 6,
+   "W": 2,
+   "D": 2,
+   "L": 2,
+   "GF": 8,
+   "GA": 7
+  },
+  "recent": {
+   "1. FC Magdeburg": [
+    {
+     "res": "W",
+     "date": "29/11/26",
+     "match": "1. FC Magdeburg 2–1 Energie Cottbus"
+    },
+    {
+     "res": "W",
+     "date": "20/11/26",
+     "match": "Arminia Bielefeld 1–2 1. FC Magdeburg"
+    },
+    {
+     "res": "W",
+     "date": "8/11/26",
+     "match": "1. FC Magdeburg 4–1 FC St. Pauli"
+    },
+    {
+     "res": "D",
+     "date": "31/10/26",
+     "match": "SV Darmstadt 98 1–1 1. FC Magdeburg"
+    },
+    {
+     "res": "W",
+     "date": "24/10/26",
+     "match": "1. FC Magdeburg 6–1 Karlsruher SC"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "1. FC Magdeburg": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "VfL Wolfsburg",
+   "home": {
+    "seq": "DWWWW",
+    "ppg": 2.33
+   },
+   "away": {
+    "seq": "LDDLD",
+    "ppg": 1.29
+   },
+   "pos": "4 /18"
+  },
+  "away": {
+   "team": "1. FC Magdeburg",
+   "home": {
+    "seq": "WWWWW",
+    "ppg": 2.57
+   },
+   "away": {
+    "seq": "LDLDW",
+    "ppg": 1.33
+   },
+   "pos": "2 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ VfL Wolfsburg 4/5 victoires à domicile (VVVVN)",
+    "✔ Magdeburg 1/5 victoires à l'extérieur",
+    "· H2H : aucun match dans SportMonks",
+    "✔ saison à domicile (football-stats) 4V-2N-0D",
+    "✘ VfL Wolfsburg 4e, moins bien classé que Magdeburg (2e)",
+    "✘ absent(s) clé(s) chez VfL Wolfsburg : Vinicius de Souza Costa (titulaire régulier (13 titularisations / 13 matchs) ; 2 buts + 2 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Magdeburg seulement 1/5 victoires à l'extérieur (VNDND)",
+    "✘ VfL Wolfsburg a gagné 4/5 à domicile",
+    "· H2H : aucun match dans SportMonks",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-2N-2D",
+    "✔ Magdeburg 2e contre 4e",
+    "✔ aucun absent clé chez Magdeburg"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ VfL Wolfsburg 0 défaite(s) sur 5 à domicile (VVVVN)",
+    "✔ Magdeburg 1/5 victoires à l'extérieur",
+    "✔ saison à domicile (football-stats) 0 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Magdeburg 2 défaites sur 5 à l'extérieur (VNDND)",
+    "✘ VfL Wolfsburg 4/5 victoires à domicile",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (VfL Wolfsburg 1/5, Magdeburg 2/5)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de VfL Wolfsburg à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Magdeburg à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de VfL Wolfsburg à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Magdeburg à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✔ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de VfL Wolfsburg à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Magdeburg à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de VfL Wolfsburg à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Magdeburg à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de VfL Wolfsburg à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Magdeburg à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de VfL Wolfsburg à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Magdeburg à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de VfL Wolfsburg à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Magdeburg à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "vfl-wolfsburg-1-fc-magdeburg-2026-12-06",
+ "summary": "2026-12-06 13:30 · 2. Bundesliga · VfL Wolfsburg – Magdeburg (fixture SportMonks 19735386)\n  VfL Wolfsburg à domicile (5 derniers) : 4V-1N-0D, buts 17-6 (VVVVN)\n  Magdeburg à l'extérieur (5 derniers) : 1V-2N-2D, buts 5-7 (VNDND)\n  10 derniers toutes venues : VfL Wolfsburg 4V-4N-2D, buts 24-15 (NVDVNVNVDN) | Magdeburg 6V-2N-2D, buts 23-10 (VVVNVDVNVD)\n  H2H : aucun\n  Saison (football-stats) : VfL Wolfsburg dom 4V-2N-0D 17-6 | Magdeburg ext 2V-2N-2D 8-7\n  Classement SportMonks : VfL Wolfsburg 4e (23 pts) | Magdeburg 2e (26 pts)\n  Absents clés (SportMonks) : Vinicius de Souza Costa (dom)\n  Repos (jours depuis le dernier match, football-stats) : 1. FC Magdeburg 7\n  footystats : VfL Wolfsburg dom DWWWW (PPG 2.33) | 1. FC Magdeburg ext LDLDW (PPG 1.33)"
+}

@@ -1,0 +1,199 @@
+{
+ "fixtureId": 19905198,
+ "date": "2026-12-06",
+ "time": "13:15",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Salisbury",
+ "away": "Blackpool",
+ "homeId": 2018,
+ "awayId": 28,
+ "homeHomeForm": {
+  "n": 4,
+  "W": 4,
+  "D": 0,
+  "L": 0,
+  "GF": 18,
+  "GA": 1,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 0,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 3,
+  "seq": "VVVV",
+  "matches": [
+   "2026-11-07 dom vs Sholing 6-0",
+   "2026-10-17 dom vs Eastbourne Borough 3-0",
+   "2026-10-03 dom vs Dulwich Hamlet 5-0",
+   "2026-09-19 dom vs Taunton Town 4-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 2,
+  "W": 1,
+  "D": 0,
+  "L": 1,
+  "GF": 3,
+  "GA": 3,
+  "o15": 2,
+  "o25": 2,
+  "o35": 0,
+  "u25": 0,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 0,
+  "seq": "VD",
+  "matches": [
+   "2026-11-07 ext vs AFC Hornchurch 2-1",
+   "2026-01-10 ext vs Ipswich Town 1-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 4,
+  "W": 4,
+  "D": 0,
+  "L": 0,
+  "GF": 18,
+  "GA": 1,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 0,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 3,
+  "seq": "VVVV",
+  "matches": [
+   "2026-11-07 dom vs Sholing 6-0",
+   "2026-10-17 dom vs Eastbourne Borough 3-0",
+   "2026-10-03 dom vs Dulwich Hamlet 5-0",
+   "2026-09-19 dom vs Taunton Town 4-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 3,
+  "W": 2,
+  "D": 0,
+  "L": 1,
+  "GF": 7,
+  "GA": 4,
+  "o15": 3,
+  "o25": 3,
+  "o35": 1,
+  "u25": 0,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 0,
+  "seq": "VDV",
+  "matches": [
+   "2026-11-07 ext vs AFC Hornchurch 2-1",
+   "2026-01-10 ext vs Ipswich Town 1-2",
+   "2025-12-07 dom vs Carlisle United 4-1"
+  ]
+ },
+ "h2h": {
+  "n": 0,
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {},
+ "absentees": [],
+ "congestion": {
+  "Salisbury": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Blackpool": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Salisbury 4 matchs à domicile, Blackpool 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19905198",
+ "summary": "2026-12-06 13:15 · FA Cup · Salisbury – Blackpool (fixture SportMonks 19905198)\n  Salisbury à domicile (5 derniers) : 4V-0N-0D, buts 18-1 (VVVV)\n  Blackpool à l'extérieur (5 derniers) : 1V-0N-1D, buts 3-3 (VD)\n  10 derniers toutes venues : Salisbury 4V-0N-0D, buts 18-1 (VVVV) | Blackpool 2V-0N-1D, buts 7-4 (VDV)\n  H2H : aucun\n  Absents clés (SportMonks) : aucun"
+}

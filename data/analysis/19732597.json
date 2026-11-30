@@ -1,0 +1,411 @@
+{
+ "fixtureId": 19732597,
+ "date": "2026-12-06",
+ "time": "14:00",
+ "league": "La Liga",
+ "leagueId": 564,
+ "home": "Osasuna",
+ "away": "Elche",
+ "homeId": 459,
+ "awayId": 1099,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 5,
+  "GA": 4,
+  "o15": 4,
+  "o25": 0,
+  "o35": 0,
+  "u25": 5,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VNVND",
+  "matches": [
+   "2026-11-22 dom vs Málaga 1-0",
+   "2026-11-07 dom vs Athletic Club 1-1",
+   "2026-10-18 dom vs Racing Santander 2-0",
+   "2026-09-19 dom vs Rayo Vallecano 1-1",
+   "2026-09-12 dom vs Espanyol 0-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 3,
+  "L": 0,
+  "GF": 8,
+  "GA": 3,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NVNVN",
+  "matches": [
+   "2026-11-23 ext vs Levante 1-1",
+   "2026-10-24 ext vs Rayo Vallecano 3-0",
+   "2026-10-17 ext vs Villarreal 0-0",
+   "2026-09-18 ext vs Espanyol 3-1",
+   "2026-09-12 ext vs Athletic Club 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 3,
+  "L": 5,
+  "GF": 9,
+  "GA": 18,
+  "o15": 9,
+  "o25": 3,
+  "o35": 2,
+  "u25": 7,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NVNDDVDNDD",
+  "matches": [
+   "2026-11-29 ext vs Valencia 1-1",
+   "2026-11-22 dom vs Málaga 1-0",
+   "2026-11-07 dom vs Athletic Club 1-1",
+   "2026-11-02 ext vs Deportivo A Coruña 1-2",
+   "2026-10-26 ext vs Sevilla 0-2",
+   "2026-10-18 dom vs Racing Santander 2-0",
+   "2026-10-11 ext vs Real Betis 2-5",
+   "2026-09-19 dom vs Rayo Vallecano 1-1",
+   "2026-09-16 ext vs Atlético de Madrid 0-4",
+   "2026-09-12 dom vs Espanyol 0-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 4,
+  "L": 4,
+  "GF": 12,
+  "GA": 12,
+  "o15": 7,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DNDDVNNVDN",
+  "matches": [
+   "2026-11-28 dom vs Atlético de Madrid 2-3",
+   "2026-11-23 ext vs Levante 1-1",
+   "2026-11-08 dom vs Real Betis 0-2",
+   "2026-11-01 dom vs Valencia 0-1",
+   "2026-10-24 ext vs Rayo Vallecano 3-0",
+   "2026-10-17 ext vs Villarreal 0-0",
+   "2026-10-11 dom vs Celta de Vigo 0-0",
+   "2026-09-18 ext vs Espanyol 3-1",
+   "2026-09-15 dom vs Real Madrid 2-3",
+   "2026-09-12 ext vs Athletic Club 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 4,
+  "awayW": 0,
+  "o15": 4,
+  "o25": 1,
+  "o35": 0,
+  "u25": 4,
+  "u35": 5,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-02-13 Elche 0–0 Osasuna",
+   "2025-09-25 Osasuna 1–1 Elche",
+   "2023-04-08 Osasuna 2–1 Elche",
+   "2023-01-22 Elche 1–1 Osasuna",
+   "2022-05-01 Elche 1–1 Osasuna"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "459": {
+   "position": 11,
+   "points": 16,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 3,
+    "L": 1,
+    "GF": 6,
+    "GA": 4
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 1,
+    "L": 5,
+    "GF": 8,
+    "GA": 20
+   },
+   "nTeams": 20
+  },
+  "1099": {
+   "position": 19,
+   "points": 11,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 0,
+    "D": 1,
+    "L": 6,
+    "GF": 6,
+    "GA": 17
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 4,
+    "L": 1,
+    "GF": 11,
+    "GA": 7
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Osasuna": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Elche": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Osasuna",
+   "P": 7,
+   "W": 3,
+   "D": 3,
+   "L": 1,
+   "GF": 6,
+   "GA": 4
+  },
+  "awayAway": {
+   "team": "Elche",
+   "P": 7,
+   "W": 2,
+   "D": 4,
+   "L": 1,
+   "GF": 11,
+   "GA": 7
+  },
+  "h2hList": [
+   {
+    "date": "13/2/26",
+    "match": "Elche 0–0 Osasuna"
+   },
+   {
+    "date": "25/9/25",
+    "match": "Osasuna 1–1 Elche"
+   },
+   {
+    "date": "8/4/23",
+    "match": "Osasuna 2–1 Elche"
+   },
+   {
+    "date": "22/1/23",
+    "match": "Elche 1–1 Osasuna"
+   },
+   {
+    "date": "1/5/22",
+    "match": "Elche 1–1 Osasuna"
+   },
+   {
+    "date": "29/11/21",
+    "match": "Osasuna 1–1 Elche"
+   }
+  ],
+  "recent": {
+   "Osasuna": [
+    {
+     "res": "D",
+     "date": "29/11/26",
+     "match": "Valencia 1–1 Osasuna"
+    },
+    {
+     "res": "W",
+     "date": "22/11/26",
+     "match": "Osasuna 1–0 Málaga"
+    },
+    {
+     "res": "D",
+     "date": "7/11/26",
+     "match": "Osasuna 1–1 Athletic Club"
+    },
+    {
+     "res": "L",
+     "date": "2/11/26",
+     "match": "Deportivo La Coruña 2–1 Osasuna"
+    },
+    {
+     "res": "L",
+     "date": "26/10/26",
+     "match": "Sevilla 2–0 Osasuna"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Osasuna": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "Elche CF",
+   "home": {
+    "seq": "LDLLL",
+    "ppg": 0.14
+   },
+   "away": {
+    "seq": "DWDWD",
+    "ppg": 1.43
+   },
+   "pos": "19 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Osasuna seulement 2/5 victoires à domicile (VNVND)",
+    "✘ Elche a gagné 2/5 à l'extérieur",
+    "✔ H2H 1V-4N-0D pour Osasuna",
+    "✘ saison à domicile (football-stats) seulement 3V-3N-1D",
+    "✔ Osasuna 11e contre 19e",
+    "✔ aucun absent clé chez Osasuna"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Elche seulement 2/5 victoires à l'extérieur (NVNVN)",
+    "✘ Osasuna a gagné 2/5 à domicile",
+    "✘ H2H négatif pour Elche (0V-4N-1D)",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-4N-1D",
+    "✘ Elche 19e, moins bien classé que Osasuna (11e)",
+    "✔ aucun absent clé chez Elche"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Osasuna 1 défaite(s) sur 5 à domicile (VNVND)",
+    "✔ Elche 2/5 victoires à l'extérieur",
+    "✔ H2H Elche 0 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Elche 0 défaite(s) sur 5 à l'extérieur (NVNVN)",
+    "✔ Osasuna 2/5 victoires à domicile",
+    "✔ H2H Osasuna 1 victoire(s) sur 5",
+    "✔ saison à l'extérieur (football-stats) 1 défaite(s)/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Osasuna 2/5, Elche 3/5)",
+    "✘ H2H 4 nuls sur 5"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Osasuna à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Elche à l'extérieur",
+    "✔ H2H 4/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.00 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 0/5 matchs de Osasuna à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Elche à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.00 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de Osasuna à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Elche à l'extérieur",
+    "✘ H2H seulement 0/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.00 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -2,5 buts : 5/5 matchs de Osasuna à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Elche à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.00 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de Osasuna à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Elche à l'extérieur",
+    "✔ H2H 5/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.00 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Osasuna à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Elche à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Osasuna à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Elche à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "osasuna-elche-2026-12-06",
+ "summary": "2026-12-06 14:00 · La Liga · Osasuna – Elche (fixture SportMonks 19732597)\n  Osasuna à domicile (5 derniers) : 2V-2N-1D, buts 5-4 (VNVND)\n  Elche à l'extérieur (5 derniers) : 2V-3N-0D, buts 8-3 (NVNVN)\n  10 derniers toutes venues : Osasuna 2V-3N-5D, buts 9-18 (NVNDDVDNDD) | Elche 2V-4N-4D, buts 12-12 (DNDDVNNVDN)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Osasuna / 4N / 0V Elche — 2026-02-13 Elche 0–0 Osasuna | 2025-09-25 Osasuna 1–1 Elche | 2023-04-08 Osasuna 2–1 Elche | 2023-01-22 Elche 1–1 Osasuna | 2022-05-01 Elche 1–1 Osasuna\n  Saison (football-stats) : Osasuna dom 3V-3N-1D 6-4 | Elche ext 2V-4N-1D 11-7\n  Classement SportMonks : Osasuna 11e (16 pts) | Elche 19e (11 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Osasuna 7"
+}

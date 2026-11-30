@@ -1,0 +1,489 @@
+{
+ "fixtureId": 19768778,
+ "date": "2026-12-06",
+ "time": "15:00",
+ "league": "Serie B",
+ "leagueId": 387,
+ "home": "Avellino",
+ "away": "Südtirol",
+ "homeId": 6911,
+ "awayId": 176,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 11,
+  "GA": 4,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVDVN",
+  "matches": [
+   "2026-11-22 dom vs Mantova 4-1",
+   "2026-11-01 dom vs Pisa 2-0",
+   "2026-10-24 dom vs Calcio Padova 0-1",
+   "2026-10-09 dom vs Sampdoria 4-1",
+   "2026-09-13 dom vs Palermo 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 7,
+  "GA": 12,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DNDDV",
+  "matches": [
+   "2026-11-24 ext vs Palermo 1-4",
+   "2026-11-07 ext vs Pisa 2-2",
+   "2026-10-27 ext vs Calcio Padova 0-2",
+   "2026-10-18 ext vs Juve Stabia 0-3",
+   "2026-09-20 ext vs Arezzo 4-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 4,
+  "L": 2,
+  "GF": 16,
+  "GA": 10,
+  "o15": 8,
+  "o25": 3,
+  "o35": 3,
+  "u25": 7,
+  "u35": 7,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VVNVNDNVDN",
+  "matches": [
+   "2026-11-25 ext vs Cremonese 1-0",
+   "2026-11-22 dom vs Mantova 4-1",
+   "2026-11-07 ext vs Benevento 1-1",
+   "2026-11-01 dom vs Pisa 2-0",
+   "2026-10-27 ext vs Virtus Entella 1-1",
+   "2026-10-24 dom vs Calcio Padova 0-1",
+   "2026-10-18 ext vs Cesena 1-1",
+   "2026-10-09 dom vs Sampdoria 4-1",
+   "2026-09-19 ext vs Ascoli 1-3",
+   "2026-09-13 dom vs Palermo 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 4,
+  "L": 4,
+  "GF": 10,
+  "GA": 16,
+  "o15": 8,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DDVNNDNDNV",
+  "matches": [
+   "2026-11-29 dom vs Mantova 0-2",
+   "2026-11-24 ext vs Palermo 1-4",
+   "2026-11-21 dom vs Cremonese 1-0",
+   "2026-11-07 ext vs Pisa 2-2",
+   "2026-10-31 dom vs Cesena 1-1",
+   "2026-10-27 ext vs Calcio Padova 0-2",
+   "2026-10-24 dom vs Sampdoria 1-1",
+   "2026-10-18 ext vs Juve Stabia 0-3",
+   "2026-10-10 dom vs Ascoli 0-0",
+   "2026-09-20 ext vs Arezzo 4-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 3,
+  "D": 0,
+  "awayW": 1,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-03-18 Avellino 3–2 Südtirol",
+   "2025-11-29 Südtirol 0–1 Avellino",
+   "2021-06-02 Südtirol 1–0 Avellino",
+   "2021-05-30 Avellino 2–0 Südtirol"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "6911": {
+   "position": 5,
+   "points": 22,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 1,
+    "L": 2,
+    "GF": 15,
+    "GA": 6
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 3,
+    "L": 1,
+    "GF": 6,
+    "GA": 6
+   },
+   "nTeams": 20
+  },
+  "176": {
+   "position": 11,
+   "points": 18,
+   "played": 14,
+   "home": {
+    "P": 8,
+    "W": 3,
+    "D": 4,
+    "L": 1,
+    "GF": 7,
+    "GA": 5
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 2,
+    "L": 3,
+    "GF": 8,
+    "GA": 13
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 22514393,
+   "name": "Hamza El Kaouakibi",
+   "teamId": 176,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-07-17",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 130254,
+   "name": "Andrea Favilli",
+   "teamId": 6911,
+   "category": "injury",
+   "reason": "Calf Muscle Tear",
+   "since": "2026-11-20",
+   "until": "2026-12-20",
+   "lineups": 3,
+   "goals": null,
+   "assists": 3,
+   "minutes": 331,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37602253,
+   "name": "Luca Di Maggio",
+   "teamId": 6911,
+   "category": "injury",
+   "reason": "Calf Muscle Tear",
+   "since": "2026-11-20",
+   "until": "2026-12-20",
+   "lineups": 6,
+   "goals": 1,
+   "assists": null,
+   "minutes": 600,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 368173,
+   "name": "Antony Iannarilli",
+   "teamId": 6911,
+   "category": "injury",
+   "reason": "Calf Muscle Tear",
+   "since": "2026-11-21",
+   "until": "2026-12-20",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 74099,
+   "name": "Lorenco Simic",
+   "teamId": 6911,
+   "category": "injury",
+   "reason": "Muscle Fatigue",
+   "since": "2026-11-21",
+   "until": "2026-12-08",
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 226,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Avellino": {
+   "prev": "2026-11-30",
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Südtirol": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Avellino",
+   "P": 7,
+   "W": 4,
+   "D": 1,
+   "L": 2,
+   "GF": 15,
+   "GA": 6
+  },
+  "awayAway": {
+   "team": "Südtirol",
+   "P": 6,
+   "W": 1,
+   "D": 2,
+   "L": 3,
+   "GF": 8,
+   "GA": 13
+  },
+  "h2hList": [
+   {
+    "date": "18/3/26",
+    "match": "Avellino 3–2 Südtirol"
+   },
+   {
+    "date": "29/11/25",
+    "match": "Südtirol 0–1 Avellino"
+   },
+   {
+    "date": "2/6/21",
+    "match": "Südtirol 1–0 Avellino"
+   },
+   {
+    "date": "30/5/21",
+    "match": "Avellino 2–0 Südtirol"
+   }
+  ],
+  "recent": {
+   "Avellino": [
+    {
+     "res": "W",
+     "date": "25/11/26",
+     "match": "Cremonese 0–1 Avellino"
+    },
+    {
+     "res": "W",
+     "date": "22/11/26",
+     "match": "Avellino 4–1 Mantova"
+    },
+    {
+     "res": "D",
+     "date": "7/11/26",
+     "match": "Benevento 1–1 Avellino"
+    },
+    {
+     "res": "W",
+     "date": "1/11/26",
+     "match": "Avellino 2–0 Pisa"
+    },
+    {
+     "res": "D",
+     "date": "27/10/26",
+     "match": "Virtus Entella 1–1 Avellino"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Avellino": 11
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "US Avellino",
+   "home": {
+    "seq": "DWLWW",
+    "ppg": 1.86
+   },
+   "away": {
+    "seq": "LDDDW",
+    "ppg": 1.5
+   },
+   "pos": "5 /20"
+  },
+  "away": {
+   "team": "FC Südtirol",
+   "home": {
+    "seq": "DDDWL",
+    "ppg": 1.63
+   },
+   "away": {
+    "seq": "WLLDL",
+    "ppg": 0.83
+   },
+   "pos": "11 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Avellino seulement 3/5 victoires à domicile (VVDVN)",
+    "✔ Südtirol 1/5 victoires à l'extérieur",
+    "✔ H2H 3V-0N-1D pour Avellino",
+    "✔ saison à domicile (football-stats) 4V-1N-2D",
+    "✔ Avellino 5e contre 11e",
+    "✔ aucun absent clé chez Avellino"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Südtirol seulement 1/5 victoires à l'extérieur (DNDDV)",
+    "✘ Avellino a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Südtirol (1V-0N-3D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-2N-3D",
+    "✘ Südtirol 11e, moins bien classé que Avellino (5e)",
+    "✔ aucun absent clé chez Südtirol"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Avellino 1 défaite(s) sur 5 à domicile (VVDVN)",
+    "✔ Südtirol 1/5 victoires à l'extérieur",
+    "✔ H2H Südtirol 1 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Südtirol 3 défaites sur 5 à l'extérieur (DNDDV)",
+    "✘ Avellino 3/5 victoires à domicile",
+    "✘ H2H Avellino 3 victoires sur 4",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Avellino 1/5 dom, Südtirol 1/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Avellino à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Südtirol à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Avellino à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Südtirol à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Avellino à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de Südtirol à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Avellino à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Südtirol à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Avellino à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de Südtirol à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.25 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Avellino à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Südtirol à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Avellino à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Südtirol à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "avellino-sudtirol-2026-12-05",
+ "summary": "2026-12-06 15:00 · Serie B · Avellino – Südtirol (fixture SportMonks 19768778)\n  Avellino à domicile (5 derniers) : 3V-1N-1D, buts 11-4 (VVDVN)\n  Südtirol à l'extérieur (5 derniers) : 1V-1N-3D, buts 7-12 (DNDDV)\n  10 derniers toutes venues : Avellino 4V-4N-2D, buts 16-10 (VVNVNDNVDN) | Südtirol 2V-4N-4D, buts 10-16 (DDVNNDNDNV)\n  H2H 4 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 3V Avellino / 0N / 1V Südtirol — 2026-03-18 Avellino 3–2 Südtirol | 2025-11-29 Südtirol 0–1 Avellino | 2021-06-02 Südtirol 1–0 Avellino | 2021-05-30 Avellino 2–0 Südtirol\n  Saison (football-stats) : Avellino dom 4V-1N-2D 15-6 | Südtirol ext 1V-2N-3D 8-13\n  Classement SportMonks : Avellino 5e (22 pts) | Südtirol 11e (18 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Avellino 11\n  footystats : US Avellino dom DWLWW (PPG 1.86) | FC Südtirol ext WLLDL (PPG 0.83)"
+}

@@ -1,0 +1,228 @@
+{
+ "fixtureId": 19905205,
+ "date": "2026-12-05",
+ "time": "21:00",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Barrow",
+ "away": "Kidderminster Harriers",
+ "homeId": 379,
+ "awayId": 832,
+ "homeHomeForm": {
+  "n": 1,
+  "W": 0,
+  "D": 1,
+  "L": 0,
+  "GF": 0,
+  "GA": 0,
+  "o15": 0,
+  "o25": 0,
+  "o35": 0,
+  "u25": 1,
+  "u35": 1,
+  "btts": 0,
+  "bttsNo": 1,
+  "seq": "N",
+  "matches": [
+   "2026-10-17 dom vs Gloucester City 0-0"
+  ]
+ },
+ "awayAwayForm": null,
+ "homeLast10": {
+  "n": 3,
+  "W": 2,
+  "D": 1,
+  "L": 0,
+  "GF": 3,
+  "GA": 0,
+  "o15": 1,
+  "o25": 0,
+  "o35": 0,
+  "u25": 3,
+  "u35": 3,
+  "btts": 0,
+  "bttsNo": 3,
+  "seq": "VVN",
+  "matches": [
+   "2026-11-07 ext vs Gillingham 1-0",
+   "2026-10-20 ext vs Gloucester City 2-0",
+   "2026-10-17 dom vs Gloucester City 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 2,
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "GF": 5,
+  "GA": 1,
+  "o15": 2,
+  "o25": 2,
+  "o35": 0,
+  "u25": 0,
+  "u35": 2,
+  "btts": 1,
+  "bttsNo": 1,
+  "seq": "VV",
+  "matches": [
+   "2026-11-07 dom vs Doncaster Rovers 3-0",
+   "2026-10-17 dom vs Solihull Moors 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 0,
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {},
+ "absentees": [
+  {
+   "playerId": 37356515,
+   "name": "Scott Smith",
+   "teamId": 379,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-10-23",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Barrow": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Kidderminster Harriers": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "recent": {
+   "Barrow": [
+    {
+     "res": "W",
+     "date": "14/11/26",
+     "match": "Gateshead 0–3 Barrow"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Gillingham 0–1 Barrow"
+    },
+    {
+     "res": "D",
+     "date": "31/10/26",
+     "match": "Barrow 1–1 Eastleigh"
+    },
+    {
+     "res": "W",
+     "date": "27/10/26",
+     "match": "FC Halifax Town 2–3 Barrow"
+    },
+    {
+     "res": "W",
+     "date": "20/10/26",
+     "match": "Gloucester City 0–2 Barrow"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Barrow": 21
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Barrow 1 matchs à domicile, Kidderminster Harriers 0 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "barrow-kidderminster-harriers-2026-12-05",
+ "summary": "2026-12-05 21:00 · FA Cup · Barrow – Kidderminster Harriers (fixture SportMonks 19905205)\n  Barrow à domicile (5 derniers) : 0V-1N-0D, buts 0-0 (N)\n  Kidderminster Harriers à l'extérieur (5 derniers) : n.d.\n  10 derniers toutes venues : Barrow 2V-1N-0D, buts 3-0 (VVN) | Kidderminster Harriers 2V-0N-0D, buts 5-1 (VV)\n  H2H : aucun\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Barrow 21"
+}

@@ -1,0 +1,589 @@
+{
+ "fixtureId": 19714573,
+ "date": "2026-12-06",
+ "time": "14:30",
+ "league": "Eredivisie",
+ "leagueId": 72,
+ "home": "Ajax",
+ "away": "FC Utrecht",
+ "homeId": 629,
+ "awayId": 750,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 2,
+  "L": 0,
+  "GF": 12,
+  "GA": 4,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVNNV",
+  "matches": [
+   "2026-11-22 dom vs ADO Den Haag 3-0",
+   "2026-10-31 dom vs AZ Alkmaar 1-0",
+   "2026-10-10 dom vs NEC Nijmegen 1-1",
+   "2026-09-19 dom vs Excelsior 2-2",
+   "2026-09-15 dom vs Willem II 5-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 10,
+  "GA": 14,
+  "o15": 5,
+  "o25": 5,
+  "o35": 3,
+  "u25": 0,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VDVDV",
+  "matches": [
+   "2026-11-29 ext vs ADO Den Haag 4-3",
+   "2026-11-01 ext vs Telstar 2-4",
+   "2026-10-18 ext vs FC Twente 2-1",
+   "2026-09-20 ext vs Feyenoord 0-5",
+   "2026-09-13 ext vs Excelsior 2-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 4,
+  "L": 0,
+  "GF": 27,
+  "GA": 11,
+  "o15": 9,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "NVNVVVNNVV",
+  "matches": [
+   "2026-11-29 ext vs Feyenoord 1-1",
+   "2026-11-22 dom vs ADO Den Haag 3-0",
+   "2026-11-08 ext vs FC Twente 2-2",
+   "2026-10-31 dom vs AZ Alkmaar 1-0",
+   "2026-10-25 ext vs Sparta Rotterdam 2-1",
+   "2026-10-18 ext vs FC Groningen 5-2",
+   "2026-10-10 dom vs NEC Nijmegen 1-1",
+   "2026-09-19 dom vs Excelsior 2-2",
+   "2026-09-15 dom vs Willem II 5-1",
+   "2026-09-12 ext vs Fortuna Sittard 5-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 21,
+  "GA": 25,
+  "o15": 10,
+  "o25": 9,
+  "o35": 7,
+  "u25": 1,
+  "u35": 3,
+  "btts": 9,
+  "bttsNo": 1,
+  "seq": "VDDDNVVDVN",
+  "matches": [
+   "2026-11-29 ext vs ADO Den Haag 4-3",
+   "2026-11-21 dom vs SC Cambuur 2-3",
+   "2026-11-08 dom vs NEC Nijmegen 2-3",
+   "2026-11-01 ext vs Telstar 2-4",
+   "2026-10-24 dom vs PEC Zwolle 1-1",
+   "2026-10-18 ext vs FC Twente 2-1",
+   "2026-10-11 dom vs Willem II 3-1",
+   "2026-09-20 ext vs Feyenoord 0-5",
+   "2026-09-13 ext vs Excelsior 2-1",
+   "2026-09-08 dom vs Go Ahead Eagles 3-3"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 2,
+  "awayW": 3,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-05-24 Ajax vs FC Utrecht 1-1 (score dom de l'équipe qui reçoit)",
+   "2026-05-10 Ajax vs FC Utrecht 1-2 (score dom de l'équipe qui reçoit)",
+   "2025-11-09 FC Utrecht vs Ajax 1-2 (score ext de l'équipe qui reçoit)",
+   "2025-04-20 FC Utrecht vs Ajax 0-4 (score ext de l'équipe qui reçoit)",
+   "2024-12-04 Ajax vs FC Utrecht 2-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "629": {
+   "position": 3,
+   "points": 29,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 3,
+    "L": 1,
+    "GF": 15,
+    "GA": 9
+   },
+   "away": {
+    "P": 7,
+    "W": 5,
+    "D": 2,
+    "L": 0,
+    "GF": 21,
+    "GA": 7
+   },
+   "nTeams": 18
+  },
+  "750": {
+   "position": 13,
+   "points": 15,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 1,
+    "D": 2,
+    "L": 4,
+    "GF": 13,
+    "GA": 21
+   },
+   "away": {
+    "P": 7,
+    "W": 3,
+    "D": 1,
+    "L": 3,
+    "GF": 14,
+    "GA": 19
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37630140,
+   "name": "Miliano Jonathans",
+   "teamId": 750,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-03-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37459062,
+   "name": "Alonzo Engwanda",
+   "teamId": 750,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-05-21",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 28912766,
+   "name": "Noah Ohio",
+   "teamId": 750,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-04-21",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37315658,
+   "name": "Kevin Paredes",
+   "teamId": 750,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-08-23",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 69,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 26033,
+   "name": "Kasper Dolberg",
+   "teamId": 629,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-09-22",
+   "until": "2027-07-01",
+   "lineups": 4,
+   "goals": 2,
+   "assists": 3,
+   "minutes": 329,
+   "key": true,
+   "keyReason": "2 buts + 3 passes déc."
+  },
+  {
+   "playerId": 37555816,
+   "name": "Simon Adingra",
+   "teamId": 629,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-10-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 30,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 205635,
+   "name": "Viktor Tsygankov",
+   "teamId": 629,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-10-25",
+   "until": null,
+   "lineups": 3,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 250,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37459033,
+   "name": "Ángel Alarcón",
+   "teamId": 750,
+   "category": "injury",
+   "reason": "Minor Knock",
+   "since": "2026-11-20",
+   "until": null,
+   "lineups": 10,
+   "goals": 4,
+   "assists": 1,
+   "minutes": 779,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 14 matchs) ; 4 buts + 1 passes déc."
+  },
+  {
+   "playerId": 187557,
+   "name": "Caio Henrique",
+   "teamId": 629,
+   "category": "injury",
+   "reason": "Thigh Problems",
+   "since": "2026-11-21",
+   "until": null,
+   "lineups": 6,
+   "goals": null,
+   "assists": 1,
+   "minutes": 488,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37722914,
+   "name": "Jorthy Mokio",
+   "teamId": 629,
+   "category": "injury",
+   "reason": "Broken Fibula",
+   "since": "2026-11-23",
+   "until": "2027-03-22",
+   "lineups": 11,
+   "goals": 4,
+   "assists": 1,
+   "minutes": 920,
+   "key": true,
+   "keyReason": "titulaire régulier (11 titularisations / 14 matchs) ; 4 buts + 1 passes déc."
+  },
+  {
+   "playerId": 31284,
+   "name": "Marc ter Stegen",
+   "teamId": 629,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-28",
+   "until": null,
+   "lineups": 11,
+   "goals": null,
+   "assists": null,
+   "minutes": 990,
+   "key": true,
+   "keyReason": "titulaire régulier (11 titularisations / 14 matchs)"
+  }
+ ],
+ "congestion": {
+  "Ajax": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "FC Utrecht": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Ajax",
+   "P": 7,
+   "W": 3,
+   "D": 3,
+   "L": 1,
+   "GF": 15,
+   "GA": 9
+  },
+  "awayAway": {
+   "team": "Utrecht",
+   "P": 7,
+   "W": 3,
+   "D": 1,
+   "L": 3,
+   "GF": 14,
+   "GA": 19
+  },
+  "h2hList": [
+   {
+    "date": "24/5/26",
+    "match": "Ajax 1–1 Utrecht"
+   },
+   {
+    "date": "10/5/26",
+    "match": "Ajax 1–2 Utrecht"
+   },
+   {
+    "date": "9/11/25",
+    "match": "Utrecht 2–1 Ajax"
+   },
+   {
+    "date": "20/4/25",
+    "match": "Utrecht 4–0 Ajax"
+   },
+   {
+    "date": "4/12/24",
+    "match": "Ajax 2–2 Utrecht"
+   },
+   {
+    "date": "3/3/24",
+    "match": "Ajax 2–0 Utrecht"
+   }
+  ],
+  "recent": {
+   "Ajax": [
+    {
+     "res": "D",
+     "date": "29/11/26",
+     "match": "Feyenoord 1–1 Ajax"
+    },
+    {
+     "res": "W",
+     "date": "26/11/26",
+     "match": "Ajax 4–0 FC Thun"
+    },
+    {
+     "res": "W",
+     "date": "22/11/26",
+     "match": "Ajax 3–0 ADO Den Haag"
+    },
+    {
+     "res": "D",
+     "date": "8/11/26",
+     "match": "Twente 2–2 Ajax"
+    },
+    {
+     "res": "W",
+     "date": "5/11/26",
+     "match": "FC Midtjylland 1–6 Ajax"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Ajax": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "AFC Ajax",
+   "home": {
+    "seq": "WDDWW",
+    "ppg": 1.71
+   },
+   "away": {
+    "seq": "WWWDD",
+    "ppg": 2.43
+   },
+   "pos": "3 /18"
+  },
+  "away": {
+   "team": "FC Utrecht",
+   "home": {
+    "seq": "DWDLL",
+    "ppg": 0.71
+   },
+   "away": {
+    "seq": "WLWLW",
+    "ppg": 1.43
+   },
+   "pos": "13 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Ajax seulement 3/5 victoires à domicile (VVNNV)",
+    "✘ FC Utrecht a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Ajax (0V-2N-3D)",
+    "✘ saison à domicile (football-stats) seulement 3V-3N-1D",
+    "✔ Ajax 3e contre 13e",
+    "✘ absent(s) clé(s) chez Ajax : Kasper Dolberg (2 buts + 3 passes déc.), Jorthy Mokio (titulaire régulier (11 titularisations / 14 matchs) ; 4 buts + 1 passes déc.), Marc ter Stegen (titulaire régulier (11 titularisations / 14 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ FC Utrecht seulement 3/5 victoires à l'extérieur (VDVDV)",
+    "✘ Ajax a gagné 3/5 à domicile",
+    "✔ H2H 3V-2N-0D pour FC Utrecht",
+    "✘ saison à l'extérieur (football-stats) seulement 3V-1N-3D",
+    "✘ FC Utrecht 13e, moins bien classé que Ajax (3e)",
+    "✘ absent(s) clé(s) chez FC Utrecht : Ángel Alarcón (titulaire régulier (10 titularisations / 14 matchs) ; 4 buts + 1 passes déc.)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Ajax 0 défaite(s) sur 5 à domicile (VVNNV)",
+    "✘ FC Utrecht 3/5 victoires à l'extérieur",
+    "✘ H2H FC Utrecht 3 victoires sur 5",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/7",
+    "✘ 3 absents clés chez Ajax"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ FC Utrecht 2 défaites sur 5 à l'extérieur (VDVDV)",
+    "✘ Ajax 3/5 victoires à domicile",
+    "✔ H2H Ajax 0 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Ajax 2/5, FC Utrecht 0/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Ajax à domicile",
+    "✔ +1,5 buts : 5/5 matchs de FC Utrecht à l'extérieur",
+    "✔ H2H 5/5",
+    "✔ moyenne saison dom/ext (football-stats) 4.07 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Ajax à domicile",
+    "✔ +2,5 buts : 5/5 matchs de FC Utrecht à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 4.07 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Ajax à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de FC Utrecht à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 4.07 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Ajax à domicile",
+    "✘ -2,5 buts : seulement 0/5 matchs de FC Utrecht à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 4.07 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Ajax à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de FC Utrecht à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 4.07 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Ajax à domicile",
+    "✔ les 2 marquent : 4/5 matchs de FC Utrecht à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Ajax à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de FC Utrecht à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "ajax-utrecht-2026-12-06",
+ "summary": "2026-12-06 14:30 · Eredivisie · Ajax – FC Utrecht (fixture SportMonks 19714573)\n  Ajax à domicile (5 derniers) : 3V-2N-0D, buts 12-4 (VVNNV)\n  FC Utrecht à l'extérieur (5 derniers) : 3V-0N-2D, buts 10-14 (VDVDV)\n  10 derniers toutes venues : Ajax 6V-4N-0D, buts 27-11 (NVNVVVNNVV) | FC Utrecht 4V-2N-4D, buts 21-25 (VDDDNVVDVN)\n  H2H 5 derniers (SportMonks head-to-head) : 0V Ajax / 2N / 3V FC Utrecht — 2026-05-24 Ajax vs FC Utrecht 1-1 (score dom de l'équipe qui reçoit) | 2026-05-10 Ajax vs FC Utrecht 1-2 (score dom de l'équipe qui reçoit) | 2025-11-09 FC Utrecht vs Ajax 1-2 (score ext de l'équipe qui reçoit) | 2025-04-20 FC Utrecht vs Ajax 0-4 (score ext de l'équipe qui reçoit) | 2024-12-04 Ajax vs FC Utrecht 2-2 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Ajax dom 3V-3N-1D 15-9 | FC Utrecht ext 3V-1N-3D 14-19\n  Classement SportMonks : Ajax 3e (29 pts) | FC Utrecht 13e (15 pts)\n  Absents clés (SportMonks) : Kasper Dolberg (dom), Ángel Alarcón (ext), Jorthy Mokio (dom), Marc ter Stegen (dom)\n  Repos (jours depuis le dernier match, football-stats) : Ajax 7\n  footystats : AFC Ajax dom WDDWW (PPG 1.71) | FC Utrecht ext WLWLW (PPG 1.43)"
+}

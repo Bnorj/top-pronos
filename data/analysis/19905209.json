@@ -1,0 +1,303 @@
+{
+ "fixtureId": 19905209,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "York City",
+ "away": "Carlisle United",
+ "homeId": 92,
+ "awayId": 330,
+ "homeHomeForm": {
+  "n": 1,
+  "W": 1,
+  "D": 0,
+  "L": 0,
+  "GF": 4,
+  "GA": 0,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 0,
+  "u35": 0,
+  "btts": 0,
+  "bttsNo": 1,
+  "seq": "V",
+  "matches": [
+   "2026-11-07 dom vs Northampton Town 4-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 1,
+  "W": 0,
+  "D": 0,
+  "L": 1,
+  "GF": 1,
+  "GA": 4,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 0,
+  "u35": 0,
+  "btts": 1,
+  "bttsNo": 0,
+  "seq": "D",
+  "matches": [
+   "2025-12-07 ext vs Blackpool 1-4"
+  ]
+ },
+ "homeLast10": {
+  "n": 1,
+  "W": 1,
+  "D": 0,
+  "L": 0,
+  "GF": 4,
+  "GA": 0,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 0,
+  "u35": 0,
+  "btts": 0,
+  "bttsNo": 1,
+  "seq": "V",
+  "matches": [
+   "2026-11-07 dom vs Northampton Town 4-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 3,
+  "W": 2,
+  "D": 0,
+  "L": 1,
+  "GF": 4,
+  "GA": 5,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 1,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 1,
+  "seq": "VVD",
+  "matches": [
+   "2026-11-07 dom vs Salford City 1-0",
+   "2026-10-17 dom vs Tamworth 2-1",
+   "2025-12-07 ext vs Blackpool 1-4"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 3,
+  "awayW": 0,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-01-21 Carlisle 0–3 York",
+   "2025-09-23 York 5–0 Carlisle",
+   "2016-01-23 Carlisle 1–1 York",
+   "2015-09-19 York 2–2 Carlisle",
+   "2015-03-14 York 0–0 Carlisle"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {},
+ "absentees": [
+  {
+   "playerId": 22624,
+   "name": "Morgan Williams",
+   "teamId": 92,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-10-30",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37550103,
+   "name": "Craig Hewitt",
+   "teamId": 92,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-09-17",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "York City": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Carlisle United": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "h2hList": [
+   {
+    "date": "21/1/26",
+    "match": "Carlisle 0–3 York"
+   },
+   {
+    "date": "23/9/25",
+    "match": "York 5–0 Carlisle"
+   },
+   {
+    "date": "23/1/16",
+    "match": "Carlisle 1–1 York"
+   },
+   {
+    "date": "19/9/15",
+    "match": "York 2–2 Carlisle"
+   },
+   {
+    "date": "14/3/15",
+    "match": "York 0–0 Carlisle"
+   },
+   {
+    "date": "28/12/14",
+    "match": "Carlisle 0–3 York"
+   }
+  ],
+  "recent": {
+   "York": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Colchester 2–1 York"
+    },
+    {
+     "res": "D",
+     "date": "21/11/26",
+     "match": "York 0–0 Walsall"
+    },
+    {
+     "res": "W",
+     "date": "14/11/26",
+     "match": "Rochdale 0–1 York"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Grimsby 5–2 York"
+    },
+    {
+     "res": "L",
+     "date": "27/10/26",
+     "match": "Barnet 3–1 York"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "York": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : York City 1 matchs à domicile, Carlisle United 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "york-carlisle-2026-12-05",
+ "summary": "2026-12-05 16:00 · FA Cup · York City – Carlisle United (fixture SportMonks 19905209)\n  York City à domicile (5 derniers) : 1V-0N-0D, buts 4-0 (V)\n  Carlisle United à l'extérieur (5 derniers) : 0V-0N-1D, buts 1-4 (D)\n  10 derniers toutes venues : York City 1V-0N-0D, buts 4-0 (V) | Carlisle United 2V-0N-1D, buts 4-5 (VVD)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 2V York City / 3N / 0V Carlisle United — 2026-01-21 Carlisle 0–3 York | 2025-09-23 York 5–0 Carlisle | 2016-01-23 Carlisle 1–1 York | 2015-09-19 York 2–2 Carlisle | 2015-03-14 York 0–0 Carlisle\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : York 7"
+}

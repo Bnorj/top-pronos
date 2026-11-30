@@ -1,0 +1,516 @@
+{
+ "fixtureId": 19713483,
+ "date": "2026-12-06",
+ "time": "18:00",
+ "league": "Serie A",
+ "leagueId": 384,
+ "home": "Juventus",
+ "away": "Udinese",
+ "homeId": 625,
+ "awayId": 346,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 9,
+  "GA": 4,
+  "o15": 5,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VVDVN",
+  "matches": [
+   "2026-11-22 dom vs Venezia 4-0",
+   "2026-11-01 dom vs Napoli 2-0",
+   "2026-10-18 dom vs Lazio 0-3",
+   "2026-09-20 dom vs Atalanta 2-0",
+   "2026-09-06 dom vs AC Milan 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 2,
+  "L": 3,
+  "GF": 6,
+  "GA": 10,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NDNDD",
+  "matches": [
+   "2026-11-22 ext vs Bologna 1-1",
+   "2026-11-06 ext vs Venezia 1-2",
+   "2026-10-28 ext vs Parma 0-0",
+   "2026-10-12 ext vs Torino 1-2",
+   "2026-09-14 ext vs Inter 3-5"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 15,
+  "GA": 14,
+  "o15": 10,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "DVNVDVDNVD",
+  "matches": [
+   "2026-11-29 ext vs Como 0-3",
+   "2026-11-22 dom vs Venezia 4-0",
+   "2026-11-08 ext vs Fiorentina 2-2",
+   "2026-11-01 dom vs Napoli 2-0",
+   "2026-10-28 ext vs Genoa 0-2",
+   "2026-10-25 ext vs Lecce 2-0",
+   "2026-10-18 dom vs Lazio 0-3",
+   "2026-10-11 ext vs Cagliari 1-1",
+   "2026-09-20 dom vs Atalanta 2-0",
+   "2026-09-13 ext vs Sassuolo 2-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 2,
+  "L": 7,
+  "GF": 9,
+  "GA": 21,
+  "o15": 7,
+  "o25": 5,
+  "o35": 2,
+  "u25": 5,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VNDDNDDDDD",
+  "matches": [
+   "2026-11-29 dom vs Fiorentina 1-0",
+   "2026-11-22 ext vs Bologna 1-1",
+   "2026-11-06 ext vs Venezia 1-2",
+   "2026-10-31 dom vs Roma 2-5",
+   "2026-10-28 ext vs Parma 0-0",
+   "2026-10-25 dom vs AC Milan 0-2",
+   "2026-10-18 dom vs Lecce 0-3",
+   "2026-10-12 ext vs Torino 1-2",
+   "2026-09-19 dom vs Cagliari 0-1",
+   "2026-09-14 ext vs Inter 3-5"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 4,
+  "D": 0,
+  "awayW": 0,
+  "o15": 3,
+  "o25": 1,
+  "o35": 1,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-03-14 Udinese vs Juventus 1-0 (score ext de l'équipe qui reçoit)",
+   "2025-10-29 Juventus vs Udinese 3-1 (score dom de l'équipe qui reçoit)",
+   "2025-05-18 Juventus vs Udinese 2-0 (score dom de l'équipe qui reçoit)",
+   "2024-11-02 Udinese vs Juventus 2-0 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "625": {
+   "position": 7,
+   "points": 21,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 4,
+    "D": 1,
+    "L": 1,
+    "GF": 11,
+    "GA": 4
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 2,
+    "L": 3,
+    "GF": 8,
+    "GA": 11
+   },
+   "nTeams": 20
+  },
+  "346": {
+   "position": 17,
+   "points": 9,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 1,
+    "D": 1,
+    "L": 5,
+    "GF": 5,
+    "GA": 14
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 2,
+    "L": 3,
+    "GF": 9,
+    "GA": 12
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 4545404,
+   "name": "Khéphren Thuram",
+   "teamId": 625,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-07-13",
+   "until": "2027-01-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 129890,
+   "name": "Manuel Locatelli",
+   "teamId": 625,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-09-07",
+   "until": "2027-01-07",
+   "lineups": 3,
+   "goals": null,
+   "assists": 1,
+   "minutes": 270,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1494392,
+   "name": "Kamil Grabara",
+   "teamId": 625,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-09-19",
+   "until": "2027-07-31",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37712530,
+   "name": "Idrissa Gueye",
+   "teamId": 346,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-09-19",
+   "until": "2027-01-11",
+   "lineups": 1,
+   "goals": 1,
+   "assists": null,
+   "minutes": 176,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 25355,
+   "name": "Arkadiusz Milik",
+   "teamId": 625,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-10-10",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37571579,
+   "name": "Nicolò Bertola",
+   "teamId": 346,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-10",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 145,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 4579,
+   "name": "Keinan Davis",
+   "teamId": 346,
+   "category": "injury",
+   "reason": "Muscular problems",
+   "since": "2026-11-20",
+   "until": null,
+   "lineups": 9,
+   "goals": null,
+   "assists": 2,
+   "minutes": 688,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 13 matchs)"
+  }
+ ],
+ "congestion": {
+  "Juventus": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Udinese": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Juventus",
+   "P": 6,
+   "W": 4,
+   "D": 1,
+   "L": 1,
+   "GF": 11,
+   "GA": 4
+  },
+  "awayAway": {
+   "team": "Udinese",
+   "P": 6,
+   "W": 1,
+   "D": 2,
+   "L": 3,
+   "GF": 9,
+   "GA": 12
+  },
+  "h2hList": [
+   {
+    "date": "14/3/26",
+    "match": "Udinese 0–1 Juventus"
+   },
+   {
+    "date": "2/12/25",
+    "match": "Juventus 2–0 Udinese"
+   },
+   {
+    "date": "29/10/25",
+    "match": "Juventus 3–1 Udinese"
+   },
+   {
+    "date": "18/5/25",
+    "match": "Juventus 2–0 Udinese"
+   },
+   {
+    "date": "2/11/24",
+    "match": "Udinese 0–2 Juventus"
+   },
+   {
+    "date": "12/2/24",
+    "match": "Juventus 0–1 Udinese"
+   }
+  ],
+  "recent": {
+   "Juventus": [
+    {
+     "res": "L",
+     "date": "29/11/26",
+     "match": "Como 3–0 Juventus"
+    },
+    {
+     "res": "W",
+     "date": "26/11/26",
+     "match": "Juventus 4–1 Omonia Nicosia"
+    },
+    {
+     "res": "W",
+     "date": "22/11/26",
+     "match": "Juventus 4–0 Venezia"
+    },
+    {
+     "res": "D",
+     "date": "8/11/26",
+     "match": "Fiorentina 2–2 Juventus"
+    },
+    {
+     "res": "W",
+     "date": "5/11/26",
+     "match": "AZ Alkmaar 1–2 Juventus"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Juventus": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "Udinese Calcio",
+   "home": {
+    "seq": "LLLLW",
+    "ppg": 0.57
+   },
+   "away": {
+    "seq": "LLDLD",
+    "ppg": 0.83
+   },
+   "pos": "16 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Juventus seulement 3/5 victoires à domicile (VVDVN)",
+    "✔ Udinese 0/5 victoires à l'extérieur",
+    "✔ H2H 4V-0N-0D pour Juventus",
+    "✔ saison à domicile (football-stats) 4V-1N-1D",
+    "✔ Juventus 7e contre 17e",
+    "✔ aucun absent clé chez Juventus"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Udinese seulement 0/5 victoires à l'extérieur (NDNDD)",
+    "✘ Juventus a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Udinese (0V-0N-4D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-2N-3D",
+    "✘ Udinese 17e, moins bien classé que Juventus (7e)",
+    "✘ absent(s) clé(s) chez Udinese : Keinan Davis (titulaire régulier (9 titularisations / 13 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Juventus 1 défaite(s) sur 5 à domicile (VVDVN)",
+    "✔ Udinese 0/5 victoires à l'extérieur",
+    "✔ H2H Udinese 0 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Udinese 3 défaites sur 5 à l'extérieur (NDNDD)",
+    "✘ Juventus 3/5 victoires à domicile",
+    "✘ H2H Juventus 4 victoires sur 4",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Juventus 1/5, Udinese 2/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Juventus à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Udinese à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Juventus à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Udinese à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Juventus à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Udinese à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Juventus à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Udinese à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Juventus à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Udinese à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Juventus à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Udinese à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Juventus à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Udinese à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "juventus-udinese-2026-12-06",
+ "summary": "2026-12-06 18:00 · Serie A · Juventus – Udinese (fixture SportMonks 19713483)\n  Juventus à domicile (5 derniers) : 3V-1N-1D, buts 9-4 (VVDVN)\n  Udinese à l'extérieur (5 derniers) : 0V-2N-3D, buts 6-10 (NDNDD)\n  10 derniers toutes venues : Juventus 4V-2N-4D, buts 15-14 (DVNVDVDNVD) | Udinese 1V-2N-7D, buts 9-21 (VNDDNDDDDD)\n  H2H 4 derniers (SportMonks head-to-head) : 4V Juventus / 0N / 0V Udinese — 2026-03-14 Udinese vs Juventus 1-0 (score ext de l'équipe qui reçoit) | 2025-10-29 Juventus vs Udinese 3-1 (score dom de l'équipe qui reçoit) | 2025-05-18 Juventus vs Udinese 2-0 (score dom de l'équipe qui reçoit) | 2024-11-02 Udinese vs Juventus 2-0 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Juventus dom 4V-1N-1D 11-4 | Udinese ext 1V-2N-3D 9-12\n  Classement SportMonks : Juventus 7e (21 pts) | Udinese 17e (9 pts)\n  Absents clés (SportMonks) : Keinan Davis (ext)\n  Repos (jours depuis le dernier match, football-stats) : Juventus 7"
+}

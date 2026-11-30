@@ -1,0 +1,253 @@
+{
+ "fixtureId": 19905203,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Rochdale",
+ "away": "Newport County",
+ "homeId": 240,
+ "awayId": 72,
+ "homeHomeForm": null,
+ "awayAwayForm": {
+  "n": 1,
+  "W": 0,
+  "D": 0,
+  "L": 1,
+  "GF": 0,
+  "GA": 3,
+  "o15": 1,
+  "o25": 1,
+  "o35": 0,
+  "u25": 0,
+  "u35": 1,
+  "btts": 0,
+  "bttsNo": 1,
+  "seq": "D",
+  "matches": [
+   "2025-12-07 ext vs Boreham Wood 0-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 1,
+  "W": 1,
+  "D": 0,
+  "L": 0,
+  "GF": 2,
+  "GA": 1,
+  "o15": 1,
+  "o25": 1,
+  "o35": 0,
+  "u25": 0,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 0,
+  "seq": "V",
+  "matches": [
+   "2026-11-07 ext vs Fleetwood Town 2-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 2,
+  "W": 1,
+  "D": 0,
+  "L": 1,
+  "GF": 3,
+  "GA": 4,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 0,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 1,
+  "seq": "VD",
+  "matches": [
+   "2026-11-07 dom vs Walsall 3-1",
+   "2025-12-07 ext vs Boreham Wood 0-3"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 3,
+  "D": 1,
+  "awayW": 1,
+  "o15": 4,
+  "o25": 2,
+  "o35": 0,
+  "u25": 3,
+  "u35": 5,
+  "btts": 1,
+  "bttsNo": 4,
+  "matches": [
+   "2026-08-15 Newport County 3–0 Rochdale",
+   "2023-01-07 Rochdale 1–1 Newport County",
+   "2022-10-08 Newport County 0–1 Rochdale",
+   "2022-05-07 Newport County 0–2 Rochdale",
+   "2021-12-18 Rochdale 3–0 Newport County"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {},
+ "absentees": [],
+ "congestion": {
+  "Rochdale": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Newport County": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "h2hList": [
+   {
+    "date": "15/8/26",
+    "match": "Newport County 3–0 Rochdale"
+   },
+   {
+    "date": "7/1/23",
+    "match": "Rochdale 1–1 Newport County"
+   },
+   {
+    "date": "8/10/22",
+    "match": "Newport County 0–1 Rochdale"
+   },
+   {
+    "date": "7/5/22",
+    "match": "Newport County 0–2 Rochdale"
+   },
+   {
+    "date": "18/12/21",
+    "match": "Rochdale 3–0 Newport County"
+   },
+   {
+    "date": "3/5/14",
+    "match": "Newport County 2–1 Rochdale"
+   }
+  ],
+  "recent": {
+   "Rochdale": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Rochdale 2–1 Barnet"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Northampton 3–2 Rochdale"
+    },
+    {
+     "res": "L",
+     "date": "14/11/26",
+     "match": "Rochdale 0–1 York"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Port Vale 4–2 Rochdale"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "Rochdale 0–5 Accrington ST"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Rochdale": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Rochdale 0 matchs à domicile, Newport County 1 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "rochdale-newport-county-2026-12-05",
+ "summary": "2026-12-05 16:00 · FA Cup · Rochdale – Newport County (fixture SportMonks 19905203)\n  Rochdale à domicile (5 derniers) : n.d.\n  Newport County à l'extérieur (5 derniers) : 0V-0N-1D, buts 0-3 (D)\n  10 derniers toutes venues : Rochdale 1V-0N-0D, buts 2-1 (V) | Newport County 1V-0N-1D, buts 3-4 (VD)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 3V Rochdale / 1N / 1V Newport County — 2026-08-15 Newport County 3–0 Rochdale | 2023-01-07 Rochdale 1–1 Newport County | 2022-10-08 Newport County 0–1 Rochdale | 2022-05-07 Newport County 0–2 Rochdale | 2021-12-18 Rochdale 3–0 Newport County\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Rochdale 7"
+}

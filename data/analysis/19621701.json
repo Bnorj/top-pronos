@@ -1,0 +1,366 @@
+{
+ "fixtureId": 19621701,
+ "date": "2026-12-03",
+ "time": "01:30",
+ "league": "Serie A",
+ "leagueId": 648,
+ "home": "Bahia",
+ "away": "Atlético Mineiro",
+ "homeId": 692,
+ "awayId": 3427,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 6,
+  "GA": 7,
+  "o15": 3,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVDVV",
+  "matches": [
+   "2026-11-21 dom vs Coritiba 0-1",
+   "2026-10-29 dom vs São Paulo 3-2",
+   "2026-10-18 dom vs Flamengo 0-3",
+   "2026-10-12 dom vs Mirassol 1-0",
+   "2026-09-15 dom vs Remo 2-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 2,
+  "L": 3,
+  "GF": 4,
+  "GA": 8,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NDDDN",
+  "matches": [
+   "2026-11-14 ext vs Mirassol 0-0",
+   "2026-11-05 ext vs Botafogo 0-1",
+   "2026-10-27 ext vs Flamengo 2-3",
+   "2026-10-22 ext vs Montevideo City Torque 0-2",
+   "2026-10-09 ext vs Athletico PR 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 2,
+  "L": 5,
+  "GF": 10,
+  "GA": 14,
+  "o15": 6,
+  "o25": 5,
+  "o35": 2,
+  "u25": 5,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDNDVNDVDD",
+  "matches": [
+   "2026-11-29 ext vs Botafogo 2-1",
+   "2026-11-21 dom vs Coritiba 0-1",
+   "2026-11-19 ext vs Grêmio 0-0",
+   "2026-11-06 ext vs Cruzeiro 2-3",
+   "2026-10-29 dom vs São Paulo 3-2",
+   "2026-10-25 ext vs Santos 1-1",
+   "2026-10-18 dom vs Flamengo 0-3",
+   "2026-10-12 dom vs Mirassol 1-0",
+   "2026-10-09 ext vs Palmeiras 0-1",
+   "2026-09-21 ext vs Athletico PR 1-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 7,
+  "GA": 12,
+  "o15": 6,
+  "o25": 2,
+  "o35": 1,
+  "u25": 8,
+  "u35": 9,
+  "btts": 2,
+  "bttsNo": 8,
+  "seq": "DNDNDDDDVV",
+  "matches": [
+   "2026-11-29 dom vs Vasco da Gama 0-2",
+   "2026-11-26 dom vs Corinthians 1-1",
+   "2026-11-21 dom vs Boca Juniors 0-2",
+   "2026-11-14 ext vs Mirassol 0-0",
+   "2026-11-05 ext vs Botafogo 0-1",
+   "2026-10-29 dom vs Cruzeiro 0-1",
+   "2026-10-27 ext vs Flamengo 2-3",
+   "2026-10-22 ext vs Montevideo City Torque 0-2",
+   "2026-10-17 dom vs Coritiba 1-0",
+   "2026-10-15 dom vs Montevideo City Torque 3-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 2,
+  "awayW": 1,
+  "o15": 5,
+  "o25": 3,
+  "o35": 0,
+  "u25": 2,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2026-07-22 Atlético Mineiro vs Bahia 1-1 (score ext de l'équipe qui reçoit)",
+   "2025-11-06 Atlético Mineiro vs Bahia 0-3 (score ext de l'équipe qui reçoit)",
+   "2025-07-13 Bahia vs Atlético Mineiro 2-1 (score dom de l'équipe qui reçoit)",
+   "2024-09-15 Bahia vs Atlético Mineiro 3-0 (score dom de l'équipe qui reçoit)",
+   "2024-06-02 Atlético Mineiro vs Bahia 1-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "692": {
+   "position": 6,
+   "points": 57,
+   "played": 37,
+   "home": {
+    "P": 18,
+    "W": 8,
+    "D": 6,
+    "L": 4,
+    "GF": 26,
+    "GA": 20
+   },
+   "away": {
+    "P": 19,
+    "W": 7,
+    "D": 6,
+    "L": 6,
+    "GF": 26,
+    "GA": 27
+   },
+   "nTeams": 20
+  },
+  "3427": {
+   "position": 8,
+   "points": 52,
+   "played": 37,
+   "home": {
+    "P": 19,
+    "W": 10,
+    "D": 6,
+    "L": 3,
+    "GF": 28,
+    "GA": 21
+   },
+   "away": {
+    "P": 18,
+    "W": 4,
+    "D": 4,
+    "L": 10,
+    "GF": 17,
+    "GA": 22
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 217433,
+   "name": "Léo Vieira",
+   "teamId": 692,
+   "category": "injury",
+   "reason": "Torn Knee Ligaments",
+   "since": "2026-05-26",
+   "until": null,
+   "lineups": 9,
+   "goals": null,
+   "assists": null,
+   "minutes": 765,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 31607851,
+   "name": "Reinier",
+   "teamId": 3427,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-31",
+   "until": null,
+   "lineups": 14,
+   "goals": 4,
+   "assists": 2,
+   "minutes": 1184,
+   "key": true,
+   "keyReason": "4 buts + 2 passes déc."
+  },
+  {
+   "playerId": 37538779,
+   "name": "Alan Minda",
+   "teamId": 3427,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-11-08",
+   "until": null,
+   "lineups": 8,
+   "goals": 2,
+   "assists": 3,
+   "minutes": 857,
+   "key": true,
+   "keyReason": "2 buts + 3 passes déc."
+  },
+  {
+   "playerId": 219604,
+   "name": "Maycon",
+   "teamId": 3427,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-03",
+   "until": null,
+   "lineups": 17,
+   "goals": 2,
+   "assists": 1,
+   "minutes": 1456,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Bahia": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Atlético Mineiro": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Bahia seulement 3/5 victoires à domicile (DVDVV)",
+    "✔ Atlético Mineiro 0/5 victoires à l'extérieur",
+    "✔ H2H 2V-2N-1D pour Bahia",
+    "✔ Bahia 6e contre 8e",
+    "✔ aucun absent clé chez Bahia"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Atlético Mineiro seulement 0/5 victoires à l'extérieur (NDDDN)",
+    "✘ Bahia a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Atlético Mineiro (1V-2N-2D)",
+    "✘ Atlético Mineiro 8e, moins bien classé que Bahia (6e)",
+    "✘ absent(s) clé(s) chez Atlético Mineiro : Reinier (4 buts + 2 passes déc.), Alan Minda (2 buts + 3 passes déc.)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Bahia 2 défaites sur 5 à domicile (DVDVV)",
+    "✔ Atlético Mineiro 0/5 victoires à l'extérieur",
+    "✔ H2H Atlético Mineiro 1 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Atlético Mineiro 3 défaites sur 5 à l'extérieur (NDDDN)",
+    "✘ Bahia 3/5 victoires à domicile",
+    "✔ H2H Bahia 2 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Bahia 0/5, Atlético Mineiro 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Bahia à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Atlético Mineiro à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Bahia à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Atlético Mineiro à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Bahia à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Atlético Mineiro à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Bahia à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Atlético Mineiro à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Bahia à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Atlético Mineiro à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Bahia à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Atlético Mineiro à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Bahia à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Atlético Mineiro à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19621701",
+ "summary": "2026-12-03 01:30 · Serie A · Bahia – Atlético Mineiro (fixture SportMonks 19621701)\n  Bahia à domicile (5 derniers) : 3V-0N-2D, buts 6-7 (DVDVV)\n  Atlético Mineiro à l'extérieur (5 derniers) : 0V-2N-3D, buts 4-8 (NDDDN)\n  10 derniers toutes venues : Bahia 3V-2N-5D, buts 10-14 (VDNDVNDVDD) | Atlético Mineiro 2V-2N-6D, buts 7-12 (DNDNDDDDVV)\n  H2H 5 derniers (SportMonks head-to-head) : 2V Bahia / 2N / 1V Atlético Mineiro — 2026-07-22 Atlético Mineiro vs Bahia 1-1 (score ext de l'équipe qui reçoit) | 2025-11-06 Atlético Mineiro vs Bahia 0-3 (score ext de l'équipe qui reçoit) | 2025-07-13 Bahia vs Atlético Mineiro 2-1 (score dom de l'équipe qui reçoit) | 2024-09-15 Bahia vs Atlético Mineiro 3-0 (score dom de l'équipe qui reçoit) | 2024-06-02 Atlético Mineiro vs Bahia 1-1 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Bahia 6e (57 pts) | Atlético Mineiro 8e (52 pts)\n  Absents clés (SportMonks) : Reinier (ext), Alan Minda (ext)"
+}

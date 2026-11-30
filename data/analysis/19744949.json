@@ -1,0 +1,418 @@
+{
+ "fixtureId": 19744949,
+ "date": "2026-12-05",
+ "time": "14:00",
+ "league": "La Liga 2",
+ "leagueId": 567,
+ "home": "Real Sociedad II",
+ "away": "Leganés",
+ "homeId": 9656,
+ "awayId": 844,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 7,
+  "GA": 12,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DNVDD",
+  "matches": [
+   "2026-11-21 dom vs Cádiz 0-3",
+   "2026-11-14 dom vs Sporting Gijón 2-2",
+   "2026-10-31 dom vs Girona 1-0",
+   "2026-10-17 dom vs Almería 2-4",
+   "2026-10-04 dom vs Granada 2-3"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 0,
+  "L": 4,
+  "GF": 6,
+  "GA": 14,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VDDDD",
+  "matches": [
+   "2026-11-20 ext vs FC Andorra 3-1",
+   "2026-11-02 ext vs Real Valladolid 3-4",
+   "2026-10-11 ext vs Almería 0-3",
+   "2026-10-03 ext vs Cádiz 0-4",
+   "2026-09-13 ext vs Tenerife 0-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 2,
+  "L": 7,
+  "GF": 10,
+  "GA": 23,
+  "o15": 7,
+  "o25": 7,
+  "o35": 6,
+  "u25": 3,
+  "u35": 4,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DDNNVDDDDD",
+  "matches": [
+   "2026-11-28 ext vs Real Valladolid 1-3",
+   "2026-11-21 dom vs Cádiz 0-3",
+   "2026-11-14 dom vs Sporting Gijón 2-2",
+   "2026-11-09 ext vs Sabadell 0-0",
+   "2026-10-31 dom vs Girona 1-0",
+   "2026-10-24 ext vs Las Palmas 0-1",
+   "2026-10-17 dom vs Almería 2-4",
+   "2026-10-10 ext vs Celta Fortuna 1-4",
+   "2026-10-04 dom vs Granada 2-3",
+   "2026-09-26 ext vs Ceuta 1-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 11,
+  "GA": 20,
+  "o15": 8,
+  "o25": 6,
+  "o35": 5,
+  "u25": 4,
+  "u35": 5,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NVVDDNDDDD",
+  "matches": [
+   "2026-11-27 dom vs Sabadell 0-0",
+   "2026-11-20 ext vs FC Andorra 3-1",
+   "2026-11-13 dom vs Burgos 3-1",
+   "2026-11-07 dom vs Albacete 1-3",
+   "2026-11-02 ext vs Real Valladolid 3-4",
+   "2026-10-24 dom vs Mallorca 1-1",
+   "2026-10-16 dom vs Córdoba 0-1",
+   "2026-10-11 ext vs Almería 0-3",
+   "2026-10-03 ext vs Cádiz 0-4",
+   "2026-09-28 dom vs Castellón 0-2"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 1,
+  "o15": 3,
+  "o25": 1,
+  "o35": 0,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-01-24 Leganés 2–0 Real Sociedad II",
+   "2025-11-08 Real Sociedad II 2–1 Leganés",
+   "2022-01-08 Leganés 1–1 Real Sociedad II",
+   "2021-08-14 Real Sociedad II 1–0 Leganés"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "844": {
+   "position": 16,
+   "points": 19,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 3,
+    "D": 2,
+    "L": 3,
+    "GF": 9,
+    "GA": 10
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 2,
+    "L": 4,
+    "GF": 8,
+    "GA": 15
+   },
+   "nTeams": 22
+  },
+  "9656": {
+   "position": 20,
+   "points": 13,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 1,
+    "D": 2,
+    "L": 5,
+    "GF": 8,
+    "GA": 15
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 2,
+    "L": 4,
+    "GF": 10,
+    "GA": 15
+   },
+   "nTeams": 22
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37618721,
+   "name": "Ekain Orobengoa",
+   "teamId": 9656,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-24",
+   "until": "2027-05-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 36,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Real Sociedad II": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Leganés": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Real Sociedad II",
+   "P": 8,
+   "W": 1,
+   "D": 2,
+   "L": 5,
+   "GF": 8,
+   "GA": 15
+  },
+  "awayAway": {
+   "team": "Leganés",
+   "P": 8,
+   "W": 2,
+   "D": 2,
+   "L": 4,
+   "GF": 8,
+   "GA": 15
+  },
+  "h2hList": [
+   {
+    "date": "24/1/26",
+    "match": "Leganés 2–0 Real Sociedad II"
+   },
+   {
+    "date": "8/11/25",
+    "match": "Real Sociedad II 2–1 Leganés"
+   },
+   {
+    "date": "8/1/22",
+    "match": "Leganés 1–1 Real Sociedad II"
+   },
+   {
+    "date": "14/8/21",
+    "match": "Real Sociedad II 1–0 Leganés"
+   }
+  ],
+  "recent": {
+   "Real Sociedad II": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Valladolid 3–1 Real Sociedad II"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Real Sociedad II 0–3 Cádiz"
+    },
+    {
+     "res": "D",
+     "date": "14/11/26",
+     "match": "Real Sociedad II 2–2 Sporting Gijón"
+    },
+    {
+     "res": "D",
+     "date": "9/11/26",
+     "match": "Sabadell 0–0 Real Sociedad II"
+    },
+    {
+     "res": "W",
+     "date": "31/10/26",
+     "match": "Real Sociedad II 1–0 Girona"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Real Sociedad II": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Real Sociedad de Fútbol II",
+   "home": {
+    "seq": "LLWDL",
+    "ppg": 0.63
+   },
+   "away": {
+    "seq": "LLLDL",
+    "ppg": 1.0
+   },
+   "pos": "20 /22"
+  },
+  "away": null
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Real Sociedad II seulement 1/5 victoires à domicile (DNVDD)",
+    "✔ Leganés 1/5 victoires à l'extérieur",
+    "✔ H2H 2V-1N-1D pour Real Sociedad II",
+    "✘ saison à domicile (football-stats) seulement 1V-2N-5D",
+    "✘ Real Sociedad II 20e, moins bien classé que Leganés (16e)",
+    "✔ aucun absent clé chez Real Sociedad II"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Leganés seulement 1/5 victoires à l'extérieur (VDDDD)",
+    "✔ Real Sociedad II 1/5 victoires à domicile",
+    "✘ H2H négatif pour Leganés (1V-1N-2D)",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-2N-4D",
+    "✔ Leganés 16e contre 20e",
+    "✔ aucun absent clé chez Leganés"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Real Sociedad II 3 défaites sur 5 à domicile (DNVDD)",
+    "✔ Leganés 1/5 victoires à l'extérieur",
+    "✔ H2H Leganés 1 victoire(s) sur 4",
+    "✘ saison à domicile (football-stats) 5 défaites/8"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Leganés 4 défaites sur 5 à l'extérieur (VDDDD)",
+    "✔ Real Sociedad II 1/5 victoires à domicile",
+    "✔ H2H Real Sociedad II 2 victoire(s) sur 4",
+    "✘ saison à l'extérieur (football-stats) 4 défaites/8"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Real Sociedad II 1/5 dom, Leganés 0/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Real Sociedad II à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Leganés à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.88 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Real Sociedad II à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Leganés à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.88 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Real Sociedad II à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de Leganés à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.88 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Real Sociedad II à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Leganés à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.88 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Real Sociedad II à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de Leganés à l'extérieur",
+    "✔ H2H 4/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.88 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Real Sociedad II à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Leganés à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Real Sociedad II à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Leganés à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "real-sociedad-ii-leganes-2026-12-05",
+ "summary": "2026-12-05 14:00 · La Liga 2 · Real Sociedad II – Leganés (fixture SportMonks 19744949)\n  Real Sociedad II à domicile (5 derniers) : 1V-1N-3D, buts 7-12 (DNVDD)\n  Leganés à l'extérieur (5 derniers) : 1V-0N-4D, buts 6-14 (VDDDD)\n  10 derniers toutes venues : Real Sociedad II 1V-2N-7D, buts 10-23 (DDNNVDDDDD) | Leganés 2V-2N-6D, buts 11-20 (NVVDDNDDDD)\n  H2H 4 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 2V Real Sociedad II / 1N / 1V Leganés — 2026-01-24 Leganés 2–0 Real Sociedad II | 2025-11-08 Real Sociedad II 2–1 Leganés | 2022-01-08 Leganés 1–1 Real Sociedad II | 2021-08-14 Real Sociedad II 1–0 Leganés\n  Saison (football-stats) : Real Sociedad II dom 1V-2N-5D 8-15 | Leganés ext 2V-2N-4D 8-15\n  Classement SportMonks : Real Sociedad II 20e (13 pts) | Leganés 16e (19 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Real Sociedad II 7\n  footystats : Real Sociedad de Fútbol II dom LLWDL (PPG 0.63)"
+}

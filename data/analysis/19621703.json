@@ -1,0 +1,349 @@
+{
+ "fixtureId": 19621703,
+ "date": "2026-12-03",
+ "time": "01:30",
+ "league": "Serie A",
+ "leagueId": 648,
+ "home": "Grêmio",
+ "away": "Mirassol",
+ "homeId": 2925,
+ "awayId": 11126,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 5,
+  "GA": 5,
+  "o15": 3,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NVDNN",
+  "matches": [
+   "2026-11-19 dom vs Bahia 0-0",
+   "2026-10-30 dom vs Athletico PR 2-0",
+   "2026-10-18 dom vs Cruzeiro 2-4",
+   "2026-10-11 dom vs Internacional 1-1",
+   "2026-09-20 dom vs Palmeiras 0-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 3,
+  "GA": 6,
+  "o15": 3,
+  "o25": 1,
+  "o35": 0,
+  "u25": 4,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVDDN",
+  "matches": [
+   "2026-11-22 ext vs Fluminense 0-1",
+   "2026-11-03 ext vs Chapecoense 2-1",
+   "2026-10-31 ext vs Corinthians 0-2",
+   "2026-10-12 ext vs Bahia 0-1",
+   "2026-10-08 ext vs Bragantino 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 4,
+  "L": 3,
+  "GF": 11,
+  "GA": 12,
+  "o15": 7,
+  "o25": 3,
+  "o35": 3,
+  "u25": 7,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DVNDVVDNNN",
+  "matches": [
+   "2026-11-29 ext vs Corinthians 1-3",
+   "2026-11-24 ext vs Santos 2-0",
+   "2026-11-19 dom vs Bahia 0-0",
+   "2026-11-04 ext vs Flamengo 1-3",
+   "2026-10-30 dom vs Athletico PR 2-0",
+   "2026-10-26 ext vs Coritiba 1-0",
+   "2026-10-18 dom vs Cruzeiro 2-4",
+   "2026-10-11 dom vs Internacional 1-1",
+   "2026-10-08 ext vs Remo 1-1",
+   "2026-09-20 dom vs Palmeiras 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 3,
+  "L": 3,
+  "GF": 11,
+  "GA": 7,
+  "o15": 7,
+  "o25": 2,
+  "o35": 0,
+  "u25": 8,
+  "u35": 10,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "VDNVDNVDNV",
+  "matches": [
+   "2026-11-29 dom vs Athletico PR 3-0",
+   "2026-11-22 ext vs Fluminense 0-1",
+   "2026-11-14 dom vs Atlético Mineiro 0-0",
+   "2026-11-03 ext vs Chapecoense 2-1",
+   "2026-10-31 ext vs Corinthians 0-2",
+   "2026-10-24 dom vs São Paulo 1-1",
+   "2026-10-17 dom vs Internacional 2-0",
+   "2026-10-12 ext vs Bahia 0-1",
+   "2026-10-08 ext vs Bragantino 1-1",
+   "2026-09-19 dom vs Botafogo 2-0"
+  ]
+ },
+ "h2h": {
+  "n": 3,
+  "homeW": 0,
+  "D": 0,
+  "awayW": 3,
+  "o15": 2,
+  "o25": 2,
+  "o35": 1,
+  "u25": 1,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 1,
+  "matches": [
+   "2026-07-18 Mirassol vs Grêmio 1-2 (score ext de l'équipe qui reçoit)",
+   "2025-09-13 Grêmio vs Mirassol 0-1 (score dom de l'équipe qui reçoit)",
+   "2025-04-17 Mirassol vs Grêmio 1-4 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "11126": {
+   "position": 15,
+   "points": 44,
+   "played": 37,
+   "home": {
+    "P": 19,
+    "W": 8,
+    "D": 7,
+    "L": 4,
+    "GF": 27,
+    "GA": 22
+   },
+   "away": {
+    "P": 18,
+    "W": 3,
+    "D": 4,
+    "L": 11,
+    "GF": 15,
+    "GA": 27
+   },
+   "nTeams": 20
+  },
+  "2925": {
+   "position": 18,
+   "points": 41,
+   "played": 37,
+   "home": {
+    "P": 18,
+    "W": 8,
+    "D": 6,
+    "L": 4,
+    "GF": 27,
+    "GA": 21
+   },
+   "away": {
+    "P": 19,
+    "W": 2,
+    "D": 5,
+    "L": 12,
+    "GF": 14,
+    "GA": 29
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 1498784,
+   "name": "Negueba",
+   "teamId": 11126,
+   "category": "injury",
+   "reason": "Torn Knee Ligaments",
+   "since": "2026-04-15",
+   "until": null,
+   "lineups": 9,
+   "goals": 2,
+   "assists": null,
+   "minutes": 782,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37261251,
+   "name": "Juan Nardoni",
+   "teamId": 2925,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-17",
+   "until": null,
+   "lineups": 14,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 1090,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37736967,
+   "name": "Wallace",
+   "teamId": 2925,
+   "category": "suspended",
+   "reason": "Red Card Suspension",
+   "since": "2026-11-30",
+   "until": "2026-12-04",
+   "lineups": 15,
+   "goals": 2,
+   "assists": 1,
+   "minutes": 1313,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Grêmio": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Mirassol": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Grêmio seulement 1/5 victoires à domicile (NVDNN)",
+    "✔ Mirassol 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Grêmio (0V-0N-3D)",
+    "✘ Grêmio 18e, moins bien classé que Mirassol (15e)",
+    "✔ aucun absent clé chez Grêmio"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Mirassol seulement 1/5 victoires à l'extérieur (DVDDN)",
+    "✔ Grêmio 1/5 victoires à domicile",
+    "✔ H2H 3V-0N-0D pour Mirassol",
+    "✔ Mirassol 15e contre 18e",
+    "✔ aucun absent clé chez Mirassol"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Grêmio 1 défaite(s) sur 5 à domicile (NVDNN)",
+    "✔ Mirassol 1/5 victoires à l'extérieur",
+    "✘ H2H Mirassol 3 victoires sur 3"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Mirassol 3 défaites sur 5 à l'extérieur (DVDDN)",
+    "✔ Grêmio 1/5 victoires à domicile",
+    "✔ H2H Grêmio 0 victoire(s) sur 3"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Grêmio 3/5, Mirassol 1/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Grêmio à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Mirassol à l'extérieur",
+    "✔ H2H 2/3"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 1/5 matchs de Grêmio à domicile",
+    "✘ +2,5 buts : seulement 1/5 matchs de Mirassol à l'extérieur",
+    "✔ H2H 2/3"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Grêmio à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Mirassol à l'extérieur",
+    "✘ H2H seulement 1/3"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -2,5 buts : 4/5 matchs de Grêmio à domicile",
+    "✔ -2,5 buts : 4/5 matchs de Mirassol à l'extérieur",
+    "✘ H2H seulement 1/3"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Grêmio à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Mirassol à l'extérieur",
+    "✔ H2H 2/3"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Grêmio à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Mirassol à l'extérieur",
+    "✔ H2H 2/3"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Grêmio à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Mirassol à l'extérieur",
+    "✘ H2H seulement 1/3"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19621703",
+ "summary": "2026-12-03 01:30 · Serie A · Grêmio – Mirassol (fixture SportMonks 19621703)\n  Grêmio à domicile (5 derniers) : 1V-3N-1D, buts 5-5 (NVDNN)\n  Mirassol à l'extérieur (5 derniers) : 1V-1N-3D, buts 3-6 (DVDDN)\n  10 derniers toutes venues : Grêmio 3V-4N-3D, buts 11-12 (DVNDVVDNNN) | Mirassol 4V-3N-3D, buts 11-7 (VDNVDNVDNV)\n  H2H 3 derniers (SportMonks head-to-head) : 0V Grêmio / 0N / 3V Mirassol — 2026-07-18 Mirassol vs Grêmio 1-2 (score ext de l'équipe qui reçoit) | 2025-09-13 Grêmio vs Mirassol 0-1 (score dom de l'équipe qui reçoit) | 2025-04-17 Mirassol vs Grêmio 1-4 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Grêmio 18e (41 pts) | Mirassol 15e (44 pts)\n  Absents clés (SportMonks) : aucun"
+}

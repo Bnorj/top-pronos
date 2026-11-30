@@ -1,0 +1,421 @@
+{
+ "fixtureId": 19722725,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "Premiership",
+ "leagueId": 501,
+ "home": "Dundee",
+ "away": "Falkirk",
+ "homeId": 284,
+ "awayId": 770,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 8,
+  "GA": 13,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DVNVN",
+  "matches": [
+   "2026-11-21 dom vs Hearts 0-8",
+   "2026-10-28 dom vs Kilmarnock 3-1",
+   "2026-10-17 dom vs Rangers 2-2",
+   "2026-09-19 dom vs Motherwell 2-1",
+   "2026-09-02 dom vs St. Johnstone 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 10,
+  "GA": 6,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DVVVN",
+  "matches": [
+   "2026-11-28 ext vs Rangers 1-2",
+   "2026-11-08 ext vs Hearts 5-2",
+   "2026-10-28 ext vs Aberdeen 1-0",
+   "2026-10-17 ext vs Hibernian 2-1",
+   "2026-09-19 ext vs St. Johnstone 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 1,
+  "L": 6,
+  "GF": 13,
+  "GA": 23,
+  "o15": 10,
+  "o25": 9,
+  "o35": 3,
+  "u25": 1,
+  "u35": 7,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "DDDDVDNVVD",
+  "matches": [
+   "2026-11-28 ext vs Aberdeen 0-2",
+   "2026-11-24 ext vs Hibernian 1-2",
+   "2026-11-21 dom vs Hearts 0-8",
+   "2026-11-07 ext vs St. Johnstone 1-2",
+   "2026-10-28 dom vs Kilmarnock 3-1",
+   "2026-10-24 ext vs St. Mirren 1-2",
+   "2026-10-17 dom vs Rangers 2-2",
+   "2026-10-10 ext vs Falkirk 2-1",
+   "2026-09-19 dom vs Motherwell 2-1",
+   "2026-09-06 ext vs Hearts 1-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 20,
+  "GA": 10,
+  "o15": 9,
+  "o25": 7,
+  "o35": 1,
+  "u25": 3,
+  "u35": 9,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DVVVVVVDNV",
+  "matches": [
+   "2026-11-28 ext vs Rangers 1-2",
+   "2026-11-21 dom vs St. Johnstone 2-1",
+   "2026-11-08 ext vs Hearts 5-2",
+   "2026-11-01 dom vs Celtic 2-0",
+   "2026-10-28 ext vs Aberdeen 1-0",
+   "2026-10-24 dom vs Kilmarnock 3-0",
+   "2026-10-17 ext vs Hibernian 2-1",
+   "2026-10-10 dom vs Dundee 1-2",
+   "2026-09-19 ext vs St. Johnstone 1-1",
+   "2026-09-15 dom vs Hearts 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 2,
+  "o15": 2,
+  "o25": 2,
+  "o35": 0,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-10-10 Falkirk vs Dundee 2-1 (score ext de l'équipe qui reçoit)",
+   "2026-02-11 Falkirk vs Dundee 0-1 (score ext de l'équipe qui reçoit)",
+   "2025-12-27 Dundee vs Falkirk 1-0 (score dom de l'équipe qui reçoit)",
+   "2025-10-25 Falkirk vs Dundee 1-2 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "770": {
+   "position": 4,
+   "points": 24,
+   "played": 15,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 0,
+    "L": 3,
+    "GF": 11,
+    "GA": 8
+   },
+   "away": {
+    "P": 8,
+    "W": 3,
+    "D": 3,
+    "L": 2,
+    "GF": 12,
+    "GA": 9
+   },
+   "nTeams": 12
+  },
+  "284": {
+   "position": 8,
+   "points": 17,
+   "played": 15,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 2,
+    "L": 2,
+    "GF": 11,
+    "GA": 15
+   },
+   "away": {
+    "P": 8,
+    "W": 2,
+    "D": 0,
+    "L": 6,
+    "GF": 8,
+    "GA": 12
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Dundee": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Falkirk": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Dundee",
+   "P": 7,
+   "W": 3,
+   "D": 2,
+   "L": 2,
+   "GF": 11,
+   "GA": 15
+  },
+  "awayAway": {
+   "team": "Falkirk",
+   "P": 8,
+   "W": 3,
+   "D": 3,
+   "L": 2,
+   "GF": 12,
+   "GA": 9
+  },
+  "h2hList": [
+   {
+    "date": "10/10/26",
+    "match": "Falkirk 1–2 Dundee"
+   },
+   {
+    "date": "11/2/26",
+    "match": "Falkirk 1–0 Dundee"
+   },
+   {
+    "date": "27/12/25",
+    "match": "Dundee 1–0 Falkirk"
+   },
+   {
+    "date": "25/10/25",
+    "match": "Falkirk 2–1 Dundee"
+   },
+   {
+    "date": "8/12/22",
+    "match": "Falkirk 0–3 Dundee"
+   },
+   {
+    "date": "30/8/22",
+    "match": "Dundee 3–0 Falkirk"
+   }
+  ],
+  "recent": {
+   "Dundee": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Aberdeen 2–0 Dundee"
+    },
+    {
+     "res": "L",
+     "date": "24/11/26",
+     "match": "Hibernian 2–1 Dundee"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Dundee 0–8 Heart Of Midlothian"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "ST Johnstone 2–1 Dundee"
+    },
+    {
+     "res": "W",
+     "date": "28/10/26",
+     "match": "Dundee 3–1 Kilmarnock"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Dundee": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Dundee United FC",
+   "home": {
+    "seq": "DWWDL",
+    "ppg": 1.29
+   },
+   "away": {
+    "seq": "LWDDW",
+    "ppg": 1.57
+   },
+   "pos": "6 /12"
+  },
+  "away": {
+   "team": "Falkirk FC",
+   "home": {
+    "seq": "WLWWW",
+    "ppg": 1.71
+   },
+   "away": {
+    "seq": "DWWWL",
+    "ppg": 1.5
+   },
+   "pos": "4 /12"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Dundee seulement 2/5 victoires à domicile (DVNVN)",
+    "✘ Falkirk a gagné 3/5 à l'extérieur",
+    "✔ H2H 2V-0N-2D pour Dundee",
+    "✘ saison à domicile (football-stats) seulement 3V-2N-2D",
+    "✘ Dundee 8e, moins bien classé que Falkirk (4e)",
+    "✔ aucun absent clé chez Dundee"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Falkirk seulement 3/5 victoires à l'extérieur (DVVVN)",
+    "✘ Dundee a gagné 2/5 à domicile",
+    "✔ H2H 2V-0N-2D pour Falkirk",
+    "✘ saison à l'extérieur (football-stats) seulement 3V-3N-2D",
+    "✔ Falkirk 4e contre 8e",
+    "✔ aucun absent clé chez Falkirk"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Dundee 1 défaite(s) sur 5 à domicile (DVNVN)",
+    "✘ Falkirk 3/5 victoires à l'extérieur",
+    "✔ H2H Falkirk 2 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Falkirk 1 défaite(s) sur 5 à l'extérieur (DVVVN)",
+    "✔ Dundee 2/5 victoires à domicile",
+    "✔ H2H Dundee 2 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/8"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Dundee 2/5, Falkirk 1/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Dundee à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Falkirk à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Dundee à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Falkirk à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Dundee à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Falkirk à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Dundee à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Falkirk à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Dundee à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Falkirk à l'extérieur",
+    "✔ H2H 4/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Dundee à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Falkirk à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Dundee à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Falkirk à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "dundee-falkirk-2026-12-05",
+ "summary": "2026-12-05 16:00 · Premiership · Dundee – Falkirk (fixture SportMonks 19722725)\n  Dundee à domicile (5 derniers) : 2V-2N-1D, buts 8-13 (DVNVN)\n  Falkirk à l'extérieur (5 derniers) : 3V-1N-1D, buts 10-6 (DVVVN)\n  10 derniers toutes venues : Dundee 3V-1N-6D, buts 13-23 (DDDDVDNVVD) | Falkirk 7V-1N-2D, buts 20-10 (DVVVVVVDNV)\n  H2H 4 derniers (SportMonks head-to-head) : 2V Dundee / 0N / 2V Falkirk — 2026-10-10 Falkirk vs Dundee 2-1 (score ext de l'équipe qui reçoit) | 2026-02-11 Falkirk vs Dundee 0-1 (score ext de l'équipe qui reçoit) | 2025-12-27 Dundee vs Falkirk 1-0 (score dom de l'équipe qui reçoit) | 2025-10-25 Falkirk vs Dundee 1-2 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Dundee dom 3V-2N-2D 11-15 | Falkirk ext 3V-3N-2D 12-9\n  Classement SportMonks : Dundee 8e (17 pts) | Falkirk 4e (24 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Dundee 7\n  footystats : Dundee United FC dom DWWDL (PPG 1.29) | Falkirk FC ext DWWWL (PPG 1.5)"
+}

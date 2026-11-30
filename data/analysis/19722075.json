@@ -1,0 +1,541 @@
+{
+ "fixtureId": 19722075,
+ "date": "2026-12-02",
+ "time": "21:15",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Newcastle United",
+ "away": "Manchester United",
+ "homeId": 20,
+ "awayId": 14,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 6,
+  "GA": 7,
+  "o15": 3,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NDDVN",
+  "matches": [
+   "2026-11-21 dom vs Arsenal 2-2",
+   "2026-11-02 dom vs Everton 0-1",
+   "2026-10-17 dom vs Aston Villa 0-1",
+   "2026-09-19 dom vs Hull City 2-1",
+   "2026-09-05 dom vs AFC Bournemouth 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 3,
+  "L": 2,
+  "GF": 4,
+  "GA": 10,
+  "o15": 5,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDNNN",
+  "matches": [
+   "2026-11-22 ext vs Liverpool 0-4",
+   "2026-10-31 ext vs Chelsea 0-2",
+   "2026-10-18 ext vs Leeds United 1-1",
+   "2026-09-20 ext vs Fulham 1-1",
+   "2026-09-06 ext vs Everton 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 12,
+  "GA": 16,
+  "o15": 7,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VNNDVDDVDN",
+  "matches": [
+   "2026-11-29 ext vs Brighton & Hove Albion 1-0",
+   "2026-11-21 dom vs Arsenal 2-2",
+   "2026-11-07 ext vs Fulham 1-1",
+   "2026-11-02 dom vs Everton 0-1",
+   "2026-10-25 ext vs Crystal Palace 2-0",
+   "2026-10-17 dom vs Aston Villa 0-1",
+   "2026-10-12 ext vs Coventry City 1-4",
+   "2026-09-19 dom vs Hull City 2-1",
+   "2026-09-14 ext vs Leeds United 1-4",
+   "2026-09-05 dom vs AFC Bournemouth 2-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 0,
+  "D": 5,
+  "L": 5,
+  "GF": 9,
+  "GA": 23,
+  "o15": 9,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DDNDDNNNDN",
+  "matches": [
+   "2026-11-28 dom vs Brentford 0-4",
+   "2026-11-22 ext vs Liverpool 0-4",
+   "2026-11-08 dom vs Aston Villa 4-4",
+   "2026-10-31 ext vs Chelsea 0-2",
+   "2026-10-25 dom vs AFC Bournemouth 0-3",
+   "2026-10-18 ext vs Leeds United 1-1",
+   "2026-10-10 dom vs Tottenham Hotspur 1-1",
+   "2026-09-20 ext vs Fulham 1-1",
+   "2026-09-13 dom vs Manchester City 0-1",
+   "2026-09-06 ext vs Everton 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 3,
+  "D": 0,
+  "awayW": 1,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-03-04 Newcastle United vs Manchester United 2-1 (score dom de l'équipe qui reçoit)",
+   "2025-12-26 Manchester United vs Newcastle United 0-1 (score ext de l'équipe qui reçoit)",
+   "2025-04-13 Newcastle United vs Manchester United 4-1 (score dom de l'équipe qui reçoit)",
+   "2024-12-30 Manchester United vs Newcastle United 2-0 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "20": {
+   "position": 12,
+   "points": 16,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 3,
+    "L": 2,
+    "GF": 8,
+    "GA": 9
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 1,
+    "L": 2,
+    "GF": 8,
+    "GA": 9
+   },
+   "nTeams": 20
+  },
+  "14": {
+   "position": 19,
+   "points": 8,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 2,
+    "L": 3,
+    "GF": 10,
+    "GA": 15
+   },
+   "away": {
+    "P": 6,
+    "W": 0,
+    "D": 3,
+    "L": 3,
+    "GF": 4,
+    "GA": 12
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 893705,
+   "name": "Manuel Ugarte",
+   "teamId": 14,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-06-28",
+   "until": "2027-04-03",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 24818280,
+   "name": "Benjamin Sesko",
+   "teamId": 14,
+   "category": "injury",
+   "reason": "Shin Injury",
+   "since": "2026-09-16",
+   "until": "2027-01-02",
+   "lineups": null,
+   "goals": 1,
+   "assists": null,
+   "minutes": 76,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37584641,
+   "name": "Ewen Jaouen",
+   "teamId": 20,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-09",
+   "until": "2026-12-12",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Newcastle United": {
+   "prev": "2026-11-29",
+   "next": "2026-12-06",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Manchester United": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Newcastle",
+   "P": 6,
+   "W": 1,
+   "D": 3,
+   "L": 2,
+   "GF": 8,
+   "GA": 9
+  },
+  "awayAway": {
+   "team": "Manchester United",
+   "P": 6,
+   "W": 0,
+   "D": 3,
+   "L": 3,
+   "GF": 4,
+   "GA": 12
+  },
+  "h2hList": [
+   {
+    "date": "4/3/26",
+    "match": "Newcastle 2–1 Manchester United"
+   },
+   {
+    "date": "26/12/25",
+    "match": "Manchester United 1–0 Newcastle"
+   },
+   {
+    "date": "13/4/25",
+    "match": "Newcastle 4–1 Manchester United"
+   },
+   {
+    "date": "30/12/24",
+    "match": "Manchester United 0–2 Newcastle"
+   },
+   {
+    "date": "15/5/24",
+    "match": "Manchester United 3–2 Newcastle"
+   },
+   {
+    "date": "2/12/23",
+    "match": "Newcastle 1–0 Manchester United"
+   }
+  ],
+  "recent": {
+   "Newcastle": [
+    {
+     "res": "W",
+     "date": "29/11/26",
+     "match": "Brighton 0–1 Newcastle"
+    },
+    {
+     "res": "D",
+     "date": "21/11/26",
+     "match": "Newcastle 2–2 Arsenal"
+    },
+    {
+     "res": "D",
+     "date": "7/11/26",
+     "match": "Fulham 1–1 Newcastle"
+    },
+    {
+     "res": "L",
+     "date": "2/11/26",
+     "match": "Newcastle 0–1 Everton"
+    },
+    {
+     "res": "W",
+     "date": "25/10/26",
+     "match": "Crystal Palace 0–2 Newcastle"
+    }
+   ]
+  },
+  "absences": {
+   "Newcastle": [
+    {
+     "player": "E. Jaouen",
+     "status": "muscle injury · will miss the match"
+    },
+    {
+     "player": "Joelinton",
+     "status": "muscle injury · will miss the match"
+    },
+    {
+     "player": "J. Willock",
+     "status": "injury · doubtful"
+    }
+   ],
+   "Manchester United": [
+    {
+     "player": "C. Baleba",
+     "status": "thigh injury · will miss the match"
+    },
+    {
+     "player": "H. Maguire",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "M. Rashford",
+     "status": "hip injury · will miss the match"
+    },
+    {
+     "player": "B. Sesko",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "M. Ugarte",
+     "status": "knee injury · will miss the match"
+    }
+   ]
+  }
+ },
+ "restDays": {
+  "Newcastle": 3
+ },
+ "fsAbsences": {
+  "Newcastle": [
+   {
+    "player": "E. Jaouen",
+    "status": "muscle injury · will miss the match"
+   },
+   {
+    "player": "Joelinton",
+    "status": "muscle injury · will miss the match"
+   },
+   {
+    "player": "J. Willock",
+    "status": "injury · doubtful"
+   }
+  ],
+  "Manchester United": [
+   {
+    "player": "C. Baleba",
+    "status": "thigh injury · will miss the match"
+   },
+   {
+    "player": "H. Maguire",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "M. Rashford",
+    "status": "hip injury · will miss the match"
+   },
+   {
+    "player": "B. Sesko",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "M. Ugarte",
+    "status": "knee injury · will miss the match"
+   }
+  ]
+ },
+ "footystats": {
+  "home": {
+   "team": "Newcastle United FC",
+   "home": {
+    "seq": "DWLLD",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "LLWDW",
+    "ppg": 1.67
+   },
+   "pos": "12 /20"
+  },
+  "away": {
+   "team": "Manchester United FC",
+   "home": {
+    "seq": "LDLDL",
+    "ppg": 0.83
+   },
+   "away": {
+    "seq": "DDDLL",
+    "ppg": 0.5
+   },
+   "pos": "19 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Newcastle United seulement 1/5 victoires à domicile (NDDVN)",
+    "✔ Manchester United 0/5 victoires à l'extérieur",
+    "✔ H2H 3V-0N-1D pour Newcastle United",
+    "✘ saison à domicile (football-stats) seulement 1V-3N-2D",
+    "✔ Newcastle United 12e contre 19e",
+    "✔ aucun absent clé chez Newcastle United"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Manchester United seulement 0/5 victoires à l'extérieur (DDNNN)",
+    "✔ Newcastle United 1/5 victoires à domicile",
+    "✘ H2H négatif pour Manchester United (1V-0N-3D)",
+    "✘ saison à l'extérieur (football-stats) seulement 0V-3N-3D",
+    "✘ Manchester United 19e, moins bien classé que Newcastle United (12e)",
+    "✔ aucun absent clé chez Manchester United"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Newcastle United 2 défaites sur 5 à domicile (NDDVN)",
+    "✔ Manchester United 0/5 victoires à l'extérieur",
+    "✔ H2H Manchester United 1 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Manchester United 2 défaites sur 5 à l'extérieur (DDNNN)",
+    "✔ Newcastle United 1/5 victoires à domicile",
+    "✘ H2H Newcastle United 3 victoires sur 4",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Newcastle United 2/5, Manchester United 3/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Newcastle United à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Manchester United à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Newcastle United à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Manchester United à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Newcastle United à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Manchester United à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Newcastle United à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Manchester United à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Newcastle United à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Manchester United à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.75 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Newcastle United à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Manchester United à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Newcastle United à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Manchester United à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "newcastle-manchester-united-2026-12-02",
+ "summary": "2026-12-02 21:15 · Premier League · Newcastle United – Manchester United (fixture SportMonks 19722075)\n  Newcastle United à domicile (5 derniers) : 1V-2N-2D, buts 6-7 (NDDVN)\n  Manchester United à l'extérieur (5 derniers) : 0V-3N-2D, buts 4-10 (DDNNN)\n  10 derniers toutes venues : Newcastle United 3V-3N-4D, buts 12-16 (VNNDVDDVDN) | Manchester United 0V-5N-5D, buts 9-23 (DDNDDNNNDN)\n  H2H 4 derniers (SportMonks head-to-head) : 3V Newcastle United / 0N / 1V Manchester United — 2026-03-04 Newcastle United vs Manchester United 2-1 (score dom de l'équipe qui reçoit) | 2025-12-26 Manchester United vs Newcastle United 0-1 (score ext de l'équipe qui reçoit) | 2025-04-13 Newcastle United vs Manchester United 4-1 (score dom de l'équipe qui reçoit) | 2024-12-30 Manchester United vs Newcastle United 2-0 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Newcastle United dom 1V-3N-2D 8-9 | Manchester United ext 0V-3N-3D 4-12\n  Classement SportMonks : Newcastle United 12e (16 pts) | Manchester United 19e (8 pts)\n  Absents clés (SportMonks) : aucun\n  Absents annoncés (football-stats) : Newcastle : E. Jaouen (absent), Joelinton (absent), J. Willock (incertain) | Manchester United : C. Baleba (absent), H. Maguire (absent), M. Rashford (absent), B. Sesko (absent), M. Ugarte (absent)\n  Repos (jours depuis le dernier match, football-stats) : Newcastle 3\n  footystats : Newcastle United FC dom DWLLD (PPG 1.0) | Manchester United FC ext DDDLL (PPG 0.5)"
+}

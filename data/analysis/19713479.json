@@ -1,0 +1,532 @@
+{
+ "fixtureId": 19713479,
+ "date": "2026-12-05",
+ "time": "20:45",
+ "league": "Serie A",
+ "leagueId": 384,
+ "home": "Napoli",
+ "away": "Lecce",
+ "homeId": 597,
+ "awayId": 7790,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 2,
+  "L": 0,
+  "GF": 9,
+  "GA": 4,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VNNVV",
+  "matches": [
+   "2026-11-21 dom vs Torino 1-0",
+   "2026-11-08 dom vs Lazio 1-1",
+   "2026-10-24 dom vs Roma 3-3",
+   "2026-10-10 dom vs Frosinone 3-0",
+   "2026-09-13 dom vs Bologna 1-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 5,
+  "GA": 12,
+  "o15": 5,
+  "o25": 4,
+  "o35": 1,
+  "u25": 1,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DNDVD",
+  "matches": [
+   "2026-11-21 ext vs Lazio 0-3",
+   "2026-11-07 ext vs Torino 1-1",
+   "2026-10-29 ext vs Frosinone 1-5",
+   "2026-10-18 ext vs Udinese 3-0",
+   "2026-09-20 ext vs AC Milan 0-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 4,
+  "L": 2,
+  "GF": 14,
+  "GA": 9,
+  "o15": 6,
+  "o25": 3,
+  "o35": 2,
+  "u25": 7,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "NVNDVNDVNV",
+  "matches": [
+   "2026-11-29 ext vs Sassuolo 0-0",
+   "2026-11-21 dom vs Torino 1-0",
+   "2026-11-08 dom vs Lazio 1-1",
+   "2026-11-01 ext vs Juventus 0-2",
+   "2026-10-28 ext vs Monza 4-1",
+   "2026-10-24 dom vs Roma 3-3",
+   "2026-10-17 ext vs Venezia 0-1",
+   "2026-10-10 dom vs Frosinone 3-0",
+   "2026-09-20 ext vs Fiorentina 1-1",
+   "2026-09-13 dom vs Bologna 1-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 1,
+  "L": 7,
+  "GF": 11,
+  "GA": 22,
+  "o15": 10,
+  "o25": 8,
+  "o35": 2,
+  "u25": 2,
+  "u35": 8,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DDNDDDVDDV",
+  "matches": [
+   "2026-11-30 dom vs Atalanta 1-2",
+   "2026-11-21 ext vs Lazio 0-3",
+   "2026-11-07 ext vs Torino 1-1",
+   "2026-11-01 dom vs Genoa 1-2",
+   "2026-10-29 ext vs Frosinone 1-5",
+   "2026-10-25 dom vs Juventus 0-2",
+   "2026-10-18 ext vs Udinese 3-0",
+   "2026-10-11 dom vs Bologna 1-2",
+   "2026-09-20 ext vs AC Milan 0-3",
+   "2026-09-13 dom vs Monza 3-2"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 4,
+  "D": 0,
+  "awayW": 0,
+  "o15": 1,
+  "o25": 1,
+  "o35": 0,
+  "u25": 3,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-03-14 Napoli vs Lecce 2-1 (score dom de l'équipe qui reçoit)",
+   "2025-10-28 Lecce vs Napoli 1-0 (score ext de l'équipe qui reçoit)",
+   "2025-05-03 Lecce vs Napoli 1-0 (score ext de l'équipe qui reçoit)",
+   "2024-10-26 Napoli vs Lecce 1-0 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "597": {
+   "position": 8,
+   "points": 19,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 2,
+    "L": 1,
+    "GF": 10,
+    "GA": 6
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 2,
+    "L": 3,
+    "GF": 9,
+    "GA": 8
+   },
+   "nTeams": 20
+  },
+  "7790": {
+   "position": 15,
+   "points": 10,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 0,
+    "L": 5,
+    "GF": 6,
+    "GA": 14
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 1,
+    "L": 4,
+    "GF": 7,
+    "GA": 13
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 134056,
+   "name": "Alessandro Buongiorno",
+   "teamId": 597,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-07-17",
+   "until": "2027-01-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1359363,
+   "name": "Ivan Ilić",
+   "teamId": 7790,
+   "category": "injury",
+   "reason": "Tendon Rupture",
+   "since": "2026-10-12",
+   "until": "2027-03-31",
+   "lineups": 4,
+   "goals": null,
+   "assists": 2,
+   "minutes": 256,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 33991731,
+   "name": "Santiago Pierotti",
+   "teamId": 7790,
+   "category": "injury",
+   "reason": "Broken Ankle",
+   "since": "2026-10-23",
+   "until": "2027-01-01",
+   "lineups": 5,
+   "goals": null,
+   "assists": null,
+   "minutes": 453,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 27850,
+   "name": "Stanislav Lobotka",
+   "teamId": 597,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-10-29",
+   "until": "2026-12-09",
+   "lineups": 8,
+   "goals": 1,
+   "assists": null,
+   "minutes": 628,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 13 matchs)"
+  },
+  {
+   "playerId": 129638,
+   "name": "Alex Meret",
+   "teamId": 597,
+   "category": "injury",
+   "reason": "Lumbar Vertebra Fracture",
+   "since": "2026-11-19",
+   "until": null,
+   "lineups": 7,
+   "goals": null,
+   "assists": null,
+   "minutes": 630,
+   "key": true,
+   "keyReason": "titulaire régulier (7 titularisations / 13 matchs)"
+  },
+  {
+   "playerId": 37607444,
+   "name": "Antonio Vergara",
+   "teamId": 597,
+   "category": "injury",
+   "reason": "Hamstring Muscle Injury",
+   "since": "2026-11-22",
+   "until": "2027-02-22",
+   "lineups": 4,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 285,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37407220,
+   "name": "Mohamed Kaba",
+   "teamId": 7790,
+   "category": "injury",
+   "reason": "Hamstring Muscle Injury",
+   "since": "2026-11-25",
+   "until": "2026-12-28",
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 291,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1371,
+   "name": "Kevin De Bruyne",
+   "teamId": 597,
+   "category": "injury",
+   "reason": "Muscle Fatigue",
+   "since": "2026-11-26",
+   "until": null,
+   "lineups": 6,
+   "goals": 4,
+   "assists": 1,
+   "minutes": 700,
+   "key": true,
+   "keyReason": "4 buts + 1 passes déc."
+  }
+ ],
+ "congestion": {
+  "Napoli": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Lecce": {
+   "prev": "2026-11-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Napoli",
+   "P": 6,
+   "W": 3,
+   "D": 2,
+   "L": 1,
+   "GF": 10,
+   "GA": 6
+  },
+  "awayAway": {
+   "team": "Lecce",
+   "P": 7,
+   "W": 2,
+   "D": 1,
+   "L": 4,
+   "GF": 7,
+   "GA": 13
+  },
+  "h2hList": [
+   {
+    "date": "14/3/26",
+    "match": "Napoli 2–1 Lecce"
+   },
+   {
+    "date": "28/10/25",
+    "match": "Lecce 0–1 Napoli"
+   },
+   {
+    "date": "3/5/25",
+    "match": "Lecce 0–1 Napoli"
+   },
+   {
+    "date": "26/10/24",
+    "match": "Napoli 1–0 Lecce"
+   },
+   {
+    "date": "26/5/24",
+    "match": "Napoli 0–0 Lecce"
+   },
+   {
+    "date": "30/9/23",
+    "match": "Lecce 0–4 Napoli"
+   }
+  ],
+  "recent": {
+   "Napoli": [
+    {
+     "res": "D",
+     "date": "29/11/26",
+     "match": "Sassuolo 0–0 Napoli"
+    },
+    {
+     "res": "D",
+     "date": "24/11/26",
+     "match": "Manchester City 2–2 Napoli"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Napoli 1–0 Torino"
+    },
+    {
+     "res": "D",
+     "date": "8/11/26",
+     "match": "Napoli 1–1 Lazio"
+    },
+    {
+     "res": "L",
+     "date": "4/11/26",
+     "match": "FC Porto 4–1 Napoli"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Napoli": 6
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "US Lecce",
+   "home": {
+    "seq": "WLLLL",
+    "ppg": 0.5
+   },
+   "away": {
+    "seq": "LWLDL",
+    "ppg": 1.0
+   },
+   "pos": "15 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Napoli seulement 3/5 victoires à domicile (VNNVV)",
+    "✔ Lecce 1/5 victoires à l'extérieur",
+    "✔ H2H 4V-0N-0D pour Napoli",
+    "✔ saison à domicile (football-stats) 3V-2N-1D",
+    "✔ Napoli 8e contre 15e",
+    "✘ absent(s) clé(s) chez Napoli : Stanislav Lobotka (titulaire régulier (8 titularisations / 13 matchs)), Alex Meret (titulaire régulier (7 titularisations / 13 matchs)), Kevin De Bruyne (4 buts + 1 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Lecce seulement 1/5 victoires à l'extérieur (DNDVD)",
+    "✘ Napoli a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Lecce (0V-0N-4D)",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-1N-4D",
+    "✘ Lecce 15e, moins bien classé que Napoli (8e)",
+    "✔ aucun absent clé chez Lecce"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Napoli 0 défaite(s) sur 5 à domicile (VNNVV)",
+    "✔ Lecce 1/5 victoires à l'extérieur",
+    "✔ H2H Lecce 0 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/6",
+    "✘ 3 absents clés chez Napoli"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Lecce 3 défaites sur 5 à l'extérieur (DNDVD)",
+    "✘ Napoli 3/5 victoires à domicile",
+    "✘ H2H Napoli 4 victoires sur 4",
+    "✘ saison à l'extérieur (football-stats) 4 défaites/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Napoli 2/5, Lecce 1/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Napoli à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Lecce à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.76 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Napoli à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Lecce à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.76 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Napoli à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Lecce à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.76 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Napoli à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Lecce à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.76 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Napoli à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Lecce à l'extérieur",
+    "✔ H2H 4/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.76 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Napoli à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Lecce à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Napoli à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Lecce à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "napoli-lecce-2026-12-05",
+ "summary": "2026-12-05 20:45 · Serie A · Napoli – Lecce (fixture SportMonks 19713479)\n  Napoli à domicile (5 derniers) : 3V-2N-0D, buts 9-4 (VNNVV)\n  Lecce à l'extérieur (5 derniers) : 1V-1N-3D, buts 5-12 (DNDVD)\n  10 derniers toutes venues : Napoli 4V-4N-2D, buts 14-9 (NVNDVNDVNV) | Lecce 2V-1N-7D, buts 11-22 (DDNDDDVDDV)\n  H2H 4 derniers (SportMonks head-to-head) : 4V Napoli / 0N / 0V Lecce — 2026-03-14 Napoli vs Lecce 2-1 (score dom de l'équipe qui reçoit) | 2025-10-28 Lecce vs Napoli 1-0 (score ext de l'équipe qui reçoit) | 2025-05-03 Lecce vs Napoli 1-0 (score ext de l'équipe qui reçoit) | 2024-10-26 Napoli vs Lecce 1-0 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Napoli dom 3V-2N-1D 10-6 | Lecce ext 2V-1N-4D 7-13\n  Classement SportMonks : Napoli 8e (19 pts) | Lecce 15e (10 pts)\n  Absents clés (SportMonks) : Stanislav Lobotka (dom), Alex Meret (dom), Kevin De Bruyne (dom)\n  Repos (jours depuis le dernier match, football-stats) : Napoli 6"
+}

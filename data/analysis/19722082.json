@@ -1,0 +1,479 @@
+{
+ "fixtureId": 19722082,
+ "date": "2026-12-02",
+ "time": "21:15",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Aston Villa",
+ "away": "Everton",
+ "homeId": 15,
+ "awayId": 13,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 6,
+  "GA": 6,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NNVND",
+  "matches": [
+   "2026-11-21 dom vs Sunderland 0-0",
+   "2026-10-31 dom vs Fulham 1-1",
+   "2026-10-24 dom vs Manchester City 2-1",
+   "2026-10-10 dom vs Brentford 2-2",
+   "2026-09-12 dom vs Nottingham Forest 1-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 3,
+  "GA": 8,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "DVDNN",
+  "matches": [
+   "2026-11-23 ext vs Brentford 0-4",
+   "2026-11-02 ext vs Newcastle United 1-0",
+   "2026-10-24 ext vs Arsenal 0-2",
+   "2026-10-11 ext vs Hull City 2-2",
+   "2026-09-12 ext vs Tottenham Hotspur 0-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 6,
+  "L": 1,
+  "GF": 16,
+  "GA": 14,
+  "o15": 7,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NNNNVVNVDN",
+  "matches": [
+   "2026-11-28 ext vs Ipswich Town 2-2",
+   "2026-11-21 dom vs Sunderland 0-0",
+   "2026-11-08 ext vs Manchester United 4-4",
+   "2026-10-31 dom vs Fulham 1-1",
+   "2026-10-24 dom vs Manchester City 2-1",
+   "2026-10-17 ext vs Newcastle United 1-0",
+   "2026-10-10 dom vs Brentford 2-2",
+   "2026-09-19 ext vs Tottenham Hotspur 3-2",
+   "2026-09-12 dom vs Nottingham Forest 1-2",
+   "2026-09-05 ext vs Hull City 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 4,
+  "L": 3,
+  "GF": 10,
+  "GA": 14,
+  "o15": 7,
+  "o25": 4,
+  "o35": 4,
+  "u25": 6,
+  "u35": 6,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "NDVVDDNVNN",
+  "matches": [
+   "2026-11-29 dom vs Liverpool 1-1",
+   "2026-11-23 ext vs Brentford 0-4",
+   "2026-11-06 dom vs Coventry City 3-1",
+   "2026-11-02 ext vs Newcastle United 1-0",
+   "2026-10-24 ext vs Arsenal 0-2",
+   "2026-10-17 dom vs Chelsea 0-2",
+   "2026-10-11 ext vs Hull City 2-2",
+   "2026-09-19 dom vs Ipswich Town 1-0",
+   "2026-09-12 ext vs Tottenham Hotspur 0-0",
+   "2026-09-06 dom vs Manchester United 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 1,
+  "o15": 1,
+  "o25": 1,
+  "o35": 1,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-01-18 Aston Villa vs Everton 0-1 (score dom de l'équipe qui reçoit)",
+   "2025-09-13 Everton vs Aston Villa 0-0 (score ext de l'équipe qui reçoit)",
+   "2025-01-15 Everton vs Aston Villa 1-0 (score ext de l'équipe qui reçoit)",
+   "2024-09-14 Aston Villa vs Everton 3-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "13": {
+   "position": 10,
+   "points": 17,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 3,
+    "D": 2,
+    "L": 1,
+    "GF": 9,
+    "GA": 6
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 3,
+    "L": 2,
+    "GF": 4,
+    "GA": 9
+   },
+   "nTeams": 20
+  },
+  "15": {
+   "position": 13,
+   "points": 15,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 3,
+    "L": 2,
+    "GF": 6,
+    "GA": 7
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 3,
+    "L": 1,
+    "GF": 10,
+    "GA": 12
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 22878573,
+   "name": "Amadou Onana",
+   "teamId": 15,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-07-07",
+   "until": "2027-06-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Aston Villa": {
+   "prev": "2026-11-28",
+   "next": "2026-12-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Everton": {
+   "prev": "2026-11-29",
+   "next": "2026-12-06",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Aston Villa",
+   "P": 6,
+   "W": 1,
+   "D": 3,
+   "L": 2,
+   "GF": 6,
+   "GA": 7
+  },
+  "awayAway": {
+   "team": "Everton",
+   "P": 6,
+   "W": 1,
+   "D": 3,
+   "L": 2,
+   "GF": 4,
+   "GA": 9
+  },
+  "table": {
+   "home": {
+    "pos": 13,
+    "pts": 15
+   },
+   "away": {
+    "pos": 10,
+    "pts": 17
+   }
+  },
+  "h2hAll": {
+   "n": 27,
+   "team": "Aston Villa",
+   "W": 11,
+   "D": 8,
+   "L": 8,
+   "GF": 37,
+   "GA": 35
+  },
+  "h2hList": [
+   {
+    "date": "18/1/26",
+    "match": "Aston Villa 0–1 Everton"
+   },
+   {
+    "date": "13/9/25",
+    "match": "Everton 0–0 Aston Villa"
+   },
+   {
+    "date": "15/1/25",
+    "match": "Everton 0–1 Aston Villa"
+   },
+   {
+    "date": "14/9/24",
+    "match": "Aston Villa 3–2 Everton"
+   },
+   {
+    "date": "14/1/24",
+    "match": "Everton 0–0 Aston Villa"
+   },
+   {
+    "date": "27/9/23",
+    "match": "Aston Villa 1–2 Everton"
+   }
+  ],
+  "recent": {
+   "Everton": [
+    {
+     "res": "D",
+     "date": "29/11/26",
+     "match": "Everton 1–1 Liverpool"
+    },
+    {
+     "res": "L",
+     "date": "23/11/26",
+     "match": "Brentford 4–0 Everton"
+    },
+    {
+     "res": "W",
+     "date": "6/11/26",
+     "match": "Everton 3–1 Coventry"
+    },
+    {
+     "res": "W",
+     "date": "2/11/26",
+     "match": "Newcastle 0–1 Everton"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "Arsenal 2–0 Everton"
+    }
+   ]
+  },
+  "absences": {
+   "Aston Villa": [
+    {
+     "player": "A. Onana",
+     "status": "absence · will miss the match"
+    },
+    {
+     "player": "M. Ruggeri",
+     "status": "muscle injury · will miss the match"
+    }
+   ]
+  },
+  "likely": "Aston Villa 1–1 Everton, roughly 3 goals in total."
+ },
+ "restDays": {
+  "Everton": 3
+ },
+ "fsAbsences": {
+  "Aston Villa": [
+   {
+    "player": "A. Onana",
+    "status": "absence · will miss the match"
+   },
+   {
+    "player": "M. Ruggeri",
+    "status": "muscle injury · will miss the match"
+   }
+  ]
+ },
+ "footystats": {
+  "home": {
+   "team": "Aston Villa FC",
+   "home": {
+    "seq": "LDWDD",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "DWWDD",
+    "ppg": 1.5
+   },
+   "pos": "13 /20"
+  },
+  "away": {
+   "team": "Everton FC",
+   "home": {
+    "seq": "DWLWD",
+    "ppg": 1.83
+   },
+   "away": {
+    "seq": "DDLWL",
+    "ppg": 1.0
+   },
+   "pos": "10 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Aston Villa seulement 1/5 victoires à domicile (NNVND)",
+    "✔ Everton 1/5 victoires à l'extérieur",
+    "✔ H2H 2V-1N-1D pour Aston Villa",
+    "✘ saison à domicile (football-stats) seulement 1V-3N-2D",
+    "✘ Aston Villa 13e, moins bien classé que Everton (10e)",
+    "✔ aucun absent clé chez Aston Villa"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Everton seulement 1/5 victoires à l'extérieur (DVDNN)",
+    "✔ Aston Villa 1/5 victoires à domicile",
+    "✘ H2H négatif pour Everton (1V-1N-2D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-3N-2D",
+    "✔ Everton 10e contre 13e",
+    "✔ aucun absent clé chez Everton"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Aston Villa 1 défaite(s) sur 5 à domicile (NNVND)",
+    "✔ Everton 1/5 victoires à l'extérieur",
+    "✔ H2H Everton 1 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Everton 2 défaites sur 5 à l'extérieur (DVDNN)",
+    "✔ Aston Villa 1/5 victoires à domicile",
+    "✔ H2H Aston Villa 2 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Aston Villa 3/5, Everton 2/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Aston Villa à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Everton à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.17 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Aston Villa à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Everton à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.17 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Aston Villa à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Everton à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.17 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Aston Villa à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Everton à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.17 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Aston Villa à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Everton à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.17 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Aston Villa à domicile",
+    "✘ les 2 marquent : seulement 1/5 matchs de Everton à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Aston Villa à domicile",
+    "✔ les 2 ne marquent pas : 4/5 matchs de Everton à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "aston-villa-everton-2026-12-02",
+ "summary": "2026-12-02 21:15 · Premier League · Aston Villa – Everton (fixture SportMonks 19722082)\n  Aston Villa à domicile (5 derniers) : 1V-3N-1D, buts 6-6 (NNVND)\n  Everton à l'extérieur (5 derniers) : 1V-2N-2D, buts 3-8 (DVDNN)\n  10 derniers toutes venues : Aston Villa 3V-6N-1D, buts 16-14 (NNNNVVNVDN) | Everton 3V-4N-3D, buts 10-14 (NDVVDDNVNN)\n  H2H 4 derniers (SportMonks head-to-head) : 2V Aston Villa / 1N / 1V Everton — 2026-01-18 Aston Villa vs Everton 0-1 (score dom de l'équipe qui reçoit) | 2025-09-13 Everton vs Aston Villa 0-0 (score ext de l'équipe qui reçoit) | 2025-01-15 Everton vs Aston Villa 1-0 (score ext de l'équipe qui reçoit) | 2024-09-14 Aston Villa vs Everton 3-2 (score dom de l'équipe qui reçoit)\n  H2H toutes époques (football-stats) : 27 matchs, Aston Villa 11V-8N-8D\n  Saison (football-stats) : Aston Villa dom 1V-3N-2D 6-7 | Everton ext 1V-3N-2D 4-9\n  Classement SportMonks : Aston Villa 13e (15 pts) | Everton 10e (17 pts)\n  Classement football-stats : 13e / 10e\n  Absents clés (SportMonks) : aucun\n  Absents annoncés (football-stats) : Aston Villa : A. Onana (absent), M. Ruggeri (absent)\n  Repos (jours depuis le dernier match, football-stats) : Everton 3\n  footystats : Aston Villa FC dom LDWDD (PPG 1.0) | Everton FC ext DDLWL (PPG 1.0)"
+}

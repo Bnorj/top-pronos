@@ -1,0 +1,258 @@
+{
+ "fixtureId": 19905199,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "FA Cup",
+ "leagueId": 24,
+ "home": "Shrewsbury Town",
+ "away": "Burton Albion",
+ "homeId": 154,
+ "awayId": 150,
+ "homeHomeForm": null,
+ "awayAwayForm": {
+  "n": 2,
+  "W": 2,
+  "D": 0,
+  "L": 0,
+  "GF": 8,
+  "GA": 1,
+  "o15": 2,
+  "o25": 2,
+  "o35": 2,
+  "u25": 0,
+  "u35": 0,
+  "btts": 1,
+  "bttsNo": 1,
+  "seq": "VV",
+  "matches": [
+   "2026-01-10 ext vs Boreham Wood 5-0",
+   "2025-12-08 ext vs Brackley Town 3-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 3,
+  "W": 2,
+  "D": 0,
+  "L": 1,
+  "GF": 5,
+  "GA": 8,
+  "o15": 3,
+  "o25": 3,
+  "o35": 1,
+  "u25": 0,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 0,
+  "seq": "VDV",
+  "matches": [
+   "2026-11-07 ext vs Eastleigh 2-1",
+   "2026-01-10 ext vs Wolverhampton Wanderers 1-6",
+   "2025-12-06 ext vs Sutton United 2-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 4,
+  "W": 3,
+  "D": 0,
+  "L": 1,
+  "GF": 12,
+  "GA": 2,
+  "o15": 3,
+  "o25": 3,
+  "o35": 3,
+  "u25": 1,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 3,
+  "seq": "VDVV",
+  "matches": [
+   "2026-11-07 dom vs AFC Rushden & Diamonds 4-0",
+   "2026-02-14 dom vs West Ham United 0-1",
+   "2026-01-10 ext vs Boreham Wood 5-0",
+   "2025-12-08 ext vs Brackley Town 3-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 3,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "matches": [
+   "2025-03-15 Shrewsbury 0–2 Burton Albion",
+   "2024-11-09 Burton Albion 2–0 Shrewsbury",
+   "2023-12-29 Burton Albion 1–0 Shrewsbury",
+   "2023-08-15 Shrewsbury 2–1 Burton Albion",
+   "2023-01-14 Burton Albion 0–4 Shrewsbury"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {},
+ "absentees": [],
+ "congestion": {
+  "Shrewsbury Town": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Burton Albion": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "h2hList": [
+   {
+    "date": "15/3/25",
+    "match": "Shrewsbury 0–2 Burton Albion"
+   },
+   {
+    "date": "9/11/24",
+    "match": "Burton Albion 2–0 Shrewsbury"
+   },
+   {
+    "date": "29/12/23",
+    "match": "Burton Albion 1–0 Shrewsbury"
+   },
+   {
+    "date": "15/8/23",
+    "match": "Shrewsbury 2–1 Burton Albion"
+   },
+   {
+    "date": "14/1/23",
+    "match": "Burton Albion 0–4 Shrewsbury"
+   },
+   {
+    "date": "24/9/22",
+    "match": "Shrewsbury 2–1 Burton Albion"
+   }
+  ],
+  "recent": {
+   "Shrewsbury": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Shrewsbury 1–3 Cheltenham"
+    },
+    {
+     "res": "L",
+     "date": "21/11/26",
+     "match": "Chesterfield 4–1 Shrewsbury"
+    },
+    {
+     "res": "W",
+     "date": "14/11/26",
+     "match": "Shrewsbury 2–1 Oldham"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Shrewsbury 1–2 Gillingham"
+    },
+    {
+     "res": "D",
+     "date": "24/10/26",
+     "match": "Rotherham 3–3 Shrewsbury"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Shrewsbury": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "Données insuffisantes : Shrewsbury Town 0 matchs à domicile, Burton Albion 2 à l'extérieur (5 requis)"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "shrewsbury-burton-albion-2026-12-05",
+ "summary": "2026-12-05 16:00 · FA Cup · Shrewsbury Town – Burton Albion (fixture SportMonks 19905199)\n  Shrewsbury Town à domicile (5 derniers) : n.d.\n  Burton Albion à l'extérieur (5 derniers) : 2V-0N-0D, buts 8-1 (VV)\n  10 derniers toutes venues : Shrewsbury Town 2V-0N-1D, buts 5-8 (VDV) | Burton Albion 3V-0N-1D, buts 12-2 (VDVV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 2V Shrewsbury Town / 0N / 3V Burton Albion — 2025-03-15 Shrewsbury 0–2 Burton Albion | 2024-11-09 Burton Albion 2–0 Shrewsbury | 2023-12-29 Burton Albion 1–0 Shrewsbury | 2023-08-15 Shrewsbury 2–1 Burton Albion | 2023-01-14 Burton Albion 0–4 Shrewsbury\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Shrewsbury 7"
+}

@@ -1,0 +1,426 @@
+{
+ "fixtureId": 19713825,
+ "date": "2026-12-05",
+ "time": "17:00",
+ "league": "Superliga",
+ "leagueId": 271,
+ "home": "AGF",
+ "away": "Randers FC",
+ "homeId": 2905,
+ "awayId": 2356,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 11,
+  "GA": 4,
+  "o15": 5,
+  "o25": 4,
+  "o35": 1,
+  "u25": 1,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVVVN",
+  "matches": [
+   "2026-11-20 dom vs Lyngby Boldklub 2-1",
+   "2026-11-08 dom vs Horsens 2-0",
+   "2026-10-25 dom vs Viborg FF 2-1",
+   "2026-10-12 dom vs Sønderjyske Fodbold 3-0",
+   "2026-09-05 dom vs Silkeborg IF 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 6,
+  "GA": 6,
+  "o15": 3,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NDNDV",
+  "matches": [
+   "2026-11-22 ext vs Viborg FF 0-0",
+   "2026-10-30 ext vs Lyngby Boldklub 1-2",
+   "2026-10-16 ext vs Horsens 0-0",
+   "2026-09-20 ext vs Sønderjyske Fodbold 2-4",
+   "2026-09-06 ext vs Brøndby IF 3-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 17,
+  "GA": 11,
+  "o15": 10,
+  "o25": 6,
+  "o35": 2,
+  "u25": 4,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VVVDVNVNDN",
+  "matches": [
+   "2026-11-29 ext vs Silkeborg IF 3-0",
+   "2026-11-20 dom vs Lyngby Boldklub 2-1",
+   "2026-11-08 dom vs Horsens 2-0",
+   "2026-11-01 ext vs Brøndby IF 0-2",
+   "2026-10-25 dom vs Viborg FF 2-1",
+   "2026-10-18 ext vs FC København 1-1",
+   "2026-10-12 dom vs Sønderjyske Fodbold 3-0",
+   "2026-09-20 ext vs Horsens 2-2",
+   "2026-09-13 ext vs Nordsjælland 0-2",
+   "2026-09-05 dom vs Silkeborg IF 2-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 10,
+  "GA": 19,
+  "o15": 7,
+  "o25": 6,
+  "o35": 3,
+  "u25": 4,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VNDDDNDDDV",
+  "matches": [
+   "2026-11-29 dom vs Horsens 1-0",
+   "2026-11-22 ext vs Viborg FF 0-0",
+   "2026-11-08 dom vs Nordsjælland 1-6",
+   "2026-10-30 ext vs Lyngby Boldklub 1-2",
+   "2026-10-23 dom vs Brøndby IF 1-3",
+   "2026-10-16 ext vs Horsens 0-0",
+   "2026-10-11 dom vs Viborg FF 0-2",
+   "2026-09-20 ext vs Sønderjyske Fodbold 2-4",
+   "2026-09-13 dom vs Odense BK 1-2",
+   "2026-09-06 ext vs Brøndby IF 3-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 0,
+  "awayW": 4,
+  "o15": 5,
+  "o25": 5,
+  "o35": 2,
+  "u25": 0,
+  "u35": 3,
+  "btts": 5,
+  "bttsNo": 0,
+  "matches": [
+   "2026-08-30 Randers FC vs AGF 1-2 (score ext de l'équipe qui reçoit)",
+   "2025-12-07 Randers FC vs AGF 2-1 (score ext de l'équipe qui reçoit)",
+   "2025-07-25 AGF vs Randers FC 1-2 (score dom de l'équipe qui reçoit)",
+   "2025-05-11 AGF vs Randers FC 1-3 (score dom de l'équipe qui reçoit)",
+   "2025-04-17 Randers FC vs AGF 1-3 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "2905": {
+   "position": 7,
+   "points": 21,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 4,
+    "D": 3,
+    "L": 1,
+    "GF": 14,
+    "GA": 9
+   },
+   "away": {
+    "P": 8,
+    "W": 1,
+    "D": 3,
+    "L": 4,
+    "GF": 10,
+    "GA": 13
+   },
+   "nTeams": 12
+  },
+  "2356": {
+   "position": 10,
+   "points": 15,
+   "played": 16,
+   "home": {
+    "P": 9,
+    "W": 3,
+    "D": 1,
+    "L": 5,
+    "GF": 9,
+    "GA": 19
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 2,
+    "L": 4,
+    "GF": 6,
+    "GA": 8
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 17526122,
+   "name": "Kevin Yakob",
+   "teamId": 2905,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-07-23",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 23697989,
+   "name": "Lucas Lissens",
+   "teamId": 2356,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-08-02",
+   "until": "2026-12-31",
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 121,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 84039,
+   "name": "Nicolai Poulsen",
+   "teamId": 2905,
+   "category": "injury",
+   "reason": "Achilles Tendon Irritation",
+   "since": "2026-07-01",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 84626,
+   "name": "Frederik Lauenborg",
+   "teamId": 2356,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-08-21",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 158,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 84570,
+   "name": "Mikael Anderson",
+   "teamId": 2905,
+   "category": "injury",
+   "reason": "Knock",
+   "since": "2026-10-15",
+   "until": null,
+   "lineups": 7,
+   "goals": null,
+   "assists": null,
+   "minutes": 592,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 896148,
+   "name": "Janni Serra",
+   "teamId": 2905,
+   "category": "injury",
+   "reason": "Knock",
+   "since": "2026-10-22",
+   "until": null,
+   "lineups": 5,
+   "goals": 5,
+   "assists": null,
+   "minutes": 486,
+   "key": true,
+   "keyReason": "5 buts + 0 passes déc."
+  },
+  {
+   "playerId": 84589,
+   "name": "Frederik Tingager",
+   "teamId": 2905,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-04",
+   "until": "2026-12-31",
+   "lineups": 6,
+   "goals": 1,
+   "assists": null,
+   "minutes": 423,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 83716,
+   "name": "Daniel Høegh",
+   "teamId": 2356,
+   "category": "injury",
+   "reason": "Groin Injury",
+   "since": "2026-11-22",
+   "until": null,
+   "lineups": 14,
+   "goals": null,
+   "assists": null,
+   "minutes": 1195,
+   "key": true,
+   "keyReason": "titulaire régulier (14 titularisations / 16 matchs)"
+  }
+ ],
+ "congestion": {
+  "AGF": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Randers FC": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ AGF 4/5 victoires à domicile (VVVVN)",
+    "✔ Randers FC 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour AGF (1V-0N-4D)",
+    "✔ AGF 7e contre 10e",
+    "✘ absent(s) clé(s) chez AGF : Janni Serra (5 buts + 0 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Randers FC seulement 1/5 victoires à l'extérieur (NDNDV)",
+    "✘ AGF a gagné 4/5 à domicile",
+    "✔ H2H 4V-0N-1D pour Randers FC",
+    "✘ Randers FC 10e, moins bien classé que AGF (7e)",
+    "✘ absent(s) clé(s) chez Randers FC : Daniel Høegh (titulaire régulier (14 titularisations / 16 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ AGF 0 défaite(s) sur 5 à domicile (VVVVN)",
+    "✔ Randers FC 1/5 victoires à l'extérieur",
+    "✘ H2H Randers FC 4 victoires sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Randers FC 2 défaites sur 5 à l'extérieur (NDNDV)",
+    "✘ AGF 4/5 victoires à domicile",
+    "✔ H2H AGF 1 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (AGF 1/5, Randers FC 2/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de AGF à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Randers FC à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de AGF à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Randers FC à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de AGF à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Randers FC à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de AGF à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Randers FC à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de AGF à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Randers FC à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de AGF à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Randers FC à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de AGF à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Randers FC à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19713825",
+ "summary": "2026-12-05 17:00 · Superliga · AGF – Randers FC (fixture SportMonks 19713825)\n  AGF à domicile (5 derniers) : 4V-1N-0D, buts 11-4 (VVVVN)\n  Randers FC à l'extérieur (5 derniers) : 1V-2N-2D, buts 6-6 (NDNDV)\n  10 derniers toutes venues : AGF 5V-3N-2D, buts 17-11 (VVVDVNVNDN) | Randers FC 2V-2N-6D, buts 10-19 (VNDDDNDDDV)\n  H2H 5 derniers (SportMonks head-to-head) : 1V AGF / 0N / 4V Randers FC — 2026-08-30 Randers FC vs AGF 1-2 (score ext de l'équipe qui reçoit) | 2025-12-07 Randers FC vs AGF 2-1 (score ext de l'équipe qui reçoit) | 2025-07-25 AGF vs Randers FC 1-2 (score dom de l'équipe qui reçoit) | 2025-05-11 AGF vs Randers FC 1-3 (score dom de l'équipe qui reçoit) | 2025-04-17 Randers FC vs AGF 1-3 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : AGF 7e (21 pts) | Randers FC 10e (15 pts)\n  Absents clés (SportMonks) : Janni Serra (dom), Daniel Høegh (ext)"
+}

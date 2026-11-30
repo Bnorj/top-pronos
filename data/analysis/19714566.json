@@ -1,0 +1,471 @@
+{
+ "fixtureId": 19714566,
+ "date": "2026-12-05",
+ "time": "16:30",
+ "league": "Eredivisie",
+ "leagueId": 72,
+ "home": "Willem II",
+ "away": "Feyenoord",
+ "homeId": 669,
+ "awayId": 73,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 0,
+  "D": 2,
+  "L": 3,
+  "GF": 4,
+  "GA": 13,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NDDDN",
+  "matches": [
+   "2026-11-06 dom vs PEC Zwolle 1-1",
+   "2026-10-24 dom vs SC Cambuur 1-6",
+   "2026-09-19 dom vs Fortuna Sittard 0-1",
+   "2026-09-05 dom vs Excelsior 0-3",
+   "2026-08-30 dom vs SC Heerenveen 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 18,
+  "GA": 10,
+  "o15": 5,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "DNVVV",
+  "matches": [
+   "2026-11-08 ext vs SC Heerenveen 3-5",
+   "2026-10-25 ext vs PSV 1-1",
+   "2026-10-17 ext vs Telstar 4-3",
+   "2026-09-13 ext vs PEC Zwolle 7-0",
+   "2026-09-05 ext vs NEC Nijmegen 3-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 0,
+  "D": 3,
+  "L": 7,
+  "GF": 9,
+  "GA": 30,
+  "o15": 9,
+  "o25": 6,
+  "o35": 5,
+  "u25": 4,
+  "u35": 5,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "NDNDDDDDDN",
+  "matches": [
+   "2026-11-27 ext vs FC Groningen 1-1",
+   "2026-11-22 ext vs FC Twente 1-2",
+   "2026-11-06 dom vs PEC Zwolle 1-1",
+   "2026-10-31 ext vs PSV 0-7",
+   "2026-10-24 dom vs SC Cambuur 1-6",
+   "2026-10-17 ext vs Sparta Rotterdam 2-3",
+   "2026-10-11 ext vs FC Utrecht 1-3",
+   "2026-09-19 dom vs Fortuna Sittard 0-1",
+   "2026-09-15 ext vs Ajax 1-5",
+   "2026-09-11 ext vs AZ Alkmaar 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 29,
+  "GA": 15,
+  "o15": 10,
+  "o25": 6,
+  "o35": 6,
+  "u25": 4,
+  "u35": 4,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NDDNNVVVVV",
+  "matches": [
+   "2026-11-29 dom vs Ajax 1-1",
+   "2026-11-21 dom vs Excelsior 2-3",
+   "2026-11-08 ext vs SC Heerenveen 3-5",
+   "2026-10-31 dom vs Fortuna Sittard 1-1",
+   "2026-10-25 ext vs PSV 1-1",
+   "2026-10-17 ext vs Telstar 4-3",
+   "2026-10-10 dom vs AZ Alkmaar 2-0",
+   "2026-09-20 dom vs FC Utrecht 5-0",
+   "2026-09-13 ext vs PEC Zwolle 7-0",
+   "2026-09-05 ext vs NEC Nijmegen 3-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 2,
+  "awayW": 3,
+  "o15": 5,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2025-01-18 Willem II 1–1 Feyenoord",
+   "2024-08-10 Feyenoord 1–1 Willem II",
+   "2022-04-02 Feyenoord 2–0 Willem II",
+   "2021-08-15 Willem II 0–4 Feyenoord",
+   "2021-02-14 Feyenoord 5–0 Willem II"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "73": {
+   "position": 6,
+   "points": 26,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 2,
+    "D": 4,
+    "L": 1,
+    "GF": 15,
+    "GA": 9
+   },
+   "away": {
+    "P": 7,
+    "W": 5,
+    "D": 1,
+    "L": 1,
+    "GF": 24,
+    "GA": 12
+   },
+   "nTeams": 18
+  },
+  "669": {
+   "position": 18,
+   "points": 4,
+   "played": 14,
+   "home": {
+    "P": 6,
+    "W": 0,
+    "D": 2,
+    "L": 4,
+    "GF": 5,
+    "GA": 17
+   },
+   "away": {
+    "P": 8,
+    "W": 0,
+    "D": 2,
+    "L": 6,
+    "GF": 8,
+    "GA": 26
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 28543793,
+   "name": "Jordan Bos",
+   "teamId": 73,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-07-04",
+   "until": "2027-01-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37666627,
+   "name": "Amine Lachkar",
+   "teamId": 669,
+   "category": "injury",
+   "reason": "Groin Injury",
+   "since": "2025-08-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 25490,
+   "name": "Justin Hoogma",
+   "teamId": 669,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-09-04",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 226,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37779286,
+   "name": "Tijme Wessels",
+   "teamId": 73,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-11-02",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 18,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37749193,
+   "name": "Jivayno Zinhagel",
+   "teamId": 73,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-22",
+   "until": null,
+   "lineups": null,
+   "goals": 1,
+   "assists": null,
+   "minutes": 44,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Willem II": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Feyenoord": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Willem II",
+   "P": 6,
+   "W": 0,
+   "D": 2,
+   "L": 4,
+   "GF": 5,
+   "GA": 17
+  },
+  "awayAway": {
+   "team": "Feyenoord",
+   "P": 7,
+   "W": 5,
+   "D": 1,
+   "L": 1,
+   "GF": 24,
+   "GA": 12
+  },
+  "h2hList": [
+   {
+    "date": "18/1/25",
+    "match": "Willem II 1–1 Feyenoord"
+   },
+   {
+    "date": "10/8/24",
+    "match": "Feyenoord 1–1 Willem II"
+   },
+   {
+    "date": "2/4/22",
+    "match": "Feyenoord 2–0 Willem II"
+   },
+   {
+    "date": "15/8/21",
+    "match": "Willem II 0–4 Feyenoord"
+   },
+   {
+    "date": "14/2/21",
+    "match": "Feyenoord 5–0 Willem II"
+   },
+   {
+    "date": "4/10/20",
+    "match": "Willem II 1–4 Feyenoord"
+   }
+  ],
+  "recent": {
+   "Willem II": [
+    {
+     "res": "D",
+     "date": "27/11/26",
+     "match": "Groningen 1–1 Willem II"
+    },
+    {
+     "res": "L",
+     "date": "22/11/26",
+     "match": "Twente 2–1 Willem II"
+    },
+    {
+     "res": "D",
+     "date": "6/11/26",
+     "match": "Willem II 1–1 PEC Zwolle"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "PSV Eindhoven 7–0 Willem II"
+    },
+    {
+     "res": "L",
+     "date": "24/10/26",
+     "match": "Willem II 1–6 Cambuur"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Willem II": 8
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Willem II seulement 0/5 victoires à domicile (NDDDN)",
+    "✘ Feyenoord a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Willem II (0V-2N-3D)",
+    "✘ saison à domicile (football-stats) seulement 0V-2N-4D",
+    "✘ Willem II 18e, moins bien classé que Feyenoord (6e)",
+    "✔ aucun absent clé chez Willem II"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Feyenoord seulement 3/5 victoires à l'extérieur (DNVVV)",
+    "✔ Willem II 0/5 victoires à domicile",
+    "✔ H2H 3V-2N-0D pour Feyenoord",
+    "✔ saison à l'extérieur (football-stats) 5V-1N-1D",
+    "✔ Feyenoord 6e contre 18e",
+    "✔ aucun absent clé chez Feyenoord"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Willem II 3 défaites sur 5 à domicile (NDDDN)",
+    "✘ Feyenoord 3/5 victoires à l'extérieur",
+    "✘ H2H Feyenoord 3 victoires sur 5",
+    "✘ saison à domicile (football-stats) 4 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Feyenoord 1 défaite(s) sur 5 à l'extérieur (DNVVV)",
+    "✔ Willem II 0/5 victoires à domicile",
+    "✔ H2H Willem II 0 victoire(s) sur 5",
+    "✔ saison à l'extérieur (football-stats) 1 défaite(s)/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Willem II 2/5, Feyenoord 1/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Willem II à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Feyenoord à l'extérieur",
+    "✔ H2H 5/5",
+    "✔ moyenne saison dom/ext (football-stats) 4.40 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Willem II à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Feyenoord à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 4.40 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Willem II à domicile",
+    "✔ +3,5 buts : 4/5 matchs de Feyenoord à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 4.40 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Willem II à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Feyenoord à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 4.40 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Willem II à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de Feyenoord à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 4.40 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Willem II à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Feyenoord à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Willem II à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Feyenoord à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "willem-ii-feyenoord-2026-12-05",
+ "summary": "2026-12-05 16:30 · Eredivisie · Willem II – Feyenoord (fixture SportMonks 19714566)\n  Willem II à domicile (5 derniers) : 0V-2N-3D, buts 4-13 (NDDDN)\n  Feyenoord à l'extérieur (5 derniers) : 3V-1N-1D, buts 18-10 (DNVVV)\n  10 derniers toutes venues : Willem II 0V-3N-7D, buts 9-30 (NDNDDDDDDN) | Feyenoord 5V-3N-2D, buts 29-15 (NDDNNVVVVV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 0V Willem II / 2N / 3V Feyenoord — 2025-01-18 Willem II 1–1 Feyenoord | 2024-08-10 Feyenoord 1–1 Willem II | 2022-04-02 Feyenoord 2–0 Willem II | 2021-08-15 Willem II 0–4 Feyenoord | 2021-02-14 Feyenoord 5–0 Willem II\n  Saison (football-stats) : Willem II dom 0V-2N-4D 5-17 | Feyenoord ext 5V-1N-1D 24-12\n  Classement SportMonks : Willem II 18e (4 pts) | Feyenoord 6e (26 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Willem II 8"
+}

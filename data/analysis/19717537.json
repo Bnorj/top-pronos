@@ -1,0 +1,483 @@
+{
+ "fixtureId": 19717537,
+ "date": "2026-12-04",
+ "time": "20:00",
+ "league": "Ligue 2",
+ "leagueId": 304,
+ "home": "Clermont",
+ "away": "Metz",
+ "homeId": 6898,
+ "awayId": 3513,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 3,
+  "GA": 5,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VDDNN",
+  "matches": [
+   "2026-11-07 dom vs Rodez 1-0",
+   "2026-10-23 dom vs Guingamp 0-2",
+   "2026-10-10 dom vs Red Star 2-3",
+   "2026-09-11 dom vs Boulogne 0-0",
+   "2026-08-28 dom vs Sochaux 0-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 7,
+  "GA": 9,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VNDDN",
+  "matches": [
+   "2026-11-06 ext vs Montpellier 3-2",
+   "2026-10-23 ext vs Dunkerque 1-1",
+   "2026-10-12 ext vs Dijon 2-4",
+   "2026-09-14 ext vs Red Star 0-1",
+   "2026-08-29 ext vs Annecy 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 6,
+  "L": 3,
+  "GF": 11,
+  "GA": 15,
+  "o15": 7,
+  "o25": 3,
+  "o35": 3,
+  "u25": 7,
+  "u35": 7,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DVNDNDNNNN",
+  "matches": [
+   "2026-11-20 ext vs Annecy 2-4",
+   "2026-11-07 dom vs Rodez 1-0",
+   "2026-10-30 ext vs Nantes 1-1",
+   "2026-10-23 dom vs Guingamp 0-2",
+   "2026-10-16 ext vs Laval 3-3",
+   "2026-10-10 dom vs Red Star 2-3",
+   "2026-09-18 ext vs Grenoble Foot 38 1-1",
+   "2026-09-11 dom vs Boulogne 0-0",
+   "2026-09-04 ext vs Dunkerque 1-1",
+   "2026-08-28 dom vs Sochaux 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 3,
+  "L": 3,
+  "GF": 19,
+  "GA": 18,
+  "o15": 9,
+  "o25": 7,
+  "o35": 6,
+  "u25": 3,
+  "u35": 4,
+  "btts": 9,
+  "bttsNo": 1,
+  "seq": "VVDNVDNDVN",
+  "matches": [
+   "2026-11-20 dom vs Boulogne 2-1",
+   "2026-11-06 ext vs Montpellier 3-2",
+   "2026-10-30 dom vs Pau 1-3",
+   "2026-10-23 ext vs Dunkerque 1-1",
+   "2026-10-17 dom vs Sochaux 3-2",
+   "2026-10-12 ext vs Dijon 2-4",
+   "2026-09-19 dom vs Saint-Étienne 2-2",
+   "2026-09-14 ext vs Red Star 0-1",
+   "2026-09-05 dom vs Rodez 4-1",
+   "2026-08-29 ext vs Annecy 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 2,
+  "awayW": 3,
+  "o15": 3,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2025-02-08 Metz 3–1 Clermont Foot",
+   "2024-11-22 Clermont Foot 1–1 Metz",
+   "2024-03-10 Metz 1–0 Clermont Foot",
+   "2024-01-05 Metz 1–1 Clermont Foot",
+   "2023-08-27 Clermont Foot 0–1 Metz"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "3513": {
+   "position": 5,
+   "points": 20,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 2,
+    "L": 1,
+    "GF": 15,
+    "GA": 11
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 3,
+    "L": 2,
+    "GF": 7,
+    "GA": 9
+   },
+   "nTeams": 18
+  },
+  "6898": {
+   "position": 16,
+   "points": 11,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 1,
+    "D": 4,
+    "L": 2,
+    "GF": 4,
+    "GA": 6
+   },
+   "away": {
+    "P": 6,
+    "W": 0,
+    "D": 4,
+    "L": 2,
+    "GF": 9,
+    "GA": 13
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37680070,
+   "name": "Joseph Mangondo",
+   "teamId": 3513,
+   "category": "injury",
+   "reason": "Knee Problems",
+   "since": "2025-07-15",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37663313,
+   "name": "Abdellah Baallal",
+   "teamId": 6898,
+   "category": "injury",
+   "reason": "Knock",
+   "since": "2026-08-22",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 180,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 4679,
+   "name": "Nampalys Mendy",
+   "teamId": 3513,
+   "category": "injury",
+   "reason": "Tendon Rupture",
+   "since": "2026-10-09",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 133,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 38210264,
+   "name": "Jahyann Pandore",
+   "teamId": 3513,
+   "category": "suspended",
+   "reason": "Red Card Suspension",
+   "since": "2026-11-21",
+   "until": "2026-12-13",
+   "lineups": 6,
+   "goals": null,
+   "assists": null,
+   "minutes": 542,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Clermont": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Metz": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Clermont Foot",
+   "P": 7,
+   "W": 1,
+   "D": 4,
+   "L": 2,
+   "GF": 4,
+   "GA": 6
+  },
+  "awayAway": {
+   "team": "Metz",
+   "P": 6,
+   "W": 1,
+   "D": 3,
+   "L": 2,
+   "GF": 7,
+   "GA": 9
+  },
+  "h2hList": [
+   {
+    "date": "8/2/25",
+    "match": "Metz 3–1 Clermont Foot"
+   },
+   {
+    "date": "22/11/24",
+    "match": "Clermont Foot 1–1 Metz"
+   },
+   {
+    "date": "10/3/24",
+    "match": "Metz 1–0 Clermont Foot"
+   },
+   {
+    "date": "5/1/24",
+    "match": "Metz 1–1 Clermont Foot"
+   },
+   {
+    "date": "27/8/23",
+    "match": "Clermont Foot 0–1 Metz"
+   },
+   {
+    "date": "17/4/22",
+    "match": "Metz 1–1 Clermont Foot"
+   }
+  ],
+  "recent": {
+   "Clermont Foot": [
+    {
+     "res": "L",
+     "date": "20/11/26",
+     "match": "Annecy 4–2 Clermont Foot"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "Clermont Foot 1–0 Rodez"
+    },
+    {
+     "res": "D",
+     "date": "30/10/26",
+     "match": "Nantes 1–1 Clermont Foot"
+    },
+    {
+     "res": "L",
+     "date": "23/10/26",
+     "match": "Clermont Foot 0–2 Guingamp"
+    },
+    {
+     "res": "D",
+     "date": "16/10/26",
+     "match": "Laval 3–3 Clermont Foot"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Clermont Foot": 14
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Clermont Foot 63",
+   "home": {
+    "seq": "DDLLW",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "DDDDL",
+    "ppg": 0.67
+   },
+   "pos": "16 /18"
+  },
+  "away": {
+   "team": "FC Metz",
+   "home": {
+    "seq": "WDWLW",
+    "ppg": 2.0
+   },
+   "away": {
+    "seq": "DLLDW",
+    "ppg": 1.0
+   },
+   "pos": "6 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Clermont seulement 1/5 victoires à domicile (VDDNN)",
+    "✔ Metz 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Clermont (0V-2N-3D)",
+    "✘ saison à domicile (football-stats) seulement 1V-4N-2D",
+    "✘ Clermont 16e, moins bien classé que Metz (5e)",
+    "✔ aucun absent clé chez Clermont"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Metz seulement 1/5 victoires à l'extérieur (VNDDN)",
+    "✔ Clermont 1/5 victoires à domicile",
+    "✔ H2H 3V-2N-0D pour Metz",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-3N-2D",
+    "✔ Metz 5e contre 16e",
+    "✔ aucun absent clé chez Metz"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Clermont 2 défaites sur 5 à domicile (VDDNN)",
+    "✔ Metz 1/5 victoires à l'extérieur",
+    "✘ H2H Metz 3 victoires sur 5",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Metz 2 défaites sur 5 à l'extérieur (VNDDN)",
+    "✔ Clermont 1/5 victoires à domicile",
+    "✔ H2H Clermont 0 victoire(s) sur 5",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Clermont 2/5, Metz 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 2/5 matchs de Clermont à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Metz à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.05 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 1/5 matchs de Clermont à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Metz à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.05 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Clermont à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Metz à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.05 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -2,5 buts : 4/5 matchs de Clermont à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Metz à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.05 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Clermont à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Metz à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.05 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Clermont à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Metz à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Clermont à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Metz à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "clermont-foot-metz-2026-12-04",
+ "summary": "2026-12-04 20:00 · Ligue 2 · Clermont – Metz (fixture SportMonks 19717537)\n  Clermont à domicile (5 derniers) : 1V-2N-2D, buts 3-5 (VDDNN)\n  Metz à l'extérieur (5 derniers) : 1V-2N-2D, buts 7-9 (VNDDN)\n  10 derniers toutes venues : Clermont 1V-6N-3D, buts 11-15 (DVNDNDNNNN) | Metz 4V-3N-3D, buts 19-18 (VVDNVDNDVN)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 0V Clermont / 2N / 3V Metz — 2025-02-08 Metz 3–1 Clermont Foot | 2024-11-22 Clermont Foot 1–1 Metz | 2024-03-10 Metz 1–0 Clermont Foot | 2024-01-05 Metz 1–1 Clermont Foot | 2023-08-27 Clermont Foot 0–1 Metz\n  Saison (football-stats) : Clermont dom 1V-4N-2D 4-6 | Metz ext 1V-3N-2D 7-9\n  Classement SportMonks : Clermont 16e (11 pts) | Metz 5e (20 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Clermont Foot 14\n  footystats : Clermont Foot 63 dom DDLLW (PPG 1.0) | FC Metz ext DLLDW (PPG 1.0)"
+}

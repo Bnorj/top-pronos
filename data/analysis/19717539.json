@@ -1,0 +1,471 @@
+{
+ "fixtureId": 19717539,
+ "date": "2026-12-04",
+ "time": "20:00",
+ "league": "Ligue 2",
+ "leagueId": 304,
+ "home": "Annecy",
+ "away": "Laval",
+ "homeId": 1447,
+ "awayId": 1112,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 7,
+  "GA": 10,
+  "o15": 5,
+  "o25": 4,
+  "o35": 1,
+  "u25": 1,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VDDDN",
+  "matches": [
+   "2026-11-20 dom vs Clermont 4-2",
+   "2026-10-31 dom vs Montpellier 0-3",
+   "2026-10-16 dom vs Nancy 1-2",
+   "2026-09-18 dom vs Dijon 1-2",
+   "2026-08-29 dom vs Metz 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 1,
+  "L": 4,
+  "GF": 5,
+  "GA": 10,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDDDN",
+  "matches": [
+   "2026-11-07 ext vs Saint-Étienne 0-2",
+   "2026-10-23 ext vs Nancy 0-1",
+   "2026-10-09 ext vs Pau 2-3",
+   "2026-09-11 ext vs Dijon 2-3",
+   "2026-08-22 ext vs Metz 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 1,
+  "L": 5,
+  "GF": 14,
+  "GA": 17,
+  "o15": 9,
+  "o25": 8,
+  "o35": 2,
+  "u25": 2,
+  "u35": 8,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VDDVDVDDVN",
+  "matches": [
+   "2026-11-20 dom vs Clermont 4-2",
+   "2026-11-06 ext vs Boulogne 0-3",
+   "2026-10-31 dom vs Montpellier 0-3",
+   "2026-10-23 ext vs Sochaux 3-1",
+   "2026-10-16 dom vs Nancy 1-2",
+   "2026-10-09 ext vs Dunkerque 1-0",
+   "2026-09-18 dom vs Dijon 1-2",
+   "2026-09-12 ext vs Guingamp 1-2",
+   "2026-09-04 ext vs Grenoble Foot 38 2-1",
+   "2026-08-29 dom vs Metz 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 11,
+  "GA": 18,
+  "o15": 7,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDVDNDNDDD",
+  "matches": [
+   "2026-11-21 dom vs Montpellier 1-0",
+   "2026-11-07 ext vs Saint-Étienne 0-2",
+   "2026-10-30 dom vs Boulogne 1-0",
+   "2026-10-23 ext vs Nancy 0-1",
+   "2026-10-16 dom vs Clermont 3-3",
+   "2026-10-09 ext vs Pau 2-3",
+   "2026-09-18 dom vs Sochaux 1-1",
+   "2026-09-11 ext vs Dijon 2-3",
+   "2026-09-04 dom vs Red Star 1-2",
+   "2026-08-28 dom vs Grenoble Foot 38 0-3"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 2,
+  "awayW": 0,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-02-13 Laval vs Annecy 2-2 (score ext de l'équipe qui reçoit)",
+   "2025-10-03 Annecy vs Laval 0-0 (score dom de l'équipe qui reçoit)",
+   "2025-02-07 Laval vs Annecy 1-0 (score ext de l'équipe qui reçoit)",
+   "2024-10-25 Annecy vs Laval 2-0 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "1447": {
+   "position": 8,
+   "points": 19,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 9,
+    "GA": 10
+   },
+   "away": {
+    "P": 7,
+    "W": 4,
+    "D": 0,
+    "L": 3,
+    "GF": 9,
+    "GA": 10
+   },
+   "nTeams": 18
+  },
+  "1112": {
+   "position": 15,
+   "points": 12,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 2,
+    "L": 2,
+    "GF": 9,
+    "GA": 10
+   },
+   "away": {
+    "P": 6,
+    "W": 0,
+    "D": 1,
+    "L": 5,
+    "GF": 6,
+    "GA": 13
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 100618,
+   "name": "François Lajugie",
+   "teamId": 1447,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-08-15",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 97,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 4598702,
+   "name": "Hermann Esmel",
+   "teamId": 1112,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-08-13",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 433180,
+   "name": "Corentin Fatou",
+   "teamId": 1112,
+   "category": "injury",
+   "reason": "Pelvic Injury",
+   "since": "2026-09-19",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": 1,
+   "minutes": 34,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 38212512,
+   "name": "Yanis Court",
+   "teamId": 1112,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-10-06",
+   "until": "2027-01-31",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 80,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Annecy": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Laval": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Annecy",
+   "P": 6,
+   "W": 2,
+   "D": 1,
+   "L": 3,
+   "GF": 9,
+   "GA": 10
+  },
+  "awayAway": {
+   "team": "Laval",
+   "P": 6,
+   "W": 0,
+   "D": 1,
+   "L": 5,
+   "GF": 6,
+   "GA": 13
+  },
+  "h2hList": [
+   {
+    "date": "13/2/26",
+    "match": "Laval 2–2 Annecy"
+   },
+   {
+    "date": "3/10/25",
+    "match": "Annecy 0–0 Laval"
+   },
+   {
+    "date": "7/2/25",
+    "match": "Laval 0–1 Annecy"
+   },
+   {
+    "date": "25/10/24",
+    "match": "Annecy 2–0 Laval"
+   },
+   {
+    "date": "13/4/24",
+    "match": "Laval 0–3 Annecy"
+   },
+   {
+    "date": "4/11/23",
+    "match": "Annecy 1–3 Laval"
+   }
+  ],
+  "recent": {
+   "Annecy": [
+    {
+     "res": "W",
+     "date": "20/11/26",
+     "match": "Annecy 4–2 Clermont Foot"
+    },
+    {
+     "res": "L",
+     "date": "6/11/26",
+     "match": "Boulogne 3–0 Annecy"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Annecy 0–3 Montpellier"
+    },
+    {
+     "res": "W",
+     "date": "23/10/26",
+     "match": "Sochaux 1–3 Annecy"
+    },
+    {
+     "res": "L",
+     "date": "16/10/26",
+     "match": "Annecy 1–2 Nancy"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Annecy": 14
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "FC Annecy",
+   "home": {
+    "seq": "DLLLW",
+    "ppg": 1.17
+   },
+   "away": {
+    "seq": "WLWWL",
+    "ppg": 1.71
+   },
+   "pos": "8 /18"
+  },
+  "away": null
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Annecy seulement 1/5 victoires à domicile (VDDDN)",
+    "✔ Laval 0/5 victoires à l'extérieur",
+    "✔ H2H 2V-2N-0D pour Annecy",
+    "✘ saison à domicile (football-stats) seulement 2V-1N-3D",
+    "✔ Annecy 8e contre 15e",
+    "✔ aucun absent clé chez Annecy"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Laval seulement 0/5 victoires à l'extérieur (DDDDN)",
+    "✔ Annecy 1/5 victoires à domicile",
+    "✘ H2H négatif pour Laval (0V-2N-2D)",
+    "✘ saison à l'extérieur (football-stats) seulement 0V-1N-5D",
+    "✘ Laval 15e, moins bien classé que Annecy (8e)",
+    "✔ aucun absent clé chez Laval"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Annecy 3 défaites sur 5 à domicile (VDDDN)",
+    "✔ Laval 0/5 victoires à l'extérieur",
+    "✔ H2H Laval 0 victoire(s) sur 4",
+    "✘ saison à domicile (football-stats) 3 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Laval 4 défaites sur 5 à l'extérieur (DDDDN)",
+    "✔ Annecy 1/5 victoires à domicile",
+    "✔ H2H Annecy 2 victoire(s) sur 4",
+    "✘ saison à l'extérieur (football-stats) 5 défaites/6"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Annecy 1/5 dom, Laval 1/5 ext)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Annecy à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Laval à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Annecy à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Laval à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Annecy à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Laval à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Annecy à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Laval à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Annecy à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Laval à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.17 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Annecy à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Laval à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Annecy à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Laval à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "annecy-laval-2026-12-04",
+ "summary": "2026-12-04 20:00 · Ligue 2 · Annecy – Laval (fixture SportMonks 19717539)\n  Annecy à domicile (5 derniers) : 1V-1N-3D, buts 7-10 (VDDDN)\n  Laval à l'extérieur (5 derniers) : 0V-1N-4D, buts 5-10 (DDDDN)\n  10 derniers toutes venues : Annecy 4V-1N-5D, buts 14-17 (VDDVDVDDVN) | Laval 2V-2N-6D, buts 11-18 (VDVDNDNDDD)\n  H2H 4 derniers (SportMonks head-to-head) : 2V Annecy / 2N / 0V Laval — 2026-02-13 Laval vs Annecy 2-2 (score ext de l'équipe qui reçoit) | 2025-10-03 Annecy vs Laval 0-0 (score dom de l'équipe qui reçoit) | 2025-02-07 Laval vs Annecy 1-0 (score ext de l'équipe qui reçoit) | 2024-10-25 Annecy vs Laval 2-0 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Annecy dom 2V-1N-3D 9-10 | Laval ext 0V-1N-5D 6-13\n  Classement SportMonks : Annecy 8e (19 pts) | Laval 15e (12 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Annecy 14\n  footystats : FC Annecy dom DLLLW (PPG 1.17)"
+}

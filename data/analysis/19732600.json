@@ -1,0 +1,437 @@
+{
+ "fixtureId": 19732600,
+ "date": "2026-12-06",
+ "time": "21:00",
+ "league": "La Liga",
+ "leagueId": 564,
+ "home": "Atlético de Madrid",
+ "away": "Real Betis",
+ "homeId": 7980,
+ "awayId": 485,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 10,
+  "GA": 5,
+  "o15": 4,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DVVVN",
+  "matches": [
+   "2026-11-08 dom vs FC Barcelona 1-2",
+   "2026-10-24 dom vs Deportivo A Coruña 1-0",
+   "2026-09-20 dom vs Real Madrid 2-1",
+   "2026-09-16 dom vs Osasuna 4-0",
+   "2026-08-23 dom vs Villarreal 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 3,
+  "L": 0,
+  "GF": 6,
+  "GA": 3,
+  "o15": 4,
+  "o25": 1,
+  "o35": 0,
+  "u25": 4,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NVNNV",
+  "matches": [
+   "2026-11-21 ext vs Sevilla 1-1",
+   "2026-11-08 ext vs Elche 2-0",
+   "2026-10-25 ext vs Celta de Vigo 0-0",
+   "2026-09-20 ext vs Deportivo A Coruña 1-1",
+   "2026-09-14 ext vs Villarreal 2-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 9,
+  "D": 0,
+  "L": 1,
+  "GF": 22,
+  "GA": 6,
+  "o15": 8,
+  "o25": 7,
+  "o35": 2,
+  "u25": 3,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VVDVVVVVVV",
+  "matches": [
+   "2026-11-28 ext vs Elche 3-2",
+   "2026-11-22 ext vs Getafe 3-0",
+   "2026-11-08 dom vs FC Barcelona 1-2",
+   "2026-10-31 ext vs Levante 2-0",
+   "2026-10-24 dom vs Deportivo A Coruña 1-0",
+   "2026-10-17 ext vs Espanyol 1-0",
+   "2026-10-10 ext vs Deportivo Alavés 2-1",
+   "2026-09-20 dom vs Real Madrid 2-1",
+   "2026-09-16 dom vs Osasuna 4-0",
+   "2026-09-13 ext vs Real Sociedad 3-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 16,
+  "GA": 12,
+  "o15": 7,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DNVVNDVNVV",
+  "matches": [
+   "2026-11-28 dom vs Rayo Vallecano 0-1",
+   "2026-11-21 ext vs Sevilla 1-1",
+   "2026-11-08 ext vs Elche 2-0",
+   "2026-10-31 dom vs Málaga 2-1",
+   "2026-10-25 ext vs Celta de Vigo 0-0",
+   "2026-10-17 dom vs FC Barcelona 2-5",
+   "2026-10-11 dom vs Osasuna 5-2",
+   "2026-09-20 ext vs Deportivo A Coruña 1-1",
+   "2026-09-17 dom vs Getafe 1-0",
+   "2026-09-14 ext vs Villarreal 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 2,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 3,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-02-08 Atlético Madrid vs Real Betis 0-1 (score dom de l'équipe qui reçoit)",
+   "2025-10-27 Real Betis vs Atlético Madrid 2-0 (score ext de l'équipe qui reçoit)",
+   "2025-05-18 Atlético Madrid vs Real Betis 4-1 (score dom de l'équipe qui reçoit)",
+   "2024-10-27 Real Betis vs Atlético Madrid 0-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "7980": {
+   "position": 2,
+   "points": 34,
+   "played": 14,
+   "home": {
+    "P": 6,
+    "W": 4,
+    "D": 1,
+    "L": 1,
+    "GF": 12,
+    "GA": 5
+   },
+   "away": {
+    "P": 8,
+    "W": 7,
+    "D": 0,
+    "L": 1,
+    "GF": 17,
+    "GA": 7
+   },
+   "nTeams": 20
+  },
+  "485": {
+   "position": 4,
+   "points": 27,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 5,
+    "D": 0,
+    "L": 2,
+    "GF": 12,
+    "GA": 9
+   },
+   "away": {
+    "P": 7,
+    "W": 3,
+    "D": 3,
+    "L": 1,
+    "GF": 9,
+    "GA": 8
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 5321,
+   "name": "Ademola Lookman",
+   "teamId": 7980,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-11-15",
+   "until": null,
+   "lineups": 9,
+   "goals": 1,
+   "assists": null,
+   "minutes": 610,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 14 matchs)"
+  }
+ ],
+ "congestion": {
+  "Atlético de Madrid": {
+   "prev": "2026-12-02",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Real Betis": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Atlético Madrid",
+   "P": 6,
+   "W": 4,
+   "D": 1,
+   "L": 1,
+   "GF": 12,
+   "GA": 5
+  },
+  "awayAway": {
+   "team": "Real Betis",
+   "P": 7,
+   "W": 3,
+   "D": 3,
+   "L": 1,
+   "GF": 9,
+   "GA": 8
+  },
+  "h2hList": [
+   {
+    "date": "8/2/26",
+    "match": "Atlético Madrid 0–1 Real Betis"
+   },
+   {
+    "date": "5/2/26",
+    "match": "Real Betis 0–5 Atlético Madrid"
+   },
+   {
+    "date": "27/10/25",
+    "match": "Real Betis 0–2 Atlético Madrid"
+   },
+   {
+    "date": "18/5/25",
+    "match": "Atlético Madrid 4–1 Real Betis"
+   },
+   {
+    "date": "27/10/24",
+    "match": "Real Betis 1–0 Atlético Madrid"
+   },
+   {
+    "date": "3/3/24",
+    "match": "Atlético Madrid 2–1 Real Betis"
+   }
+  ],
+  "recent": {
+   "Atlético Madrid": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Elche 2–3 Atlético Madrid"
+    },
+    {
+     "res": "W",
+     "date": "25/11/26",
+     "match": "Atlético Madrid 2–0 Viking"
+    },
+    {
+     "res": "W",
+     "date": "22/11/26",
+     "match": "Getafe 0–3 Atlético Madrid"
+    },
+    {
+     "res": "L",
+     "date": "8/11/26",
+     "match": "Atlético Madrid 1–2 Barcelona"
+    },
+    {
+     "res": "L",
+     "date": "3/11/26",
+     "match": "Atlético Madrid 0–2 Bayern München"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Atlético Madrid": 8
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Club Atlético de Madrid",
+   "home": {
+    "seq": "DWWWL",
+    "ppg": 2.17
+   },
+   "away": {
+    "seq": "WWWWW",
+    "ppg": 2.63
+   },
+   "pos": "2 /20"
+  },
+  "away": {
+   "team": "Real Betis Balompié",
+   "home": {
+    "seq": "WWLWL",
+    "ppg": 2.14
+   },
+   "away": {
+    "seq": "WDDWD",
+    "ppg": 1.71
+   },
+   "pos": "4 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Atlético de Madrid seulement 3/5 victoires à domicile (DVVVN)",
+    "✘ Real Betis a gagné 2/5 à l'extérieur",
+    "✔ H2H 2V-0N-2D pour Atlético de Madrid",
+    "✔ saison à domicile (football-stats) 4V-1N-1D",
+    "✔ Atlético de Madrid 2e contre 4e",
+    "✘ absent(s) clé(s) chez Atlético de Madrid : Ademola Lookman (titulaire régulier (9 titularisations / 14 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Real Betis seulement 2/5 victoires à l'extérieur (NVNNV)",
+    "✘ Atlético de Madrid a gagné 3/5 à domicile",
+    "✔ H2H 2V-0N-2D pour Real Betis",
+    "✘ saison à l'extérieur (football-stats) seulement 3V-3N-1D",
+    "✘ Real Betis 4e, moins bien classé que Atlético de Madrid (2e)",
+    "✔ aucun absent clé chez Real Betis"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Atlético de Madrid 1 défaite(s) sur 5 à domicile (DVVVN)",
+    "✔ Real Betis 2/5 victoires à l'extérieur",
+    "✔ H2H Real Betis 2 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Real Betis 0 défaite(s) sur 5 à l'extérieur (NVNNV)",
+    "✘ Atlético de Madrid 3/5 victoires à domicile",
+    "✔ H2H Atlético de Madrid 2 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 1 défaite(s)/7"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Atlético de Madrid 1/5, Real Betis 3/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Atlético de Madrid à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Real Betis à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Atlético de Madrid à domicile",
+    "✘ +2,5 buts : seulement 1/5 matchs de Real Betis à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Atlético de Madrid à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Real Betis à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Atlético de Madrid à domicile",
+    "✔ -2,5 buts : 4/5 matchs de Real Betis à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Atlético de Madrid à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Real Betis à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Atlético de Madrid à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Real Betis à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Atlético de Madrid à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Real Betis à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "atletico-madrid-real-betis-2026-12-06",
+ "summary": "2026-12-06 21:00 · La Liga · Atlético de Madrid – Real Betis (fixture SportMonks 19732600)\n  Atlético de Madrid à domicile (5 derniers) : 3V-1N-1D, buts 10-5 (DVVVN)\n  Real Betis à l'extérieur (5 derniers) : 2V-3N-0D, buts 6-3 (NVNNV)\n  10 derniers toutes venues : Atlético de Madrid 9V-0N-1D, buts 22-6 (VVDVVVVVVV) | Real Betis 5V-3N-2D, buts 16-12 (DNVVNDVNVV)\n  H2H 4 derniers (SportMonks head-to-head) : 2V Atlético de Madrid / 0N / 2V Real Betis — 2026-02-08 Atlético Madrid vs Real Betis 0-1 (score dom de l'équipe qui reçoit) | 2025-10-27 Real Betis vs Atlético Madrid 2-0 (score ext de l'équipe qui reçoit) | 2025-05-18 Atlético Madrid vs Real Betis 4-1 (score dom de l'équipe qui reçoit) | 2024-10-27 Real Betis vs Atlético Madrid 0-1 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Atlético de Madrid dom 4V-1N-1D 12-5 | Real Betis ext 3V-3N-1D 9-8\n  Classement SportMonks : Atlético de Madrid 2e (34 pts) | Real Betis 4e (27 pts)\n  Absents clés (SportMonks) : Ademola Lookman (dom)\n  Repos (jours depuis le dernier match, football-stats) : Atlético Madrid 8\n  footystats : Club Atlético de Madrid dom DWWWL (PPG 2.17) | Real Betis Balompié ext WDDWD (PPG 1.71)"
+}

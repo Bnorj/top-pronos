@@ -1,0 +1,419 @@
+{
+ "fixtureId": 19715521,
+ "date": "2026-12-06",
+ "time": "15:00",
+ "league": "Ligue 1",
+ "leagueId": 301,
+ "home": "Troyes",
+ "away": "Olympique Lyonnais",
+ "homeId": 7047,
+ "awayId": 79,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 8,
+  "GA": 12,
+  "o15": 5,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVDDD",
+  "matches": [
+   "2026-11-20 dom vs Le Havre 3-1",
+   "2026-10-31 dom vs Le Mans 2-0",
+   "2026-10-17 dom vs Lens 1-3",
+   "2026-10-11 dom vs Olympique Marseille 0-2",
+   "2026-09-06 dom vs Strasbourg 2-6"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 2,
+  "GA": 6,
+  "o15": 3,
+  "o25": 1,
+  "o35": 0,
+  "u25": 4,
+  "u35": 5,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VDDDN",
+  "matches": [
+   "2026-11-21 ext vs LOSC Lille 1-0",
+   "2026-11-08 ext vs Brest 0-2",
+   "2026-10-26 ext vs Paris Saint Germain 0-2",
+   "2026-10-09 ext vs Lens 1-2",
+   "2026-09-12 ext vs Paris 0-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 1,
+  "L": 7,
+  "GF": 9,
+  "GA": 21,
+  "o15": 8,
+  "o25": 4,
+  "o35": 4,
+  "u25": 6,
+  "u35": 6,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DVDVNDDDDD",
+  "matches": [
+   "2026-11-28 ext vs Nice 1-4",
+   "2026-11-20 dom vs Le Havre 3-1",
+   "2026-11-07 ext vs Paris Saint Germain 0-1",
+   "2026-10-31 dom vs Le Mans 2-0",
+   "2026-10-25 ext vs Toulouse 0-0",
+   "2026-10-17 dom vs Lens 1-3",
+   "2026-10-11 dom vs Olympique Marseille 0-2",
+   "2026-09-19 ext vs Angers SCO 0-2",
+   "2026-09-13 ext vs LOSC Lille 0-2",
+   "2026-09-06 dom vs Strasbourg 2-6"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 1,
+  "L": 4,
+  "GF": 14,
+  "GA": 11,
+  "o15": 8,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DVDVDVDVNV",
+  "matches": [
+   "2026-11-29 dom vs Monaco 1-3",
+   "2026-11-21 ext vs LOSC Lille 1-0",
+   "2026-11-08 ext vs Brest 0-2",
+   "2026-11-01 dom vs Angers SCO 2-0",
+   "2026-10-26 ext vs Paris Saint Germain 0-2",
+   "2026-10-18 dom vs Nice 2-1",
+   "2026-10-09 ext vs Lens 1-2",
+   "2026-09-19 dom vs Rennes 4-0",
+   "2026-09-12 ext vs Paris 0-0",
+   "2026-09-04 dom vs Auxerre 3-1"
+  ]
+ },
+ "h2h": {
+  "n": 0,
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "79": {
+   "position": 7,
+   "points": 20,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 4,
+    "D": 1,
+    "L": 1,
+    "GF": 13,
+    "GA": 6
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 4,
+    "GA": 6
+   },
+   "nTeams": 18
+  },
+  "7047": {
+   "position": 15,
+   "points": 11,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 8,
+    "GA": 12
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 1,
+    "L": 4,
+    "GF": 3,
+    "GA": 10
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37688070,
+   "name": "Mohamed Ouédraogo",
+   "teamId": 79,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-10-08",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 90,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37927909,
+   "name": "Yacouba Kone",
+   "teamId": 7047,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-09-19",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 29,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 24469162,
+   "name": "Pavel Sulc",
+   "teamId": 79,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-10-21",
+   "until": "2027-02-21",
+   "lineups": 5,
+   "goals": 1,
+   "assists": 3,
+   "minutes": 417,
+   "key": true,
+   "keyReason": "1 buts + 3 passes déc."
+  },
+  {
+   "playerId": 37316836,
+   "name": "Tyler Morton",
+   "teamId": 79,
+   "category": "injury",
+   "reason": "Pubalgia",
+   "since": "2026-10-30",
+   "until": null,
+   "lineups": 6,
+   "goals": null,
+   "assists": null,
+   "minutes": 533,
+   "key": true,
+   "keyReason": "titulaire régulier (6 titularisations / 12 matchs)"
+  },
+  {
+   "playerId": 23278666,
+   "name": "Paolo Gozzi",
+   "teamId": 7047,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-14",
+   "until": null,
+   "lineups": 4,
+   "goals": null,
+   "assists": null,
+   "minutes": 310,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 62374,
+   "name": "Clinton Mata",
+   "teamId": 79,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-11-19",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 180,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 12790114,
+   "name": "Mads Bidstrup",
+   "teamId": 79,
+   "category": "injury",
+   "reason": "Foot Injury",
+   "since": "2026-11-25",
+   "until": null,
+   "lineups": 9,
+   "goals": 1,
+   "assists": null,
+   "minutes": 731,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 12 matchs)"
+  }
+ ],
+ "congestion": {
+  "Troyes": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Olympique Lyonnais": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "footystats": {
+  "home": {
+   "team": "Espérance Sportive Troyes Aube Champagne",
+   "home": {
+    "seq": "LLLWW",
+    "ppg": 1.17
+   },
+   "away": {
+    "seq": "LLDLL",
+    "ppg": 0.67
+   },
+   "pos": "15 /18"
+  },
+  "away": {
+   "team": "Olympique Lyonnais",
+   "home": {
+    "seq": "WWWWL",
+    "ppg": 2.17
+   },
+   "away": {
+    "seq": "DLLLW",
+    "ppg": 1.17
+   },
+   "pos": "6 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Troyes seulement 2/5 victoires à domicile (VVDDD)",
+    "✔ Olympique Lyonnais 1/5 victoires à l'extérieur",
+    "· H2H : aucun match dans SportMonks",
+    "✘ Troyes 15e, moins bien classé que Olympique Lyonnais (7e)",
+    "✔ aucun absent clé chez Troyes"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Olympique Lyonnais seulement 1/5 victoires à l'extérieur (VDDDN)",
+    "✘ Troyes a gagné 2/5 à domicile",
+    "· H2H : aucun match dans SportMonks",
+    "✔ Olympique Lyonnais 7e contre 15e",
+    "✘ absent(s) clé(s) chez Olympique Lyonnais : Pavel Sulc (1 buts + 3 passes déc.), Tyler Morton (titulaire régulier (6 titularisations / 12 matchs)), Mads Bidstrup (titulaire régulier (9 titularisations / 12 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Troyes 3 défaites sur 5 à domicile (VVDDD)",
+    "✔ Olympique Lyonnais 1/5 victoires à l'extérieur"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Olympique Lyonnais 3 défaites sur 5 à l'extérieur (VDDDN)",
+    "✔ Troyes 2/5 victoires à domicile",
+    "✘ 3 absents clés chez Olympique Lyonnais"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Troyes 0/5 dom, Olympique Lyonnais 1/5 ext)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Troyes à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Olympique Lyonnais à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Troyes à domicile",
+    "✘ +2,5 buts : seulement 1/5 matchs de Olympique Lyonnais à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Troyes à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Olympique Lyonnais à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Troyes à domicile",
+    "✔ -2,5 buts : 4/5 matchs de Olympique Lyonnais à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Troyes à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Olympique Lyonnais à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Troyes à domicile",
+    "✘ les 2 marquent : seulement 1/5 matchs de Olympique Lyonnais à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Troyes à domicile",
+    "✔ les 2 ne marquent pas : 4/5 matchs de Olympique Lyonnais à l'extérieur",
+    "· H2H : 0 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19715521",
+ "summary": "2026-12-06 15:00 · Ligue 1 · Troyes – Olympique Lyonnais (fixture SportMonks 19715521)\n  Troyes à domicile (5 derniers) : 2V-0N-3D, buts 8-12 (VVDDD)\n  Olympique Lyonnais à l'extérieur (5 derniers) : 1V-1N-3D, buts 2-6 (VDDDN)\n  10 derniers toutes venues : Troyes 2V-1N-7D, buts 9-21 (DVDVNDDDDD) | Olympique Lyonnais 5V-1N-4D, buts 14-11 (DVDVDVDVNV)\n  H2H : aucun\n  Classement SportMonks : Troyes 15e (11 pts) | Olympique Lyonnais 7e (20 pts)\n  Absents clés (SportMonks) : Pavel Sulc (ext), Tyler Morton (ext), Mads Bidstrup (ext)\n  footystats : Espérance Sportive Troyes Aube Champagne dom LLLWW (PPG 1.17) | Olympique Lyonnais ext DLLLW (PPG 1.17)"
+}

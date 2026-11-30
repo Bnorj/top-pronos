@@ -1,0 +1,422 @@
+{
+ "fixtureId": 19744950,
+ "date": "2026-12-06",
+ "time": "21:00",
+ "league": "La Liga 2",
+ "leagueId": 567,
+ "home": "Girona",
+ "away": "Real Valladolid",
+ "homeId": 231,
+ "awayId": 361,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 9,
+  "GA": 3,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VDVVN",
+  "matches": [
+   "2026-11-22 dom vs SD Eibar 2-1",
+   "2026-11-08 dom vs Almería 0-1",
+   "2026-10-24 dom vs Celta Fortuna 5-1",
+   "2026-10-18 dom vs FC Andorra 2-0",
+   "2026-10-04 dom vs Mallorca 0-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 7,
+  "GA": 7,
+  "o15": 5,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "NVDNN",
+  "matches": [
+   "2026-11-22 ext vs Celta Fortuna 1-1",
+   "2026-11-08 ext vs Sporting Gijón 2-1",
+   "2026-10-23 ext vs Granada 1-2",
+   "2026-10-04 ext vs Las Palmas 2-2",
+   "2026-09-20 ext vs Ceuta 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 16,
+  "GA": 9,
+  "o15": 7,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DVVDDVVNNV",
+  "matches": [
+   "2026-11-28 ext vs Eldense 2-3",
+   "2026-11-22 dom vs SD Eibar 2-1",
+   "2026-11-14 ext vs Real Oviedo 2-1",
+   "2026-11-08 dom vs Almería 0-1",
+   "2026-10-31 ext vs Real Sociedad II 0-1",
+   "2026-10-24 dom vs Celta Fortuna 5-1",
+   "2026-10-18 dom vs FC Andorra 2-0",
+   "2026-10-12 ext vs Tenerife 1-1",
+   "2026-10-04 dom vs Mallorca 0-0",
+   "2026-09-25 dom vs Albacete 2-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 23,
+  "GA": 15,
+  "o15": 9,
+  "o25": 8,
+  "o35": 6,
+  "u25": 2,
+  "u35": 4,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "VNDVVDDVNV",
+  "matches": [
+   "2026-11-28 dom vs Real Sociedad II 3-1",
+   "2026-11-22 ext vs Celta Fortuna 1-1",
+   "2026-11-14 dom vs Castellón 0-1",
+   "2026-11-08 ext vs Sporting Gijón 2-1",
+   "2026-11-02 dom vs Leganés 4-3",
+   "2026-10-23 ext vs Granada 1-2",
+   "2026-10-18 dom vs Eldense 2-3",
+   "2026-10-12 dom vs Albacete 5-0",
+   "2026-10-04 ext vs Las Palmas 2-2",
+   "2026-09-27 dom vs Córdoba 3-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 3,
+  "D": 1,
+  "awayW": 1,
+  "o15": 3,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2025-05-13 Valladolid 0–1 Girona",
+   "2024-12-20 Girona 3–0 Valladolid",
+   "2023-04-22 Valladolid 1–0 Girona",
+   "2022-09-09 Girona 2–1 Valladolid",
+   "2022-02-12 Valladolid 2–2 Girona"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "231": {
+   "position": 4,
+   "points": 27,
+   "played": 16,
+   "home": {
+    "P": 9,
+    "W": 5,
+    "D": 2,
+    "L": 2,
+    "GF": 18,
+    "GA": 8
+   },
+   "away": {
+    "P": 7,
+    "W": 3,
+    "D": 1,
+    "L": 3,
+    "GF": 10,
+    "GA": 9
+   },
+   "nTeams": 22
+  },
+  "361": {
+   "position": 11,
+   "points": 22,
+   "played": 16,
+   "home": {
+    "P": 8,
+    "W": 5,
+    "D": 0,
+    "L": 3,
+    "GF": 18,
+    "GA": 12
+   },
+   "away": {
+    "P": 8,
+    "W": 1,
+    "D": 4,
+    "L": 3,
+    "GF": 8,
+    "GA": 11
+   },
+   "nTeams": 22
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Girona": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Real Valladolid": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Girona",
+   "P": 9,
+   "W": 5,
+   "D": 2,
+   "L": 2,
+   "GF": 18,
+   "GA": 8
+  },
+  "awayAway": {
+   "team": "Valladolid",
+   "P": 8,
+   "W": 1,
+   "D": 4,
+   "L": 3,
+   "GF": 8,
+   "GA": 11
+  },
+  "h2hList": [
+   {
+    "date": "13/5/25",
+    "match": "Valladolid 0–1 Girona"
+   },
+   {
+    "date": "20/12/24",
+    "match": "Girona 3–0 Valladolid"
+   },
+   {
+    "date": "22/4/23",
+    "match": "Valladolid 1–0 Girona"
+   },
+   {
+    "date": "9/9/22",
+    "match": "Girona 2–1 Valladolid"
+   },
+   {
+    "date": "12/2/22",
+    "match": "Valladolid 2–2 Girona"
+   },
+   {
+    "date": "18/9/21",
+    "match": "Girona 1–0 Valladolid"
+   }
+  ],
+  "recent": {
+   "Girona": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Eldense 3–2 Girona"
+    },
+    {
+     "res": "W",
+     "date": "22/11/26",
+     "match": "Girona 2–1 Eibar"
+    },
+    {
+     "res": "W",
+     "date": "14/11/26",
+     "match": "Oviedo 1–2 Girona"
+    },
+    {
+     "res": "L",
+     "date": "8/11/26",
+     "match": "Girona 0–1 Almería"
+    },
+    {
+     "res": "L",
+     "date": "31/10/26",
+     "match": "Real Sociedad II 1–0 Girona"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Girona": 8
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Girona FC",
+   "home": {
+    "seq": "DWWLW",
+    "ppg": 1.89
+   },
+   "away": {
+    "seq": "WDLWL",
+    "ppg": 1.43
+   },
+   "pos": "4 /22"
+  },
+  "away": {
+   "team": "Real Valladolid Club de Fútbol",
+   "home": {
+    "seq": "WLWLW",
+    "ppg": 1.88
+   },
+   "away": {
+    "seq": "DDLWD",
+    "ppg": 0.88
+   },
+   "pos": "11 /22"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Girona seulement 3/5 victoires à domicile (VDVVN)",
+    "✔ Real Valladolid 1/5 victoires à l'extérieur",
+    "✔ H2H 3V-1N-1D pour Girona",
+    "✔ saison à domicile (football-stats) 5V-2N-2D",
+    "✔ Girona 4e contre 11e",
+    "✔ aucun absent clé chez Girona"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Real Valladolid seulement 1/5 victoires à l'extérieur (NVDNN)",
+    "✘ Girona a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Real Valladolid (1V-1N-3D)",
+    "✘ saison à l'extérieur (football-stats) seulement 1V-4N-3D",
+    "✘ Real Valladolid 11e, moins bien classé que Girona (4e)",
+    "✔ aucun absent clé chez Real Valladolid"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Girona 1 défaite(s) sur 5 à domicile (VDVVN)",
+    "✔ Real Valladolid 1/5 victoires à l'extérieur",
+    "✔ H2H Real Valladolid 1 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/9"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Real Valladolid 1 défaite(s) sur 5 à l'extérieur (NVDNN)",
+    "✘ Girona 3/5 victoires à domicile",
+    "✘ H2H Girona 3 victoires sur 5",
+    "✘ saison à l'extérieur (football-stats) 3 défaites/8"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Girona 1/5, Real Valladolid 3/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Girona à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Real Valladolid à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Girona à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Real Valladolid à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Girona à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Real Valladolid à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Girona à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Real Valladolid à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Girona à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Real Valladolid à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 2.63 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Girona à domicile",
+    "✔ les 2 marquent : 5/5 matchs de Real Valladolid à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Girona à domicile",
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de Real Valladolid à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "girona-valladolid-2026-12-06",
+ "summary": "2026-12-06 21:00 · La Liga 2 · Girona – Real Valladolid (fixture SportMonks 19744950)\n  Girona à domicile (5 derniers) : 3V-1N-1D, buts 9-3 (VDVVN)\n  Real Valladolid à l'extérieur (5 derniers) : 1V-3N-1D, buts 7-7 (NVDNN)\n  10 derniers toutes venues : Girona 5V-2N-3D, buts 16-9 (DVVDDVVNNV) | Real Valladolid 5V-2N-3D, buts 23-15 (VNDVVDDVNV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 3V Girona / 1N / 1V Real Valladolid — 2025-05-13 Valladolid 0–1 Girona | 2024-12-20 Girona 3–0 Valladolid | 2023-04-22 Valladolid 1–0 Girona | 2022-09-09 Girona 2–1 Valladolid | 2022-02-12 Valladolid 2–2 Girona\n  Saison (football-stats) : Girona dom 5V-2N-2D 18-8 | Real Valladolid ext 1V-4N-3D 8-11\n  Classement SportMonks : Girona 4e (27 pts) | Real Valladolid 11e (22 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Girona 8\n  footystats : Girona FC dom DWWLW (PPG 1.89) | Real Valladolid Club de Fútbol ext DDLWD (PPG 0.88)"
+}

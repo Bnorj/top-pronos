@@ -1,0 +1,513 @@
+{
+ "fixtureId": 19714569,
+ "date": "2026-12-06",
+ "time": "12:15",
+ "league": "Eredivisie",
+ "leagueId": 72,
+ "home": "SC Heerenveen",
+ "away": "SC Cambuur",
+ "homeId": 1053,
+ "awayId": 1435,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 12,
+  "GA": 6,
+  "o15": 3,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVVND",
+  "matches": [
+   "2026-11-08 dom vs Feyenoord 5-3",
+   "2026-10-31 dom vs NEC Nijmegen 1-0",
+   "2026-10-16 dom vs Excelsior 4-0",
+   "2026-09-13 dom vs Telstar 0-0",
+   "2026-09-06 dom vs AZ Alkmaar 2-3"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 2,
+  "L": 0,
+  "GF": 13,
+  "GA": 6,
+  "o15": 4,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VVVNN",
+  "matches": [
+   "2026-11-21 ext vs FC Utrecht 3-2",
+   "2026-10-24 ext vs Willem II 6-1",
+   "2026-10-11 ext vs PEC Zwolle 1-0",
+   "2026-09-19 ext vs ADO Den Haag 1-1",
+   "2026-09-06 ext vs Telstar 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 24,
+  "GA": 12,
+  "o15": 8,
+  "o25": 7,
+  "o35": 6,
+  "u25": 3,
+  "u35": 4,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VVVVVVDVND",
+  "matches": [
+   "2026-11-29 ext vs Fortuna Sittard 2-1",
+   "2026-11-21 ext vs FC Groningen 3-1",
+   "2026-11-08 dom vs Feyenoord 5-3",
+   "2026-10-31 dom vs NEC Nijmegen 1-0",
+   "2026-10-24 ext vs ADO Den Haag 3-2",
+   "2026-10-16 dom vs Excelsior 4-0",
+   "2026-10-09 ext vs PSV 0-2",
+   "2026-09-19 ext vs Sparta Rotterdam 4-0",
+   "2026-09-13 dom vs Telstar 0-0",
+   "2026-09-06 dom vs AZ Alkmaar 2-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 4,
+  "L": 1,
+  "GF": 26,
+  "GA": 15,
+  "o15": 9,
+  "o25": 8,
+  "o35": 7,
+  "u25": 2,
+  "u35": 3,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NVDVVNVNVN",
+  "matches": [
+   "2026-11-28 dom vs Sparta Rotterdam 2-2",
+   "2026-11-21 ext vs FC Utrecht 3-2",
+   "2026-11-08 dom vs PSV 2-5",
+   "2026-10-31 dom vs Go Ahead Eagles 4-0",
+   "2026-10-24 ext vs Willem II 6-1",
+   "2026-10-18 dom vs AZ Alkmaar 2-2",
+   "2026-10-11 ext vs PEC Zwolle 1-0",
+   "2026-09-19 ext vs ADO Den Haag 1-1",
+   "2026-09-12 dom vs NEC Nijmegen 3-0",
+   "2026-09-06 ext vs Telstar 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 4,
+  "D": 1,
+  "awayW": 0,
+  "o15": 4,
+  "o25": 4,
+  "o35": 1,
+  "u25": 1,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2023-02-19 Cambuur 1–2 Heerenveen",
+   "2022-11-13 Heerenveen 2–1 Cambuur",
+   "2022-05-01 Heerenveen 3–3 Cambuur",
+   "2021-12-19 Cambuur 1–2 Heerenveen",
+   "2016-01-31 Cambuur 0–1 Heerenveen"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "1053": {
+   "position": 5,
+   "points": 27,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 4,
+    "D": 1,
+    "L": 2,
+    "GF": 13,
+    "GA": 8
+   },
+   "away": {
+    "P": 7,
+    "W": 4,
+    "D": 2,
+    "L": 1,
+    "GF": 16,
+    "GA": 10
+   },
+   "nTeams": 18
+  },
+  "1435": {
+   "position": 8,
+   "points": 19,
+   "played": 14,
+   "home": {
+    "P": 8,
+    "W": 2,
+    "D": 2,
+    "L": 4,
+    "GF": 16,
+    "GA": 22
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 2,
+    "L": 1,
+    "GF": 14,
+    "GA": 9
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37536974,
+   "name": "Jamal Amofa",
+   "teamId": 1435,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-10-12",
+   "until": "2027-10-12",
+   "lineups": 5,
+   "goals": null,
+   "assists": 1,
+   "minutes": 465,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37612540,
+   "name": "Jasper Meijster",
+   "teamId": 1435,
+   "category": "injury",
+   "reason": "Hand Injury",
+   "since": "2026-10-23",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 38220714,
+   "name": "Damian Westerhof",
+   "teamId": 1435,
+   "category": "injury",
+   "reason": "Shoulder Injury",
+   "since": "2026-10-28",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 24818025,
+   "name": "Hristiyan Petrov",
+   "teamId": 1053,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-14",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 93,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37656165,
+   "name": "Skye Vink",
+   "teamId": 1435,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-20",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 262,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37440599,
+   "name": "Jorn Berkhout",
+   "teamId": 1435,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-20",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 108,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "SC Heerenveen": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "SC Cambuur": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Heerenveen",
+   "P": 7,
+   "W": 4,
+   "D": 1,
+   "L": 2,
+   "GF": 13,
+   "GA": 8
+  },
+  "awayAway": {
+   "team": "Cambuur",
+   "P": 6,
+   "W": 3,
+   "D": 2,
+   "L": 1,
+   "GF": 14,
+   "GA": 9
+  },
+  "h2hList": [
+   {
+    "date": "19/2/23",
+    "match": "Cambuur 1–2 Heerenveen"
+   },
+   {
+    "date": "13/11/22",
+    "match": "Heerenveen 2–1 Cambuur"
+   },
+   {
+    "date": "1/5/22",
+    "match": "Heerenveen 3–3 Cambuur"
+   },
+   {
+    "date": "19/12/21",
+    "match": "Cambuur 1–2 Heerenveen"
+   },
+   {
+    "date": "31/1/16",
+    "match": "Cambuur 0–1 Heerenveen"
+   },
+   {
+    "date": "1/11/15",
+    "match": "Heerenveen 2–0 Cambuur"
+   }
+  ],
+  "recent": {
+   "Heerenveen": [
+    {
+     "res": "W",
+     "date": "29/11/26",
+     "match": "Fortuna Sittard 1–2 Heerenveen"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Groningen 1–3 Heerenveen"
+    },
+    {
+     "res": "W",
+     "date": "8/11/26",
+     "match": "Heerenveen 5–3 Feyenoord"
+    },
+    {
+     "res": "W",
+     "date": "31/10/26",
+     "match": "Heerenveen 1–0 NEC Nijmegen"
+    },
+    {
+     "res": "W",
+     "date": "24/10/26",
+     "match": "ADO Den Haag 2–3 Heerenveen"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Heerenveen": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "SC Heerenveen",
+   "home": {
+    "seq": "LDWWW",
+    "ppg": 1.86
+   },
+   "away": {
+    "seq": "WLWWW",
+    "ppg": 2.0
+   },
+   "pos": "5 /18"
+  },
+  "away": {
+   "team": "SC Cambuur Leeuwarden",
+   "home": {
+    "seq": "WDWLD",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "DDWWW",
+    "ppg": 1.83
+   },
+   "pos": "8 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ SC Heerenveen seulement 3/5 victoires à domicile (VVVND)",
+    "✘ SC Cambuur a gagné 3/5 à l'extérieur",
+    "✔ H2H 4V-1N-0D pour SC Heerenveen",
+    "✔ saison à domicile (football-stats) 4V-1N-2D",
+    "✔ SC Heerenveen 5e contre 8e",
+    "✔ aucun absent clé chez SC Heerenveen"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ SC Cambuur seulement 3/5 victoires à l'extérieur (VVVNN)",
+    "✘ SC Heerenveen a gagné 3/5 à domicile",
+    "✘ H2H négatif pour SC Cambuur (0V-1N-4D)",
+    "✔ saison à l'extérieur (football-stats) 3V-2N-1D",
+    "✘ SC Cambuur 8e, moins bien classé que SC Heerenveen (5e)",
+    "✔ aucun absent clé chez SC Cambuur"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ SC Heerenveen 1 défaite(s) sur 5 à domicile (VVVND)",
+    "✘ SC Cambuur 3/5 victoires à l'extérieur",
+    "✔ H2H SC Cambuur 0 victoire(s) sur 5",
+    "✔ saison à domicile (football-stats) 2 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ SC Cambuur 0 défaite(s) sur 5 à l'extérieur (VVVNN)",
+    "✘ SC Heerenveen 3/5 victoires à domicile",
+    "✘ H2H SC Heerenveen 4 victoires sur 5",
+    "✔ saison à l'extérieur (football-stats) 1 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (SC Heerenveen 1/5, SC Cambuur 2/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de SC Heerenveen à domicile",
+    "✔ +1,5 buts : 4/5 matchs de SC Cambuur à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de SC Heerenveen à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de SC Cambuur à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de SC Heerenveen à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de SC Cambuur à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de SC Heerenveen à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de SC Cambuur à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de SC Heerenveen à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de SC Cambuur à l'extérieur",
+    "✔ H2H 4/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.42 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de SC Heerenveen à domicile",
+    "✔ les 2 marquent : 4/5 matchs de SC Cambuur à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de SC Heerenveen à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de SC Cambuur à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "heerenveen-cambuur-2026-12-06",
+ "summary": "2026-12-06 12:15 · Eredivisie · SC Heerenveen – SC Cambuur (fixture SportMonks 19714569)\n  SC Heerenveen à domicile (5 derniers) : 3V-1N-1D, buts 12-6 (VVVND)\n  SC Cambuur à l'extérieur (5 derniers) : 3V-2N-0D, buts 13-6 (VVVNN)\n  10 derniers toutes venues : SC Heerenveen 7V-1N-2D, buts 24-12 (VVVVVVDVND) | SC Cambuur 5V-4N-1D, buts 26-15 (NVDVVNVNVN)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 4V SC Heerenveen / 1N / 0V SC Cambuur — 2023-02-19 Cambuur 1–2 Heerenveen | 2022-11-13 Heerenveen 2–1 Cambuur | 2022-05-01 Heerenveen 3–3 Cambuur | 2021-12-19 Cambuur 1–2 Heerenveen | 2016-01-31 Cambuur 0–1 Heerenveen\n  Saison (football-stats) : SC Heerenveen dom 4V-1N-2D 13-8 | SC Cambuur ext 3V-2N-1D 14-9\n  Classement SportMonks : SC Heerenveen 5e (27 pts) | SC Cambuur 8e (19 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Heerenveen 7\n  footystats : SC Heerenveen dom LDWWW (PPG 1.86) | SC Cambuur Leeuwarden ext DDWWW (PPG 1.83)"
+}

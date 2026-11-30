@@ -1,0 +1,440 @@
+{
+ "fixtureId": 19719185,
+ "date": "2026-12-06",
+ "time": "07:00",
+ "league": "J1 League",
+ "leagueId": 968,
+ "home": "Gamba Osaka",
+ "away": "Yokohama F. Marinos",
+ "homeId": 14754,
+ "awayId": 2756,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 0,
+  "D": 1,
+  "L": 4,
+  "GF": 4,
+  "GA": 9,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DDNDD",
+  "matches": [
+   "2026-11-21 dom vs Fagiano Okayama 0-1",
+   "2026-11-08 dom vs Cerezo Osaka 2-3",
+   "2026-10-24 dom vs Kyoto Sanga 2-2",
+   "2026-09-20 dom vs Vissel Kobe 0-1",
+   "2026-09-12 dom vs FC Tokyo 0-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 4,
+  "L": 0,
+  "GF": 5,
+  "GA": 4,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VNNNN",
+  "matches": [
+   "2026-11-25 ext vs Avispa Fukuoka 2-1",
+   "2026-11-21 ext vs Sanfrecce Hiroshima 2-2",
+   "2026-10-25 ext vs Nagoya Grampus 1-1",
+   "2026-10-17 ext vs JEF United 0-0",
+   "2026-10-10 ext vs Cerezo Osaka 0-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 3,
+  "L": 5,
+  "GF": 10,
+  "GA": 15,
+  "o15": 7,
+  "o25": 5,
+  "o35": 3,
+  "u25": 5,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDDNNVNDDD",
+  "matches": [
+   "2026-11-29 ext vs Kawasaki Frontale 2-1",
+   "2026-11-21 dom vs Fagiano Okayama 0-1",
+   "2026-11-08 dom vs Cerezo Osaka 2-3",
+   "2026-11-01 ext vs Machida Zelvia 0-0",
+   "2026-10-24 dom vs Kyoto Sanga 2-2",
+   "2026-10-21 ext vs Avispa Fukuoka 2-1",
+   "2026-10-17 ext vs Shimizu S-Pulse 2-2",
+   "2026-10-09 ext vs Kashima Antlers 0-2",
+   "2026-09-20 dom vs Vissel Kobe 0-1",
+   "2026-09-12 dom vs FC Tokyo 0-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 7,
+  "L": 0,
+  "GF": 15,
+  "GA": 10,
+  "o15": 8,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "NVNNVNNNNV",
+  "matches": [
+   "2026-11-29 dom vs FC Tokyo 1-1",
+   "2026-11-25 ext vs Avispa Fukuoka 2-1",
+   "2026-11-21 ext vs Sanfrecce Hiroshima 2-2",
+   "2026-11-07 dom vs Fagiano Okayama 1-1",
+   "2026-11-01 dom vs Kawasaki Frontale 4-2",
+   "2026-10-25 ext vs Nagoya Grampus 1-1",
+   "2026-10-21 dom vs Tokyo Verdy 2-2",
+   "2026-10-17 ext vs JEF United 0-0",
+   "2026-10-10 ext vs Cerezo Osaka 0-0",
+   "2026-09-19 dom vs Mito Hollyhock 2-0"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 2,
+  "o15": 4,
+  "o25": 2,
+  "o35": 2,
+  "u25": 2,
+  "u35": 2,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2025-09-23 Gamba Osaka vs Yokohama F. Marinos 3-1 (score dom de l'équipe qui reçoit)",
+   "2025-03-16 Yokohama F. Marinos vs Gamba Osaka 0-2 (score ext de l'équipe qui reçoit)",
+   "2024-07-06 Gamba Osaka vs Yokohama F. Marinos 4-0 (score dom de l'équipe qui reçoit)",
+   "2024-04-10 Yokohama F. Marinos vs Gamba Osaka 0-2 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "2756": {
+   "position": 7,
+   "points": 27,
+   "played": 17,
+   "home": {
+    "P": 8,
+    "W": 3,
+    "D": 4,
+    "L": 1,
+    "GF": 15,
+    "GA": 11
+   },
+   "away": {
+    "P": 9,
+    "W": 3,
+    "D": 5,
+    "L": 1,
+    "GF": 11,
+    "GA": 8
+   },
+   "nTeams": 20
+  },
+  "14754": {
+   "position": 17,
+   "points": 15,
+   "played": 16,
+   "home": {
+    "P": 7,
+    "W": 1,
+    "D": 2,
+    "L": 4,
+    "GF": 8,
+    "GA": 12
+   },
+   "away": {
+    "P": 9,
+    "W": 2,
+    "D": 4,
+    "L": 3,
+    "GF": 10,
+    "GA": 14
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37728454,
+   "name": "Yuya Yokoi",
+   "teamId": 14754,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-02-11",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 35295855,
+   "name": "Riku Handa",
+   "teamId": 14754,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-04-11",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 12790024,
+   "name": "Kanji Okunuki",
+   "teamId": 14754,
+   "category": "injury",
+   "reason": "Toe Injury",
+   "since": "2026-08-08",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37429220,
+   "name": "Asahi Uenaka",
+   "teamId": 14754,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-08-26",
+   "until": null,
+   "lineups": 2,
+   "goals": 1,
+   "assists": null,
+   "minutes": 184,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37700696,
+   "name": "Rui Araki",
+   "teamId": 14754,
+   "category": "injury",
+   "reason": "Elbow Fracture",
+   "since": "2026-10-09",
+   "until": null,
+   "lineups": 3,
+   "goals": null,
+   "assists": null,
+   "minutes": 270,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 26492,
+   "name": "Jordy Croux",
+   "teamId": 2756,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-11-01",
+   "until": null,
+   "lineups": 3,
+   "goals": 1,
+   "assists": null,
+   "minutes": 239,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 10647570,
+   "name": "Welton",
+   "teamId": 14754,
+   "category": "injury",
+   "reason": "Torn Thigh Muscle",
+   "since": "2026-11-01",
+   "until": null,
+   "lineups": 4,
+   "goals": 2,
+   "assists": null,
+   "minutes": 262,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37616338,
+   "name": "Riku Yamane",
+   "teamId": 2756,
+   "category": "injury",
+   "reason": "Knee Medial Ligament Tear",
+   "since": "2026-11-15",
+   "until": null,
+   "lineups": 8,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 761,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37359706,
+   "name": "Eli Adams",
+   "teamId": 14754,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-11-13",
+   "until": null,
+   "lineups": 2,
+   "goals": 1,
+   "assists": null,
+   "minutes": 336,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Gamba Osaka": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Yokohama F. Marinos": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Gamba Osaka seulement 0/5 victoires à domicile (DDNDD)",
+    "✔ Yokohama F. Marinos 1/5 victoires à l'extérieur",
+    "✔ H2H 2V-0N-2D pour Gamba Osaka",
+    "✘ Gamba Osaka 17e, moins bien classé que Yokohama F. Marinos (7e)",
+    "✔ aucun absent clé chez Gamba Osaka"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Yokohama F. Marinos seulement 1/5 victoires à l'extérieur (VNNNN)",
+    "✔ Gamba Osaka 0/5 victoires à domicile",
+    "✔ H2H 2V-0N-2D pour Yokohama F. Marinos",
+    "✔ Yokohama F. Marinos 7e contre 17e",
+    "✔ aucun absent clé chez Yokohama F. Marinos"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Gamba Osaka 4 défaites sur 5 à domicile (DDNDD)",
+    "✔ Yokohama F. Marinos 1/5 victoires à l'extérieur",
+    "✔ H2H Yokohama F. Marinos 2 victoire(s) sur 4"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Yokohama F. Marinos 0 défaite(s) sur 5 à l'extérieur (VNNNN)",
+    "✔ Gamba Osaka 0/5 victoires à domicile",
+    "✔ H2H Gamba Osaka 2 victoire(s) sur 4"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Gamba Osaka 1/5, Yokohama F. Marinos 4/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Gamba Osaka à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Yokohama F. Marinos à l'extérieur",
+    "✔ H2H 4/4"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Gamba Osaka à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Yokohama F. Marinos à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Gamba Osaka à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Yokohama F. Marinos à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Gamba Osaka à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Yokohama F. Marinos à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Gamba Osaka à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Yokohama F. Marinos à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Gamba Osaka à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Yokohama F. Marinos à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Gamba Osaka à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Yokohama F. Marinos à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19719185",
+ "summary": "2026-12-06 07:00 · J1 League · Gamba Osaka – Yokohama F. Marinos (fixture SportMonks 19719185)\n  Gamba Osaka à domicile (5 derniers) : 0V-1N-4D, buts 4-9 (DDNDD)\n  Yokohama F. Marinos à l'extérieur (5 derniers) : 1V-4N-0D, buts 5-4 (VNNNN)\n  10 derniers toutes venues : Gamba Osaka 2V-3N-5D, buts 10-15 (VDDNNVNDDD) | Yokohama F. Marinos 3V-7N-0D, buts 15-10 (NVNNVNNNNV)\n  H2H 4 derniers (SportMonks head-to-head) : 2V Gamba Osaka / 0N / 2V Yokohama F. Marinos — 2025-09-23 Gamba Osaka vs Yokohama F. Marinos 3-1 (score dom de l'équipe qui reçoit) | 2025-03-16 Yokohama F. Marinos vs Gamba Osaka 0-2 (score ext de l'équipe qui reçoit) | 2024-07-06 Gamba Osaka vs Yokohama F. Marinos 4-0 (score dom de l'équipe qui reçoit) | 2024-04-10 Yokohama F. Marinos vs Gamba Osaka 0-2 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Gamba Osaka 17e (15 pts) | Yokohama F. Marinos 7e (27 pts)\n  Absents clés (SportMonks) : aucun"
+}

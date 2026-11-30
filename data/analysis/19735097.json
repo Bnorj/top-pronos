@@ -1,0 +1,542 @@
+{
+ "fixtureId": 19735097,
+ "date": "2026-12-05",
+ "time": "15:30",
+ "league": "Bundesliga",
+ "leagueId": 82,
+ "home": "RB Leipzig",
+ "away": "FSV Mainz 05",
+ "homeId": 277,
+ "awayId": 794,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 5,
+  "D": 0,
+  "L": 0,
+  "GF": 23,
+  "GA": 2,
+  "o15": 5,
+  "o25": 5,
+  "o35": 4,
+  "u25": 0,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VVVVV",
+  "matches": [
+   "2026-11-07 dom vs FC Augsburg 5-2",
+   "2026-10-24 dom vs Elversberg 4-0",
+   "2026-10-10 dom vs Eintracht Frankfurt 6-0",
+   "2026-09-13 dom vs Hamburger SV 5-0",
+   "2026-08-29 dom vs Borussia Mönchengladbach 3-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 12,
+  "GA": 10,
+  "o15": 4,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDVVV",
+  "matches": [
+   "2026-11-22 ext vs FC Augsburg 1-3",
+   "2026-10-30 ext vs Elversberg 1-4",
+   "2026-10-17 ext vs Schalke 04 1-0",
+   "2026-09-19 ext vs Borussia Mönchengladbach 4-3",
+   "2026-09-06 ext vs Hamburger SV 5-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 1,
+  "L": 3,
+  "GF": 31,
+  "GA": 16,
+  "o15": 10,
+  "o25": 8,
+  "o35": 8,
+  "u25": 2,
+  "u35": 2,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NVVVVDVDVD",
+  "matches": [
+   "2026-11-29 ext vs SC Freiburg 2-2",
+   "2026-11-21 ext vs FC Union Berlin 5-1",
+   "2026-11-07 dom vs FC Augsburg 5-2",
+   "2026-10-31 ext vs Schalke 04 2-0",
+   "2026-10-24 dom vs Elversberg 4-0",
+   "2026-10-17 ext vs FC Bayern München 1-6",
+   "2026-10-10 dom vs Eintracht Frankfurt 6-0",
+   "2026-09-20 ext vs Bayer 04 Leverkusen 0-2",
+   "2026-09-13 dom vs Hamburger SV 5-0",
+   "2026-09-05 ext vs Werder Bremen 1-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 0,
+  "L": 6,
+  "GF": 21,
+  "GA": 23,
+  "o15": 9,
+  "o25": 9,
+  "o35": 7,
+  "u25": 1,
+  "u35": 3,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "VDDDDVDVDV",
+  "matches": [
+   "2026-11-28 dom vs FC Union Berlin 2-1",
+   "2026-11-22 ext vs FC Augsburg 1-3",
+   "2026-11-07 dom vs FC Bayern München 1-2",
+   "2026-10-30 ext vs Elversberg 1-4",
+   "2026-10-24 dom vs Werder Bremen 2-3",
+   "2026-10-17 ext vs Schalke 04 1-0",
+   "2026-10-10 dom vs Bayer 04 Leverkusen 3-4",
+   "2026-09-19 ext vs Borussia Mönchengladbach 4-3",
+   "2026-09-12 dom vs Eintracht Frankfurt 1-3",
+   "2026-09-06 ext vs Hamburger SV 5-0"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 2,
+  "o15": 3,
+  "o25": 2,
+  "o35": 0,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-01-31 RB Leipzig vs FSV Mainz 05 1-2 (score dom de l'équipe qui reçoit)",
+   "2025-09-13 FSV Mainz 05 vs RB Leipzig 1-0 (score ext de l'équipe qui reçoit)",
+   "2025-03-01 RB Leipzig vs FSV Mainz 05 1-2 (score dom de l'équipe qui reçoit)",
+   "2024-10-19 FSV Mainz 05 vs RB Leipzig 2-0 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "277": {
+   "position": 4,
+   "points": 22,
+   "played": 11,
+   "home": {
+    "P": 5,
+    "W": 5,
+    "D": 0,
+    "L": 0,
+    "GF": 23,
+    "GA": 2
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 1,
+    "L": 3,
+    "GF": 11,
+    "GA": 14
+   },
+   "nTeams": 18
+  },
+  "794": {
+   "position": 12,
+   "points": 13,
+   "played": 11,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 1,
+    "L": 4,
+    "GF": 9,
+    "GA": 13
+   },
+   "away": {
+    "P": 5,
+    "W": 3,
+    "D": 0,
+    "L": 2,
+    "GF": 12,
+    "GA": 10
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 31982,
+   "name": "Dominik Kohr",
+   "teamId": 794,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-08-30",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 80,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37645043,
+   "name": "Assan Ouédraogo",
+   "teamId": 277,
+   "category": "injury",
+   "reason": "Shoulder Injury",
+   "since": "2026-09-14",
+   "until": null,
+   "lineups": 1,
+   "goals": null,
+   "assists": 1,
+   "minutes": 35,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 14350739,
+   "name": "Silas",
+   "teamId": 794,
+   "category": "injury",
+   "reason": "Fitness",
+   "since": "2026-10-20",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 38200667,
+   "name": "Samba Konaté",
+   "teamId": 277,
+   "category": "injury",
+   "reason": "Adductor Pain",
+   "since": "2026-10-21",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 12,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37761310,
+   "name": "Benno Kaltefleiter",
+   "teamId": 277,
+   "category": "injury",
+   "reason": "Knock",
+   "since": "2026-10-28",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37664041,
+   "name": "Marc Guiu",
+   "teamId": 277,
+   "category": "injury",
+   "reason": "Fitness",
+   "since": "2026-11-17",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 15,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 24469115,
+   "name": "Castello Lukeba",
+   "teamId": 277,
+   "category": "injury",
+   "reason": "Knee Bruise",
+   "since": "2026-11-22",
+   "until": null,
+   "lineups": 7,
+   "goals": null,
+   "assists": null,
+   "minutes": 601,
+   "key": true,
+   "keyReason": "titulaire régulier (7 titularisations / 11 matchs)"
+  },
+  {
+   "playerId": 35141,
+   "name": "Phillipp Mwene",
+   "teamId": 794,
+   "category": "injury",
+   "reason": "Ankle Problems",
+   "since": "2026-11-27",
+   "until": null,
+   "lineups": 9,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 762,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 11 matchs)"
+  }
+ ],
+ "congestion": {
+  "RB Leipzig": {
+   "prev": "2026-11-29",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "FSV Mainz 05": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "RB Leipzig",
+   "P": 5,
+   "W": 5,
+   "D": 0,
+   "L": 0,
+   "GF": 23,
+   "GA": 2
+  },
+  "awayAway": {
+   "team": "FSV Mainz 05",
+   "P": 5,
+   "W": 3,
+   "D": 0,
+   "L": 2,
+   "GF": 12,
+   "GA": 10
+  },
+  "h2hList": [
+   {
+    "date": "31/1/26",
+    "match": "RB Leipzig 1–2 FSV Mainz 05"
+   },
+   {
+    "date": "13/9/25",
+    "match": "FSV Mainz 05 0–1 RB Leipzig"
+   },
+   {
+    "date": "1/3/25",
+    "match": "RB Leipzig 1–2 FSV Mainz 05"
+   },
+   {
+    "date": "19/10/24",
+    "match": "FSV Mainz 05 0–2 RB Leipzig"
+   },
+   {
+    "date": "30/3/24",
+    "match": "RB Leipzig 0–0 FSV Mainz 05"
+   },
+   {
+    "date": "4/11/23",
+    "match": "FSV Mainz 05 2–0 RB Leipzig"
+   }
+  ],
+  "recent": {
+   "RB Leipzig": [
+    {
+     "res": "D",
+     "date": "29/11/26",
+     "match": "SC Freiburg 2–2 RB Leipzig"
+    },
+    {
+     "res": "W",
+     "date": "24/11/26",
+     "match": "RB Leipzig 3–1 Lens"
+    },
+    {
+     "res": "W",
+     "date": "21/11/26",
+     "match": "Union Berlin 1–5 RB Leipzig"
+    },
+    {
+     "res": "W",
+     "date": "7/11/26",
+     "match": "RB Leipzig 5–2 FC Augsburg"
+    },
+    {
+     "res": "L",
+     "date": "4/11/26",
+     "match": "RB Leipzig 2–3 Manchester City"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "RB Leipzig": 6
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Rasen Ballsport Leipzig",
+   "home": {
+    "seq": "WWWWW",
+    "ppg": 3.0
+   },
+   "away": {
+    "seq": "LLWWD",
+    "ppg": 1.17
+   },
+   "pos": "4 /18"
+  },
+  "away": {
+   "team": "1. FSV Mainz 05",
+   "home": {
+    "seq": "LLLLW",
+    "ppg": 0.67
+   },
+   "away": {
+    "seq": "WWWLL",
+    "ppg": 1.8
+   },
+   "pos": "12 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ RB Leipzig 5/5 victoires à domicile (VVVVV)",
+    "✘ FSV Mainz 05 a gagné 3/5 à l'extérieur",
+    "✔ H2H 2V-0N-2D pour RB Leipzig",
+    "✔ saison à domicile (football-stats) 5V-0N-0D",
+    "✔ RB Leipzig 4e contre 12e",
+    "✘ absent(s) clé(s) chez RB Leipzig : Castello Lukeba (titulaire régulier (7 titularisations / 11 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ FSV Mainz 05 seulement 3/5 victoires à l'extérieur (DDVVV)",
+    "✘ RB Leipzig a gagné 5/5 à domicile",
+    "✔ H2H 2V-0N-2D pour FSV Mainz 05",
+    "✔ saison à l'extérieur (football-stats) 3V-0N-2D",
+    "✘ FSV Mainz 05 12e, moins bien classé que RB Leipzig (4e)",
+    "✘ absent(s) clé(s) chez FSV Mainz 05 : Phillipp Mwene (titulaire régulier (9 titularisations / 11 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ RB Leipzig 0 défaite(s) sur 5 à domicile (VVVVV)",
+    "✘ FSV Mainz 05 3/5 victoires à l'extérieur",
+    "✔ H2H FSV Mainz 05 2 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 0 défaite(s)/5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ FSV Mainz 05 2 défaites sur 5 à l'extérieur (DDVVV)",
+    "✘ RB Leipzig 5/5 victoires à domicile",
+    "✔ H2H RB Leipzig 2 victoire(s) sur 4",
+    "✘ saison à l'extérieur (football-stats) 2 défaites/5"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (RB Leipzig 0/5 dom, FSV Mainz 05 0/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de RB Leipzig à domicile",
+    "✔ +1,5 buts : 4/5 matchs de FSV Mainz 05 à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 4.70 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 5/5 matchs de RB Leipzig à domicile",
+    "✔ +2,5 buts : 4/5 matchs de FSV Mainz 05 à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 4.70 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +3,5 buts : 4/5 matchs de RB Leipzig à domicile",
+    "✔ +3,5 buts : 4/5 matchs de FSV Mainz 05 à l'extérieur",
+    "✘ H2H seulement 0/4",
+    "✔ moyenne saison dom/ext (football-stats) 4.70 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 0/5 matchs de RB Leipzig à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de FSV Mainz 05 à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 4.70 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 1/5 matchs de RB Leipzig à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de FSV Mainz 05 à l'extérieur",
+    "✔ H2H 4/4",
+    "✘ moyenne saison dom/ext (football-stats) 4.70 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de RB Leipzig à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de FSV Mainz 05 à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de RB Leipzig à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de FSV Mainz 05 à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "rb-leipzig-fsv-mainz-05-2026-12-05",
+ "summary": "2026-12-05 15:30 · Bundesliga · RB Leipzig – FSV Mainz 05 (fixture SportMonks 19735097)\n  RB Leipzig à domicile (5 derniers) : 5V-0N-0D, buts 23-2 (VVVVV)\n  FSV Mainz 05 à l'extérieur (5 derniers) : 3V-0N-2D, buts 12-10 (DDVVV)\n  10 derniers toutes venues : RB Leipzig 6V-1N-3D, buts 31-16 (NVVVVDVDVD) | FSV Mainz 05 4V-0N-6D, buts 21-23 (VDDDDVDVDV)\n  H2H 4 derniers (SportMonks head-to-head) : 2V RB Leipzig / 0N / 2V FSV Mainz 05 — 2026-01-31 RB Leipzig vs FSV Mainz 05 1-2 (score dom de l'équipe qui reçoit) | 2025-09-13 FSV Mainz 05 vs RB Leipzig 1-0 (score ext de l'équipe qui reçoit) | 2025-03-01 RB Leipzig vs FSV Mainz 05 1-2 (score dom de l'équipe qui reçoit) | 2024-10-19 FSV Mainz 05 vs RB Leipzig 2-0 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : RB Leipzig dom 5V-0N-0D 23-2 | FSV Mainz 05 ext 3V-0N-2D 12-10\n  Classement SportMonks : RB Leipzig 4e (22 pts) | FSV Mainz 05 12e (13 pts)\n  Absents clés (SportMonks) : Castello Lukeba (dom), Phillipp Mwene (ext)\n  Repos (jours depuis le dernier match, football-stats) : RB Leipzig 6\n  footystats : Rasen Ballsport Leipzig dom WWWWW (PPG 3.0) | 1. FSV Mainz 05 ext WWWLL (PPG 1.8)"
+}

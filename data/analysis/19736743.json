@@ -1,0 +1,426 @@
+{
+ "fixtureId": 19736743,
+ "date": "2026-12-06",
+ "time": "16:30",
+ "league": "Liga Portugal",
+ "leagueId": 462,
+ "home": "Rio Ave",
+ "away": "Casa Pia",
+ "homeId": 6377,
+ "awayId": 11741,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 6,
+  "GA": 14,
+  "o15": 4,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DDVND",
+  "matches": [
+   "2026-11-08 dom vs Sporting Braga 0-1",
+   "2026-10-25 dom vs Famalicão 0-4",
+   "2026-10-11 dom vs Nacional 3-2",
+   "2026-09-14 dom vs Estrela Amadora 3-3",
+   "2026-08-28 dom vs Sporting CP 0-4"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 5,
+  "GA": 4,
+  "o15": 4,
+  "o25": 1,
+  "o35": 0,
+  "u25": 4,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NVVND",
+  "matches": [
+   "2026-11-07 ext vs Alverca 1-1",
+   "2026-10-24 ext vs Estrela Amadora 2-0",
+   "2026-09-20 ext vs Estoril 2-1",
+   "2026-09-06 ext vs Vitória Guimarães 0-0",
+   "2026-08-24 ext vs Gil Vicente 0-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 9,
+  "GA": 21,
+  "o15": 7,
+  "o25": 6,
+  "o35": 5,
+  "u25": 4,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "NDDDVDNDDV",
+  "matches": [
+   "2026-11-28 ext vs Arouca 0-0",
+   "2026-11-08 dom vs Sporting Braga 0-1",
+   "2026-11-01 ext vs Academico Viseu 1-2",
+   "2026-10-25 dom vs Famalicão 0-4",
+   "2026-10-11 dom vs Nacional 3-2",
+   "2026-09-19 ext vs Alverca 0-1",
+   "2026-09-14 dom vs Estrela Amadora 3-3",
+   "2026-09-06 ext vs Santa Clara 0-4",
+   "2026-08-28 dom vs Sporting CP 0-4",
+   "2026-08-22 ext vs Estoril 2-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 6,
+  "GA": 19,
+  "o15": 7,
+  "o25": 3,
+  "o35": 2,
+  "u25": 7,
+  "u35": 8,
+  "btts": 3,
+  "bttsNo": 7,
+  "seq": "NDVDVDNDDD",
+  "matches": [
+   "2026-11-07 ext vs Alverca 1-1",
+   "2026-10-30 dom vs Sporting CP 0-2",
+   "2026-10-24 ext vs Estrela Amadora 2-0",
+   "2026-10-10 dom vs Santa Clara 0-1",
+   "2026-09-20 ext vs Estoril 2-1",
+   "2026-09-12 dom vs Porto 1-4",
+   "2026-09-06 ext vs Vitória Guimarães 0-0",
+   "2026-08-30 dom vs Moreirense 0-1",
+   "2026-08-24 ext vs Gil Vicente 0-2",
+   "2026-08-17 dom vs Benfica 0-7"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 1,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 1,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 0,
+  "matches": [
+   "2026-05-16 Casa Pia vs Rio Ave 1-1 (score ext de l'équipe qui reçoit)",
+   "2026-01-04 Rio Ave vs Casa Pia 3-1 (score dom de l'équipe qui reçoit)",
+   "2025-03-29 Casa Pia vs Rio Ave 1-2 (score ext de l'équipe qui reçoit)",
+   "2024-11-02 Rio Ave vs Casa Pia 2-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "11741": {
+   "position": 16,
+   "points": 8,
+   "played": 11,
+   "home": {
+    "P": 5,
+    "W": 0,
+    "D": 0,
+    "L": 5,
+    "GF": 1,
+    "GA": 15
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 2,
+    "L": 2,
+    "GF": 5,
+    "GA": 5
+   },
+   "nTeams": 18
+  },
+  "6377": {
+   "position": 17,
+   "points": 8,
+   "played": 12,
+   "home": {
+    "P": 6,
+    "W": 1,
+    "D": 1,
+    "L": 4,
+    "GF": 6,
+    "GA": 16
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 1,
+    "L": 4,
+    "GF": 3,
+    "GA": 8
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37354822,
+   "name": "André Gomes",
+   "teamId": 11741,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-09-10",
+   "until": null,
+   "lineups": 5,
+   "goals": null,
+   "assists": null,
+   "minutes": 389,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Rio Ave": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Casa Pia": {
+   "prev": "2026-11-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Rio Ave",
+   "P": 6,
+   "W": 1,
+   "D": 1,
+   "L": 4,
+   "GF": 6,
+   "GA": 16
+  },
+  "awayAway": {
+   "team": "Casa Pia",
+   "P": 6,
+   "W": 2,
+   "D": 2,
+   "L": 2,
+   "GF": 5,
+   "GA": 5
+  },
+  "h2hList": [
+   {
+    "date": "16/5/26",
+    "match": "Casa Pia 1–1 Rio Ave"
+   },
+   {
+    "date": "4/1/26",
+    "match": "Rio Ave 3–1 Casa Pia"
+   },
+   {
+    "date": "29/3/25",
+    "match": "Casa Pia 2–1 Rio Ave"
+   },
+   {
+    "date": "12/1/25",
+    "match": "Casa Pia 1–3 Rio Ave"
+   },
+   {
+    "date": "2/11/24",
+    "match": "Rio Ave 2–2 Casa Pia"
+   },
+   {
+    "date": "11/2/24",
+    "match": "Rio Ave 1–0 Casa Pia"
+   }
+  ],
+  "recent": {
+   "Rio Ave": [
+    {
+     "res": "D",
+     "date": "28/11/26",
+     "match": "Arouca 0–0 Rio Ave"
+    },
+    {
+     "res": "L",
+     "date": "8/11/26",
+     "match": "Rio Ave 0–1 SC Braga"
+    },
+    {
+     "res": "L",
+     "date": "1/11/26",
+     "match": "Académico Viseu 2–1 Rio Ave"
+    },
+    {
+     "res": "L",
+     "date": "25/10/26",
+     "match": "Rio Ave 0–4 Famalicão"
+    },
+    {
+     "res": "W",
+     "date": "11/10/26",
+     "match": "Rio Ave 3–2 Nacional"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Rio Ave": 8
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": null,
+  "away": {
+   "team": "Casa Pia AC",
+   "home": {
+    "seq": "LLLLL",
+    "ppg": 0.0
+   },
+   "away": {
+    "seq": "LDWWD",
+    "ppg": 1.33
+   },
+   "pos": "16 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Rio Ave seulement 1/5 victoires à domicile (DDVND)",
+    "✘ Casa Pia a gagné 2/5 à l'extérieur",
+    "✔ H2H 1V-2N-1D pour Rio Ave",
+    "✘ saison à domicile (football-stats) seulement 1V-1N-4D",
+    "✘ Rio Ave 17e, moins bien classé que Casa Pia (16e)",
+    "✔ aucun absent clé chez Rio Ave"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Casa Pia seulement 2/5 victoires à l'extérieur (NVVND)",
+    "✔ Rio Ave 1/5 victoires à domicile",
+    "✔ H2H 1V-2N-1D pour Casa Pia",
+    "✘ saison à l'extérieur (football-stats) seulement 2V-2N-2D",
+    "✔ Casa Pia 16e contre 17e",
+    "✔ aucun absent clé chez Casa Pia"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Rio Ave 3 défaites sur 5 à domicile (DDVND)",
+    "✔ Casa Pia 2/5 victoires à l'extérieur",
+    "✔ H2H Casa Pia 1 victoire(s) sur 4",
+    "✘ saison à domicile (football-stats) 4 défaites/6"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Casa Pia 1 défaite(s) sur 5 à l'extérieur (NVVND)",
+    "✔ Rio Ave 1/5 victoires à domicile",
+    "✔ H2H Rio Ave 1 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/6"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Rio Ave 1/5, Casa Pia 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Rio Ave à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Casa Pia à l'extérieur",
+    "✔ H2H 4/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Rio Ave à domicile",
+    "✘ +2,5 buts : seulement 1/5 matchs de Casa Pia à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +3,5 buts : 4/5 matchs de Rio Ave à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de Casa Pia à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Rio Ave à domicile",
+    "✔ -2,5 buts : 4/5 matchs de Casa Pia à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 1/5 matchs de Rio Ave à domicile",
+    "✔ -3,5 buts : 5/5 matchs de Casa Pia à l'extérieur",
+    "✘ H2H seulement 2/4",
+    "✔ moyenne saison dom/ext (football-stats) 2.67 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Rio Ave à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Casa Pia à l'extérieur",
+    "✔ H2H 4/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Rio Ave à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Casa Pia à l'extérieur",
+    "✘ H2H seulement 0/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "rio-ave-casa-pia-2026-12-06",
+ "summary": "2026-12-06 16:30 · Liga Portugal · Rio Ave – Casa Pia (fixture SportMonks 19736743)\n  Rio Ave à domicile (5 derniers) : 1V-1N-3D, buts 6-14 (DDVND)\n  Casa Pia à l'extérieur (5 derniers) : 2V-2N-1D, buts 5-4 (NVVND)\n  10 derniers toutes venues : Rio Ave 2V-2N-6D, buts 9-21 (NDDDVDNDDV) | Casa Pia 2V-2N-6D, buts 6-19 (NDVDVDNDDD)\n  H2H 4 derniers (SportMonks head-to-head) : 1V Rio Ave / 2N / 1V Casa Pia — 2026-05-16 Casa Pia vs Rio Ave 1-1 (score ext de l'équipe qui reçoit) | 2026-01-04 Rio Ave vs Casa Pia 3-1 (score dom de l'équipe qui reçoit) | 2025-03-29 Casa Pia vs Rio Ave 1-2 (score ext de l'équipe qui reçoit) | 2024-11-02 Rio Ave vs Casa Pia 2-2 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Rio Ave dom 1V-1N-4D 6-16 | Casa Pia ext 2V-2N-2D 5-5\n  Classement SportMonks : Rio Ave 17e (8 pts) | Casa Pia 16e (8 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Rio Ave 8"
+}

@@ -1,0 +1,410 @@
+{
+ "fixtureId": 19746531,
+ "date": "2026-12-04",
+ "time": "18:00",
+ "league": "Super Lig",
+ "leagueId": 600,
+ "home": "Galatasaray",
+ "away": "Rizespor",
+ "homeId": 34,
+ "awayId": 1041,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 5,
+  "D": 0,
+  "L": 0,
+  "GF": 12,
+  "GA": 6,
+  "o15": 4,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VVVVV",
+  "matches": [
+   "2026-11-21 dom vs Samsunspor 2-1",
+   "2026-11-07 dom vs Amed SK 4-3",
+   "2026-10-26 dom vs Fenerbahçe 2-1",
+   "2026-10-09 dom vs Kasımpaşa 3-1",
+   "2026-09-13 dom vs Kocaelispor 1-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 7,
+  "GA": 4,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VNDNV",
+  "matches": [
+   "2026-11-21 ext vs Amed SK 2-0",
+   "2026-10-31 ext vs Kocaelispor 0-0",
+   "2026-10-16 ext vs Çorum FK 1-2",
+   "2026-09-20 ext vs Göztepe 2-2",
+   "2026-09-12 ext vs Eyüpspor 2-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 8,
+  "D": 1,
+  "L": 1,
+  "GF": 21,
+  "GA": 13,
+  "o15": 8,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "NVVVVVVDVV",
+  "matches": [
+   "2026-11-30 ext vs Beşiktaş 1-1",
+   "2026-11-21 dom vs Samsunspor 2-1",
+   "2026-11-07 dom vs Amed SK 4-3",
+   "2026-10-30 ext vs Konyaspor 4-0",
+   "2026-10-26 dom vs Fenerbahçe 2-1",
+   "2026-10-17 ext vs Gençlerbirliği 1-0",
+   "2026-10-09 dom vs Kasımpaşa 3-1",
+   "2026-09-19 ext vs Trabzonspor 0-4",
+   "2026-09-13 dom vs Kocaelispor 1-0",
+   "2026-09-04 ext vs İstanbul Başakşehir 3-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 15,
+  "GA": 15,
+  "o15": 8,
+  "o25": 6,
+  "o35": 3,
+  "u25": 4,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VVVNDDDNVD",
+  "matches": [
+   "2026-11-27 dom vs Kasımpaşa 3-2",
+   "2026-11-21 ext vs Amed SK 2-0",
+   "2026-11-08 dom vs Erzurumspor FK 2-1",
+   "2026-10-31 ext vs Kocaelispor 0-0",
+   "2026-10-26 dom vs Trabzonspor 3-4",
+   "2026-10-16 ext vs Çorum FK 1-2",
+   "2026-10-10 dom vs Fenerbahçe 0-3",
+   "2026-09-20 ext vs Göztepe 2-2",
+   "2026-09-12 ext vs Eyüpspor 2-0",
+   "2026-09-07 dom vs Alanyaspor 0-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 4,
+  "D": 0,
+  "awayW": 0,
+  "o15": 4,
+  "o25": 4,
+  "o35": 2,
+  "u25": 0,
+  "u35": 2,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-02-08 Rizespor vs Galatasaray 3-0 (score ext de l'équipe qui reçoit)",
+   "2025-08-30 Galatasaray vs Rizespor 3-1 (score dom de l'équipe qui reçoit)",
+   "2025-02-17 Rizespor vs Galatasaray 2-1 (score ext de l'équipe qui reçoit)",
+   "2024-09-14 Galatasaray vs Rizespor 5-0 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "34": {
+   "position": 1,
+   "points": 32,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 6,
+    "D": 1,
+    "L": 0,
+    "GF": 17,
+    "GA": 10
+   },
+   "away": {
+    "P": 6,
+    "W": 4,
+    "D": 1,
+    "L": 1,
+    "GF": 13,
+    "GA": 7
+   },
+   "nTeams": 18
+  },
+  "1041": {
+   "position": 9,
+   "points": 20,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 2,
+    "D": 0,
+    "L": 4,
+    "GF": 8,
+    "GA": 13
+   },
+   "away": {
+    "P": 7,
+    "W": 4,
+    "D": 2,
+    "L": 1,
+    "GF": 10,
+    "GA": 5
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37706078,
+   "name": "Armando Güner",
+   "teamId": 34,
+   "category": "suspended",
+   "reason": "No Eligibility",
+   "since": "2026-09-05",
+   "until": "2027-01-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 21762190,
+   "name": "Can Bozdogan",
+   "teamId": 1041,
+   "category": "injury",
+   "reason": "Bone Splintering",
+   "since": "2026-10-26",
+   "until": "2026-12-21",
+   "lineups": null,
+   "goals": null,
+   "assists": 1,
+   "minutes": 51,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 540251,
+   "name": "Rafael Leão",
+   "teamId": 34,
+   "category": "injury",
+   "reason": "Hamstring Strain",
+   "since": "2026-11-07",
+   "until": "2026-12-05",
+   "lineups": 5,
+   "goals": 2,
+   "assists": null,
+   "minutes": 447,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 6013442,
+   "name": "Valentin Mihăilă",
+   "teamId": 1041,
+   "category": "injury",
+   "reason": "Calf Injury",
+   "since": "2026-11-04",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 211,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 31226692,
+   "name": "Taha Şahin",
+   "teamId": 1041,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-13",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 148,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 433194,
+   "name": "Yahia Fofana",
+   "teamId": 1041,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-17",
+   "until": null,
+   "lineups": 9,
+   "goals": null,
+   "assists": 1,
+   "minutes": 810,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 13 matchs)"
+  },
+  {
+   "playerId": 37721353,
+   "name": "Iustin Doicaru",
+   "teamId": 1041,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-21",
+   "until": null,
+   "lineups": 1,
+   "goals": 1,
+   "assists": 1,
+   "minutes": 177,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Galatasaray": {
+   "prev": "2026-11-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Rizespor": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Galatasaray 5/5 victoires à domicile (VVVVV)",
+    "✘ Rizespor a gagné 2/5 à l'extérieur",
+    "✔ H2H 4V-0N-0D pour Galatasaray",
+    "✔ Galatasaray 1e contre 9e",
+    "✔ aucun absent clé chez Galatasaray"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Rizespor seulement 2/5 victoires à l'extérieur (VNDNV)",
+    "✘ Galatasaray a gagné 5/5 à domicile",
+    "✘ H2H négatif pour Rizespor (0V-0N-4D)",
+    "✘ Rizespor 9e, moins bien classé que Galatasaray (1e)",
+    "✘ absent(s) clé(s) chez Rizespor : Yahia Fofana (titulaire régulier (9 titularisations / 13 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Galatasaray 0 défaite(s) sur 5 à domicile (VVVVV)",
+    "✔ Rizespor 2/5 victoires à l'extérieur",
+    "✔ H2H Rizespor 0 victoire(s) sur 4"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Rizespor 1 défaite(s) sur 5 à l'extérieur (VNDNV)",
+    "✘ Galatasaray 5/5 victoires à domicile",
+    "✘ H2H Galatasaray 4 victoires sur 4"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Galatasaray 0/5, Rizespor 2/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Galatasaray à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Rizespor à l'extérieur",
+    "✔ H2H 4/4"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Galatasaray à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Rizespor à l'extérieur",
+    "✔ H2H 4/4"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Galatasaray à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Rizespor à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Galatasaray à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Rizespor à l'extérieur",
+    "✘ H2H seulement 0/4"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Galatasaray à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Rizespor à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Galatasaray à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Rizespor à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Galatasaray à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Rizespor à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19746531",
+ "summary": "2026-12-04 18:00 · Super Lig · Galatasaray – Rizespor (fixture SportMonks 19746531)\n  Galatasaray à domicile (5 derniers) : 5V-0N-0D, buts 12-6 (VVVVV)\n  Rizespor à l'extérieur (5 derniers) : 2V-2N-1D, buts 7-4 (VNDNV)\n  10 derniers toutes venues : Galatasaray 8V-1N-1D, buts 21-13 (NVVVVVVDVV) | Rizespor 4V-2N-4D, buts 15-15 (VVVNDDDNVD)\n  H2H 4 derniers (SportMonks head-to-head) : 4V Galatasaray / 0N / 0V Rizespor — 2026-02-08 Rizespor vs Galatasaray 3-0 (score ext de l'équipe qui reçoit) | 2025-08-30 Galatasaray vs Rizespor 3-1 (score dom de l'équipe qui reçoit) | 2025-02-17 Rizespor vs Galatasaray 2-1 (score ext de l'équipe qui reçoit) | 2024-09-14 Galatasaray vs Rizespor 5-0 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Galatasaray 1e (32 pts) | Rizespor 9e (20 pts)\n  Absents clés (SportMonks) : Yahia Fofana (ext)"
+}

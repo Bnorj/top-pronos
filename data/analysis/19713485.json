@@ -1,0 +1,484 @@
+{
+ "fixtureId": 19713485,
+ "date": "2026-12-05",
+ "time": "18:00",
+ "league": "Serie A",
+ "leagueId": 384,
+ "home": "Frosinone",
+ "away": "Inter",
+ "homeId": 4070,
+ "awayId": 2930,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 5,
+  "D": 0,
+  "L": 0,
+  "GF": 16,
+  "GA": 3,
+  "o15": 5,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VVVVV",
+  "matches": [
+   "2026-11-28 dom vs Parma 3-0",
+   "2026-11-01 dom vs Torino 2-0",
+   "2026-10-29 dom vs Lecce 5-1",
+   "2026-10-16 dom vs Sassuolo 4-2",
+   "2026-09-20 dom vs Como 2-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 12,
+  "GA": 10,
+  "o15": 5,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NDVVN",
+  "matches": [
+   "2026-11-22 ext vs Atalanta 4-4",
+   "2026-10-31 ext vs AC Milan 1-3",
+   "2026-10-28 ext vs Venezia 2-0",
+   "2026-10-17 ext vs Bologna 3-1",
+   "2026-09-19 ext vs Roma 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 22,
+  "GA": 17,
+  "o15": 9,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDDVVNVDVN",
+  "matches": [
+   "2026-11-28 dom vs Parma 3-0",
+   "2026-11-22 ext vs AC Milan 1-5",
+   "2026-11-07 ext vs Cagliari 0-1",
+   "2026-11-01 dom vs Torino 2-0",
+   "2026-10-29 dom vs Lecce 5-1",
+   "2026-10-25 ext vs Atalanta 4-4",
+   "2026-10-16 dom vs Sassuolo 4-2",
+   "2026-10-10 ext vs Napoli 0-3",
+   "2026-09-20 dom vs Como 2-0",
+   "2026-09-12 ext vs Genoa 1-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 2,
+  "L": 1,
+  "GF": 28,
+  "GA": 14,
+  "o15": 10,
+  "o25": 8,
+  "o35": 6,
+  "u25": 2,
+  "u35": 4,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VNVDVVVVNV",
+  "matches": [
+   "2026-11-28 dom vs Genoa 4-0",
+   "2026-11-22 ext vs Atalanta 4-4",
+   "2026-11-08 dom vs Como 2-0",
+   "2026-10-31 ext vs AC Milan 1-3",
+   "2026-10-28 ext vs Venezia 2-0",
+   "2026-10-25 dom vs Fiorentina 2-1",
+   "2026-10-17 ext vs Bologna 3-1",
+   "2026-10-10 dom vs Parma 3-0",
+   "2026-09-19 ext vs Roma 2-2",
+   "2026-09-14 dom vs Udinese 5-3"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 0,
+  "awayW": 5,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 1,
+  "bttsNo": 4,
+  "matches": [
+   "2024-05-10 Frosinone 0–5 Inter",
+   "2023-11-12 Inter 2–0 Frosinone",
+   "2019-04-14 Frosinone 1–3 Inter",
+   "2018-11-24 Inter 3–0 Frosinone",
+   "2016-04-09 Frosinone 0–1 Inter"
+  ],
+  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+ },
+ "standings": {
+  "2930": {
+   "position": 3,
+   "points": 32,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 7,
+    "D": 0,
+    "L": 0,
+    "GF": 23,
+    "GA": 7
+   },
+   "away": {
+    "P": 6,
+    "W": 3,
+    "D": 2,
+    "L": 1,
+    "GF": 13,
+    "GA": 10
+   },
+   "nTeams": 20
+  },
+  "4070": {
+   "position": 6,
+   "points": 23,
+   "played": 13,
+   "home": {
+    "P": 7,
+    "W": 6,
+    "D": 0,
+    "L": 1,
+    "GF": 19,
+    "GA": 6
+   },
+   "away": {
+    "P": 6,
+    "W": 1,
+    "D": 2,
+    "L": 3,
+    "GF": 9,
+    "GA": 14
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37262336,
+   "name": "Daniel Bîrligea",
+   "teamId": 4070,
+   "category": "injury",
+   "reason": "Hamstring Muscle Injury",
+   "since": "2026-11-23",
+   "until": null,
+   "lineups": 1,
+   "goals": 2,
+   "assists": null,
+   "minutes": 203,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 31825,
+   "name": "Hakan Çalhanoğlu",
+   "teamId": 2930,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-11-23",
+   "until": "2026-12-23",
+   "lineups": 7,
+   "goals": 3,
+   "assists": null,
+   "minutes": 518,
+   "key": true,
+   "keyReason": "titulaire régulier (7 titularisations / 13 matchs)"
+  },
+  {
+   "playerId": 133797,
+   "name": "Alessandro Bastoni",
+   "teamId": 2930,
+   "category": "injury",
+   "reason": "Muscle Fatigue",
+   "since": "2026-11-26",
+   "until": "2026-12-21",
+   "lineups": 11,
+   "goals": 1,
+   "assists": null,
+   "minutes": 910,
+   "key": true,
+   "keyReason": "titulaire régulier (11 titularisations / 13 matchs)"
+  },
+  {
+   "playerId": 529414,
+   "name": "Josep Martínez",
+   "teamId": 2930,
+   "category": "injury",
+   "reason": "Muscle Contusion",
+   "since": "2026-11-27",
+   "until": null,
+   "lineups": 10,
+   "goals": null,
+   "assists": null,
+   "minutes": 900,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 13 matchs)"
+  }
+ ],
+ "congestion": {
+  "Frosinone": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Inter": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Frosinone",
+   "P": 7,
+   "W": 6,
+   "D": 0,
+   "L": 1,
+   "GF": 19,
+   "GA": 6
+  },
+  "awayAway": {
+   "team": "Inter",
+   "P": 6,
+   "W": 3,
+   "D": 2,
+   "L": 1,
+   "GF": 13,
+   "GA": 10
+  },
+  "h2hList": [
+   {
+    "date": "10/5/24",
+    "match": "Frosinone 0–5 Inter"
+   },
+   {
+    "date": "12/11/23",
+    "match": "Inter 2–0 Frosinone"
+   },
+   {
+    "date": "14/4/19",
+    "match": "Frosinone 1–3 Inter"
+   },
+   {
+    "date": "24/11/18",
+    "match": "Inter 3–0 Frosinone"
+   },
+   {
+    "date": "9/4/16",
+    "match": "Frosinone 0–1 Inter"
+   },
+   {
+    "date": "22/11/15",
+    "match": "Inter 4–0 Frosinone"
+   }
+  ],
+  "recent": {
+   "Frosinone": [
+    {
+     "res": "W",
+     "date": "28/11/26",
+     "match": "Frosinone 3–0 Parma"
+    },
+    {
+     "res": "L",
+     "date": "22/11/26",
+     "match": "AC Milan 5–1 Frosinone"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Cagliari 1–0 Frosinone"
+    },
+    {
+     "res": "W",
+     "date": "1/11/26",
+     "match": "Frosinone 2–0 Torino"
+    },
+    {
+     "res": "W",
+     "date": "29/10/26",
+     "match": "Frosinone 5–1 Lecce"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Frosinone": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Frosinone Calcio",
+   "home": {
+    "seq": "WWWWW",
+    "ppg": 2.57
+   },
+   "away": {
+    "seq": "DLDLL",
+    "ppg": 0.83
+   },
+   "pos": "6 /20"
+  },
+  "away": {
+   "team": "FC Internazionale Milano",
+   "home": {
+    "seq": "WWWWW",
+    "ppg": 3.0
+   },
+   "away": {
+    "seq": "DWWLD",
+    "ppg": 1.83
+   },
+   "pos": "3 /20"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Frosinone 5/5 victoires à domicile (VVVVV)",
+    "✘ Inter a gagné 2/5 à l'extérieur",
+    "✘ H2H négatif pour Frosinone (0V-0N-5D)",
+    "✔ saison à domicile (football-stats) 6V-0N-1D",
+    "✘ Frosinone 6e, moins bien classé que Inter (3e)",
+    "✔ aucun absent clé chez Frosinone"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Inter seulement 2/5 victoires à l'extérieur (NDVVN)",
+    "✘ Frosinone a gagné 5/5 à domicile",
+    "✔ H2H 5V-0N-0D pour Inter",
+    "✔ saison à l'extérieur (football-stats) 3V-2N-1D",
+    "✔ Inter 3e contre 6e",
+    "✘ absent(s) clé(s) chez Inter : Hakan Çalhanoğlu (titulaire régulier (7 titularisations / 13 matchs)), Alessandro Bastoni (titulaire régulier (11 titularisations / 13 matchs)), Josep Martínez (titulaire régulier (10 titularisations / 13 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Frosinone 0 défaite(s) sur 5 à domicile (VVVVV)",
+    "✔ Inter 2/5 victoires à l'extérieur",
+    "✘ H2H Inter 5 victoires sur 5",
+    "✔ saison à domicile (football-stats) 1 défaite(s)/7"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Inter 1 défaite(s) sur 5 à l'extérieur (NDVVN)",
+    "✘ Frosinone 5/5 victoires à domicile",
+    "✔ H2H Frosinone 0 victoire(s) sur 5",
+    "✔ saison à l'extérieur (football-stats) 1 défaite(s)/6",
+    "✘ 3 absents clés chez Inter"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Frosinone 0/5, Inter 2/5)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Frosinone à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Inter à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.70 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Frosinone à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Inter à l'extérieur",
+    "✔ H2H 3/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.70 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Frosinone à domicile",
+    "✔ +3,5 buts : 4/5 matchs de Inter à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.70 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Frosinone à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Inter à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.70 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Frosinone à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de Inter à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.70 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Frosinone à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Inter à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Frosinone à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Inter à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "frosinone-inter-2026-12-05",
+ "summary": "2026-12-05 18:00 · Serie A · Frosinone – Inter (fixture SportMonks 19713485)\n  Frosinone à domicile (5 derniers) : 5V-0N-0D, buts 16-3 (VVVVV)\n  Inter à l'extérieur (5 derniers) : 2V-2N-1D, buts 12-10 (NDVVN)\n  10 derniers toutes venues : Frosinone 5V-2N-3D, buts 22-17 (VDDVVNVDVN) | Inter 7V-2N-1D, buts 28-14 (VNVDVVVVNV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 0V Frosinone / 0N / 5V Inter — 2024-05-10 Frosinone 0–5 Inter | 2023-11-12 Inter 2–0 Frosinone | 2019-04-14 Frosinone 1–3 Inter | 2018-11-24 Inter 3–0 Frosinone | 2016-04-09 Frosinone 0–1 Inter\n  Saison (football-stats) : Frosinone dom 6V-0N-1D 19-6 | Inter ext 3V-2N-1D 13-10\n  Classement SportMonks : Frosinone 6e (23 pts) | Inter 3e (32 pts)\n  Absents clés (SportMonks) : Hakan Çalhanoğlu (ext), Alessandro Bastoni (ext), Josep Martínez (ext)\n  Repos (jours depuis le dernier match, football-stats) : Frosinone 7\n  footystats : Frosinone Calcio dom WWWWW (PPG 2.57) | FC Internazionale Milano ext DWWLD (PPG 1.83)"
+}

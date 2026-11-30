@@ -1,0 +1,417 @@
+{
+ "fixtureId": 19728943,
+ "date": "2026-12-05",
+ "time": "16:00",
+ "league": "Championship",
+ "leagueId": 9,
+ "home": "Portsmouth",
+ "away": "West Bromwich Albion",
+ "homeId": 5,
+ "awayId": 10,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 0,
+  "L": 1,
+  "GF": 10,
+  "GA": 6,
+  "o15": 4,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VDVVV",
+  "matches": [
+   "2026-11-24 dom vs West Ham United 1-0",
+   "2026-11-07 dom vs Stoke City 1-2",
+   "2026-11-03 dom vs Swansea City 3-1",
+   "2026-10-24 dom vs Millwall 2-1",
+   "2026-10-14 dom vs Sheffield United 3-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 2,
+  "L": 0,
+  "GF": 11,
+  "GA": 6,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "VNVNV",
+  "matches": [
+   "2026-11-25 ext vs Bolton Wanderers 3-1",
+   "2026-11-21 ext vs Swansea City 2-2",
+   "2026-10-31 ext vs West Ham United 3-1",
+   "2026-10-24 ext vs Preston North End 1-1",
+   "2026-10-13 ext vs Wrexham 2-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 13,
+  "GA": 9,
+  "o15": 6,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DVNDVNVNVV",
+  "matches": [
+   "2026-11-28 ext vs Wrexham 0-1",
+   "2026-11-24 dom vs West Ham United 1-0",
+   "2026-11-21 ext vs Bolton Wanderers 1-1",
+   "2026-11-07 dom vs Stoke City 1-2",
+   "2026-11-03 dom vs Swansea City 3-1",
+   "2026-10-31 ext vs Burnley 0-0",
+   "2026-10-24 dom vs Millwall 2-1",
+   "2026-10-20 ext vs Wolverhampton Wanderers 1-1",
+   "2026-10-17 ext vs Norwich City 1-0",
+   "2026-10-14 dom vs Sheffield United 3-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 6,
+  "D": 3,
+  "L": 1,
+  "GF": 19,
+  "GA": 10,
+  "o15": 8,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VVNVNVNVVD",
+  "matches": [
+   "2026-11-28 dom vs Bristol City 1-0",
+   "2026-11-25 ext vs Bolton Wanderers 3-1",
+   "2026-11-21 ext vs Swansea City 2-2",
+   "2026-11-07 dom vs Millwall 3-0",
+   "2026-11-03 dom vs Southampton 1-1",
+   "2026-10-31 ext vs West Ham United 3-1",
+   "2026-10-24 ext vs Preston North End 1-1",
+   "2026-10-17 dom vs Blackburn Rovers 3-2",
+   "2026-10-13 ext vs Wrexham 2-1",
+   "2026-10-10 dom vs Birmingham City 0-1"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 1,
+  "D": 1,
+  "awayW": 2,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 1,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 2,
+  "matches": [
+   "2026-01-31 Portsmouth vs West Bromwich Albion 3-0 (score dom de l'équipe qui reçoit)",
+   "2025-08-23 West Bromwich Albion vs Portsmouth 1-1 (score ext de l'équipe qui reçoit)",
+   "2025-01-25 West Bromwich Albion vs Portsmouth 1-5 (score ext de l'équipe qui reçoit)",
+   "2024-09-15 Portsmouth vs West Bromwich Albion 0-3 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "10": {
+   "position": 3,
+   "points": 35,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 5,
+    "D": 3,
+    "L": 1,
+    "GF": 14,
+    "GA": 7
+   },
+   "away": {
+    "P": 9,
+    "W": 5,
+    "D": 2,
+    "L": 2,
+    "GF": 15,
+    "GA": 11
+   },
+   "nTeams": 24
+  },
+  "5": {
+   "position": 13,
+   "points": 26,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 5,
+    "D": 1,
+    "L": 3,
+    "GF": 15,
+    "GA": 13
+   },
+   "away": {
+    "P": 9,
+    "W": 2,
+    "D": 4,
+    "L": 3,
+    "GF": 7,
+    "GA": 7
+   },
+   "nTeams": 24
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 378560,
+   "name": "Mikey Johnston",
+   "teamId": 10,
+   "category": "injury",
+   "reason": "Fatigue Fracture",
+   "since": "2026-02-28",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 5,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37599249,
+   "name": "Franco Umeh",
+   "teamId": 5,
+   "category": "injury",
+   "reason": "Tendon Irritation",
+   "since": "2026-08-05",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Portsmouth": {
+   "prev": null,
+   "next": "2026-12-09",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "West Bromwich Albion": {
+   "prev": null,
+   "next": "2026-12-08",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Portsmouth",
+   "P": 9,
+   "W": 5,
+   "D": 1,
+   "L": 3,
+   "GF": 15,
+   "GA": 13
+  },
+  "awayAway": {
+   "team": "West Brom",
+   "P": 9,
+   "W": 5,
+   "D": 2,
+   "L": 2,
+   "GF": 15,
+   "GA": 11
+  },
+  "h2hList": [
+   {
+    "date": "31/1/26",
+    "match": "Portsmouth 3–0 West Brom"
+   },
+   {
+    "date": "23/8/25",
+    "match": "West Brom 1–1 Portsmouth"
+   },
+   {
+    "date": "25/1/25",
+    "match": "West Brom 5–1 Portsmouth"
+   },
+   {
+    "date": "15/9/24",
+    "match": "Portsmouth 0–3 West Brom"
+   }
+  ],
+  "recent": {
+   "Portsmouth": [
+    {
+     "res": "L",
+     "date": "28/11/26",
+     "match": "Wrexham 1–0 Portsmouth"
+    },
+    {
+     "res": "W",
+     "date": "24/11/26",
+     "match": "Portsmouth 1–0 West Ham"
+    },
+    {
+     "res": "D",
+     "date": "21/11/26",
+     "match": "Bolton 1–1 Portsmouth"
+    },
+    {
+     "res": "L",
+     "date": "7/11/26",
+     "match": "Portsmouth 1–2 Stoke City"
+    },
+    {
+     "res": "W",
+     "date": "3/11/26",
+     "match": "Portsmouth 3–1 Swansea"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Portsmouth": 7
+ },
+ "fsAbsences": {},
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Portsmouth 4/5 victoires à domicile (VDVVV)",
+    "✘ West Bromwich Albion a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Portsmouth (1V-1N-2D)",
+    "✔ saison à domicile (football-stats) 5V-1N-3D",
+    "✘ Portsmouth 13e, moins bien classé que West Bromwich Albion (3e)",
+    "✔ aucun absent clé chez Portsmouth"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ West Bromwich Albion seulement 3/5 victoires à l'extérieur (VNVNV)",
+    "✘ Portsmouth a gagné 4/5 à domicile",
+    "✔ H2H 2V-1N-1D pour West Bromwich Albion",
+    "✔ saison à l'extérieur (football-stats) 5V-2N-2D",
+    "✔ West Bromwich Albion 3e contre 13e",
+    "✔ aucun absent clé chez West Bromwich Albion"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Portsmouth 1 défaite(s) sur 5 à domicile (VDVVV)",
+    "✘ West Bromwich Albion 3/5 victoires à l'extérieur",
+    "✔ H2H West Bromwich Albion 2 victoire(s) sur 4",
+    "✔ saison à domicile (football-stats) 3 défaite(s)/9"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ West Bromwich Albion 0 défaite(s) sur 5 à l'extérieur (VNVNV)",
+    "✘ Portsmouth 4/5 victoires à domicile",
+    "✔ H2H Portsmouth 1 victoire(s) sur 4",
+    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/9"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Portsmouth 0/5, West Bromwich Albion 2/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Portsmouth à domicile",
+    "✔ +1,5 buts : 5/5 matchs de West Bromwich Albion à l'extérieur",
+    "✔ H2H 4/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Portsmouth à domicile",
+    "✔ +2,5 buts : 4/5 matchs de West Bromwich Albion à l'extérieur",
+    "✔ H2H 3/4",
+    "✔ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Portsmouth à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de West Bromwich Albion à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Portsmouth à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de West Bromwich Albion à l'extérieur",
+    "✘ H2H seulement 1/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Portsmouth à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de West Bromwich Albion à l'extérieur",
+    "✔ H2H 3/4",
+    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Portsmouth à domicile",
+    "✔ les 2 marquent : 5/5 matchs de West Bromwich Albion à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Portsmouth à domicile",
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de West Bromwich Albion à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "portsmouth-west-brom-2026-12-05",
+ "summary": "2026-12-05 16:00 · Championship · Portsmouth – West Bromwich Albion (fixture SportMonks 19728943)\n  Portsmouth à domicile (5 derniers) : 4V-0N-1D, buts 10-6 (VDVVV)\n  West Bromwich Albion à l'extérieur (5 derniers) : 3V-2N-0D, buts 11-6 (VNVNV)\n  10 derniers toutes venues : Portsmouth 5V-3N-2D, buts 13-9 (DVNDVNVNVV) | West Bromwich Albion 6V-3N-1D, buts 19-10 (VVNVNVNVVD)\n  H2H 4 derniers (SportMonks head-to-head) : 1V Portsmouth / 1N / 2V West Bromwich Albion — 2026-01-31 Portsmouth vs West Bromwich Albion 3-0 (score dom de l'équipe qui reçoit) | 2025-08-23 West Bromwich Albion vs Portsmouth 1-1 (score ext de l'équipe qui reçoit) | 2025-01-25 West Bromwich Albion vs Portsmouth 1-5 (score ext de l'équipe qui reçoit) | 2024-09-15 Portsmouth vs West Bromwich Albion 0-3 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Portsmouth dom 5V-1N-3D 15-13 | West Bromwich Albion ext 5V-2N-2D 15-11\n  Classement SportMonks : Portsmouth 13e (26 pts) | West Bromwich Albion 3e (35 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Portsmouth 7"
+}

@@ -1,0 +1,483 @@
+{
+ "fixtureId": 19629511,
+ "date": "2026-12-06",
+ "time": "14:30",
+ "league": "Eliteserien",
+ "leagueId": 444,
+ "home": "Sarpsborg 08",
+ "away": "Brann",
+ "homeId": 2601,
+ "awayId": 2474,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 0,
+  "L": 4,
+  "GF": 5,
+  "GA": 13,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDVDD",
+  "matches": [
+   "2026-11-22 dom vs Lillestrøm 0-2",
+   "2026-11-01 dom vs Kristiansund 2-4",
+   "2026-10-25 dom vs Aalesund 2-1",
+   "2026-10-18 dom vs Rosenborg 0-3",
+   "2026-09-18 dom vs KFUM 1-3"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 9,
+  "GA": 13,
+  "o15": 5,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VNDDD",
+  "matches": [
+   "2026-11-22 ext vs KFUM 4-3",
+   "2026-11-08 ext vs Fredrikstad 2-2",
+   "2026-10-25 ext vs Lillestrøm 2-3",
+   "2026-10-18 ext vs Vålerenga 1-3",
+   "2026-09-13 ext vs Start 0-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 2,
+  "L": 6,
+  "GF": 13,
+  "GA": 23,
+  "o15": 10,
+  "o25": 8,
+  "o35": 4,
+  "u25": 2,
+  "u35": 6,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DDDDVDVDNN",
+  "matches": [
+   "2026-11-29 ext vs Start 1-2",
+   "2026-11-22 dom vs Lillestrøm 0-2",
+   "2026-11-08 ext vs HamKam 0-3",
+   "2026-11-01 dom vs Kristiansund 2-4",
+   "2026-10-25 dom vs Aalesund 2-1",
+   "2026-10-18 dom vs Rosenborg 0-3",
+   "2026-10-11 ext vs Aalesund 4-2",
+   "2026-09-18 dom vs KFUM 1-3",
+   "2026-09-13 ext vs Fredrikstad 1-1",
+   "2026-09-06 dom vs Vålerenga 2-2"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 1,
+  "L": 5,
+  "GF": 17,
+  "GA": 20,
+  "o15": 10,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VVNVDDDVDD",
+  "matches": [
+   "2026-11-29 dom vs Kristiansund 2-0",
+   "2026-11-22 ext vs KFUM 4-3",
+   "2026-11-08 ext vs Fredrikstad 2-2",
+   "2026-11-01 dom vs Molde 3-2",
+   "2026-10-25 ext vs Lillestrøm 2-3",
+   "2026-10-18 ext vs Vålerenga 1-3",
+   "2026-10-09 dom vs Viking 0-2",
+   "2026-09-20 dom vs Bodø / Glimt 2-1",
+   "2026-09-13 ext vs Start 0-2",
+   "2026-09-05 dom vs Lillestrøm 1-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 2,
+  "awayW": 1,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 5,
+  "bttsNo": 0,
+  "matches": [
+   "2026-05-29 Brann vs Sarpsborg 08 2-1 (score ext de l'équipe qui reçoit)",
+   "2025-08-02 Sarpsborg 08 vs Brann 1-4 (score dom de l'équipe qui reçoit)",
+   "2025-05-16 Brann vs Sarpsborg 08 2-2 (score ext de l'équipe qui reçoit)",
+   "2024-09-01 Brann vs Sarpsborg 08 3-1 (score ext de l'équipe qui reçoit)",
+   "2024-07-20 Sarpsborg 08 vs Brann 1-1 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "2474": {
+   "position": 7,
+   "points": 39,
+   "played": 28,
+   "home": {
+    "P": 14,
+    "W": 8,
+    "D": 0,
+    "L": 6,
+    "GF": 25,
+    "GA": 20
+   },
+   "away": {
+    "P": 14,
+    "W": 4,
+    "D": 3,
+    "L": 7,
+    "GF": 28,
+    "GA": 27
+   },
+   "nTeams": 16
+  },
+  "2601": {
+   "position": 10,
+   "points": 31,
+   "played": 28,
+   "home": {
+    "P": 14,
+    "W": 5,
+    "D": 3,
+    "L": 6,
+    "GF": 16,
+    "GA": 22
+   },
+   "away": {
+    "P": 14,
+    "W": 3,
+    "D": 4,
+    "L": 7,
+    "GF": 17,
+    "GA": 24
+   },
+   "nTeams": 16
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37761040,
+   "name": "Nana Kwame Boakye",
+   "teamId": 2474,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-03-22",
+   "until": "2026-12-31",
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 135,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 24818231,
+   "name": "Frederik Carstensen",
+   "teamId": 2601,
+   "category": "injury",
+   "reason": "Kidney Stone Surgery",
+   "since": "2026-01-01",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37640415,
+   "name": "Kjartan Már Kjartansson",
+   "teamId": 2474,
+   "category": "injury",
+   "reason": "Meniscus Injury",
+   "since": "2026-10-11",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 26,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37473352,
+   "name": "Claus Niyukuri",
+   "teamId": 2601,
+   "category": "suspended",
+   "reason": "Red Card Suspension",
+   "since": "2026-11-09",
+   "until": null,
+   "lineups": 20,
+   "goals": 2,
+   "assists": 4,
+   "minutes": 1421,
+   "key": true,
+   "keyReason": "titulaire régulier (20 titularisations / 28 matchs) ; 2 buts + 4 passes déc."
+  }
+ ],
+ "congestion": {
+  "Sarpsborg 08": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Brann": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "fs": {
+  "homeAtHome": {
+   "team": "Sarpsborg 08 FF",
+   "P": 14,
+   "W": 5,
+   "D": 3,
+   "L": 6,
+   "GF": 16,
+   "GA": 22
+  },
+  "awayAway": {
+   "team": "Brann",
+   "P": 14,
+   "W": 4,
+   "D": 3,
+   "L": 7,
+   "GF": 28,
+   "GA": 27
+  },
+  "h2hList": [
+   {
+    "date": "29/5/26",
+    "match": "Brann 1–2 Sarpsborg 08 FF"
+   },
+   {
+    "date": "2/8/25",
+    "match": "Sarpsborg 08 FF 1–4 Brann"
+   },
+   {
+    "date": "16/5/25",
+    "match": "Brann 2–2 Sarpsborg 08 FF"
+   },
+   {
+    "date": "1/9/24",
+    "match": "Brann 1–3 Sarpsborg 08 FF"
+   },
+   {
+    "date": "20/7/24",
+    "match": "Sarpsborg 08 FF 1–1 Brann"
+   },
+   {
+    "date": "3/9/23",
+    "match": "Brann 1–0 Sarpsborg 08 FF"
+   }
+  ],
+  "recent": {
+   "Sarpsborg 08 FF": [
+    {
+     "res": "L",
+     "date": "29/11/26",
+     "match": "Start 2–1 Sarpsborg 08 FF"
+    },
+    {
+     "res": "L",
+     "date": "22/11/26",
+     "match": "Sarpsborg 08 FF 0–2 Lillestrøm"
+    },
+    {
+     "res": "L",
+     "date": "8/11/26",
+     "match": "Ham-Kam 3–0 Sarpsborg 08 FF"
+    },
+    {
+     "res": "L",
+     "date": "1/11/26",
+     "match": "Sarpsborg 08 FF 2–4 Kristiansund BK"
+    },
+    {
+     "res": "W",
+     "date": "25/10/26",
+     "match": "Sarpsborg 08 FF 2–1 Aalesund"
+    }
+   ]
+  },
+  "absences": {}
+ },
+ "restDays": {
+  "Sarpsborg 08 FF": 7
+ },
+ "fsAbsences": {},
+ "footystats": {
+  "home": {
+   "team": "Sarpsborg 08 FF",
+   "home": {
+    "seq": "LLWLL",
+    "ppg": 1.29
+   },
+   "away": {
+    "seq": "DDWLL",
+    "ppg": 0.93
+   },
+   "pos": "10 /16"
+  },
+  "away": {
+   "team": "SK Brann",
+   "home": {
+    "seq": "LWLWW",
+    "ppg": 1.71
+   },
+   "away": {
+    "seq": "LLLDW",
+    "ppg": 1.07
+   },
+   "pos": "7 /16"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Sarpsborg 08 seulement 1/5 victoires à domicile (DDVDD)",
+    "✔ Brann 1/5 victoires à l'extérieur",
+    "✔ H2H 2V-2N-1D pour Sarpsborg 08",
+    "✘ saison à domicile (football-stats) seulement 5V-3N-6D",
+    "✘ Sarpsborg 08 10e, moins bien classé que Brann (7e)",
+    "✘ absent(s) clé(s) chez Sarpsborg 08 : Claus Niyukuri (titulaire régulier (20 titularisations / 28 matchs) ; 2 buts + 4 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Brann seulement 1/5 victoires à l'extérieur (VNDDD)",
+    "✔ Sarpsborg 08 1/5 victoires à domicile",
+    "✘ H2H négatif pour Brann (1V-2N-2D)",
+    "✘ saison à l'extérieur (football-stats) seulement 4V-3N-7D",
+    "✔ Brann 7e contre 10e",
+    "✔ aucun absent clé chez Brann"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Sarpsborg 08 4 défaites sur 5 à domicile (DDVDD)",
+    "✔ Brann 1/5 victoires à l'extérieur",
+    "✔ H2H Brann 1 victoire(s) sur 5",
+    "✘ saison à domicile (football-stats) 6 défaites/14"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Brann 3 défaites sur 5 à l'extérieur (VNDDD)",
+    "✔ Sarpsborg 08 1/5 victoires à domicile",
+    "✔ H2H Sarpsborg 08 2 victoire(s) sur 5",
+    "✘ saison à l'extérieur (football-stats) 7 défaites/14"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Sarpsborg 08 0/5 dom, Brann 1/5 ext)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Sarpsborg 08 à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Brann à l'extérieur",
+    "✔ H2H 5/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.32 buts"
+   ]
+  },
+  "O2.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Sarpsborg 08 à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Brann à l'extérieur",
+    "✔ H2H 4/5",
+    "✔ moyenne saison dom/ext (football-stats) 3.32 buts"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Sarpsborg 08 à domicile",
+    "✔ +3,5 buts : 4/5 matchs de Brann à l'extérieur",
+    "✔ H2H 3/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.32 buts"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Sarpsborg 08 à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Brann à l'extérieur",
+    "✘ H2H seulement 1/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.32 buts"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Sarpsborg 08 à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de Brann à l'extérieur",
+    "✘ H2H seulement 2/5",
+    "✘ moyenne saison dom/ext (football-stats) 3.32 buts"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Sarpsborg 08 à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Brann à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Sarpsborg 08 à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Brann à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sarpsborg-08-ff-brann-2026-12-06",
+ "summary": "2026-12-06 14:30 · Eliteserien · Sarpsborg 08 – Brann (fixture SportMonks 19629511)\n  Sarpsborg 08 à domicile (5 derniers) : 1V-0N-4D, buts 5-13 (DDVDD)\n  Brann à l'extérieur (5 derniers) : 1V-1N-3D, buts 9-13 (VNDDD)\n  10 derniers toutes venues : Sarpsborg 08 2V-2N-6D, buts 13-23 (DDDDVDVDNN) | Brann 4V-1N-5D, buts 17-20 (VVNVDDDVDD)\n  H2H 5 derniers (SportMonks head-to-head) : 2V Sarpsborg 08 / 2N / 1V Brann — 2026-05-29 Brann vs Sarpsborg 08 2-1 (score ext de l'équipe qui reçoit) | 2025-08-02 Sarpsborg 08 vs Brann 1-4 (score dom de l'équipe qui reçoit) | 2025-05-16 Brann vs Sarpsborg 08 2-2 (score ext de l'équipe qui reçoit) | 2024-09-01 Brann vs Sarpsborg 08 3-1 (score ext de l'équipe qui reçoit) | 2024-07-20 Sarpsborg 08 vs Brann 1-1 (score dom de l'équipe qui reçoit)\n  Saison (football-stats) : Sarpsborg 08 dom 5V-3N-6D 16-22 | Brann ext 4V-3N-7D 28-27\n  Classement SportMonks : Sarpsborg 08 10e (31 pts) | Brann 7e (39 pts)\n  Absents clés (SportMonks) : Claus Niyukuri (dom)\n  Repos (jours depuis le dernier match, football-stats) : Sarpsborg 08 FF 7\n  footystats : Sarpsborg 08 FF dom LLWLL (PPG 1.29) | SK Brann ext LLLDW (PPG 1.07)"
+}

@@ -1,0 +1,351 @@
+{
+ "fixtureId": 19729211,
+ "date": "2026-12-06",
+ "time": "14:30",
+ "league": "Admiral Bundesliga",
+ "leagueId": 181,
+ "home": "Ried",
+ "away": "WSG Tirol",
+ "homeId": 3569,
+ "awayId": 4080,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 10,
+  "GA": 8,
+  "o15": 4,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NDVVN",
+  "matches": [
+   "2026-11-29 dom vs Hartberg 0-0",
+   "2026-11-07 dom vs LASK 2-4",
+   "2026-10-17 dom vs Austria Wien 3-2",
+   "2026-09-20 dom vs Wolfsberger AC 4-1",
+   "2026-09-11 dom vs Salzburg 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 6,
+  "GA": 6,
+  "o15": 4,
+  "o25": 3,
+  "o35": 0,
+  "u25": 2,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VDVDV",
+  "matches": [
+   "2026-11-29 ext vs Sturm Graz 2-1",
+   "2026-10-31 ext vs LASK 1-2",
+   "2026-10-18 ext vs Wolfsberger AC 2-0",
+   "2026-09-18 ext vs SK Rapid 0-3",
+   "2026-09-02 ext vs Austria Wien 1-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 4,
+  "L": 2,
+  "GF": 19,
+  "GA": 16,
+  "o15": 9,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 9,
+  "bttsNo": 1,
+  "seq": "NVDNNVVVND",
+  "matches": [
+   "2026-11-29 dom vs Hartberg 0-0",
+   "2026-11-22 ext vs Wolfsberger AC 2-1",
+   "2026-11-07 dom vs LASK 2-4",
+   "2026-10-31 ext vs Rheindorf Altach 1-1",
+   "2026-10-25 ext vs Sturm Graz 2-2",
+   "2026-10-17 dom vs Austria Wien 3-2",
+   "2026-10-10 ext vs WSG Tirol 2-1",
+   "2026-09-20 dom vs Wolfsberger AC 4-1",
+   "2026-09-11 dom vs Salzburg 1-1",
+   "2026-08-30 ext vs Hartberg 2-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 11,
+  "GA": 13,
+  "o15": 8,
+  "o25": 5,
+  "o35": 1,
+  "u25": 5,
+  "u35": 9,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VDNDNVDDNV",
+  "matches": [
+   "2026-11-29 ext vs Sturm Graz 2-1",
+   "2026-11-21 dom vs Austria Lustenau 0-1",
+   "2026-11-08 dom vs Austria Wien 1-1",
+   "2026-10-31 ext vs LASK 1-2",
+   "2026-10-24 dom vs Grazer AK 1-1",
+   "2026-10-18 ext vs Wolfsberger AC 2-0",
+   "2026-10-10 dom vs Ried 1-2",
+   "2026-09-18 ext vs SK Rapid 0-3",
+   "2026-09-13 dom vs Hartberg 2-2",
+   "2026-09-02 ext vs Austria Wien 1-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 3,
+  "D": 1,
+  "awayW": 1,
+  "o15": 4,
+  "o25": 2,
+  "o35": 0,
+  "u25": 3,
+  "u35": 5,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2026-10-10 WSG Tirol vs Ried 2-1 (score ext de l'équipe qui reçoit)",
+   "2026-04-25 WSG Tirol vs Ried 0-1 (score ext de l'équipe qui reçoit)",
+   "2026-03-14 Ried vs WSG Tirol 2-1 (score dom de l'équipe qui reçoit)",
+   "2026-02-22 WSG Tirol vs Ried 1-1 (score ext de l'équipe qui reçoit)",
+   "2025-10-04 Ried vs WSG Tirol 2-0 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "3569": {
+   "position": 5,
+   "points": 20,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 3,
+    "D": 2,
+    "L": 2,
+    "GF": 12,
+    "GA": 10
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 3,
+    "L": 2,
+    "GF": 11,
+    "GA": 13
+   },
+   "nTeams": 12
+  },
+  "4080": {
+   "position": 8,
+   "points": 16,
+   "played": 14,
+   "home": {
+    "P": 7,
+    "W": 0,
+    "D": 4,
+    "L": 3,
+    "GF": 6,
+    "GA": 11
+   },
+   "away": {
+    "P": 7,
+    "W": 4,
+    "D": 0,
+    "L": 3,
+    "GF": 11,
+    "GA": 9
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 3181386,
+   "name": "Quincy Butler",
+   "teamId": 4080,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-01-19",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37714360,
+   "name": "Alessandro Goiginger",
+   "teamId": 3569,
+   "category": "injury",
+   "reason": "Cruciate Ligament Injury",
+   "since": "2026-10-01",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37570774,
+   "name": "Dominik Stöger",
+   "teamId": 3569,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-07-27",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Ried": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "WSG Tirol": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Ried seulement 2/5 victoires à domicile (NDVVN)",
+    "✘ WSG Tirol a gagné 3/5 à l'extérieur",
+    "✔ H2H 3V-1N-1D pour Ried",
+    "✔ Ried 5e contre 8e",
+    "✔ aucun absent clé chez Ried"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ WSG Tirol seulement 3/5 victoires à l'extérieur (VDVDV)",
+    "✘ Ried a gagné 2/5 à domicile",
+    "✘ H2H négatif pour WSG Tirol (1V-1N-3D)",
+    "✘ WSG Tirol 8e, moins bien classé que Ried (5e)",
+    "✔ aucun absent clé chez WSG Tirol"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Ried 1 défaite(s) sur 5 à domicile (NDVVN)",
+    "✘ WSG Tirol 3/5 victoires à l'extérieur",
+    "✔ H2H WSG Tirol 1 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ WSG Tirol 2 défaites sur 5 à l'extérieur (VDVDV)",
+    "✔ Ried 2/5 victoires à domicile",
+    "✘ H2H Ried 3 victoires sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Ried 2/5, WSG Tirol 0/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Ried à domicile",
+    "✔ +1,5 buts : 4/5 matchs de WSG Tirol à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Ried à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de WSG Tirol à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Ried à domicile",
+    "✘ +3,5 buts : seulement 0/5 matchs de WSG Tirol à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Ried à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de WSG Tirol à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Ried à domicile",
+    "✔ -3,5 buts : 5/5 matchs de WSG Tirol à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Ried à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de WSG Tirol à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Ried à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de WSG Tirol à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "fsSlug": "sm-19729211",
+ "summary": "2026-12-06 14:30 · Admiral Bundesliga · Ried – WSG Tirol (fixture SportMonks 19729211)\n  Ried à domicile (5 derniers) : 2V-2N-1D, buts 10-8 (NDVVN)\n  WSG Tirol à l'extérieur (5 derniers) : 3V-0N-2D, buts 6-6 (VDVDV)\n  10 derniers toutes venues : Ried 4V-4N-2D, buts 19-16 (NVDNNVVVND) | WSG Tirol 3V-3N-4D, buts 11-13 (VDNDNVDDNV)\n  H2H 5 derniers (SportMonks head-to-head) : 3V Ried / 1N / 1V WSG Tirol — 2026-10-10 WSG Tirol vs Ried 2-1 (score ext de l'équipe qui reçoit) | 2026-04-25 WSG Tirol vs Ried 0-1 (score ext de l'équipe qui reçoit) | 2026-03-14 Ried vs WSG Tirol 2-1 (score dom de l'équipe qui reçoit) | 2026-02-22 WSG Tirol vs Ried 1-1 (score ext de l'équipe qui reçoit) | 2025-10-04 Ried vs WSG Tirol 2-0 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Ried 5e (20 pts) | WSG Tirol 8e (16 pts)\n  Absents clés (SportMonks) : aucun"
+}
