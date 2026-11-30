@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:57:26+01:00",
+  "generatedAt": "2026-11-30T19:07:23+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -30,8 +30,8 @@
       "league": "Serie A",
       "venue": "Stadio Comunale Via del Mare",
       "status": "LIVE",
-      "stateLabel": "24ʹ",
-      "minute": 24,
+      "stateLabel": "34ʹ",
+      "minute": 34,
       "score": {
         "home": 1,
         "away": 2
@@ -46,23 +46,23 @@
           "home": 4
         },
         "shotsTotal": {
-          "away": 2,
+          "away": 3,
           "home": 4
         },
         "attacks": {
-          "away": 24,
-          "home": 24
+          "away": 32,
+          "home": 27
         },
         "dangerousAttacks": {
-          "away": 9,
-          "home": 12
+          "away": 12,
+          "home": 14
         },
         "possession": {
-          "away": 66,
-          "home": 34
+          "away": 69,
+          "home": 31
         },
         "shotsInsideBox": {
-          "away": 2,
+          "away": 3,
           "home": 3
         },
         "shotsOutsideBox": {
@@ -74,12 +74,12 @@
           "home": 1
         },
         "fouls": {
-          "away": 1,
-          "home": 2
+          "away": 2,
+          "home": 4
         },
         "saves": {
           "away": 1,
-          "home": 0
+          "home": 1
         },
         "shotsBlocked": {
           "away": 0,
@@ -90,7 +90,7 @@
           "home": 0
         },
         "shotsOnTarget": {
-          "away": 2,
+          "away": 3,
           "home": 2
         }
       },
@@ -136,6 +136,20 @@
           "result": "1-2",
           "info": "Right foot shot",
           "addition": "3rd Goal"
+        },
+        {
+          "id": 158845863,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Konan N’Dri",
+          "relatedPlayer": "Amar Fatah",
+          "minute": 32,
+          "extraMinute": null,
+          "minuteLabel": "32",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
         }
       ],
       "suggestions": [
@@ -150,29 +164,29 @@
           "market": "NEXT_GOAL",
           "label": "Prochain but le plus probable : Lecce",
           "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 34–66, tirs 4–2, attaques dangereuses 12–9, corners 4–1). Aucun chiffre n'a été inventé."
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 31–69, tirs cadrés 2–3, tirs 4–3, attaques dangereuses 14–12, corners 4–1). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Lecce (mené) marque encore",
           "pick": "home",
           "confidence": "Moyenne",
-          "reason": "Lecce est mené 1–2 à la 24e minute et les statistiques disponibles lui sont favorables (possession 34–66, tirs 4–2, attaques dangereuses 12–9, corners 4–1)."
+          "reason": "Lecce est mené 1–2 à la 34e minute et les statistiques disponibles lui sont favorables (possession 31–69, tirs cadrés 2–3, tirs 4–3, attaques dangereuses 14–12, corners 4–1)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Lecce revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Lecce est mené 1–2 à la 24e minute et les statistiques disponibles lui sont favorables (possession 34–66, tirs 4–2, attaques dangereuses 12–9, corners 4–1)."
+          "reason": "Écart d'un but uniquement. Lecce est mené 1–2 à la 34e minute et les statistiques disponibles lui sont favorables (possession 31–69, tirs cadrés 2–3, tirs 4–3, attaques dangereuses 14–12, corners 4–1)."
         },
         {
           "market": "TRAILING_WIN",
           "label": "Remontada : victoire de Lecce",
           "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Lecce est mené 1–2 à la 24e minute et les statistiques disponibles lui sont favorables (possession 34–66, tirs 4–2, attaques dangereuses 12–9, corners 4–1)."
+          "confidence": "Faible",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Lecce est mené 1–2 à la 34e minute et les statistiques disponibles lui sont favorables (possession 31–69, tirs cadrés 2–3, tirs 4–3, attaques dangereuses 14–12, corners 4–1)."
         },
         {
           "market": "OU",
@@ -199,8 +213,8 @@
           "market": "OU",
           "label": "Plus de 4,5 buts",
           "pick": "O4.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 3 but(s) en 24 minutes, projection d'environ 11,2 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 3 but(s) en 34 minutes, projection d'environ 7,9 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
         },
         {
           "market": "BTTS",
@@ -213,8 +227,8 @@
           "market": "HT_RESULT",
           "label": "Résultat MT : Atalanta",
           "pick": "2",
-          "confidence": "Faible",
-          "reason": "Score actuel 1–2 à la 24e minute (21 min. réglementaires avant la pause)."
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–2 à la 34e minute (11 min. réglementaires avant la pause)."
         },
         {
           "market": "HT_OU",
@@ -249,14 +263,7 @@
           "label": "Lecce : plus de 1,5 buts",
           "pick": "home:O1.5",
           "confidence": "Moyenne",
-          "reason": "Lecce a 1 but(s) à la 24e, projection d'environ 3,8."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Lecce : plus de 2,5 buts",
-          "pick": "home:O2.5",
-          "confidence": "Moyenne",
-          "reason": "Lecce a 1 but(s) à la 24e, projection d'environ 3,8."
+          "reason": "Lecce a 1 but(s) à la 34e, projection d'environ 2,6."
         },
         {
           "market": "TEAM_OU",
@@ -277,42 +284,42 @@
           "label": "Atalanta : plus de 2,5 buts",
           "pick": "away:O2.5",
           "confidence": "Moyenne",
-          "reason": "Atalanta a 2 but(s) à la 24e, projection d'environ 7,5."
+          "reason": "Atalanta a 2 but(s) à la 34e, projection d'environ 5,3."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 8,5 corners",
           "pick": "O8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–1 (total 5) à la 24e, projection d'environ 18,8."
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–1 (total 5) à la 34e, projection d'environ 13,2."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners",
           "pick": "O9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–1 (total 5) à la 24e, projection d'environ 18,8."
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–1 (total 5) à la 34e, projection d'environ 13,2."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners",
           "pick": "O10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–1 (total 5) à la 24e, projection d'environ 18,8."
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–1 (total 5) à la 34e, projection d'environ 13,2."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners",
           "pick": "O10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–1 (total 5) à la 24e, projection d'environ 18,8."
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–1 (total 5) à la 34e, projection d'environ 13,2."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 11,5 corners",
           "pick": "O11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 4–1 (total 5) à la 24e, projection d'environ 18,8."
+          "reason": "Corners actuels 4–1 (total 5) à la 34e, projection d'environ 13,2."
         }
       ],
       "picks": [
@@ -364,124 +371,6 @@
       ]
     },
     {
-      "id": "19746539",
-      "sportmonksId": 19746539,
-      "home": "Beşiktaş",
-      "away": "Galatasaray",
-      "kickoffParis": "19:00",
-      "kickoffIso": "2026-11-30T19:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Super Lig",
-      "venue": "Beşiktaş Stadium",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "possession": {
-          "away": 50,
-          "home": 50
-        }
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
-    {
-      "id": "19629520",
-      "matchId": "lillestrom-hamkam",
-      "sportmonksId": 19629520,
-      "home": "Lillestrøm",
-      "away": "HamKam",
-      "kickoffParis": "19:00",
-      "kickoffIso": "2026-11-30T19:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Eliteserien",
-      "venue": "Åråsen Stadion",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "possession": {
-          "away": 50,
-          "home": 50
-        }
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t1",
-          "bundleTitle": "Ultra-safe 1 — Buts et doubles chances",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t5",
-          "bundleTitle": "Dernier ticket du soir",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        }
-      ]
-    },
-    {
       "id": "19713843",
       "matchId": "odense-nordsjaelland",
       "sportmonksId": 19713843,
@@ -493,8 +382,9 @@
       "countryCode": "DK",
       "league": "Superliga",
       "venue": "Nature Energy Park",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "6ʹ",
+      "minute": 6,
       "score": {
         "home": 0,
         "away": 0
@@ -504,25 +394,48 @@
         "away": 0
       },
       "stats": {
+        "corners": {
+          "away": 0,
+          "home": 1
+        },
+        "attacks": {
+          "away": 5,
+          "home": 5
+        },
+        "dangerousAttacks": {
+          "away": 4,
+          "home": 2
+        },
         "possession": {
-          "away": 50,
-          "home": 50
+          "away": 57,
+          "home": 43
+        },
+        "fouls": {
+          "away": 0,
+          "home": 2
         }
       },
       "suggestions": [
         {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Nordsjælland",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 43–57, attaques dangereuses 2–4, corners 1–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Odense BK et Nordsjælland n'a pas encore marqué à la 6e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 6e minute (39 min. réglementaires avant la pause)."
         }
       ],
       "picks": [
@@ -565,6 +478,200 @@
       ]
     },
     {
+      "id": "19629520",
+      "matchId": "lillestrom-hamkam",
+      "sportmonksId": 19629520,
+      "home": "Lillestrøm",
+      "away": "HamKam",
+      "kickoffParis": "19:00",
+      "kickoffIso": "2026-11-30T19:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Eliteserien",
+      "venue": "Åråsen Stadion",
+      "status": "LIVE",
+      "stateLabel": "6ʹ",
+      "minute": 6,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsTotal": {
+          "away": 0,
+          "home": 1
+        },
+        "attacks": {
+          "away": 3,
+          "home": 5
+        },
+        "dangerousAttacks": {
+          "away": 2,
+          "home": 1
+        },
+        "possession": {
+          "away": 30,
+          "home": 70
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 1
+        },
+        "fouls": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsBlocked": {
+          "away": 0,
+          "home": 1
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Lillestrøm",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 70–30, tirs 1–0, attaques dangereuses 1–2, corners 1–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Lillestrøm et HamKam n'a pas encore marqué à la 6e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 6e minute (39 min. réglementaires avant la pause)."
+        }
+      ],
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t1",
+          "bundleTitle": "Ultra-safe 1 — Buts et doubles chances",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "t5",
+          "bundleTitle": "Dernier ticket du soir",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19746539",
+      "sportmonksId": 19746539,
+      "home": "Beşiktaş",
+      "away": "Galatasaray",
+      "kickoffParis": "19:00",
+      "kickoffIso": "2026-11-30T19:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Super Lig",
+      "venue": "Beşiktaş Stadium",
+      "status": "LIVE",
+      "stateLabel": "6ʹ",
+      "minute": 6,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOffTarget": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsTotal": {
+          "away": 0,
+          "home": 1
+        },
+        "attacks": {
+          "away": 2,
+          "home": 3
+        },
+        "dangerousAttacks": {
+          "away": 2,
+          "home": 2
+        },
+        "possession": {
+          "away": 42,
+          "home": 58
+        },
+        "shotsInsideBox": {
+          "away": 0,
+          "home": 1
+        },
+        "offsides": {
+          "away": 0,
+          "home": 1
+        },
+        "fouls": {
+          "away": 1,
+          "home": 0
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Beşiktaş",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 58–42, tirs 1–0, corners 1–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Beşiktaş et Galatasaray n'a pas encore marqué à la 6e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 6e minute (39 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
       "id": "19746542",
       "sportmonksId": 19746542,
       "home": "Göztepe",
@@ -577,7 +684,7 @@
       "venue": "Göztepe Gürsel Aksel Stadı (İzmir)",
       "status": "FT",
       "stateLabel": "Terminé",
-      "minute": 92,
+      "minute": 93,
       "score": {
         "home": 0,
         "away": 1
@@ -628,8 +735,8 @@
           "home": 0
         },
         "goalAttempts": {
-          "away": 2,
-          "home": 6
+          "away": 7,
+          "home": 13
         },
         "fouls": {
           "away": 8,
@@ -848,211 +955,11 @@
           "confidence": "Élevée",
           "reason": "Score final 0–1."
         }
-      ]
+      ],
+      "resultInfo": "Trabzonspor won after full-time."
     }
   ],
   "upcoming": [
-    {
-      "id": "19629520",
-      "matchId": "lillestrom-hamkam",
-      "sportmonksId": 19629520,
-      "home": "Lillestrøm",
-      "away": "HamKam",
-      "kickoffParis": "19:00",
-      "kickoffIso": "2026-11-30T19:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Eliteserien",
-      "venue": "Åråsen Stadion",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "possession": {
-          "away": 50,
-          "home": 50
-        }
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t1",
-          "bundleTitle": "Ultra-safe 1 — Buts et doubles chances",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t5",
-          "bundleTitle": "Dernier ticket du soir",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.16,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19713843",
-      "matchId": "odense-nordsjaelland",
-      "sportmonksId": 19713843,
-      "home": "Odense BK",
-      "away": "Nordsjælland",
-      "kickoffParis": "19:00",
-      "kickoffIso": "2026-11-30T19:00:00+01:00",
-      "country": "Danemark",
-      "countryCode": "DK",
-      "league": "Superliga",
-      "venue": "Nature Energy Park",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "possession": {
-          "away": 50,
-          "home": 50
-        }
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.14,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t2",
-          "bundleTitle": "Ultra-safe 2 — Mixte buts",
-          "label": "Les deux équipes marquent : oui",
-          "market": "BTTS",
-          "odds": 1.5,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t3",
-          "bundleTitle": "Ultra-safe 3 — Buts (plus de 1,5 / BTTS / plus de 2,5)",
-          "label": "Les deux équipes marquent : oui",
-          "market": "BTTS",
-          "odds": 1.5,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t5",
-          "bundleTitle": "Dernier ticket du soir",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.14,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19746539",
-      "sportmonksId": 19746539,
-      "home": "Beşiktaş",
-      "away": "Galatasaray",
-      "kickoffParis": "19:00",
-      "kickoffIso": "2026-11-30T19:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Super Lig",
-      "venue": "Beşiktaş Stadium",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "possession": {
-          "away": 50,
-          "home": 50
-        }
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
     {
       "id": "19744958",
       "matchId": "oviedo-celtab",
@@ -1371,7 +1278,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 24,
+          "minute": 34,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1386,8 +1293,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 6,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1401,8 +1308,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 6,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1462,7 +1369,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 24,
+          "minute": 34,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1477,8 +1384,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 6,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1548,7 +1455,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 24,
+          "minute": 34,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1563,8 +1470,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 6,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1622,7 +1529,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 24,
+          "minute": 34,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1637,8 +1544,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 6,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1708,7 +1615,7 @@
             "home": 1,
             "away": 2
           },
-          "minute": 24,
+          "minute": 34,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1791,8 +1698,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 6,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1806,8 +1713,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 6,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
