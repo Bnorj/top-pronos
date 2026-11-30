@@ -1,0 +1,330 @@
+{
+ "fixtureId": 19736751,
+ "date": "2026-11-30",
+ "time": "21:15",
+ "league": "Liga Portugal",
+ "leagueId": 462,
+ "home": "Benfica",
+ "away": "Famalicão",
+ "homeId": 605,
+ "awayId": 3161,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 10,
+  "GA": 4,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVVVN",
+  "matches": [
+   "2026-11-02 dom vs Alverca 1-0",
+   "2026-10-11 dom vs Vitória Guimarães 2-0",
+   "2026-09-13 dom vs Gil Vicente 3-1",
+   "2026-08-31 dom vs Estoril 2-1",
+   "2026-08-09 dom vs Academico Viseu 2-2"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 10,
+  "GA": 6,
+  "o15": 4,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "DVVND",
+  "matches": [
+   "2026-11-01 ext vs Sporting Braga 0-3",
+   "2026-10-25 ext vs Rio Ave 4-0",
+   "2026-09-19 ext vs Nacional 4-0",
+   "2026-09-05 ext vs Estrela Amadora 2-2",
+   "2026-08-23 ext vs Santa Clara 0-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 9,
+  "D": 0,
+  "L": 1,
+  "GF": 28,
+  "GA": 8,
+  "o15": 9,
+  "o25": 8,
+  "o35": 5,
+  "u25": 2,
+  "u35": 5,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VVVVDVVVVV",
+  "matches": [
+   "2026-11-08 ext vs Estrela Amadora 3-2",
+   "2026-11-02 dom vs Alverca 1-0",
+   "2026-10-26 ext vs Santa Clara 2-1",
+   "2026-10-11 dom vs Vitória Guimarães 2-0",
+   "2026-09-20 ext vs Porto 1-3",
+   "2026-09-13 dom vs Gil Vicente 3-1",
+   "2026-09-09 ext vs Moreirense 4-0",
+   "2026-09-05 ext vs Marítimo 3-0",
+   "2026-08-31 dom vs Estoril 2-1",
+   "2026-08-17 ext vs Casa Pia 7-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 14,
+  "GA": 13,
+  "o15": 7,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VDVDVNNNDD",
+  "matches": [
+   "2026-11-06 dom vs Arouca 1-0",
+   "2026-11-01 ext vs Sporting Braga 0-3",
+   "2026-10-25 ext vs Rio Ave 4-0",
+   "2026-10-12 dom vs Alverca 1-4",
+   "2026-09-19 ext vs Nacional 4-0",
+   "2026-09-13 dom vs Sporting CP 1-1",
+   "2026-09-05 ext vs Estrela Amadora 2-2",
+   "2026-08-30 dom vs Gil Vicente 0-0",
+   "2026-08-23 ext vs Santa Clara 0-1",
+   "2026-08-16 dom vs Marítimo 1-2"
+  ]
+ },
+ "h2h": {
+  "n": 4,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 1,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 2,
+  "u35": 2,
+  "btts": 1,
+  "bttsNo": 3,
+  "matches": [
+   "2026-05-02 Famalicão vs Benfica 2-2 (score ext de l'équipe qui reçoit)",
+   "2025-12-22 Benfica vs Famalicão 1-0 (score dom de l'équipe qui reçoit)",
+   "2025-01-17 Benfica vs Famalicão 4-0 (score dom de l'équipe qui reçoit)",
+   "2024-08-11 Famalicão vs Benfica 0-2 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "605": {
+   "position": 2,
+   "points": 28,
+   "played": 11,
+   "home": {
+    "P": 5,
+    "W": 4,
+    "D": 1,
+    "L": 0,
+    "GF": 10,
+    "GA": 4
+   },
+   "away": {
+    "P": 6,
+    "W": 5,
+    "D": 0,
+    "L": 1,
+    "GF": 20,
+    "GA": 6
+   },
+   "nTeams": 18
+  },
+  "3161": {
+   "position": 11,
+   "points": 13,
+   "played": 11,
+   "home": {
+    "P": 5,
+    "W": 1,
+    "D": 2,
+    "L": 2,
+    "GF": 4,
+    "GA": 7
+   },
+   "away": {
+    "P": 6,
+    "W": 2,
+    "D": 2,
+    "L": 2,
+    "GF": 11,
+    "GA": 7
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Benfica": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Famalicão": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "footystats": {
+  "home": {
+   "team": "SL Benfica",
+   "home": {
+    "seq": "DWWWW",
+    "ppg": 2.6
+   },
+   "away": {
+    "seq": "WWLWW",
+    "ppg": 2.5
+   },
+   "pos": "2 /18"
+  },
+  "away": {
+   "team": "FC Famalicão",
+   "home": {
+    "seq": "LDDLW",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "LDWWL",
+    "ppg": 1.33
+   },
+   "pos": "11 /18"
+  }
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Benfica 4/5 victoires à domicile (VVVVN)",
+    "✘ Famalicão a gagné 2/5 à l'extérieur",
+    "✔ H2H 2V-1N-1D pour Benfica",
+    "✔ Benfica 2e contre 11e",
+    "✔ aucun absent clé chez Benfica"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Famalicão seulement 2/5 victoires à l'extérieur (DVVND)",
+    "✘ Benfica a gagné 4/5 à domicile",
+    "✘ H2H négatif pour Famalicão (1V-1N-2D)",
+    "✘ Famalicão 11e, moins bien classé que Benfica (2e)",
+    "✔ aucun absent clé chez Famalicão"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Benfica 0 défaite(s) sur 5 à domicile (VVVVN)",
+    "✔ Famalicão 2/5 victoires à l'extérieur",
+    "✔ H2H Famalicão 1 victoire(s) sur 4"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Famalicão 2 défaites sur 5 à l'extérieur (DVVND)",
+    "✘ Benfica 4/5 victoires à domicile",
+    "✔ H2H Benfica 2 victoire(s) sur 4"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Benfica 1/5 dom, Famalicão 1/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Benfica à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Famalicão à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Benfica à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Famalicão à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Benfica à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de Famalicão à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Benfica à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Famalicão à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Benfica à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de Famalicão à l'extérieur",
+    "✘ H2H seulement 2/4"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Benfica à domicile",
+    "✘ les 2 marquent : seulement 1/5 matchs de Famalicão à l'extérieur",
+    "✘ H2H seulement 1/4"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Benfica à domicile",
+    "✔ les 2 ne marquent pas : 4/5 matchs de Famalicão à l'extérieur",
+    "✔ H2H 3/4"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2026-11-30 21:15 · Liga Portugal · Benfica – Famalicão (fixture SportMonks 19736751)\n  Benfica à domicile (5 derniers) : 4V-1N-0D, buts 10-4 (VVVVN)\n  Famalicão à l'extérieur (5 derniers) : 2V-1N-2D, buts 10-6 (DVVND)\n  10 derniers toutes venues : Benfica 9V-0N-1D, buts 28-8 (VVVVDVVVVV) | Famalicão 3V-3N-4D, buts 14-13 (VDVDVNNNDD)\n  H2H 4 derniers (SportMonks head-to-head) : 2V Benfica / 1N / 1V Famalicão — 2026-05-02 Famalicão vs Benfica 2-2 (score ext de l'équipe qui reçoit) | 2025-12-22 Benfica vs Famalicão 1-0 (score dom de l'équipe qui reçoit) | 2025-01-17 Benfica vs Famalicão 4-0 (score dom de l'équipe qui reçoit) | 2024-08-11 Famalicão vs Benfica 0-2 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Benfica 2e (28 pts) | Famalicão 11e (13 pts)\n  Absents clés (SportMonks) : aucun\n  footystats : SL Benfica dom DWWWW (PPG 2.6) | FC Famalicão ext LDWWL (PPG 1.33)"
+}

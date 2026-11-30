@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:18:40+01:00",
+  "updatedAt": "2026-11-30T23:40:55+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -13075,10 +13075,10 @@
           },
           "scorers": [
             {
-              "name": "B. Haugen",
+              "name": "M. Elvius",
               "team": "home",
               "minute": 61,
-              "ownGoal": false,
+              "ownGoal": true,
               "penalty": false
             },
             {
@@ -13103,7 +13103,7 @@
               "penalty": false
             }
           ],
-          "scorerNote": "B. Haugen 61', J. Lægreid 90', Brage Berg Haugen 61', Julian Laegreid 90'",
+          "scorerNote": "M. Elvius 61' (CSC), J. Lægreid 90', Brage Berg Haugen 61', Julian Laegreid 90'",
           "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-29",
           "note": null
@@ -14708,23 +14708,93 @@
         "lecce-atalanta": {
           "home": "Lecce",
           "away": "Atalanta",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "htScore": {
+            "home": 1,
+            "away": 2
+          },
+          "scorers": [
+            {
+              "name": "M. Berisha",
+              "team": "home",
+              "minute": 8,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "E. Elmas",
+              "team": "away",
+              "minute": 5,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "N. Krstović",
+              "team": "away",
+              "minute": 6,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Eljif Elmas",
+              "team": "away",
+              "minute": 5,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Nikola Krstovic",
+              "team": "away",
+              "minute": 6,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Medon Berisha",
+              "team": "home",
+              "minute": 8,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "M. Berisha 8', E. Elmas 5', N. Krstović 6', Eljif Elmas 5', Nikola Krstovic 6', Medon Berisha 8'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-30",
           "note": null
         },
         "lillestrom-hamkam": {
           "home": "Lillestrøm",
           "away": "HamKam",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "T. Lehne Olsen",
+              "team": "home",
+              "minute": 18,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "S. Kristiansen",
+              "team": "home",
+              "minute": 63,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "T. Lehne Olsen 18', S. Kristiansen 63'",
           "source": "BBC Sport",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-30",
           "note": null
@@ -14732,23 +14802,97 @@
         "odense-nordsjaelland": {
           "home": "Odense",
           "away": "FC Nordsjælland",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "N. Markmann",
+              "team": "home",
+              "minute": 7,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "T. Keskinen",
+              "team": "home",
+              "minute": 52,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ibrahim Adel",
+              "team": "away",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Noah Markmann",
+              "team": "home",
+              "minute": 7,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "Topi Keskinen",
+              "team": "home",
+              "minute": 52,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "N. Markmann 7' (CSC), T. Keskinen 52', Ibrahim Adel 36', Noah Markmann 7' (CSC), Topi Keskinen 52'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-30",
           "note": null
         },
         "oviedo-celtab": {
           "home": "Real Oviedo",
           "away": "Celta Vigo B",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Alexandru Mihai Isfan",
+              "team": "home",
+              "minute": 22,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Alexandru Mihai Isfan",
+              "team": "home",
+              "minute": 67,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Alvaro Marin",
+              "team": "away",
+              "minute": 75,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Alexis Olmedo",
+              "team": "away",
+              "minute": 89,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Alexandru Mihai Isfan 22', Alexandru Mihai Isfan 67', Alvaro Marin 75' (sp), Alexis Olmedo 89'",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20261130",
           "note": null
@@ -14756,11 +14900,36 @@
         "catanzaro-avellino": {
           "home": "Catanzaro",
           "away": "Avellino",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Matias Antonini Lui",
+              "team": "home",
+              "minute": 30,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Matias Antonini Lui",
+              "team": "home",
+              "minute": 38,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Walid Cheddira",
+              "team": "away",
+              "minute": 59,
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "scorerNote": "Matias Antonini Lui 30', Matias Antonini Lui 38', Walid Cheddira 59' (sp)",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261130",
           "note": null
@@ -14768,88 +14937,212 @@
         "cagliari-milan": {
           "home": "Cagliari",
           "away": "AC Milan",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "A. Rabiot",
+              "team": "away",
+              "minute": 8,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Adrien Rabiot",
+              "team": "away",
+              "minute": 8,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "A. Rabiot 8', Adrien Rabiot 8'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-30",
           "note": null
         },
         "espanyol-getafe": {
           "home": "Espanyol",
           "away": "Getafe",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
           "scorers": [],
           "scorerNote": null,
-          "source": "BBC Sport",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-30",
           "note": null
         },
         "benfica-famalicao": {
           "home": "Benfica",
           "away": "Famalicão",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 4,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "C. Echeverri",
+              "team": "home",
+              "minute": 7,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "V. Pavlidis",
+              "team": "home",
+              "minute": 71,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Rafa",
+              "team": "home",
+              "minute": 78,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Claudio Echeverri",
+              "team": "home",
+              "minute": 7,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Vangelis Pavlidis",
+              "team": "home",
+              "minute": 71,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Vangelis Pavlidis",
+              "team": "home",
+              "minute": 75,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Rafa Silva",
+              "team": "home",
+              "minute": 78,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "C. Echeverri 7', V. Pavlidis 71' (sp), Rafa 78', Claudio Echeverri 7', Vangelis Pavlidis 71', Vangelis Pavlidis 75' (sp), Rafa Silva 78'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-30",
           "note": null
         },
         "casapia-braga": {
           "home": "Casa Pia",
           "away": "SC Braga",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "M. Salah",
+              "team": "home",
+              "minute": 41,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "G. Lagerbielke",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Mohamed Salah El Boukammiri",
+              "team": "home",
+              "minute": 41,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Gustaf Lagerbielke",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "M. Salah 41', G. Lagerbielke 90', Mohamed Salah El Boukammiri 41', Gustaf Lagerbielke 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-30",
           "note": null
         }
       },
       "topTip": {
         "title": "Top Tip IA du jour",
-        "totalOdds": 3.12,
+        "totalOdds": 2.51,
         "confidence": "Élevée",
-        "status": "pending",
-        "won": 0,
+        "status": "won",
+        "won": 6,
         "lost": 0,
-        "pending": 7,
+        "pending": 0,
         "unverified": 0,
         "legs": [
           {
-            "matchId": "casapia-braga",
-            "home": "Casa Pia",
-            "away": "SC Braga",
-            "pick": "Double chance X2 (nul ou SC Braga)",
-            "market": "X2",
-            "odds": 1.13,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "matchId": "lecce-atalanta",
+            "home": "Lecce",
+            "away": "Atalanta",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.18,
+            "status": "won",
+            "note": "Score 1–2 (total 3 > 1.5).",
+            "score": {
+              "home": 1,
+              "away": 2
+            },
+            "scoreText": "1–2",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
-            "matchId": "cagliari-milan",
-            "home": "Cagliari",
-            "away": "AC Milan",
-            "pick": "Double chance X2 (nul ou AC Milan)",
-            "market": "X2",
-            "odds": 1.23,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
+            "matchId": "lillestrom-hamkam",
+            "home": "Lillestrøm",
+            "away": "HamKam",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.16,
+            "status": "won",
+            "note": "Score 2–0 (total 2 > 1.5).",
+            "score": {
+              "home": 2,
+              "away": 0
+            },
+            "scoreText": "2–0",
+            "matchStatus": "FT",
             "source": "BBC Sport"
           },
           {
@@ -14859,26 +15152,32 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.14,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 2–1 (total 3 > 1.5).",
+            "score": {
+              "home": 2,
+              "away": 1
+            },
+            "scoreText": "2–1",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
-            "matchId": "lecce-atalanta",
-            "home": "Lecce",
-            "away": "Atalanta",
-            "pick": "Plus de 1,5 buts",
-            "market": "O1.5",
-            "odds": 1.21,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "matchId": "espanyol-getafe",
+            "home": "Espanyol",
+            "away": "Getafe",
+            "pick": "Moins de 3,5 buts",
+            "market": "U3.5",
+            "odds": 1.24,
+            "status": "won",
+            "note": "Score 0–0 (total 0 ≤ 3.5).",
+            "score": {
+              "home": 0,
+              "away": 0
+            },
+            "scoreText": "0–0",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "benfica-famalicao",
@@ -14887,115 +15186,82 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.15,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 4–0 (total 4 > 1.5).",
+            "score": {
+              "home": 4,
+              "away": 0
+            },
+            "scoreText": "4–0",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
-            "matchId": "lillestrom-hamkam",
-            "home": "Lillestrøm",
-            "away": "HamKam",
-            "pick": "Plus de 1,5 buts",
-            "market": "O1.5",
-            "odds": 1.16,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
-          },
-          {
-            "matchId": "espanyol-getafe",
-            "home": "Espanyol",
-            "away": "Getafe",
-            "pick": "Moins de 3,5 buts",
-            "market": "U3.5",
-            "odds": 1.22,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "matchId": "casapia-braga",
+            "home": "Casa Pia",
+            "away": "SC Braga",
+            "pick": "Double chance X2 (nul ou SC Braga)",
+            "market": "X2",
+            "odds": 1.13,
+            "status": "won",
+            "note": "Score 1–1.",
+            "score": {
+              "home": 1,
+              "away": 1
+            },
+            "scoreText": "1–1",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           }
         ]
       },
       "tickets": [
         {
           "id": "t1",
-          "title": "Ultra-safe 1 — Doubles chances et favoris",
-          "subtitle": "8 sélections · marchés de résultat",
-          "totalOdds": 6.66,
-          "confidence": "Moyenne-faible",
+          "title": "Ultra-safe 1 — Buts et doubles chances",
+          "subtitle": "6 sélections · cote ≈ 6",
+          "totalOdds": 5.54,
+          "confidence": "Moyenne",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 0,
+          "status": "won",
+          "won": 6,
           "lost": 0,
-          "pending": 8,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
               "matchId": "lecce-atalanta",
               "home": "Lecce",
               "away": "Atalanta",
-              "pick": "Double chance X2 (nul ou Atalanta)",
-              "market": "X2",
-              "odds": 1.28,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "pick": "Plus de 2,5 buts",
+              "market": "O2.5",
+              "odds": 1.6,
+              "status": "won",
+              "note": "Score 1–2 (total 3 > 2.5).",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "lillestrom-hamkam",
               "home": "Lillestrøm",
               "away": "HamKam",
-              "pick": "Double chance 1X (Lillestrøm ou nul)",
-              "market": "1X",
-              "odds": 1.22,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "odense-nordsjaelland",
-              "home": "Odense",
-              "away": "FC Nordsjælland",
-              "pick": "Double chance X2 (nul ou FC Nordsjælland)",
-              "market": "X2",
-              "odds": 1.3,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "oviedo-celtab",
-              "home": "Real Oviedo",
-              "away": "Celta Vigo B",
-              "pick": "Double chance 1X (Real Oviedo ou nul)",
-              "market": "1X",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
               "odds": 1.16,
-              "status": "pending",
-              "note": "Score en cours 0–0.",
+              "status": "won",
+              "note": "Score 2–0 (total 2 > 1.5).",
               "score": {
-                "home": 0,
+                "home": 2,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "2–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport"
             },
             {
               "matchId": "cagliari-milan",
@@ -15003,69 +15269,181 @@
               "away": "AC Milan",
               "pick": "Double chance X2 (nul ou AC Milan)",
               "market": "X2",
-              "odds": 1.23,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "odds": 1.24,
+              "status": "won",
+              "note": "Score 0–1.",
+              "score": {
+                "home": 0,
+                "away": 1
+              },
+              "scoreText": "0–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "espanyol-getafe",
               "home": "Espanyol",
               "away": "Getafe",
-              "pick": "Double chance 1X (Espanyol ou nul)",
-              "market": "1X",
-              "odds": 1.25,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.24,
+              "status": "won",
+              "note": "Score 0–0 (total 0 ≤ 3.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "benfica-famalicao",
               "home": "Benfica",
               "away": "Famalicão",
-              "pick": "Benfica gagnant",
-              "market": "1",
-              "odds": 1.21,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "pick": "Plus de 2,5 buts",
+              "market": "O2.5",
+              "odds": 1.47,
+              "status": "won",
+              "note": "Score 4–0 (total 4 > 2.5).",
+              "score": {
+                "home": 4,
+                "away": 0
+              },
+              "scoreText": "4–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "casapia-braga",
               "home": "Casa Pia",
               "away": "SC Braga",
-              "pick": "SC Braga gagnant",
-              "market": "2",
-              "odds": 1.52,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.32,
+              "status": "won",
+              "note": "Score 1–1 (total 2 ≤ 3.5).",
+              "score": {
+                "home": 1,
+                "away": 1
+              },
+              "scoreText": "1–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         },
         {
           "id": "t2",
-          "title": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
-          "subtitle": "9 sélections · marchés prudents",
-          "totalOdds": 5.98,
-          "confidence": "Moyenne-faible",
+          "title": "Ultra-safe 2 — Mixte buts",
+          "subtitle": "5 sélections · cote ≈ 6",
+          "totalOdds": 5.58,
+          "confidence": "Moyenne",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 9,
+          "status": "lost",
+          "won": 4,
+          "lost": 1,
+          "pending": 0,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "lecce-atalanta",
+              "home": "Lecce",
+              "away": "Atalanta",
+              "pick": "Plus de 2,5 buts",
+              "market": "O2.5",
+              "odds": 1.6,
+              "status": "won",
+              "note": "Score 1–2 (total 3 > 2.5).",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "odense-nordsjaelland",
+              "home": "Odense",
+              "away": "FC Nordsjælland",
+              "pick": "Les deux équipes marquent : oui",
+              "market": "BTTS",
+              "odds": 1.5,
+              "status": "won",
+              "note": "Score 2–1 : les deux équipes ont marqué.",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "catanzaro-avellino",
+              "home": "Catanzaro",
+              "away": "Avellino",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.42,
+              "status": "won",
+              "note": "Score 2–1 (total 3 ≤ 3.5).",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "cagliari-milan",
+              "home": "Cagliari",
+              "away": "AC Milan",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.32,
+              "status": "lost",
+              "note": "Score 0–1 (total 1 ≤ 1.5).",
+              "score": {
+                "home": 0,
+                "away": 1
+              },
+              "scoreText": "0–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "espanyol-getafe",
+              "home": "Espanyol",
+              "away": "Getafe",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.24,
+              "status": "won",
+              "note": "Score 0–0 (total 0 ≤ 3.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            }
+          ]
+        },
+        {
+          "id": "t3",
+          "title": "Ultra-safe 3 — Buts (plus de 1,5 / BTTS / plus de 2,5)",
+          "subtitle": "6 sélections · cote ≈ 6",
+          "totalOdds": 5.85,
+          "confidence": "Moyenne",
+          "kind": "ultra-safe",
+          "status": "lost",
+          "won": 5,
+          "lost": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -15074,12 +15452,249 @@
               "away": "Atalanta",
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
-              "odds": 1.21,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
+              "odds": 1.18,
+              "status": "won",
+              "note": "Score 1–2 (total 3 > 1.5).",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "odense-nordsjaelland",
+              "home": "Odense",
+              "away": "FC Nordsjælland",
+              "pick": "Les deux équipes marquent : oui",
+              "market": "BTTS",
+              "odds": 1.5,
+              "status": "won",
+              "note": "Score 2–1 : les deux équipes ont marqué.",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "catanzaro-avellino",
+              "home": "Catanzaro",
+              "away": "Avellino",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.29,
+              "status": "won",
+              "note": "Score 2–1 (total 3 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "cagliari-milan",
+              "home": "Cagliari",
+              "away": "AC Milan",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.32,
+              "status": "lost",
+              "note": "Score 0–1 (total 1 ≤ 1.5).",
+              "score": {
+                "home": 0,
+                "away": 1
+              },
+              "scoreText": "0–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "benfica-famalicao",
+              "home": "Benfica",
+              "away": "Famalicão",
+              "pick": "Plus de 2,5 buts",
+              "market": "O2.5",
+              "odds": 1.47,
+              "status": "won",
+              "note": "Score 4–0 (total 4 > 2.5).",
+              "score": {
+                "home": 4,
+                "away": 0
+              },
+              "scoreText": "4–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "casapia-braga",
+              "home": "Casa Pia",
+              "away": "SC Braga",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.32,
+              "status": "won",
+              "note": "Score 1–1 (total 2 ≤ 3.5).",
+              "score": {
+                "home": 1,
+                "away": 1
+              },
+              "scoreText": "1–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            }
+          ]
+        },
+        {
+          "id": "t4",
+          "title": "Grosse cote — 6 sélections (RISQUÉ)",
+          "subtitle": "6 sélections · cote ≥ 20",
+          "totalOdds": 20.07,
+          "confidence": "Faible",
+          "kind": "grosse-cote",
+          "status": "lost",
+          "won": 5,
+          "lost": 1,
+          "pending": 0,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "lecce-atalanta",
+              "home": "Lecce",
+              "away": "Atalanta",
+              "pick": "Plus de 2,5 buts",
+              "market": "O2.5",
+              "odds": 1.6,
+              "status": "won",
+              "note": "Score 1–2 (total 3 > 2.5).",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "oviedo-celtab",
+              "home": "Real Oviedo",
+              "away": "Celta Vigo B",
+              "pick": "Les deux équipes marquent : oui",
+              "market": "BTTS",
+              "odds": 1.8,
+              "status": "won",
+              "note": "Score 2–2 : les deux équipes ont marqué.",
+              "score": {
+                "home": 2,
+                "away": 2
+              },
+              "scoreText": "2–2",
+              "matchStatus": "FT",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "catanzaro-avellino",
+              "home": "Catanzaro",
+              "away": "Avellino",
+              "pick": "Les deux équipes marquent : oui",
+              "market": "BTTS",
+              "odds": 1.67,
+              "status": "won",
+              "note": "Score 2–1 : les deux équipes ont marqué.",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "cagliari-milan",
+              "home": "Cagliari",
+              "away": "AC Milan",
+              "pick": "AC Milan gagnant",
+              "market": "2",
+              "odds": 1.87,
+              "status": "won",
+              "note": "Score 0–1.",
+              "score": {
+                "home": 0,
+                "away": 1
+              },
+              "scoreText": "0–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "espanyol-getafe",
+              "home": "Espanyol",
+              "away": "Getafe",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.24,
+              "status": "won",
+              "note": "Score 0–0 (total 0 ≤ 3.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            },
+            {
+              "matchId": "casapia-braga",
+              "home": "Casa Pia",
+              "away": "SC Braga",
+              "pick": "Les deux équipes marquent : non",
+              "market": "BTTS_NO",
+              "odds": 1.8,
+              "status": "lost",
+              "note": "Score 1–1 : les deux équipes ont marqué.",
+              "score": {
+                "home": 1,
+                "away": 1
+              },
+              "scoreText": "1–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            }
+          ]
+        },
+        {
+          "id": "t5",
+          "title": "Dernier ticket du soir",
+          "subtitle": "5 sélections · cote ≈ 3 · sans Lecce–Atalanta",
+          "totalOdds": 3.0,
+          "confidence": "Moyenne +",
+          "kind": "ultra-safe",
+          "status": "won",
+          "won": 5,
+          "lost": 0,
+          "pending": 0,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "lillestrom-hamkam",
+              "home": "Lillestrøm",
+              "away": "HamKam",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.16,
+              "status": "won",
+              "note": "Score 2–0 (total 2 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 0
+              },
+              "scoreText": "2–0",
+              "matchStatus": "FT",
               "source": "BBC Sport"
             },
             {
@@ -15089,43 +15704,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.14,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "lillestrom-hamkam",
-              "home": "Lillestrøm",
-              "away": "HamKam",
-              "pick": "Plus de 1,5 buts",
-              "market": "O1.5",
-              "odds": 1.16,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "catanzaro-avellino",
-              "home": "Catanzaro",
-              "away": "Avellino",
-              "pick": "Plus de 1,5 buts",
-              "market": "O1.5",
-              "odds": 1.27,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "status": "won",
+              "note": "Score 2–1 (total 3 > 1.5).",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 2,
+                "away": 1
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "oviedo-celtab",
@@ -15133,44 +15720,16 @@
               "away": "Celta Vigo B",
               "pick": "Double chance 1X (Real Oviedo ou nul)",
               "market": "1X",
-              "odds": 1.16,
-              "status": "pending",
-              "note": "Score en cours 0–0.",
+              "odds": 1.17,
+              "status": "won",
+              "note": "Score 2–2.",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 2,
+                "away": 2
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "2–2",
+              "matchStatus": "FT",
               "source": "ESPN"
-            },
-            {
-              "matchId": "cagliari-milan",
-              "home": "Cagliari",
-              "away": "AC Milan",
-              "pick": "Moins de 3,5 buts",
-              "market": "U3.5",
-              "odds": 1.35,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "espanyol-getafe",
-              "home": "Espanyol",
-              "away": "Getafe",
-              "pick": "Moins de 3,5 buts",
-              "market": "U3.5",
-              "odds": 1.22,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
             },
             {
               "matchId": "casapia-braga",
@@ -15178,129 +15737,16 @@
               "away": "SC Braga",
               "pick": "Moins de 3,5 buts",
               "market": "U3.5",
-              "odds": 1.34,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "benfica-famalicao",
-              "home": "Benfica",
-              "away": "Famalicão",
-              "pick": "Plus de 1,5 buts",
-              "market": "O1.5",
-              "odds": 1.15,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            }
-          ]
-        },
-        {
-          "id": "t3",
-          "title": "Ultra-safe 3 — Sélections validées par toutes les sources IA disponibles",
-          "subtitle": "7 sélections · consensus unanime",
-          "totalOdds": 7.02,
-          "confidence": "Moyenne-faible",
-          "kind": "ultra-safe",
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 7,
-          "unverified": 0,
-          "legs": [
-            {
-              "matchId": "lecce-atalanta",
-              "home": "Lecce",
-              "away": "Atalanta",
-              "pick": "Double chance X2 (nul ou Atalanta)",
-              "market": "X2",
-              "odds": 1.28,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "odense-nordsjaelland",
-              "home": "Odense",
-              "away": "FC Nordsjælland",
-              "pick": "Double chance X2 (nul ou FC Nordsjælland)",
-              "market": "X2",
-              "odds": 1.3,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "catanzaro-avellino",
-              "home": "Catanzaro",
-              "away": "Avellino",
-              "pick": "Plus de 1,5 buts",
-              "market": "O1.5",
-              "odds": 1.27,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "odds": 1.32,
+              "status": "won",
+              "note": "Score 1–1 (total 2 ≤ 3.5).",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 1,
+                "away": 1
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
-            },
-            {
-              "matchId": "cagliari-milan",
-              "home": "Cagliari",
-              "away": "AC Milan",
-              "pick": "Moins de 3,5 buts",
-              "market": "U3.5",
-              "odds": 1.35,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "espanyol-getafe",
-              "home": "Espanyol",
-              "away": "Getafe",
-              "pick": "Double chance 1X (Espanyol ou nul)",
-              "market": "1X",
-              "odds": 1.25,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "casapia-braga",
-              "home": "Casa Pia",
-              "away": "SC Braga",
-              "pick": "Moins de 3,5 buts",
-              "market": "U3.5",
-              "odds": 1.34,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "scoreText": "1–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "benfica-famalicao",
@@ -15309,173 +15755,116 @@
               "pick": "Plus de 2,5 buts",
               "market": "O2.5",
               "odds": 1.47,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            }
-          ]
-        },
-        {
-          "id": "t4",
-          "title": "Grosse cote — 6 sélections (RISQUÉ)",
-          "subtitle": "6 sélections · cote ≥ 20",
-          "totalOdds": 20.14,
-          "confidence": "Faible",
-          "kind": "grosse-cote",
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 6,
-          "unverified": 0,
-          "legs": [
-            {
-              "matchId": "lecce-atalanta",
-              "home": "Lecce",
-              "away": "Atalanta",
-              "pick": "Plus de 2,5 buts",
-              "market": "O2.5",
-              "odds": 1.67,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "odense-nordsjaelland",
-              "home": "Odense",
-              "away": "FC Nordsjælland",
-              "pick": "Moins de 3,5 buts",
-              "market": "U3.5",
-              "odds": 1.72,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "oviedo-celtab",
-              "home": "Real Oviedo",
-              "away": "Celta Vigo B",
-              "pick": "Plus de 2,5 buts",
-              "market": "O2.5",
-              "odds": 1.72,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 2.5).",
+              "status": "won",
+              "note": "Score 4–0 (total 4 > 2.5).",
               "score": {
-                "home": 0,
+                "home": 4,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
-            },
-            {
-              "matchId": "catanzaro-avellino",
-              "home": "Catanzaro",
-              "away": "Avellino",
-              "pick": "Moins de 3,5 buts",
-              "market": "U3.5",
-              "odds": 1.42,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
-              "score": {
-                "home": 0,
-                "away": 0
-              },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
-            },
-            {
-              "matchId": "espanyol-getafe",
-              "home": "Espanyol",
-              "away": "Getafe",
-              "pick": "Moins de 2,5 buts",
-              "market": "U2.5",
-              "odds": 1.65,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
-            },
-            {
-              "matchId": "benfica-famalicao",
-              "home": "Benfica",
-              "away": "Famalicão",
-              "pick": "Moins de 3,5 buts",
-              "market": "U3.5",
-              "odds": 1.74,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "scoreText": "4–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         }
       ]
+    },
+    "2026-12-01": {
+      "date": "2026-12-01",
+      "dateLabel": "Mardi 1er décembre 2026",
+      "matches": {
+        "coventry-city-ipswich-town": {
+          "home": "Coventry City",
+          "away": "Ipswich Town",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": 1.2,
+        "confidence": "Élevée",
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 1,
+        "unverified": 0,
+        "legs": [
+          {
+            "matchId": "coventry-city-ipswich-town",
+            "home": "Coventry City",
+            "away": "Ipswich Town",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.2,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          }
+        ]
+      },
+      "tickets": []
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-11-30",
+    "to": "2026-12-01",
     "topTipTickets": {
-      "won": 4,
+      "won": 5,
       "lost": 3,
       "pending": 1,
       "unverified": 0,
-      "settled": 7,
-      "winRate": 57.1
+      "settled": 8,
+      "winRate": 62.5
     },
     "topTipLegs": {
-      "won": 45,
+      "won": 51,
       "lost": 4,
-      "pending": 7,
+      "pending": 1,
       "unverified": 0,
-      "settled": 49,
-      "winRate": 91.8
+      "settled": 55,
+      "winRate": 92.7
     },
     "tickets": {
-      "won": 3,
-      "lost": 21,
-      "pending": 4,
+      "won": 5,
+      "lost": 24,
+      "pending": 0,
       "unverified": 0,
-      "settled": 24,
-      "winRate": 12.5
+      "settled": 29,
+      "winRate": 17.2
     },
     "ultraSafeTickets": {
-      "won": 3,
-      "lost": 15,
-      "pending": 3,
+      "won": 5,
+      "lost": 17,
+      "pending": 0,
       "unverified": 0,
-      "settled": 18,
-      "winRate": 16.7
+      "settled": 22,
+      "winRate": 22.7
     },
     "grosseCoteTickets": {
       "won": 0,
-      "lost": 6,
-      "pending": 1,
+      "lost": 7,
+      "pending": 0,
       "unverified": 0,
-      "settled": 6,
+      "settled": 7,
       "winRate": 0.0
     },
     "ticketLegs": {
-      "won": 145,
-      "lost": 39,
-      "pending": 30,
+      "won": 170,
+      "lost": 42,
+      "pending": 0,
       "unverified": 0,
-      "settled": 184,
-      "winRate": 78.8
+      "settled": 212,
+      "winRate": 80.2
     },
     "byDay": [
       {
@@ -15733,42 +16122,60 @@
       {
         "date": "2026-11-30",
         "dateLabel": "Lundi 30 novembre 2026",
-        "topTip": "pending",
-        "topTipOdds": 3.12,
-        "topTipWonLegs": 0,
+        "topTip": "won",
+        "topTipOdds": 2.51,
+        "topTipWonLegs": 6,
         "topTipLostLegs": 0,
-        "topTipPendingLegs": 7,
+        "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": [
           {
             "id": "t1",
-            "title": "Ultra-safe 1 — Doubles chances et favoris",
+            "title": "Ultra-safe 1 — Buts et doubles chances",
             "kind": "ultra-safe",
-            "status": "pending",
-            "totalOdds": 6.66
+            "status": "won",
+            "totalOdds": 5.54
           },
           {
             "id": "t2",
-            "title": "Ultra-safe 2 — Marchés de buts (plus de 1,5 / moins de 3,5) + 1X Oviedo",
+            "title": "Ultra-safe 2 — Mixte buts",
             "kind": "ultra-safe",
-            "status": "pending",
-            "totalOdds": 5.98
+            "status": "lost",
+            "totalOdds": 5.58
           },
           {
             "id": "t3",
-            "title": "Ultra-safe 3 — Sélections validées par toutes les sources IA disponibles",
+            "title": "Ultra-safe 3 — Buts (plus de 1,5 / BTTS / plus de 2,5)",
             "kind": "ultra-safe",
-            "status": "pending",
-            "totalOdds": 7.02
+            "status": "lost",
+            "totalOdds": 5.85
           },
           {
             "id": "t4",
             "title": "Grosse cote — 6 sélections (RISQUÉ)",
             "kind": "grosse-cote",
-            "status": "pending",
-            "totalOdds": 20.14
+            "status": "lost",
+            "totalOdds": 20.07
+          },
+          {
+            "id": "t5",
+            "title": "Dernier ticket du soir",
+            "kind": "ultra-safe",
+            "status": "won",
+            "totalOdds": 3.0
           }
         ]
+      },
+      {
+        "date": "2026-12-01",
+        "dateLabel": "Mardi 1er décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": 1.2,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 1,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ]
   }

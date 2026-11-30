@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-01",
+  "dateLabel": "Mardi 1er décembre 2026",
+  "generatedAt": "2026-11-30T23:40:00+01:00",
+  "timezone": "Europe/Paris",
+  "timezoneNote": "Heures en heure de Paris.",
+  "oddsSource": "betPawa Cameroun (cotes principales)",
+  "context": "Mardi très léger : dans les 30 championnats suivis (SportMonks), un seul match est programmé le 01/12 : Coventry City – Ipswich Town (Premier League, 21h00). betPawa ne propose aucun autre match de ces compétitions ce jour-là. Pas de Ligue des champions ni de grand championnat européen ce mardi. Un seul pari validé par la vérification : pas de Top Tip, pas de ticket victoires sèches, pas de grosse cote — on ne remplit pas un ticket avec des matchs non vérifiés.",
+  "sourcesNote": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 30/11/2026 23h40 heure de Paris). Vérification : SportMonks (forme dom/ext 5 derniers, H2H, classement, absents) + footystats.org.",
+  "responsibleGambling": {
+    "title": "Jeu responsable — 18 ans et plus",
+    "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
+    "help": "Besoin d’aide ? Joueurs Info Service : 09 74 75 13 13 (appel non surtaxé, 7j/7, 8h–2h)."
+  },
+  "matches": [
+    {
+      "id": "coventry-city-ipswich-town",
+      "kickoffParis": "21:00",
+      "kickoffIso": "2026-12-01T20:00:00+00:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "round": null,
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "venue": null,
+      "referee": null,
+      "status": "NS",
+      "minute": null,
+      "score": null,
+      "htScore": null,
+      "fixtureId": 19722079,
+      "prediction": {
+        "market": "O1.5",
+        "label": "Plus de 1,5 buts",
+        "odds": 1.2,
+        "confidence": "Élevée",
+        "explanation": "Validé : +1,5 buts dans 4/5 matchs de Coventry à domicile, 4/5 d'Ipswich à l'extérieur, 3/3 en H2H. Cote betPawa."
+      },
+      "otherPicks": [
+        {
+          "market": "12",
+          "label": "Double chance 12 (pas de nul)",
+          "odds": 1.32,
+          "confidence": "Moyenne +",
+          "explanation": "Validé : 0 nul sur 5 pour Coventry à domicile, 1/5 pour Ipswich à l'extérieur, 0 nul en H2H. Cote betPawa."
+        }
+      ],
+      "odds1x2": {
+        "home": 2.37,
+        "draw": 3.48,
+        "away": 2.94
+      },
+      "markets": {
+        "1X": 1.41,
+        "X2": 1.58,
+        "12": 1.32,
+        "bttsYes": 1.56,
+        "bttsNo": 2.39,
+        "over15": 1.2,
+        "under15": 4.45,
+        "over25": 1.67,
+        "under25": 2.17,
+        "over35": 2.63,
+        "under35": 1.47
+      },
+      "absences": "Aucun absent clé signalé (SportMonks).",
+      "isTop": true,
+      "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 30/11/2026 23h40 heure de Paris). Vérification : SportMonks (forme dom/ext 5 derniers, H2H, classement, absents) + footystats.org.",
+      "verificationSummary": "Victoire 1 refusée (Coventry 3/5 à domicile, H2H 0-0-3, 16e contre 15e) ; victoire 2 refusée (Ipswich 1/5 à l'extérieur) ; 1X, X2, BTTS, +2,5, -2,5, -3,5 refusés.",
+      "externalSources": [
+        {
+          "id": "predictz",
+          "name": "PredictZ",
+          "status": "unavailable",
+          "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+        },
+        {
+          "id": "opta",
+          "name": "Opta Supercomputer",
+          "status": "unavailable",
+          "reason": "Pas de prédiction de match du jour en accès public."
+        }
+      ],
+      "consensus": {
+        "score": null,
+        "label": "non disponible",
+        "agreement": null,
+        "alignedWithOdds": null,
+        "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+      }
+    }
+  ],
+  "tickets": [],
+  "topTip": {
+    "title": "Top Tip IA du jour",
+    "subtitle": "1 sélection · une par match · les plus sûres",
+    "maxLegs": 7,
+    "totalOdds": 1.2,
+    "confidence": "Élevée",
+    "method": "Combiné de 1 match (maximum 7), une seule sélection par rencontre : le marché le plus probable et le plus sûr parmi les marchés déjà cotés, en privilégiant une victoire 1 ou 2 quand le favori est net. Le choix combine la probabilité implicite de la cote (1 ÷ cote) et l'analyse IA (forme, statistiques, absents, niveau de confiance). Les matchs où les sources publiques concordent avec les cotes sont privilégiés, puis triés par confiance décroissante. Aucune cote ni statistique n'a été inventée. Cote totale = produit des 1 cotes du matin.",
+    "legs": [
+      {
+        "matchId": "coventry-city-ipswich-town",
+        "time": "21:00",
+        "home": "Coventry City",
+        "away": "Ipswich Town",
+        "country": "Angleterre",
+        "countryCode": "EN",
+        "league": "Premier League",
+        "pick": "Plus de 1,5 buts",
+        "market": "O1.5",
+        "odds": 1.2,
+        "impliedProb": 0.8333,
+        "confidence": "Élevée",
+        "consensusScore": null,
+        "consensusNote": "Sources externes : non disponible",
+        "explanation": "Validé : +1,5 buts dans 4/5 matchs de Coventry à domicile, 4/5 d'Ipswich à l'extérieur, 3/3 en H2H. Cote betPawa. Probabilité implicite de la cote : 83 %. Consensus sources : Sources externes : non disponible"
+      }
+    ]
+  },
+  "verificationNote": "Chaque sélection vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "externalModels": {
+    "retrievedAt": "2026-11-30T22:40:21Z",
+    "sourcesTried": [
+      {
+        "id": "forebet",
+        "name": "Forebet",
+        "status": "pending",
+        "note": "À collecter : pages publiques Forebet du jour (pas de contournement si 403)."
+      },
+      {
+        "id": "vitibet",
+        "name": "Vitibet",
+        "status": "pending",
+        "note": "À collecter : page quicktips publique."
+      }
+    ],
+    "note": "Pronostics d'IA / modèles spécialisés, uniquement en accès public. Les sources bloquées ou illisibles sont indiquées, sans chiffre inventé."
+  }
+}

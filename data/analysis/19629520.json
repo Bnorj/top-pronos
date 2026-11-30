@@ -1,0 +1,349 @@
+{
+ "fixtureId": 19629520,
+ "date": "2026-11-30",
+ "time": "19:00",
+ "league": "Eliteserien",
+ "leagueId": 444,
+ "home": "Lillestrøm",
+ "away": "HamKam",
+ "homeId": 2510,
+ "awayId": 8661,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 11,
+  "GA": 10,
+  "o15": 5,
+  "o25": 4,
+  "o35": 4,
+  "u25": 1,
+  "u35": 1,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "VVNVD",
+  "matches": [
+   "2026-11-08 dom vs Aalesund 3-2",
+   "2026-10-25 dom vs Brann 3-2",
+   "2026-10-11 dom vs Molde 2-2",
+   "2026-09-12 dom vs Vålerenga 2-0",
+   "2026-08-30 dom vs Fredrikstad 1-4"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 8,
+  "GA": 14,
+  "o15": 5,
+  "o25": 5,
+  "o35": 4,
+  "u25": 0,
+  "u35": 1,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "NVDDD",
+  "matches": [
+   "2026-11-01 ext vs KFUM 2-2",
+   "2026-10-11 ext vs Start 4-2",
+   "2026-09-20 ext vs Tromsø 2-3",
+   "2026-09-05 ext vs Rosenborg 0-4",
+   "2026-08-16 ext vs Brann 0-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 18,
+  "GA": 14,
+  "o15": 9,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VVVVVNDVVD",
+  "matches": [
+   "2026-11-22 ext vs Sarpsborg 08 2-0",
+   "2026-11-08 dom vs Aalesund 3-2",
+   "2026-11-01 ext vs Start 1-0",
+   "2026-10-25 dom vs Brann 3-2",
+   "2026-10-18 ext vs Sandefjord 2-0",
+   "2026-10-11 dom vs Molde 2-2",
+   "2026-09-20 ext vs Viking 0-3",
+   "2026-09-12 dom vs Vålerenga 2-0",
+   "2026-09-05 ext vs Brann 2-1",
+   "2026-08-30 dom vs Fredrikstad 1-4"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 3,
+  "L": 5,
+  "GF": 14,
+  "GA": 23,
+  "o15": 9,
+  "o25": 8,
+  "o35": 6,
+  "u25": 2,
+  "u35": 4,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NVNDDVDDDN",
+  "matches": [
+   "2026-11-21 dom vs Fredrikstad 0-0",
+   "2026-11-08 dom vs Sarpsborg 08 3-0",
+   "2026-11-01 ext vs KFUM 2-2",
+   "2026-10-24 dom vs Rosenborg 0-3",
+   "2026-10-17 dom vs Bodø / Glimt 0-2",
+   "2026-10-11 ext vs Start 4-2",
+   "2026-09-20 ext vs Tromsø 2-3",
+   "2026-09-13 dom vs Molde 1-5",
+   "2026-09-05 ext vs Rosenborg 0-4",
+   "2026-08-30 dom vs Kristiansund 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 3,
+  "homeW": 0,
+  "D": 1,
+  "awayW": 2,
+  "o15": 3,
+  "o25": 1,
+  "o35": 1,
+  "u25": 2,
+  "u35": 2,
+  "btts": 1,
+  "bttsNo": 2,
+  "matches": [
+   "2026-05-25 HamKam vs Lillestrøm 0-2 (score ext de l'équipe qui reçoit)",
+   "2024-09-21 HamKam vs Lillestrøm 0-5 (score ext de l'équipe qui reçoit)",
+   "2024-04-28 Lillestrøm vs HamKam 1-1 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "2510": {
+   "position": 3,
+   "points": 51,
+   "played": 28,
+   "home": {
+    "P": 14,
+    "W": 8,
+    "D": 1,
+    "L": 5,
+    "GF": 27,
+    "GA": 21
+   },
+   "away": {
+    "P": 14,
+    "W": 8,
+    "D": 2,
+    "L": 4,
+    "GF": 16,
+    "GA": 14
+   },
+   "nTeams": 16
+  },
+  "8661": {
+   "position": 11,
+   "points": 31,
+   "played": 28,
+   "home": {
+    "P": 14,
+    "W": 6,
+    "D": 3,
+    "L": 5,
+    "GF": 20,
+    "GA": 24
+   },
+   "away": {
+    "P": 14,
+    "W": 2,
+    "D": 4,
+    "L": 8,
+    "GF": 18,
+    "GA": 31
+   },
+   "nTeams": 16
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 1497301,
+   "name": "M. Johnsgård",
+   "teamId": 8661,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-10-04",
+   "until": null,
+   "lineups": 7,
+   "goals": 2,
+   "assists": 1,
+   "minutes": 873,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 369900,
+   "name": "Y. Ibrahimaj",
+   "teamId": 2510,
+   "category": "suspended",
+   "reason": "Yellow Card Suspension",
+   "since": "2026-11-23",
+   "until": "2026-12-01",
+   "lineups": 22,
+   "goals": null,
+   "assists": 2,
+   "minutes": 1990,
+   "key": true,
+   "keyReason": "titulaire régulier (22 titularisations / 28 matchs)"
+  }
+ ],
+ "congestion": {
+  "Lillestrøm": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "HamKam": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
+  "footystats.org (forme 5 derniers dom/ext, PPG)"
+ ],
+ "footystats": {
+  "home": {
+   "team": "Lillestrøm SK",
+   "home": {
+    "seq": "WDWWW",
+    "ppg": 1.79
+   },
+   "away": {
+    "seq": "WLWWW",
+    "ppg": 1.86
+   },
+   "pos": "3 /16"
+  },
+  "away": null
+ },
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Lillestrøm seulement 3/5 victoires à domicile (VVNVD)",
+    "✔ HamKam 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Lillestrøm (0V-1N-2D)",
+    "✔ Lillestrøm 3e contre 11e",
+    "✘ absent(s) clé(s) chez Lillestrøm : Y. Ibrahimaj (titulaire régulier (22 titularisations / 28 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ HamKam seulement 1/5 victoires à l'extérieur (NVDDD)",
+    "✘ Lillestrøm a gagné 3/5 à domicile",
+    "✔ H2H 2V-1N-0D pour HamKam",
+    "✘ HamKam 11e, moins bien classé que Lillestrøm (3e)",
+    "✔ aucun absent clé chez HamKam"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✔ Lillestrøm 1 défaite(s) sur 5 à domicile (VVNVD)",
+    "✔ HamKam 1/5 victoires à l'extérieur",
+    "✘ H2H HamKam 2 victoires sur 3"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ HamKam 3 défaites sur 5 à l'extérieur (NVDDD)",
+    "✘ Lillestrøm 3/5 victoires à domicile",
+    "✔ H2H Lillestrøm 0 victoire(s) sur 3"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Lillestrøm 1/5 dom, HamKam 1/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 5/5 matchs de Lillestrøm à domicile",
+    "✔ +1,5 buts : 5/5 matchs de HamKam à l'extérieur",
+    "✔ H2H 3/3"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +2,5 buts : 4/5 matchs de Lillestrøm à domicile",
+    "✔ +2,5 buts : 5/5 matchs de HamKam à l'extérieur",
+    "✘ H2H seulement 1/3"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ +3,5 buts : 4/5 matchs de Lillestrøm à domicile",
+    "✔ +3,5 buts : 4/5 matchs de HamKam à l'extérieur",
+    "✘ H2H seulement 1/3"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 1/5 matchs de Lillestrøm à domicile",
+    "✘ -2,5 buts : seulement 0/5 matchs de HamKam à l'extérieur",
+    "✔ H2H 2/3"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 1/5 matchs de Lillestrøm à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de HamKam à l'extérieur",
+    "✔ H2H 2/3"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 marquent : 4/5 matchs de Lillestrøm à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de HamKam à l'extérieur",
+    "✘ H2H seulement 1/3"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Lillestrøm à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de HamKam à l'extérieur",
+    "✔ H2H 2/3"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2026-11-30 19:00 · Eliteserien · Lillestrøm – HamKam (fixture SportMonks 19629520)\n  Lillestrøm à domicile (5 derniers) : 3V-1N-1D, buts 11-10 (VVNVD)\n  HamKam à l'extérieur (5 derniers) : 1V-1N-3D, buts 8-14 (NVDDD)\n  10 derniers toutes venues : Lillestrøm 7V-1N-2D, buts 18-14 (VVVVVNDVVD) | HamKam 2V-3N-5D, buts 14-23 (NVNDDVDDDN)\n  H2H 3 derniers (SportMonks head-to-head) : 0V Lillestrøm / 1N / 2V HamKam — 2026-05-25 HamKam vs Lillestrøm 0-2 (score ext de l'équipe qui reçoit) | 2024-09-21 HamKam vs Lillestrøm 0-5 (score ext de l'équipe qui reçoit) | 2024-04-28 Lillestrøm vs HamKam 1-1 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Lillestrøm 3e (51 pts) | HamKam 11e (31 pts)\n  Absents clés (SportMonks) : Y. Ibrahimaj (dom)\n  footystats : Lillestrøm SK dom WDWWW (PPG 1.79)"
+}
