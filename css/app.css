@@ -540,8 +540,18 @@ a { color: var(--green-dark); }
 .week-day strong { display: block; color: var(--text); font-size: .82rem; margin-bottom: 2px; }
 .ticket.risky { outline: 1px solid #F5A623; }
 .ticket .risk-pill { background: #FFF4D6; color: #8A5A00; font-size: .68rem; font-weight: 800; border-radius: 999px; padding: 2px 7px; display: inline-block; margin-top: 4px; }
-.leg-clean { grid-template-columns: 1fr auto auto; }
+.leg-clean { grid-template-columns: 1fr auto auto; align-items: center; }
+.leg-clean .leg-body { min-width: 0; }
+.leg-clean .leg-meta {
+  display: block;
+  color: var(--muted);
+  font-size: .72rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin-bottom: 1px;
+}
 .leg .pick-short { font-weight: 800; white-space: nowrap; }
+.week-note { color: var(--muted); font-size: .78rem; margin: 0 0 10px; }
 .scorer {
   background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
   padding: 12px 14px; margin-bottom: 8px;

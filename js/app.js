@@ -339,6 +339,80 @@ function cardHTML(m) {
 }
 
 
+
+const LEAGUE_BY_ID = {
+  8:["Premier League","Angleterre"],9:["Championship","Angleterre"],24:["FA Cup","Angleterre"],
+  72:["Eredivisie","Pays-Bas"],82:["Bundesliga","Allemagne"],85:["2. Bundesliga","Allemagne"],
+  181:["Admiral Bundesliga","Autriche"],208:["Pro League","Belgique"],271:["Superliga","Danemark"],
+  301:["Ligue 1","France"],304:["Ligue 2","France"],325:["Super League","Grèce"],
+  384:["Serie A","Italie"],387:["Serie B","Italie"],444:["Eliteserien","Norvège"],
+  462:["Liga Portugal","Portugal"],501:["Premiership","Écosse"],564:["Liga","Espagne"],
+  567:["La Liga 2","Espagne"],591:["Super League","Suisse"],600:["Super Lig","Turquie"],
+  636:["Liga Profesional","Argentine"],648:["Serie A","Brésil"],743:["Liga MX","Mexique"],
+  779:["MLS","États-Unis"],968:["J1 League","Japon"],1116:["Copa Sudamericana",null],
+  1122:["Copa Libertadores",null],1659:["Superliga Play-offs","Danemark"],1932:["Super League - Playoffs","Grèce"],
+};
+const LEAGUE_ALIAS = {
+  "la liga":"Liga","liga (d1 espagnole)":"Liga","liga":"Liga",
+  "primeira liga":"Liga Portugal","liga portugal":"Liga Portugal",
+  "segunda división":"La Liga 2","segunda division":"La Liga 2","la liga 2":"La Liga 2",
+  "serie a":"Serie A","serie b":"Serie B","premier league":"Premier League",
+  "championship":"Championship","fa cup":"FA Cup","bundesliga":"Bundesliga",
+  "2. bundesliga":"2. Bundesliga","ligue 1":"Ligue 1","ligue 2":"Ligue 2",
+  "eredivisie":"Eredivisie","premiership":"Premiership","scottish premiership":"Premiership",
+  "eliteserien":"Eliteserien","superliga":"Superliga","super lig":"Super Lig","süper lig":"Super Lig",
+};
+const COUNTRY_FR = {
+  "angleterre":"Angleterre","england":"Angleterre","france":"France","espagne":"Espagne","spain":"Espagne",
+  "italie":"Italie","italy":"Italie","allemagne":"Allemagne","germany":"Allemagne","portugal":"Portugal",
+  "pays-bas":"Pays-Bas","netherlands":"Pays-Bas","écosse":"Écosse","ecosse":"Écosse","scotland":"Écosse",
+  "norvège":"Norvège","norvege":"Norvège","norway":"Norvège","danemark":"Danemark","denmark":"Danemark",
+  "turquie":"Turquie","turkey":"Turquie","belgique":"Belgique","belgium":"Belgique","autriche":"Autriche",
+  "austria":"Autriche","suisse":"Suisse","switzerland":"Suisse","grèce":"Grèce","grece":"Grèce","greece":"Grèce",
+  "brésil":"Brésil","bresil":"Brésil","brazil":"Brésil","argentine":"Argentine","argentina":"Argentine",
+  "mexique":"Mexique","mexico":"Mexique","japon":"Japon","japan":"Japon",
+  "états-unis":"États-Unis","etats-unis":"États-Unis","usa":"États-Unis","united states":"États-Unis",
+};
+function _normLeague(s) {
+  return String(s || "").trim().toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+function countryFr(name) {
+  if (!name) return null;
+  return COUNTRY_FR[_normLeague(name)] || String(name).trim();
+}
+function leagueCountryLine(leg, match) {
+  if (leg && leg.leagueLabel) return leg.leagueLabel;
+  const lid = (leg && (leg.leagueId || leg.league_id)) || (match && (match.leagueId || match.league_id));
+  const known = lid != null ? LEAGUE_BY_ID[lid] : null;
+  let nom = known ? known[0] : null;
+  let pays = known ? known[1] : null;
+  const rawLeague = (leg && leg.league) || (match && match.league) || "";
+  const rawCountry = (leg && leg.country) || (match && match.country) || "";
+  if (!nom) nom = LEAGUE_ALIAS[_normLeague(rawLeague)] || rawLeague || "Championnat";
+  if (!pays) pays = countryFr(rawCountry);
+  return pays ? `${nom} – ${pays}` : nom;
+}
+function formatDay(iso) {
+  const s = String(iso || "");
+  if (s.length >= 10 && s[4] === "-") return `${s.slice(8,10)}/${s.slice(5,7)}`;
+  return "";
+}
+function formatHour(t) {
+  const s = String(t || "").trim();
+  if (!s || s === "n.d." || s === "—") return "";
+  const m = s.match(/^(\d{1,2})[hH:](\d{2})$/) || s.match(/^(\d{1,2})h$/i);
+  if (m) return `${parseInt(m[1],10)}h${m[2] || "00"}`;
+  return s.replace(":", "h");
+}
+function legMetaLine(leg, match) {
+  const label = leagueCountryLine(leg, match);
+  const date = formatDay((leg && leg.date) || (match && (match.date || (match.kickoffIso || "").slice(0,10))));
+  const time = formatHour((leg && (leg.time || leg.kickoffParis)) || (match && match.kickoffParis));
+  const when = [date, time].filter(Boolean).join(" ");
+  return when ? `${label} · ${when}` : label;
+}
+
 const SHORT_PICK = {
   "1":"1","2":"2","X":"X","1X":"1X","X2":"X2","12":"12",
   "O0.5":"+0,5","O1.5":"+1,5","O2.5":"+2,5","O3.5":"+3,5",
@@ -370,7 +444,10 @@ function ticketHTML(t) {
   const overall = officialOverall || (lost ? "lost" : won ? "won" : unverified ? "unverified" : "pending");
   const rows = legs.map((l) => `
     <div class="leg leg-clean">
-      <span><strong>${esc(legMatchLabel(l))}</strong></span>
+      <div class="leg-body">
+        <span class="leg-meta">${esc(legMetaLine(l, l.match))}</span>
+        <strong>${esc(legMatchLabel(l))}</strong>
+      </div>
       <span class="pick-short">${esc(shortPick(l))}</span>
       <span class="odds">${esc(fmtOdds(l.odds))}</span>
     </div>`).join("");
@@ -404,7 +481,8 @@ function tipHTML(tip) {
     const official = officialLegStatus("topTip", null, leg.matchId);
     const st = official || (match ? settle(leg.market, match.score, match.status, leg.pick) : "pending");
     const flag = FLAGS[(match && match.countryCode) || leg.countryCode] || "🏳️";
-    const league = [leg.country || (match && match.country), leg.league || (match && match.league)].filter(Boolean).join(" · ");
+    const league = leagueCountryLine(leg, match);
+    const when = legMetaLine(Object.assign({}, leg, { time: leg.time || (match && match.kickoffParis) }), match);
     let scoreBit = "";
     if (match && match.score && match.score.home != null) {
       const live = isLive(match);
@@ -412,7 +490,7 @@ function tipHTML(tip) {
         <span class="status ${live ? "live" : (match.status === "FT" ? "ft" : "")}">${esc(statusLabel(match))}</span>`;
     }
     return `<article class="card tip-leg">
-      <p class="when">${esc(parisTime(leg.time))}</p>
+      <p class="when">${esc(when)} · Paris</p>
       <p class="teams-line">${esc(leg.home)} – ${esc(leg.away)} ${scoreBit}</p>
       <p class="comp"><span class="flag">${flag}</span> ${esc(league)}</p>
       <div class="pick-row">
@@ -1094,10 +1172,12 @@ async function loadWeek() {
 function weekTicketHTML(t) {
   if (!(t.legs || []).length) return "";
   const rows = t.legs.map((l) => {
-    const when = l.date && l.date.length >= 10 ? `${l.date.slice(8,10)}/${l.date.slice(5,7)}` : "";
     const name = legMatchLabel(l);
     return `<div class="leg leg-clean">
-      <span><strong>${esc(name)}</strong>${when ? `<span class="meta"> · ${esc(when)}</span>` : ""}</span>
+      <div class="leg-body">
+        <span class="leg-meta">${esc(legMetaLine(l, null))}</span>
+        <strong>${esc(name)}</strong>
+      </div>
       <span class="pick-short">${esc(shortPick(l))}</span>
       <span class="odds">${esc(fmtOdds(l.odds))}</span>
     </div>`;
@@ -1135,6 +1215,7 @@ function weekHTML() {
   }).join("");
   const rg = `<aside class="rg"><strong>18+ uniquement.</strong> ${esc(w.responsibleGambling || "18+ | Jouer comporte des risques. Joueurs Info Service 09 74 75 13 13")}</aside>`;
   return `<p class="section-title">${esc(w.weekLabel || "Semaine")}</p>
+    <p class="week-note">Heure de Paris</p>
     <div class="week-days">${days}</div>
     ${tickets}
     ${scorers ? `<p class="section-title">Buteurs potentiels</p>${scorers}` : ""}

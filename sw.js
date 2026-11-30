@@ -1,5 +1,5 @@
 /* Top Pronos service worker — cache the app shell, network-first for daily JSON. */
-const SHELL = "toppronos-shell-v9";
+const SHELL = "toppronos-shell-v10";
 const DATA = "toppronos-data-v3";
 const SHELL_URLS = [
   "./",
