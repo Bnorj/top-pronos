@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:10:05+01:00",
+  "generatedAt": "2026-11-30T23:21:04+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -40,587 +40,9 @@
     ],
     "addOns": []
   },
-  "matches": [
-    {
-      "id": "19736756",
-      "matchId": "casapia-braga",
-      "sportmonksId": 19736756,
-      "home": "Casa Pia",
-      "away": "Sporting Braga",
-      "kickoffParis": "21:15",
-      "kickoffIso": "2026-11-30T21:15:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Liga Portugal",
-      "venue": "Estádio Pina Manique",
-      "status": "LIVE",
-      "stateLabel": "92ʹ",
-      "minute": 92,
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "htScore": {
-        "home": 1,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 10,
-          "home": 2
-        },
-        "shotsOffTarget": {
-          "away": 12,
-          "home": 4
-        },
-        "shotsTotal": {
-          "away": 18,
-          "home": 10
-        },
-        "attacks": {
-          "away": 107,
-          "home": 99
-        },
-        "dangerousAttacks": {
-          "away": 87,
-          "home": 45
-        },
-        "possession": {
-          "away": 61,
-          "home": 39
-        },
-        "shotsInsideBox": {
-          "away": 12,
-          "home": 6
-        },
-        "shotsOutsideBox": {
-          "away": 6,
-          "home": 4
-        },
-        "offsides": {
-          "away": 0,
-          "home": 1
-        },
-        "goals": {
-          "away": 0,
-          "home": 1
-        },
-        "goalAttempts": {
-          "away": 6,
-          "home": 6
-        },
-        "fouls": {
-          "away": 14,
-          "home": 8
-        },
-        "saves": {
-          "away": 3,
-          "home": 3
-        },
-        "shotsBlocked": {
-          "away": 3,
-          "home": 2
-        },
-        "redCards": {
-          "away": 1,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 2,
-          "home": 2
-        },
-        "shotsOnTarget": {
-          "away": 3,
-          "home": 4
-        }
-      },
-      "events": [
-        {
-          "id": 158847449,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Kaly",
-          "relatedPlayer": null,
-          "minute": 28,
-          "extraMinute": null,
-          "minuteLabel": "28",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158847560,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Mohamed Salah El Boukammiri",
-          "relatedPlayer": null,
-          "minute": 41,
-          "extraMinute": null,
-          "minuteLabel": "41",
-          "result": "1-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158847580,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Diogo Travassos",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": null,
-          "minuteLabel": "45",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158847605,
-          "type": "var",
-          "typeId": 10,
-          "team": "away",
-          "player": "João Moutinho",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": 2,
-          "minuteLabel": "45+2",
-          "result": null,
-          "info": null,
-          "addition": "Review"
-        },
-        {
-          "id": 158847743,
-          "type": "missed-penalty",
-          "typeId": 17,
-          "team": "away",
-          "player": "Ricardo Horta",
-          "relatedPlayer": null,
-          "minute": 52,
-          "extraMinute": null,
-          "minuteLabel": "52",
-          "result": null,
-          "info": null,
-          "addition": "Goalkeeper save"
-        },
-        {
-          "id": 158847796,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Demir Ege Tıknaz",
-          "relatedPlayer": "João Moutinho",
-          "minute": 60,
-          "extraMinute": null,
-          "minuteLabel": "60",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158847801,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Jovan Milosevic",
-          "relatedPlayer": "Fran Navarro",
-          "minute": 60,
-          "extraMinute": null,
-          "minuteLabel": "60",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158847802,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Mario Dorgeles",
-          "relatedPlayer": "Gabri Martínez",
-          "minute": 60,
-          "extraMinute": null,
-          "minuteLabel": "60",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158847805,
-          "type": "yellow-red",
-          "typeId": 21,
-          "team": "home",
-          "player": "Kaly",
-          "relatedPlayer": null,
-          "minute": 61,
-          "extraMinute": null,
-          "minuteLabel": "61",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellow/red Card"
-        },
-        {
-          "id": 158847822,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "João Goulart",
-          "relatedPlayer": "Henrique Araújo",
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158847854,
-          "type": "yellow-red",
-          "typeId": 21,
-          "team": "away",
-          "player": "Diogo Travassos",
-          "relatedPlayer": null,
-          "minute": 69,
-          "extraMinute": null,
-          "minuteLabel": "69",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellow/red Card"
-        },
-        {
-          "id": 158847875,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Flinto Augusto Patrão da Costa",
-          "relatedPlayer": "Gorby",
-          "minute": 73,
-          "extraMinute": null,
-          "minuteLabel": "73",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158847876,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Jonas Wind",
-          "relatedPlayer": "Pau Víctor",
-          "minute": 73,
-          "extraMinute": null,
-          "minuteLabel": "73",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158847892,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Lawrence Ofori",
-          "relatedPlayer": "Seba Pérez",
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158847922,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Evans Maurin",
-          "relatedPlayer": "Jérémy Livolant",
-          "minute": 85,
-          "extraMinute": null,
-          "minuteLabel": "85",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
-        },
-        {
-          "id": 158847923,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Gabi",
-          "relatedPlayer": "Mohamed Salah El Boukammiri",
-          "minute": 85,
-          "extraMinute": null,
-          "minuteLabel": "85",
-          "result": null,
-          "info": null,
-          "addition": "9th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Mohamed Salah El Boukammiri (Casa Pia)",
-          "pick": "Mohamed Salah El Boukammiri",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 41e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Casa Pia",
-          "pick": "1",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 1–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Sporting Braga",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 39–61, tirs cadrés 4–3, tirs 10–18, attaques dangereuses 45–87, corners 2–10). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Sporting Braga (mené) marque encore",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Sporting Braga est mené 1–0 à la 92e minute et les statistiques disponibles lui sont favorables (possession 39–61, tirs cadrés 4–3, tirs 10–18, attaques dangereuses 45–87, corners 2–10)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Sporting Braga revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Sporting Braga est mené 1–0 à la 92e minute et les statistiques disponibles lui sont favorables (possession 39–61, tirs cadrés 4–3, tirs 10–18, attaques dangereuses 45–87, corners 2–10)."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–0 (1 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 2,5 buts",
-          "pick": "U2.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 1 but(s) en 92 minutes, projection d'environ 1,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent : de moins en moins probable",
-          "pick": "no",
-          "confidence": "Faible",
-          "reason": "Sporting Braga n'a pas encore marqué à la 92e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 1re mi-temps",
-          "pick": "1H",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, 0 en 2e à la 92e, projection d'environ 0,0 en 2e période."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Casa Pia : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Casa Pia."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Casa Pia : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Casa Pia a 1 but(s) à la 92e, projection d'environ 1,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Sporting Braga : moins de 1,5 buts",
-          "pick": "away:U1.5",
-          "confidence": "Moyenne",
-          "reason": "Sporting Braga a 0 but(s) à la 92e, projection d'environ 0,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Sporting Braga : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Sporting Braga a 0 but(s) à la 92e, projection d'environ 0,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners (déjà atteint)",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners (déjà atteint)",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners (déjà atteint)",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners (déjà atteint)",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–3 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 3,5 cartons (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–3 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 4,5 cartons (déjà atteint)",
-          "pick": "O4.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–3 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 5,5 cartons (déjà atteint)",
-          "pick": "O5.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–3 (jaunes/rouges disponibles)."
-        }
-      ],
-      "signals": [
-        {
-          "market": "SECOND_OU",
-          "pick": "U1.5",
-          "label": "Moins de 1,5 buts en 2e MT",
-          "short": "-1,5 2MT",
-          "confidence": "Élevée",
-          "reason": "0 but(s) en 2e mi-temps à la 92e, rythme offensif limité.",
-          "side": null,
-          "line": 1.5,
-          "matchId": "19736756",
-          "home": "Casa Pia",
-          "away": "Sporting Braga",
-          "league": "Liga Portugal",
-          "minute": 92,
-          "status": "LIVE",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "htScore": {
-            "home": 1,
-            "away": 0
-          },
-          "key": "19736756:sig:SECOND_OU:U1.5"
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Double chance X2 (nul ou SC Braga)",
-          "market": "X2",
-          "odds": 1.13,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t1",
-          "bundleTitle": "Ultra-safe 1 — Buts et doubles chances",
-          "label": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.32,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t3",
-          "bundleTitle": "Ultra-safe 3 — Buts (plus de 1,5 / BTTS / plus de 2,5)",
-          "label": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.32,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t4",
-          "bundleTitle": "Grosse cote — 6 sélections (RISQUÉ)",
-          "label": "Les deux équipes marquent : non",
-          "market": "BTTS_NO",
-          "odds": 1.8,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "t5",
-          "bundleTitle": "Dernier ticket du soir",
-          "label": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.32,
-          "status": "pending"
-        }
-      ]
-    }
-  ],
+  "matches": [],
   "upcoming": [],
-  "signals": [
-    {
-      "key": "19736756:sig:SECOND_OU:U1.5",
-      "matchId": "19736756",
-      "home": "Casa Pia",
-      "away": "Sporting Braga",
-      "league": "Liga Portugal",
-      "minute": 92,
-      "status": "LIVE",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "market": "SECOND_OU",
-      "pick": "U1.5",
-      "label": "Moins de 1,5 buts en 2e MT",
-      "short": "-1,5 2MT",
-      "confidence": "Élevée",
-      "reason": "0 but(s) en 2e mi-temps à la 92e, rythme offensif limité."
-    }
-  ],
+  "signals": [],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
   "tipStatus": [
     {
@@ -670,14 +92,11 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.24,
-          "status": "won",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "minute": 95,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "benfica-famalicao",
@@ -700,13 +119,13 @@
           "pick": "Double chance X2 (nul ou SC Braga)",
           "market": "X2",
           "odds": 1.13,
-          "status": "pending",
+          "status": "won",
           "score": {
             "home": 1,
-            "away": 0
+            "away": 1
           },
-          "minute": 92,
-          "matchStatus": "LIVE",
+          "minute": 98,
+          "matchStatus": "FT",
           "covered": true
         }
       ]
@@ -761,14 +180,11 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.24,
-          "status": "won",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "minute": 95,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "benfica-famalicao",
@@ -791,13 +207,13 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.32,
-          "status": "pending",
+          "status": "won",
           "score": {
             "home": 1,
-            "away": 0
+            "away": 1
           },
-          "minute": 92,
-          "matchStatus": "LIVE",
+          "minute": 98,
+          "matchStatus": "FT",
           "covered": true
         }
       ]
@@ -862,14 +278,11 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.24,
-          "status": "won",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "minute": 95,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
     },
@@ -948,13 +361,13 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.32,
-          "status": "pending",
+          "status": "won",
           "score": {
             "home": 1,
-            "away": 0
+            "away": 1
           },
-          "minute": 92,
-          "matchStatus": "LIVE",
+          "minute": 98,
+          "matchStatus": "FT",
           "covered": true
         }
       ]
@@ -1019,14 +432,11 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.24,
-          "status": "won",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "minute": 95,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "casapia-braga",
@@ -1034,13 +444,13 @@
           "pick": "Les deux équipes marquent : non",
           "market": "BTTS_NO",
           "odds": 1.8,
-          "status": "pending",
+          "status": "won",
           "score": {
             "home": 1,
-            "away": 0
+            "away": 1
           },
-          "minute": 92,
-          "matchStatus": "LIVE",
+          "minute": 98,
+          "matchStatus": "FT",
           "covered": true
         }
       ]
@@ -1093,13 +503,13 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.32,
-          "status": "pending",
+          "status": "won",
           "score": {
             "home": 1,
-            "away": 0
+            "away": 1
           },
-          "minute": 92,
-          "matchStatus": "LIVE",
+          "minute": 98,
+          "matchStatus": "FT",
           "covered": true
         },
         {
