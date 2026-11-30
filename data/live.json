@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T23:21:04+01:00",
+  "generatedAt": "2026-11-30T23:43:05+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-11-30",
   "source": "SportMonks",
@@ -104,14 +104,11 @@
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.15,
-          "status": "won",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "minute": 93,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "casapia-braga",
@@ -119,14 +116,11 @@
           "pick": "Double chance X2 (nul ou SC Braga)",
           "market": "X2",
           "odds": 1.13,
-          "status": "won",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "minute": 98,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
     }
@@ -192,14 +186,11 @@
           "pick": "Plus de 2,5 buts",
           "market": "O2.5",
           "odds": 1.47,
-          "status": "won",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "minute": 93,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "casapia-braga",
@@ -207,14 +198,11 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.32,
-          "status": "won",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "minute": 98,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
     },
@@ -346,14 +334,11 @@
           "pick": "Plus de 2,5 buts",
           "market": "O2.5",
           "odds": 1.47,
-          "status": "won",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "minute": 93,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "casapia-braga",
@@ -361,14 +346,11 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.32,
-          "status": "won",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "minute": 98,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
     },
@@ -444,14 +426,11 @@
           "pick": "Les deux équipes marquent : non",
           "market": "BTTS_NO",
           "odds": 1.8,
-          "status": "won",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "minute": 98,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
     },
@@ -503,14 +482,11 @@
           "pick": "Moins de 3,5 buts",
           "market": "U3.5",
           "odds": 1.32,
-          "status": "won",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "minute": 98,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "benfica-famalicao",
@@ -518,19 +494,16 @@
           "pick": "Plus de 2,5 buts",
           "market": "O2.5",
           "odds": 1.47,
-          "status": "won",
-          "score": {
-            "home": 4,
-            "away": 0
-          },
-          "minute": 93,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
     }
   ],
-  "emptyReason": null,
+  "emptyReason": "Aucun match en direct parmi les championnats couverts par votre abonnement SportMonks (Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs). Les autres championnats apparaîtront après un passage à un plan payant.",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
     "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
