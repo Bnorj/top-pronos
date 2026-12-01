@@ -1,18 +1,347 @@
 {
   "date": "2026-12-01",
-  "dateLabel": "Mardi 1er décembre 2026",
-  "generatedAt": "2026-11-30T23:40:00+01:00",
+  "dateLabel": "Mardi 1er décembre 2026 — tickets vérifiés",
+  "generatedAt": "2026-12-01T01:16:00+01:00",
   "timezone": "Europe/Paris",
   "timezoneNote": "Heures en heure de Paris.",
   "oddsSource": "betPawa Cameroun (cotes principales)",
-  "context": "Mardi très léger : dans les 30 championnats suivis (SportMonks), un seul match est programmé le 01/12 : Coventry City – Ipswich Town (Premier League, 21h00). betPawa ne propose aucun autre match de ces compétitions ce jour-là. Pas de Ligue des champions ni de grand championnat européen ce mardi. Un seul pari validé par la vérification : pas de Top Tip, pas de ticket victoires sèches, pas de grosse cote — on ne remplit pas un ticket avec des matchs non vérifiés.",
-  "sourcesNote": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 30/11/2026 23h40 heure de Paris). Vérification : SportMonks (forme dom/ext 5 derniers, H2H, classement, absents) + footystats.org.",
+  "context": "Dans les 30 championnats SportMonks, un seul match est programmé le 01/12 : Coventry City – Ipswich Town (Premier League, 21h00). Les tickets A et B ajoutent des matchs de Coupe d'Allemagne, League One et League Two, vérifiés sur football-stats.co.uk (forme à domicile / à l'extérieur, H2H, classement, absents) avec les cotes betPawa Cameroun. Aucune victoire sèche n'a passé le contrôle aujourd'hui.",
+  "sourcesNote": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 30/11/2026 23h40 et tickets soir). Vérification : SportMonks (30 ligues) + football-stats.co.uk pour les autres compétitions.",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
     "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
     "help": "Besoin d’aide ? Joueurs Info Service : 09 74 75 13 13 (appel non surtaxé, 7j/7, 8h–2h)."
   },
   "matches": [
+    {
+      "id": "holstein-kiel-1-fc-koln-2026-12-01",
+      "kickoffParis": "18:00",
+      "kickoffIso": "2026-12-01T17:00:00+00:00",
+      "country": "Allemagne",
+      "countryCode": "DE",
+      "league": "Coupe d'Allemagne",
+      "round": null,
+      "home": "Holstein Kiel",
+      "away": "1. FC Cologne",
+      "venue": null,
+      "referee": null,
+      "status": "NS",
+      "minute": null,
+      "score": null,
+      "htScore": null,
+      "prediction": {
+        "market": "U3.5",
+        "label": "Moins de 3,5 buts",
+        "odds": 1.56,
+        "confidence": "Élevée",
+        "explanation": "Validé : ✔ Holstein Kiel -3,5 dans 5/5 ; ✔ 1. FC Köln -3,5 dans 4/5 ; ✔ Holstein Kiel 2.2 buts/match ; ✔ 1. FC Köln 2.6 buts/match ; ✔ H2H -3,5 3/5 Cote betPawa."
+      },
+      "otherPicks": [],
+      "isTop": false,
+      "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm). Vérification : football-stats.co.uk (forme saison dom/ext, 5 derniers, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats.",
+      "verificationSummary": "✔ Holstein Kiel -3,5 dans 5/5 ; ✔ 1. FC Köln -3,5 dans 4/5 ; ✔ Holstein Kiel 2.2 buts/match ; ✔ 1. FC Köln 2.6 buts/match ; ✔ H2H -3,5 3/5",
+      "oddsSource": "betPawa Cameroun",
+      "odds1x2": {
+        "home": 3.93,
+        "draw": 4.03,
+        "away": 1.79
+      },
+      "markets": {
+        "1X": 1.94,
+        "X2": 1.27,
+        "12": 1.26,
+        "bttsYes": 1.52,
+        "bttsNo": 2.37,
+        "over15": 1.15,
+        "under15": 5.01,
+        "over25": 1.53,
+        "under25": 2.4,
+        "over35": 2.34,
+        "under35": 1.56
+      }
+    },
+    {
+      "id": "leyton-orient-peterborough-2026-12-01",
+      "kickoffParis": "20:00",
+      "kickoffIso": "2026-12-01T19:00:00+00:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "League One",
+      "round": null,
+      "home": "Leyton Orient London",
+      "away": "Peterborough United",
+      "venue": null,
+      "referee": null,
+      "status": "NS",
+      "minute": null,
+      "score": null,
+      "htScore": null,
+      "prediction": {
+        "market": "O1.5",
+        "label": "Plus de 1,5 buts",
+        "odds": 1.16,
+        "confidence": "Élevée",
+        "explanation": "Validé : ✔ Leyton Orient +1,5 dans 4/5 derniers ; ✔ Peterborough +1,5 dans 5/5 derniers ; ✔ Leyton Orient 3.1 buts/match (football-stats saison dom) ; ✔ Peterborough 2.8 buts/match (football-stats saison ext) ; ✔ H2H +1,5 3/5 Cote betPawa."
+      },
+      "otherPicks": [],
+      "isTop": false,
+      "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm). Vérification : football-stats.co.uk (forme saison dom/ext, 5 derniers, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats.",
+      "verificationSummary": "✔ Leyton Orient +1,5 dans 4/5 derniers ; ✔ Peterborough +1,5 dans 5/5 derniers ; ✔ Leyton Orient 3.1 buts/match (football-stats saison dom) ; ✔ Peterborough 2.8 buts/match (football-stats saison ext) ; ✔ H2H +1,5 3/5",
+      "oddsSource": "betPawa Cameroun",
+      "odds1x2": {
+        "home": 2.12,
+        "draw": 3.79,
+        "away": 3.08
+      },
+      "markets": {
+        "1X": 1.38,
+        "X2": 1.68,
+        "12": 1.29,
+        "bttsYes": 1.48,
+        "bttsNo": 2.47,
+        "over15": 1.16,
+        "under15": 4.89,
+        "over25": 1.55,
+        "under25": 2.36,
+        "over35": 2.37,
+        "under35": 1.54
+      }
+    },
+    {
+      "id": "barnet-rotherham-2026-12-01",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-01T19:45:00+00:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "League Two",
+      "round": null,
+      "home": "Barnet FC",
+      "away": "Rotherham United",
+      "venue": null,
+      "referee": null,
+      "status": "NS",
+      "minute": null,
+      "score": null,
+      "htScore": null,
+      "prediction": {
+        "market": "1X",
+        "label": "Double chance 1X",
+        "odds": 1.17,
+        "confidence": "Élevée",
+        "explanation": "Validé : ✔ Barnet 5V-2N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Rotherham 1V-2N-5D ≤ 40 % victoires ; ✔ Barnet 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Rotherham 1 victoire(s) Cote betPawa."
+      },
+      "otherPicks": [],
+      "isTop": false,
+      "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm). Vérification : football-stats.co.uk (forme saison dom/ext, 5 derniers, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats.",
+      "verificationSummary": "✔ Barnet 5V-2N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Rotherham 1V-2N-5D ≤ 40 % victoires ; ✔ Barnet 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Rotherham 1 victoire(s)",
+      "oddsSource": "betPawa Cameroun",
+      "odds1x2": {
+        "home": 1.55,
+        "draw": 4.24,
+        "away": 5.01
+      },
+      "markets": {
+        "1X": 1.17,
+        "X2": 2.15,
+        "12": 1.21,
+        "bttsYes": 1.64,
+        "bttsNo": 2.04,
+        "over15": 1.17,
+        "under15": 4.4,
+        "over25": 1.59,
+        "under25": 2.22,
+        "over35": 2.46,
+        "under35": 1.49
+      }
+    },
+    {
+      "id": "cambridge-united-leicester-2026-12-01",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-01T19:45:00+00:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "League One",
+      "round": null,
+      "home": "Cambridge United",
+      "away": "Leicester City",
+      "venue": null,
+      "referee": null,
+      "status": "NS",
+      "minute": null,
+      "score": null,
+      "htScore": null,
+      "prediction": {
+        "market": "X2",
+        "label": "Double chance X2",
+        "odds": 1.33,
+        "confidence": "Élevée",
+        "explanation": "Validé : ✔ Leicester 3V-4N-1D (football-stats saison ext) ≤ 20 % défaites ; ✔ Cambridge United 3V-2N-3D ≤ 40 % victoires ; ✔ Leicester 0 défaite(s) sur 5 toutes comp. ; ✔ H2H Cambridge United 0 victoire(s) Cote betPawa."
+      },
+      "otherPicks": [],
+      "isTop": false,
+      "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm). Vérification : football-stats.co.uk (forme saison dom/ext, 5 derniers, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats.",
+      "verificationSummary": "✔ Leicester 3V-4N-1D (football-stats saison ext) ≤ 20 % défaites ; ✔ Cambridge United 3V-2N-3D ≤ 40 % victoires ; ✔ Leicester 0 défaite(s) sur 5 toutes comp. ; ✔ H2H Cambridge United 0 victoire(s)",
+      "oddsSource": "betPawa Cameroun",
+      "odds1x2": {
+        "home": 3.38,
+        "draw": 3.79,
+        "away": 2.0
+      },
+      "markets": {
+        "1X": 1.76,
+        "X2": 1.33,
+        "12": 1.28,
+        "bttsYes": 1.55,
+        "bttsNo": 2.29,
+        "over15": 1.18,
+        "under15": 4.46,
+        "over25": 1.63,
+        "under25": 2.2,
+        "over35": 2.57,
+        "under35": 1.47
+      }
+    },
+    {
+      "id": "chesterfield-exeter-city-2026-12-01",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-01T19:45:00+00:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "League Two",
+      "round": null,
+      "home": "Chesterfield FC",
+      "away": "Exeter City",
+      "venue": null,
+      "referee": null,
+      "status": "NS",
+      "minute": null,
+      "score": null,
+      "htScore": null,
+      "prediction": {
+        "market": "1X",
+        "label": "Double chance 1X",
+        "odds": 1.15,
+        "confidence": "Élevée",
+        "explanation": "Validé : ✔ Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Exeter City 1V-2N-5D ≤ 40 % victoires ; ✔ Chesterfield 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Exeter City 2 victoire(s) Cote betPawa."
+      },
+      "otherPicks": [],
+      "isTop": false,
+      "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm). Vérification : football-stats.co.uk (forme saison dom/ext, 5 derniers, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats.",
+      "verificationSummary": "✔ Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Exeter City 1V-2N-5D ≤ 40 % victoires ; ✔ Chesterfield 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Exeter City 2 victoire(s)",
+      "oddsSource": "betPawa Cameroun",
+      "odds1x2": {
+        "home": 1.52,
+        "draw": 4.23,
+        "away": 5.39
+      },
+      "markets": {
+        "1X": 1.15,
+        "X2": 2.21,
+        "12": 1.21,
+        "bttsYes": 1.81,
+        "bttsNo": 1.82,
+        "over15": 1.23,
+        "under15": 3.78,
+        "over25": 1.74,
+        "under25": 1.98,
+        "over35": 2.86,
+        "under35": 1.37
+      }
+    },
+    {
+      "id": "grimsby-colchester-2026-12-01",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-01T19:45:00+00:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "League Two",
+      "round": null,
+      "home": "Grimsby Town",
+      "away": "Colchester United",
+      "venue": null,
+      "referee": null,
+      "status": "NS",
+      "minute": null,
+      "score": null,
+      "htScore": null,
+      "prediction": {
+        "market": "O1.5",
+        "label": "Plus de 1,5 buts",
+        "odds": 1.17,
+        "confidence": "Élevée",
+        "explanation": "Validé : ✔ Grimsby +1,5 dans 4/5 derniers ; ✔ Colchester +1,5 dans 5/5 derniers ; ✔ Grimsby 2.6 buts/match (football-stats saison dom) ; ✔ Colchester 2.8 buts/match (football-stats saison ext) ; ✔ H2H +1,5 3/5 Cote betPawa."
+      },
+      "otherPicks": [],
+      "isTop": false,
+      "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm). Vérification : football-stats.co.uk (forme saison dom/ext, 5 derniers, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats.",
+      "verificationSummary": "✔ Grimsby +1,5 dans 4/5 derniers ; ✔ Colchester +1,5 dans 5/5 derniers ; ✔ Grimsby 2.6 buts/match (football-stats saison dom) ; ✔ Colchester 2.8 buts/match (football-stats saison ext) ; ✔ H2H +1,5 3/5",
+      "oddsSource": "betPawa Cameroun",
+      "odds1x2": {
+        "home": 1.53,
+        "draw": 4.24,
+        "away": 5.21
+      },
+      "markets": {
+        "1X": 1.16,
+        "X2": 2.18,
+        "12": 1.21,
+        "bttsYes": 1.63,
+        "bttsNo": 2.06,
+        "over15": 1.17,
+        "under15": 4.51,
+        "over25": 1.57,
+        "under25": 2.26,
+        "over35": 2.41,
+        "under35": 1.5
+      }
+    },
+    {
+      "id": "huddersfield-stevenage-2026-12-01",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-01T19:45:00+00:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "League One",
+      "round": null,
+      "home": "Huddersfield Town",
+      "away": "Stevenage FC",
+      "venue": null,
+      "referee": null,
+      "status": "NS",
+      "minute": null,
+      "score": null,
+      "htScore": null,
+      "prediction": {
+        "market": "1X",
+        "label": "Double chance 1X",
+        "odds": 1.14,
+        "confidence": "Élevée",
+        "explanation": "Validé : ✔ Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Stevenage 2V-3N-2D ≤ 40 % victoires ; ✔ Huddersfield 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Stevenage 1 victoire(s) Cote betPawa."
+      },
+      "otherPicks": [],
+      "isTop": false,
+      "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm). Vérification : football-stats.co.uk (forme saison dom/ext, 5 derniers, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats.",
+      "verificationSummary": "✔ Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Stevenage 2V-3N-2D ≤ 40 % victoires ; ✔ Huddersfield 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Stevenage 1 victoire(s)",
+      "oddsSource": "betPawa Cameroun",
+      "odds1x2": {
+        "home": 1.47,
+        "draw": 4.51,
+        "away": 6.4
+      },
+      "markets": {
+        "1X": 1.14,
+        "X2": 2.49,
+        "12": 1.22,
+        "bttsYes": 1.9,
+        "bttsNo": 1.81,
+        "over15": 1.23,
+        "under15": 3.92,
+        "over25": 1.75,
+        "under25": 2.0,
+        "over35": 2.9,
+        "under35": 1.38
+      }
+    },
     {
       "id": "coventry-city-ipswich-town",
       "kickoffParis": "21:00",
@@ -91,7 +420,238 @@
       }
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "us-a",
+      "title": "Ultra-safe A — Mix vérifié (4 matchs)",
+      "totalOdds": 2.91,
+      "legs": [
+        {
+          "matchId": "holstein-kiel-1-fc-koln-2026-12-01",
+          "home": "Holstein Kiel",
+          "away": "1. FC Cologne",
+          "label": "Holstein Kiel – 1. FC Cologne",
+          "country": "Allemagne",
+          "league": "Coupe d'Allemagne",
+          "kickoffIso": "2026-12-01T17:00:00+00:00",
+          "time": "18h00",
+          "pick": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.56,
+          "source": "betPawa Cameroun",
+          "verification": {
+            "verdict": "KEEP",
+            "reasons": [
+              "✔ Holstein Kiel -3,5 dans 5/5",
+              "✔ 1. FC Köln -3,5 dans 4/5",
+              "✔ Holstein Kiel 2.2 buts/match",
+              "✔ 1. FC Köln 2.6 buts/match",
+              "✔ H2H -3,5 3/5"
+            ],
+            "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+          },
+          "date": "2026-12-01",
+          "leagueLabel": "Coupe d'Allemagne – Allemagne"
+        },
+        {
+          "matchId": "cambridge-united-leicester-2026-12-01",
+          "home": "Cambridge United",
+          "away": "Leicester City",
+          "label": "Cambridge United – Leicester City",
+          "country": "Angleterre",
+          "league": "League One",
+          "kickoffIso": "2026-12-01T19:45:00+00:00",
+          "time": "20h45",
+          "pick": "Double chance X2",
+          "market": "X2",
+          "odds": 1.33,
+          "source": "betPawa Cameroun",
+          "verification": {
+            "verdict": "KEEP",
+            "reasons": [
+              "✔ Leicester 3V-4N-1D (football-stats saison ext) ≤ 20 % défaites",
+              "✔ Cambridge United 3V-2N-3D ≤ 40 % victoires",
+              "✔ Leicester 0 défaite(s) sur 5 toutes comp.",
+              "✔ H2H Cambridge United 0 victoire(s)"
+            ],
+            "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+          },
+          "date": "2026-12-01",
+          "leagueLabel": "League One – Angleterre"
+        },
+        {
+          "matchId": "grimsby-colchester-2026-12-01",
+          "home": "Grimsby Town",
+          "away": "Colchester United",
+          "label": "Grimsby Town – Colchester United",
+          "country": "Angleterre",
+          "league": "League Two",
+          "kickoffIso": "2026-12-01T19:45:00+00:00",
+          "time": "20h45",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.17,
+          "source": "betPawa Cameroun",
+          "verification": {
+            "verdict": "KEEP",
+            "reasons": [
+              "✔ Grimsby +1,5 dans 4/5 derniers",
+              "✔ Colchester +1,5 dans 5/5 derniers",
+              "✔ Grimsby 2.6 buts/match (football-stats saison dom)",
+              "✔ Colchester 2.8 buts/match (football-stats saison ext)",
+              "✔ H2H +1,5 3/5"
+            ],
+            "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+          },
+          "date": "2026-12-01",
+          "leagueLabel": "League Two – Angleterre"
+        },
+        {
+          "matchId": "coventry-city-ipswich-town",
+          "home": "Coventry City",
+          "away": "Ipswich Town",
+          "label": "Coventry City – Ipswich Town",
+          "country": "Angleterre",
+          "league": "Premier League",
+          "kickoffIso": "2026-12-01T20:00:00+00:00",
+          "time": "21h00",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.2,
+          "source": "betPawa Cameroun",
+          "verification": {
+            "verdict": "KEEP",
+            "reasons": [
+              "✔ Coventry +1,5 dans 4/5 derniers",
+              "✔ Ipswich +1,5 dans 5/5 derniers",
+              "✔ Coventry 4.0 buts/match (SportMonks 5 derniers dom)",
+              "✔ Ipswich 3.4 buts/match (SportMonks 5 derniers ext)",
+              "✔ H2H +1,5 3/3"
+            ],
+            "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+          },
+          "date": "2026-12-01",
+          "leagueLabel": "Premier League – Angleterre"
+        }
+      ],
+      "risky": false,
+      "kind": "ultra-safe"
+    },
+    {
+      "id": "us-b",
+      "title": "Ultra-safe B — Double chance + buts (4 matchs)",
+      "totalOdds": 1.78,
+      "legs": [
+        {
+          "matchId": "leyton-orient-peterborough-2026-12-01",
+          "home": "Leyton Orient London",
+          "away": "Peterborough United",
+          "label": "Leyton Orient London – Peterborough United",
+          "country": "Angleterre",
+          "league": "League One",
+          "kickoffIso": "2026-12-01T19:00:00+00:00",
+          "time": "20h00",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "source": "betPawa Cameroun",
+          "verification": {
+            "verdict": "KEEP",
+            "reasons": [
+              "✔ Leyton Orient +1,5 dans 4/5 derniers",
+              "✔ Peterborough +1,5 dans 5/5 derniers",
+              "✔ Leyton Orient 3.1 buts/match (football-stats saison dom)",
+              "✔ Peterborough 2.8 buts/match (football-stats saison ext)",
+              "✔ H2H +1,5 3/5"
+            ],
+            "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+          },
+          "date": "2026-12-01",
+          "leagueLabel": "League One – Angleterre"
+        },
+        {
+          "matchId": "barnet-rotherham-2026-12-01",
+          "home": "Barnet FC",
+          "away": "Rotherham United",
+          "label": "Barnet FC – Rotherham United",
+          "country": "Angleterre",
+          "league": "League Two",
+          "kickoffIso": "2026-12-01T19:45:00+00:00",
+          "time": "20h45",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.17,
+          "source": "betPawa Cameroun",
+          "verification": {
+            "verdict": "KEEP",
+            "reasons": [
+              "✔ Barnet 5V-2N-1D (football-stats saison dom) ≤ 20 % défaites",
+              "✔ Rotherham 1V-2N-5D ≤ 40 % victoires",
+              "✔ Barnet 1 défaite(s) sur 5 toutes comp.",
+              "✔ H2H Rotherham 1 victoire(s)"
+            ],
+            "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+          },
+          "date": "2026-12-01",
+          "leagueLabel": "League Two – Angleterre"
+        },
+        {
+          "matchId": "chesterfield-exeter-city-2026-12-01",
+          "home": "Chesterfield FC",
+          "away": "Exeter City",
+          "label": "Chesterfield FC – Exeter City",
+          "country": "Angleterre",
+          "league": "League Two",
+          "kickoffIso": "2026-12-01T19:45:00+00:00",
+          "time": "20h45",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.15,
+          "source": "betPawa Cameroun",
+          "verification": {
+            "verdict": "KEEP",
+            "reasons": [
+              "✔ Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites",
+              "✔ Exeter City 1V-2N-5D ≤ 40 % victoires",
+              "✔ Chesterfield 1 défaite(s) sur 5 toutes comp.",
+              "✔ H2H Exeter City 2 victoire(s)"
+            ],
+            "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+          },
+          "date": "2026-12-01",
+          "leagueLabel": "League Two – Angleterre"
+        },
+        {
+          "matchId": "huddersfield-stevenage-2026-12-01",
+          "home": "Huddersfield Town",
+          "away": "Stevenage FC",
+          "label": "Huddersfield Town – Stevenage FC",
+          "country": "Angleterre",
+          "league": "League One",
+          "kickoffIso": "2026-12-01T19:45:00+00:00",
+          "time": "20h45",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.14,
+          "source": "betPawa Cameroun",
+          "verification": {
+            "verdict": "KEEP",
+            "reasons": [
+              "✔ Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites",
+              "✔ Stevenage 2V-3N-2D ≤ 40 % victoires",
+              "✔ Huddersfield 1 défaite(s) sur 5 toutes comp.",
+              "✔ H2H Stevenage 1 victoire(s)"
+            ],
+            "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+          },
+          "date": "2026-12-01",
+          "leagueLabel": "League One – Angleterre"
+        }
+      ],
+      "risky": false,
+      "kind": "ultra-safe"
+    }
+  ],
   "topTip": {
     "title": "Top Tip IA du jour",
     "subtitle": "1 sélection · une par match · les plus sûres",
@@ -115,11 +675,22 @@
         "confidence": "Élevée",
         "consensusScore": null,
         "consensusNote": "Sources externes : non disponible",
-        "explanation": "Validé : +1,5 buts dans 4/5 matchs de Coventry à domicile, 4/5 d'Ipswich à l'extérieur, 3/3 en H2H. Cote betPawa. Probabilité implicite de la cote : 83 %. Consensus sources : Sources externes : non disponible"
+        "explanation": "Validé : +1,5 buts dans 4/5 matchs de Coventry à domicile, 4/5 d'Ipswich à l'extérieur, 3/3 en H2H. Cote betPawa. Probabilité implicite de la cote : 83 %. Consensus sources : Sources externes : non disponible",
+        "verification": {
+          "verdict": "KEEP",
+          "reasons": [
+            "✔ Coventry +1,5 dans 4/5 derniers",
+            "✔ Ipswich +1,5 dans 5/5 derniers",
+            "✔ Coventry 4.0 buts/match (SportMonks 5 derniers dom)",
+            "✔ Ipswich 3.4 buts/match (SportMonks 5 derniers ext)",
+            "✔ H2H +1,5 3/3"
+          ],
+          "source": "SportMonks + football-stats + cotes betPawa Cameroun"
+        }
       }
     ]
   },
-  "verificationNote": "Chaque sélection vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "verificationNote": "Chaque sélection a été vérifiée : forme dom/ext (5 derniers), H2H, classement, absents (SportMonks et/ou football-stats.co.uk). Cotes betPawa Cameroun. Les paris refusés n'apparaissent pas.",
   "externalModels": {
     "retrievedAt": "2026-11-30T22:40:21Z",
     "sourcesTried": [
