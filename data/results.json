@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:43:22+01:00",
+  "updatedAt": "2026-12-01T10:16:59+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -15773,7 +15773,115 @@
       "date": "2026-12-01",
       "dateLabel": "Mardi 1er décembre 2026",
       "matches": {
-        "coventry-city-ipswich-town": {
+        "holstein-kiel-1-fc-koln-2026-12-01": {
+          "home": "Holstein Kiel",
+          "away": "1. FC Cologne",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard?dates=20261201",
+          "note": null
+        },
+        "leyton-orient-peterborough-2026-12-01": {
+          "home": "Leyton Orient London",
+          "away": "Peterborough United",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        },
+        "barnet-rotherham-2026-12-01": {
+          "home": "Barnet FC",
+          "away": "Rotherham United",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        },
+        "barnsley-wycombe-2026-12-01": {
+          "home": "Barnsley FC",
+          "away": "Wycombe Wanderers",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        },
+        "bayern-munchen-hertha-bsc-2026-12-01": {
+          "home": "Bayern Munich",
+          "away": "Hertha BSC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        },
+        "cambridge-united-leicester-2026-12-01": {
+          "home": "Cambridge United",
+          "away": "Leicester City",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        },
+        "chesterfield-exeter-city-2026-12-01": {
+          "home": "Chesterfield FC",
+          "away": "Exeter City",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        },
+        "grimsby-colchester-2026-12-01": {
+          "home": "Grimsby Town",
+          "away": "Colchester United",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        },
+        "huddersfield-stevenage-2026-12-01": {
+          "home": "Huddersfield Town",
+          "away": "Stevenage FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
+          "note": null
+        },
+        "coventry-ipswich-2026-12-01": {
           "home": "Coventry City",
           "away": "Ipswich Town",
           "status": "NS",
@@ -15784,25 +15892,121 @@
           "source": "BBC Sport",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
+        },
+        "inter-genoa-2026-12-01": {
+          "home": "Inter Milano",
+          "away": "Genoa CFC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
         }
       },
       "topTip": {
         "title": "Top Tip IA du jour",
-        "totalOdds": 1.2,
+        "totalOdds": 2.43,
         "confidence": "Élevée",
         "status": "pending",
         "won": 0,
         "lost": 0,
-        "pending": 1,
+        "pending": 7,
         "unverified": 0,
         "legs": [
           {
-            "matchId": "coventry-city-ipswich-town",
-            "home": "Coventry City",
-            "away": "Ipswich Town",
+            "matchId": "bayern-munchen-hertha-bsc-2026-12-01",
+            "home": "Bayern Munich",
+            "away": "Hertha BSC",
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
-            "odds": 1.2,
+            "odds": 1.08,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "huddersfield-stevenage-2026-12-01",
+            "home": "Huddersfield Town",
+            "away": "Stevenage FC",
+            "pick": "Double chance 1X",
+            "market": "1X",
+            "odds": 1.13,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "barnsley-wycombe-2026-12-01",
+            "home": "Barnsley FC",
+            "away": "Wycombe Wanderers",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.14,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "chesterfield-exeter-city-2026-12-01",
+            "home": "Chesterfield FC",
+            "away": "Exeter City",
+            "pick": "Double chance 1X",
+            "market": "1X",
+            "odds": 1.14,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "grimsby-colchester-2026-12-01",
+            "home": "Grimsby Town",
+            "away": "Colchester United",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.15,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "inter-genoa-2026-12-01",
+            "home": "Inter Milano",
+            "away": "Genoa CFC",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.15,
+            "status": "pending",
+            "note": "Match pas encore terminé.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": null
+          },
+          {
+            "matchId": "leyton-orient-peterborough-2026-12-01",
+            "home": "Leyton Orient London",
+            "away": "Peterborough United",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.16,
             "status": "pending",
             "note": "Score non disponible.",
             "score": null,
@@ -15812,7 +16016,195 @@
           }
         ]
       },
-      "tickets": []
+      "tickets": [
+        {
+          "id": "us-a",
+          "title": "Ultra-safe A — Mix vérifié (5 matchs)",
+          "subtitle": "5 sélections",
+          "totalOdds": 3.21,
+          "confidence": "Élevée",
+          "kind": "ultra-safe",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 5,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "holstein-kiel-1-fc-koln-2026-12-01",
+              "home": "Holstein Kiel",
+              "away": "1. FC Cologne",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.49,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "cambridge-united-leicester-2026-12-01",
+              "home": "Cambridge United",
+              "away": "Leicester City",
+              "pick": "Double chance X2",
+              "market": "X2",
+              "odds": 1.3,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "leyton-orient-peterborough-2026-12-01",
+              "home": "Leyton Orient London",
+              "away": "Peterborough United",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.16,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "barnet-rotherham-2026-12-01",
+              "home": "Barnet FC",
+              "away": "Rotherham United",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.19,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "coventry-ipswich-2026-12-01",
+              "home": "Coventry City",
+              "away": "Ipswich Town",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.2,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        },
+        {
+          "id": "us-b",
+          "title": "Ultra-safe B — Buts + double chance (6 matchs)",
+          "subtitle": "6 sélections",
+          "totalOdds": 2.1,
+          "confidence": "Élevée",
+          "kind": "ultra-safe",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 6,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "bayern-munchen-hertha-bsc-2026-12-01",
+              "home": "Bayern Munich",
+              "away": "Hertha BSC",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.08,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "barnsley-wycombe-2026-12-01",
+              "home": "Barnsley FC",
+              "away": "Wycombe Wanderers",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.14,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "chesterfield-exeter-city-2026-12-01",
+              "home": "Chesterfield FC",
+              "away": "Exeter City",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.14,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "grimsby-colchester-2026-12-01",
+              "home": "Grimsby Town",
+              "away": "Colchester United",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.15,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "huddersfield-stevenage-2026-12-01",
+              "home": "Huddersfield Town",
+              "away": "Stevenage FC",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.13,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "inter-genoa-2026-12-01",
+              "home": "Inter Milano",
+              "away": "Genoa CFC",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.15,
+              "status": "pending",
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
@@ -15829,7 +16221,7 @@
     "topTipLegs": {
       "won": 51,
       "lost": 4,
-      "pending": 1,
+      "pending": 7,
       "unverified": 0,
       "settled": 55,
       "winRate": 92.7
@@ -15837,7 +16229,7 @@
     "tickets": {
       "won": 5,
       "lost": 24,
-      "pending": 0,
+      "pending": 2,
       "unverified": 0,
       "settled": 29,
       "winRate": 17.2
@@ -15845,7 +16237,7 @@
     "ultraSafeTickets": {
       "won": 5,
       "lost": 17,
-      "pending": 0,
+      "pending": 2,
       "unverified": 0,
       "settled": 22,
       "winRate": 22.7
@@ -15861,7 +16253,7 @@
     "ticketLegs": {
       "won": 170,
       "lost": 42,
-      "pending": 0,
+      "pending": 11,
       "unverified": 0,
       "settled": 212,
       "winRate": 80.2
@@ -16170,12 +16562,27 @@
         "date": "2026-12-01",
         "dateLabel": "Mardi 1er décembre 2026",
         "topTip": "pending",
-        "topTipOdds": 1.2,
+        "topTipOdds": 2.43,
         "topTipWonLegs": 0,
         "topTipLostLegs": 0,
-        "topTipPendingLegs": 1,
+        "topTipPendingLegs": 7,
         "topTipUnverifiedLegs": 0,
-        "tickets": []
+        "tickets": [
+          {
+            "id": "us-a",
+            "title": "Ultra-safe A — Mix vérifié (5 matchs)",
+            "kind": "ultra-safe",
+            "status": "pending",
+            "totalOdds": 3.21
+          },
+          {
+            "id": "us-b",
+            "title": "Ultra-safe B — Buts + double chance (6 matchs)",
+            "kind": "ultra-safe",
+            "status": "pending",
+            "totalOdds": 2.1
+          }
+        ]
       }
     ]
   }
