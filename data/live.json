@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T00:12:44+01:00",
+  "generatedAt": "2026-12-01T01:22:27+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-01",
   "source": "SportMonks",
@@ -65,6 +65,15 @@
           "market": "O1.5",
           "odds": 1.2,
           "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "us-a",
+          "bundleTitle": "Ultra-safe A — Mix vérifié (4 matchs)",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.2,
+          "status": "pending"
         }
       ]
     }
@@ -92,7 +101,120 @@
       ]
     }
   ],
-  "ticketStatus": [],
+  "ticketStatus": [
+    {
+      "id": "us-a",
+      "title": "Ultra-safe A — Mix vérifié (4 matchs)",
+      "totalOdds": 2.91,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "holstein-kiel-1-fc-koln-2026-12-01",
+          "label": "Holstein Kiel – 1. FC Cologne",
+          "pick": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.56,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "cambridge-united-leicester-2026-12-01",
+          "label": "Cambridge United – Leicester City",
+          "pick": "Double chance X2",
+          "market": "X2",
+          "odds": 1.33,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "grimsby-colchester-2026-12-01",
+          "label": "Grimsby Town – Colchester United",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.17,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "coventry-city-ipswich-town",
+          "label": "Coventry City – Ipswich Town",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.2,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        }
+      ]
+    },
+    {
+      "id": "us-b",
+      "title": "Ultra-safe B — Double chance + buts (4 matchs)",
+      "totalOdds": 1.78,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "leyton-orient-peterborough-2026-12-01",
+          "label": "Leyton Orient London – Peterborough United",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "barnet-rotherham-2026-12-01",
+          "label": "Barnet FC – Rotherham United",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.17,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "chesterfield-exeter-city-2026-12-01",
+          "label": "Chesterfield FC – Exeter City",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.15,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "huddersfield-stevenage-2026-12-01",
+          "label": "Huddersfield Town – Stevenage FC",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.14,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        }
+      ]
+    }
+  ],
   "emptyReason": "Aucun match en direct parmi les championnats couverts par votre abonnement SportMonks (Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs). Les autres championnats apparaîtront après un passage à un plan payant.",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
