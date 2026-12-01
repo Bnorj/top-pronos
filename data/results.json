@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:16:59+01:00",
+  "updatedAt": "2026-12-01T23:45:33+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -15776,11 +15776,64 @@
         "holstein-kiel-1-fc-koln-2026-12-01": {
           "home": "Holstein Kiel",
           "away": "1. FC Cologne",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 5,
+            "away": 2
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Gyan De Regt",
+              "team": "home",
+              "minute": 7,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Jonas Therkelsen",
+              "team": "home",
+              "minute": 9,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Said El Mala",
+              "team": "away",
+              "minute": 17,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Linton Maina",
+              "team": "away",
+              "minute": 50,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Gyan De Regt",
+              "team": "home",
+              "minute": 63,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Gyan De Regt",
+              "team": "home",
+              "minute": 68,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Phil Harres",
+              "team": "home",
+              "minute": 87,
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "scorerNote": "Gyan De Regt 7', Jonas Therkelsen 9', Said El Mala 17' (sp), Linton Maina 50', Gyan De Regt 63', Gyan De Regt 68', Phil Harres 87' (sp)",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.dfb_pokal/scoreboard?dates=20261201",
           "note": null
@@ -15788,108 +15841,528 @@
         "leyton-orient-peterborough-2026-12-01": {
           "home": "Leyton Orient London",
           "away": "Peterborough United",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "D. Scarlett",
+              "team": "home",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "F. Stevens",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "H. Leonard",
+              "team": "away",
+              "minute": 79,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Dane Scarlett",
+              "team": "home",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Harry Leonard",
+              "team": "away",
+              "minute": 79,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Fin Stevens",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "D. Scarlett 36', F. Stevens 90', H. Leonard 79' (sp), Dane Scarlett 36', Harry Leonard 79' (sp), Fin Stevens 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
         "barnet-rotherham-2026-12-01": {
           "home": "Barnet FC",
           "away": "Rotherham United",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "C. Lakin",
+              "team": "home",
+              "minute": 42,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. Maskell",
+              "team": "home",
+              "minute": 56,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Z. Williams",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Charlie Lakin",
+              "team": "home",
+              "minute": 42,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Jack Reagan Maskell",
+              "team": "home",
+              "minute": 56,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Michael Williams",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "C. Lakin 42', J. Maskell 56', Z. Williams 90', Charlie Lakin 42', Jack Reagan Maskell 56', Michael Williams 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
         "barnsley-wycombe-2026-12-01": {
           "home": "Barnsley FC",
           "away": "Wycombe Wanderers",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "L. Alker",
+              "team": "home",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "B. Touré",
+              "team": "home",
+              "minute": 85,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "F. Onyedinma",
+              "team": "away",
+              "minute": 49,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "M. Mothersille",
+              "team": "away",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Luke Alker",
+              "team": "home",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Fred Onyedinma",
+              "team": "away",
+              "minute": 49,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Malik Mothersille",
+              "team": "away",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ben Touré",
+              "team": "home",
+              "minute": 85,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "L. Alker 36', B. Touré 85', F. Onyedinma 49', M. Mothersille 65', Luke Alker 36', Fred Onyedinma 49', Malik Mothersille 65', Ben Touré 85'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
         "bayern-munchen-hertha-bsc-2026-12-01": {
           "home": "Bayern Munich",
           "away": "Hertha BSC",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 6,
+            "away": 1
+          },
+          "htScore": {
+            "home": 3,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "M. Olise",
+              "team": "home",
+              "minute": 2,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. Kimmich",
+              "team": "home",
+              "minute": 12,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "A. Pavlović",
+              "team": "home",
+              "minute": 22,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "D. Upamecano",
+              "team": "home",
+              "minute": 67,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "K. Sessa",
+              "team": "away",
+              "minute": 45,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Michael Olise",
+              "team": "home",
+              "minute": 2,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Joshua Kimmich",
+              "team": "home",
+              "minute": 12,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Aleksandar Pavlovic",
+              "team": "home",
+              "minute": 22,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kevin Sessa",
+              "team": "away",
+              "minute": 45,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Dayot Upamecano",
+              "team": "home",
+              "minute": 67,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Aleksandar Pavlovic",
+              "team": "home",
+              "minute": 82,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Aleksandar Pavlovic",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "M. Olise 2', J. Kimmich 12', A. Pavlović 22', D. Upamecano 67', K. Sessa 45', Michael Olise 2', Joshua Kimmich 12', Aleksandar Pavlovic 22', Kevin Sessa 45', Dayot Upamecano 67', Aleksandar Pavlovic 82', Aleksandar Pavlovic 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
         "cambridge-united-leicester-2026-12-01": {
           "home": "Cambridge United",
           "away": "Leicester City",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "D. Ball",
+              "team": "home",
+              "minute": 13,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "G. Yahyai",
+              "team": "home",
+              "minute": 17,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Z. Bradshaw",
+              "team": "home",
+              "minute": 79,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Dominic Ball",
+              "team": "home",
+              "minute": 13,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Gassan Ahadme",
+              "team": "home",
+              "minute": 17,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Zak Bradshaw",
+              "team": "home",
+              "minute": 79,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "D. Ball 13', G. Yahyai 17', Z. Bradshaw 79', Dominic Ball 13', Gassan Ahadme 17', Zak Bradshaw 79'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
         "chesterfield-exeter-city-2026-12-01": {
           "home": "Chesterfield FC",
           "away": "Exeter City",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "L. Mandeville",
+              "team": "home",
+              "minute": 57,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Liam Mandeville",
+              "team": "home",
+              "minute": 57,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "L. Mandeville 57', Liam Mandeville 57'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
         "grimsby-colchester-2026-12-01": {
           "home": "Grimsby Town",
           "away": "Colchester United",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "J. Andrews",
+              "team": "home",
+              "minute": 82,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "C. Vernam",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "E. Iandolo",
+              "team": "away",
+              "minute": 12,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ellis Iandolo",
+              "team": "away",
+              "minute": 12,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Josh Andrews",
+              "team": "home",
+              "minute": 82,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Charles Vernam",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "J. Andrews 82', C. Vernam 90', E. Iandolo 12', Ellis Iandolo 12', Josh Andrews 82', Charles Vernam 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
         "huddersfield-stevenage-2026-12-01": {
           "home": "Huddersfield Town",
           "away": "Stevenage FC",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "S. Roughan",
+              "team": "home",
+              "minute": 40,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Sean Roughan",
+              "team": "home",
+              "minute": 40,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "S. Roughan 40', Sean Roughan 40'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
         "coventry-ipswich-2026-12-01": {
           "home": "Coventry City",
           "away": "Ipswich Town",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "B. Thomas-Asante",
+              "team": "home",
+              "minute": 42,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Brandon Thomas-Asante",
+              "team": "home",
+              "minute": 42,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Brandon Thomas-Asante",
+              "team": "home",
+              "minute": 88,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "B. Thomas-Asante 42', Brandon Thomas-Asante 42', Brandon Thomas-Asante 88'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         },
@@ -15911,9 +16384,9 @@
         "totalOdds": 2.43,
         "confidence": "Élevée",
         "status": "pending",
-        "won": 0,
+        "won": 6,
         "lost": 0,
-        "pending": 7,
+        "pending": 1,
         "unverified": 0,
         "legs": [
           {
@@ -15923,12 +16396,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.08,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 6–1 (total 7 > 1.5).",
+            "score": {
+              "home": 6,
+              "away": 1
+            },
+            "scoreText": "6–1",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "huddersfield-stevenage-2026-12-01",
@@ -15937,12 +16413,15 @@
             "pick": "Double chance 1X",
             "market": "1X",
             "odds": 1.13,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 1–0.",
+            "score": {
+              "home": 1,
+              "away": 0
+            },
+            "scoreText": "1–0",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "barnsley-wycombe-2026-12-01",
@@ -15951,12 +16430,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.14,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 2–2 (total 4 > 1.5).",
+            "score": {
+              "home": 2,
+              "away": 2
+            },
+            "scoreText": "2–2",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "chesterfield-exeter-city-2026-12-01",
@@ -15965,12 +16447,15 @@
             "pick": "Double chance 1X",
             "market": "1X",
             "odds": 1.14,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 1–0.",
+            "score": {
+              "home": 1,
+              "away": 0
+            },
+            "scoreText": "1–0",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "grimsby-colchester-2026-12-01",
@@ -15979,12 +16464,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.15,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 2–1 (total 3 > 1.5).",
+            "score": {
+              "home": 2,
+              "away": 1
+            },
+            "scoreText": "2–1",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "inter-genoa-2026-12-01",
@@ -16007,12 +16495,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.16,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 2–1 (total 3 > 1.5).",
+            "score": {
+              "home": 2,
+              "away": 1
+            },
+            "scoreText": "2–1",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           }
         ]
       },
@@ -16024,10 +16515,10 @@
           "totalOdds": 3.21,
           "confidence": "Élevée",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 5,
+          "status": "lost",
+          "won": 3,
+          "lost": 2,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -16037,14 +16528,14 @@
               "pick": "Moins de 3,5 buts",
               "market": "U3.5",
               "odds": 1.49,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
+              "status": "lost",
+              "note": "Score 5–2 (total 7 > 3.5).",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 5,
+                "away": 2
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "5–2",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -16054,12 +16545,15 @@
               "pick": "Double chance X2",
               "market": "X2",
               "odds": 1.3,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "lost",
+              "note": "Score 3–0.",
+              "score": {
+                "home": 3,
+                "away": 0
+              },
+              "scoreText": "3–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "leyton-orient-peterborough-2026-12-01",
@@ -16068,12 +16562,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.16,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 2–1 (total 3 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "barnet-rotherham-2026-12-01",
@@ -16082,12 +16579,15 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.19,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 3–0.",
+              "score": {
+                "home": 3,
+                "away": 0
+              },
+              "scoreText": "3–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "coventry-ipswich-2026-12-01",
@@ -16096,12 +16596,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.2,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 2–0 (total 2 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 0
+              },
+              "scoreText": "2–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         },
@@ -16113,9 +16616,9 @@
           "confidence": "Élevée",
           "kind": "ultra-safe",
           "status": "pending",
-          "won": 0,
+          "won": 5,
           "lost": 0,
-          "pending": 6,
+          "pending": 1,
           "unverified": 0,
           "legs": [
             {
@@ -16125,12 +16628,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.08,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 6–1 (total 7 > 1.5).",
+              "score": {
+                "home": 6,
+                "away": 1
+              },
+              "scoreText": "6–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "barnsley-wycombe-2026-12-01",
@@ -16139,12 +16645,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.14,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 2–2 (total 4 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 2
+              },
+              "scoreText": "2–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "chesterfield-exeter-city-2026-12-01",
@@ -16153,12 +16662,15 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.14,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 1–0.",
+              "score": {
+                "home": 1,
+                "away": 0
+              },
+              "scoreText": "1–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "grimsby-colchester-2026-12-01",
@@ -16167,12 +16679,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.15,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 2–1 (total 3 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "huddersfield-stevenage-2026-12-01",
@@ -16181,12 +16696,15 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.13,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 1–0.",
+              "score": {
+                "home": 1,
+                "away": 0
+              },
+              "scoreText": "1–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "inter-genoa-2026-12-01",
@@ -16219,28 +16737,28 @@
       "winRate": 62.5
     },
     "topTipLegs": {
-      "won": 51,
+      "won": 57,
       "lost": 4,
-      "pending": 7,
+      "pending": 1,
       "unverified": 0,
-      "settled": 55,
-      "winRate": 92.7
+      "settled": 61,
+      "winRate": 93.4
     },
     "tickets": {
       "won": 5,
-      "lost": 24,
-      "pending": 2,
+      "lost": 25,
+      "pending": 1,
       "unverified": 0,
-      "settled": 29,
-      "winRate": 17.2
+      "settled": 30,
+      "winRate": 16.7
     },
     "ultraSafeTickets": {
       "won": 5,
-      "lost": 17,
-      "pending": 2,
+      "lost": 18,
+      "pending": 1,
       "unverified": 0,
-      "settled": 22,
-      "winRate": 22.7
+      "settled": 23,
+      "winRate": 21.7
     },
     "grosseCoteTickets": {
       "won": 0,
@@ -16251,11 +16769,11 @@
       "winRate": 0.0
     },
     "ticketLegs": {
-      "won": 170,
-      "lost": 42,
-      "pending": 11,
+      "won": 178,
+      "lost": 44,
+      "pending": 1,
       "unverified": 0,
-      "settled": 212,
+      "settled": 222,
       "winRate": 80.2
     },
     "byDay": [
@@ -16563,16 +17081,16 @@
         "dateLabel": "Mardi 1er décembre 2026",
         "topTip": "pending",
         "topTipOdds": 2.43,
-        "topTipWonLegs": 0,
+        "topTipWonLegs": 6,
         "topTipLostLegs": 0,
-        "topTipPendingLegs": 7,
+        "topTipPendingLegs": 1,
         "topTipUnverifiedLegs": 0,
         "tickets": [
           {
             "id": "us-a",
             "title": "Ultra-safe A — Mix vérifié (5 matchs)",
             "kind": "ultra-safe",
-            "status": "pending",
+            "status": "lost",
             "totalOdds": 3.21
           },
           {
