@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:53:43+01:00",
+  "generatedAt": "2026-12-01T21:09:49+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-01",
   "source": "SportMonks",
@@ -40,8 +40,7 @@
     ],
     "addOns": []
   },
-  "matches": [],
-  "upcoming": [
+  "matches": [
     {
       "id": "19722079",
       "matchId": "coventry-ipswich-2026-12-01",
@@ -54,8 +53,9 @@
       "countryCode": "EN",
       "league": "Premier League",
       "venue": "The Coventry Building Society Arena",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "9ʹ",
+      "minute": 9,
       "score": {
         "home": 0,
         "away": 0
@@ -64,20 +64,61 @@
         "home": 0,
         "away": 0
       },
+      "stats": {
+        "shotsOffTarget": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsTotal": {
+          "away": 0,
+          "home": 1
+        },
+        "attacks": {
+          "away": 8,
+          "home": 8
+        },
+        "dangerousAttacks": {
+          "away": 0,
+          "home": 1
+        },
+        "possession": {
+          "away": 22,
+          "home": 78
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 1
+        },
+        "offsides": {
+          "away": 1,
+          "home": 0
+        },
+        "fouls": {
+          "away": 1,
+          "home": 0
+        }
+      },
       "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Coventry City",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 78–22, tirs 1–0, attaques dangereuses 1–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Coventry City et Ipswich Town n'a pas encore marqué à la 9e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 9e minute (36 min. réglementaires avant la pause)."
         }
       ],
       "picks": [
@@ -93,6 +134,7 @@
       ]
     }
   ],
+  "upcoming": [],
   "signals": [],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
   "tipStatus": [
@@ -254,8 +296,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 9,
+          "matchStatus": "LIVE",
           "covered": true
         }
       ]
