@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:45:33+01:00",
+  "updatedAt": "2026-12-01T23:47:44+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -16369,13 +16369,34 @@
         "inter-genoa-2026-12-01": {
           "home": "Inter Milano",
           "away": "Genoa CFC",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": null,
-          "sourceUrl": null,
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "B. Pavard",
+              "team": "home",
+              "minute": 33,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Benjamin Pavard",
+              "team": "home",
+              "minute": 33,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "B. Pavard 33', Benjamin Pavard 33'",
+          "source": "BBC Sport + ESPN",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-01",
           "note": null
         }
       },
@@ -16383,10 +16404,10 @@
         "title": "Top Tip IA du jour",
         "totalOdds": 2.43,
         "confidence": "Élevée",
-        "status": "pending",
+        "status": "lost",
         "won": 6,
-        "lost": 0,
-        "pending": 1,
+        "lost": 1,
+        "pending": 0,
         "unverified": 0,
         "legs": [
           {
@@ -16481,12 +16502,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.15,
-            "status": "pending",
-            "note": "Match pas encore terminé.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": null
+            "status": "lost",
+            "note": "Score 1–0 (total 1 ≤ 1.5).",
+            "score": {
+              "home": 1,
+              "away": 0
+            },
+            "scoreText": "1–0",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "leyton-orient-peterborough-2026-12-01",
@@ -16615,10 +16639,10 @@
           "totalOdds": 2.1,
           "confidence": "Élevée",
           "kind": "ultra-safe",
-          "status": "pending",
+          "status": "lost",
           "won": 5,
-          "lost": 0,
-          "pending": 1,
+          "lost": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -16713,12 +16737,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.15,
-              "status": "pending",
-              "note": "Match pas encore terminé.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": null
+              "status": "lost",
+              "note": "Score 1–0 (total 1 ≤ 1.5).",
+              "score": {
+                "home": 1,
+                "away": 0
+              },
+              "scoreText": "1–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         }
@@ -16730,35 +16757,35 @@
     "to": "2026-12-01",
     "topTipTickets": {
       "won": 5,
-      "lost": 3,
-      "pending": 1,
+      "lost": 4,
+      "pending": 0,
       "unverified": 0,
-      "settled": 8,
-      "winRate": 62.5
+      "settled": 9,
+      "winRate": 55.6
     },
     "topTipLegs": {
       "won": 57,
-      "lost": 4,
-      "pending": 1,
+      "lost": 5,
+      "pending": 0,
       "unverified": 0,
-      "settled": 61,
-      "winRate": 93.4
+      "settled": 62,
+      "winRate": 91.9
     },
     "tickets": {
       "won": 5,
-      "lost": 25,
-      "pending": 1,
+      "lost": 26,
+      "pending": 0,
       "unverified": 0,
-      "settled": 30,
-      "winRate": 16.7
+      "settled": 31,
+      "winRate": 16.1
     },
     "ultraSafeTickets": {
       "won": 5,
-      "lost": 18,
-      "pending": 1,
+      "lost": 19,
+      "pending": 0,
       "unverified": 0,
-      "settled": 23,
-      "winRate": 21.7
+      "settled": 24,
+      "winRate": 20.8
     },
     "grosseCoteTickets": {
       "won": 0,
@@ -16770,11 +16797,11 @@
     },
     "ticketLegs": {
       "won": 178,
-      "lost": 44,
-      "pending": 1,
+      "lost": 45,
+      "pending": 0,
       "unverified": 0,
-      "settled": 222,
-      "winRate": 80.2
+      "settled": 223,
+      "winRate": 79.8
     },
     "byDay": [
       {
@@ -17079,11 +17106,11 @@
       {
         "date": "2026-12-01",
         "dateLabel": "Mardi 1er décembre 2026",
-        "topTip": "pending",
+        "topTip": "lost",
         "topTipOdds": 2.43,
         "topTipWonLegs": 6,
-        "topTipLostLegs": 0,
-        "topTipPendingLegs": 1,
+        "topTipLostLegs": 1,
+        "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": [
           {
@@ -17097,7 +17124,7 @@
             "id": "us-b",
             "title": "Ultra-safe B — Buts + double chance (6 matchs)",
             "kind": "ultra-safe",
-            "status": "pending",
+            "status": "lost",
             "totalOdds": 2.1
           }
         ]
