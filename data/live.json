@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:11:56+01:00",
+  "generatedAt": "2026-12-01T22:23:11+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-01",
   "source": "SportMonks",
@@ -54,8 +54,8 @@
       "league": "Premier League",
       "venue": "The Coventry Building Society Arena",
       "status": "LIVE",
-      "stateLabel": "52ʹ",
-      "minute": 52,
+      "stateLabel": "64ʹ",
+      "minute": 64,
       "score": {
         "home": 1,
         "away": 0
@@ -66,60 +66,64 @@
       },
       "stats": {
         "corners": {
-          "away": 2,
+          "away": 4,
           "home": 3
         },
         "shotsOffTarget": {
-          "away": 4,
+          "away": 5,
           "home": 7
         },
         "shotsTotal": {
-          "away": 6,
-          "home": 13
+          "away": 8,
+          "home": 14
         },
         "attacks": {
-          "away": 43,
-          "home": 72
+          "away": 58,
+          "home": 82
         },
         "dangerousAttacks": {
-          "away": 26,
-          "home": 27
+          "away": 36,
+          "home": 31
         },
         "possession": {
-          "away": 49,
-          "home": 51
+          "away": 52,
+          "home": 48
         },
         "shotsInsideBox": {
-          "away": 2,
+          "away": 3,
           "home": 8
         },
         "shotsOutsideBox": {
-          "away": 4,
-          "home": 5
+          "away": 5,
+          "home": 6
         },
         "offsides": {
           "away": 1,
-          "home": 1
+          "home": 2
         },
         "goals": {
           "away": 0,
           "home": 1
         },
         "goalAttempts": {
-          "away": 6,
-          "home": 11
+          "away": 7,
+          "home": 12
         },
         "fouls": {
-          "away": 6,
-          "home": 3
+          "away": 9,
+          "home": 4
         },
         "saves": {
           "away": 4,
           "home": 2
         },
         "shotsBlocked": {
-          "away": 0,
-          "home": 1
+          "away": 1,
+          "home": 2
+        },
+        "yellowCards": {
+          "away": 1,
+          "home": 0
         },
         "shotsOnTarget": {
           "away": 2,
@@ -140,6 +144,34 @@
           "result": "1-0",
           "info": "Right foot shot",
           "addition": "1st Goal"
+        },
+        {
+          "id": 158854497,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Abdul Fatawu Issahaku",
+          "relatedPlayer": null,
+          "minute": 57,
+          "extraMinute": null,
+          "minuteLabel": "57",
+          "result": null,
+          "info": "Simulation",
+          "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158854513,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Jack Clarke",
+          "relatedPlayer": "Jaden Philogene",
+          "minute": 58,
+          "extraMinute": null,
+          "minuteLabel": "58",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
         }
       ],
       "suggestions": [
@@ -166,31 +198,24 @@
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Coventry City",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 51–49, tirs cadrés 5–2, tirs 13–6, attaques dangereuses 27–26, corners 3–2). Aucun chiffre n'a été inventé."
+          "label": "Prochain but le plus probable : Ipswich Town",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 48–52, tirs cadrés 5–2, tirs 14–8, attaques dangereuses 31–36, corners 3–4). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Ipswich Town (mené) marque encore",
           "pick": "away",
           "confidence": "Moyenne",
-          "reason": "Ipswich Town est mené 1–0 à la 52e minute (38 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Ipswich Town est mené 1–0 à la 64e minute et les statistiques disponibles lui sont favorables (possession 48–52, tirs cadrés 5–2, tirs 14–8, attaques dangereuses 31–36, corners 3–4)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Ipswich Town revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Ipswich Town est mené 1–0 à la 52e minute (38 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de Ipswich Town",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Ipswich Town est mené 1–0 à la 52e minute (38 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Écart d'un but uniquement. Ipswich Town est mené 1–0 à la 64e minute et les statistiques disponibles lui sont favorables (possession 48–52, tirs cadrés 5–2, tirs 14–8, attaques dangereuses 31–36, corners 3–4)."
         },
         {
           "market": "OU",
@@ -204,14 +229,14 @@
           "label": "Moins de 2,5 buts",
           "pick": "U2.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 52 minutes, projection d'environ 1,7 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 64 minutes, projection d'environ 1,4 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Ipswich Town n'a pas encore marqué à la 52e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Ipswich Town n'a pas encore marqué à la 64e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
@@ -221,35 +246,84 @@
           "reason": "Déjà 1 but(s) pour Coventry City."
         },
         {
-          "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
+          "market": "TEAM_OU",
+          "label": "Coventry City : moins de 2,5 buts",
+          "pick": "home:U2.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–2 (total 5) à la 52e, projection d'environ 8,7."
+          "reason": "Coventry City a 1 but(s) à la 64e, projection d'environ 1,4."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Ipswich Town : moins de 1,5 buts",
+          "pick": "away:U1.5",
+          "confidence": "Moyenne",
+          "reason": "Ipswich Town a 0 but(s) à la 64e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Ipswich Town : moins de 2,5 buts",
+          "pick": "away:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Ipswich Town a 0 but(s) à la 64e, projection d'environ 0,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 3–4 (total 7) à la 64e, projection d'environ 9,8."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 11,5 corners",
           "pick": "U11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–2 (total 5) à la 52e, projection d'environ 8,7."
+          "reason": "Corners actuels 3–4 (total 7) à la 64e, projection d'environ 9,8."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 3,5 cartons",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 64e, projection d'environ 1,4."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 4,5 cartons",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 64e, projection d'environ 1,4."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 5,5 cartons",
+          "pick": "U5.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 64e, projection d'environ 1,4."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 6,5 cartons",
+          "pick": "U6.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 64e, projection d'environ 1,4."
         }
       ],
       "signals": [
         {
-          "market": "NEXT_GOAL",
-          "pick": "home",
-          "label": "Prochain but : Coventry City",
-          "short": "Cov. p.but",
+          "market": "FT_OU",
+          "pick": "O1.5",
+          "label": "Plus de 1,5 buts",
+          "short": "+1,5",
           "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour Coventry City (possession 51–49, tirs cadrés 5–2, tirs 13–6, attaques dangereuses 27–26, corners 3–2).",
-          "side": "home",
-          "line": null,
+          "reason": "But attendu : score 1–0 à la 64e, 7 tirs cadrés, 67 att. dangereuses, 22 tirs.",
+          "side": null,
+          "line": 1.5,
           "matchId": "19722079",
           "home": "Coventry City",
           "away": "Ipswich Town",
           "league": "Premier League",
-          "minute": 52,
+          "minute": 64,
           "status": "LIVE",
           "score": {
             "home": 1,
@@ -259,7 +333,7 @@
             "home": 1,
             "away": 0
           },
-          "key": "19722079:sig:NEXT_GOAL:home"
+          "key": "19722079:sig:FT_OU:O1.5"
         },
         {
           "market": "SECOND_OU",
@@ -267,14 +341,14 @@
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
           "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 52e, 7 tirs cadrés.",
+          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 64e, 7 tirs cadrés.",
           "side": null,
           "line": 0.5,
           "matchId": "19722079",
           "home": "Coventry City",
           "away": "Ipswich Town",
           "league": "Premier League",
-          "minute": 52,
+          "minute": 64,
           "status": "LIVE",
           "score": {
             "home": 1,
@@ -303,23 +377,23 @@
   "upcoming": [],
   "signals": [
     {
-      "key": "19722079:sig:NEXT_GOAL:home",
+      "key": "19722079:sig:FT_OU:O1.5",
       "matchId": "19722079",
       "home": "Coventry City",
       "away": "Ipswich Town",
       "league": "Premier League",
-      "minute": 52,
+      "minute": 64,
       "status": "LIVE",
       "score": {
         "home": 1,
         "away": 0
       },
-      "market": "NEXT_GOAL",
-      "pick": "home",
-      "label": "Prochain but : Coventry City",
-      "short": "Cov. p.but",
+      "market": "FT_OU",
+      "pick": "O1.5",
+      "label": "Plus de 1,5 buts",
+      "short": "+1,5",
       "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour Coventry City (possession 51–49, tirs cadrés 5–2, tirs 13–6, attaques dangereuses 27–26, corners 3–2)."
+      "reason": "But attendu : score 1–0 à la 64e, 7 tirs cadrés, 67 att. dangereuses, 22 tirs."
     },
     {
       "key": "19722079:sig:SECOND_OU:O0.5",
@@ -327,7 +401,7 @@
       "home": "Coventry City",
       "away": "Ipswich Town",
       "league": "Premier League",
-      "minute": 52,
+      "minute": 64,
       "status": "LIVE",
       "score": {
         "home": 1,
@@ -338,7 +412,7 @@
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 52e, 7 tirs cadrés."
+      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 64e, 7 tirs cadrés."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
@@ -501,7 +575,7 @@
             "home": 1,
             "away": 0
           },
-          "minute": 52,
+          "minute": 64,
           "matchStatus": "LIVE",
           "covered": true
         }
