@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:40:08+01:00",
+  "generatedAt": "2026-12-01T22:52:28+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-01",
   "source": "SportMonks",
@@ -54,10 +54,10 @@
       "league": "Premier League",
       "venue": "The Coventry Building Society Arena",
       "status": "LIVE",
-      "stateLabel": "80ʹ",
-      "minute": 80,
+      "stateLabel": "93ʹ",
+      "minute": 93,
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "htScore": {
@@ -66,44 +66,44 @@
       },
       "stats": {
         "corners": {
-          "away": 5,
+          "away": 7,
           "home": 4
         },
         "shotsOffTarget": {
-          "away": 6,
-          "home": 7
+          "away": 7,
+          "home": 10
         },
         "shotsTotal": {
-          "away": 11,
-          "home": 17
+          "away": 13,
+          "home": 21
         },
         "attacks": {
-          "away": 75,
-          "home": 101
+          "away": 90,
+          "home": 110
         },
         "dangerousAttacks": {
-          "away": 46,
-          "home": 39
+          "away": 55,
+          "home": 43
         },
         "possession": {
-          "away": 53,
-          "home": 47
+          "away": 54,
+          "home": 46
         },
         "shotsInsideBox": {
-          "away": 5,
-          "home": 10
+          "away": 7,
+          "home": 12
         },
         "shotsOutsideBox": {
           "away": 6,
-          "home": 7
+          "home": 9
         },
         "offsides": {
-          "away": 1,
+          "away": 2,
           "home": 2
         },
         "goals": {
           "away": 0,
-          "home": 1
+          "home": 2
         },
         "goalAttempts": {
           "away": 7,
@@ -111,15 +111,19 @@
         },
         "fouls": {
           "away": 13,
-          "home": 6
+          "home": 8
         },
         "saves": {
           "away": 6,
           "home": 2
         },
         "shotsBlocked": {
-          "away": 3,
+          "away": 4,
           "home": 3
+        },
+        "assists": {
+          "away": 0,
+          "home": 1
         },
         "yellowCards": {
           "away": 2,
@@ -127,7 +131,7 @@
         },
         "shotsOnTarget": {
           "away": 2,
-          "home": 7
+          "home": 8
         }
       },
       "events": [
@@ -228,6 +232,90 @@
           "result": null,
           "info": "Foul",
           "addition": "2nd Yellowcard"
+        },
+        {
+          "id": 158855006,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Chuba Akpom",
+          "relatedPlayer": "Abdoul Ouattara",
+          "minute": 85,
+          "extraMinute": null,
+          "minuteLabel": "85",
+          "result": null,
+          "info": null,
+          "addition": "5th Substitution"
+        },
+        {
+          "id": 158855007,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Gustavo Hamer",
+          "relatedPlayer": "Matt Grimes",
+          "minute": 85,
+          "extraMinute": null,
+          "minuteLabel": "85",
+          "result": null,
+          "info": null,
+          "addition": "6th Substitution"
+        },
+        {
+          "id": 158855014,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Florentino",
+          "relatedPlayer": "Exequiel Palacios",
+          "minute": 85,
+          "extraMinute": null,
+          "minuteLabel": "85",
+          "result": null,
+          "info": null,
+          "addition": "7th Substitution"
+        },
+        {
+          "id": 158855018,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Azor Matusiwa",
+          "relatedPlayer": "Saša Lukić",
+          "minute": 86,
+          "extraMinute": null,
+          "minuteLabel": "86",
+          "result": null,
+          "info": null,
+          "addition": "8th Substitution"
+        },
+        {
+          "id": 158855036,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Brandon Thomas-Asante",
+          "relatedPlayer": "Jack Rudoni",
+          "minute": 88,
+          "extraMinute": null,
+          "minuteLabel": "88",
+          "result": "2-0",
+          "info": "Right foot shot",
+          "addition": "2nd Goal"
+        },
+        {
+          "id": 158855066,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Sidiki Chérif",
+          "relatedPlayer": "Jack Rudoni",
+          "minute": 90,
+          "extraMinute": 2,
+          "minuteLabel": "90+2",
+          "result": null,
+          "info": null,
+          "addition": "9th Substitution"
         }
       ],
       "suggestions": [
@@ -247,7 +335,7 @@
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 0",
+          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 1",
           "pick": null,
           "confidence": "Élevée",
           "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
@@ -257,139 +345,133 @@
           "label": "Prochain but le plus probable : Ipswich Town",
           "pick": "away",
           "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 47–53, tirs cadrés 7–2, tirs 17–11, attaques dangereuses 39–46, corners 4–5). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 46–54, tirs cadrés 8–2, tirs 21–13, attaques dangereuses 43–55, corners 4–7). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Ipswich Town (mené) marque encore",
           "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "Ipswich Town est mené 1–0 à la 80e minute et les statistiques disponibles lui sont favorables (possession 47–53, tirs cadrés 7–2, tirs 17–11, attaques dangereuses 39–46, corners 4–5)."
+          "confidence": "Faible",
+          "reason": "Ipswich Town est mené 2–0 à la 93e minute et les statistiques disponibles lui sont favorables (possession 46–54, tirs cadrés 8–2, tirs 21–13, attaques dangereuses 43–55, corners 4–7)."
         },
         {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Ipswich Town revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Ipswich Town est mené 1–0 à la 80e minute et les statistiques disponibles lui sont favorables (possession 47–53, tirs cadrés 7–2, tirs 17–11, attaques dangereuses 39–46, corners 4–5)."
+          "market": "TRAILING_WIN",
+          "label": "Victoire de Ipswich Town (retour de 2 buts)",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Écart important (2–0) à la 93e."
         },
         {
           "market": "OU",
           "label": "Plus de 0,5 buts (déjà atteint)",
           "pick": "O0.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 1–0 (1 buts), ligne 0,5 dépassée."
+          "reason": "Score actuel 2–0 (2 buts), ligne 0,5 dépassée."
         },
         {
           "market": "OU",
-          "label": "Moins de 2,5 buts",
-          "pick": "U2.5",
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
           "confidence": "Élevée",
-          "reason": "Rythme observé : 1 but(s) en 80 minutes, projection d'environ 1,1 buts à 90 minutes."
+          "reason": "Score actuel 2–0 (2 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 2 but(s) en 93 minutes, projection d'environ 2,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent : de moins en moins probable",
           "pick": "no",
           "confidence": "Faible",
-          "reason": "Ipswich Town n'a pas encore marqué à la 80e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 1re mi-temps",
-          "pick": "1H",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, 0 en 2e à la 80e, projection d'environ 0,0 en 2e période."
+          "reason": "Ipswich Town n'a pas encore marqué à la 93e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
           "label": "Coventry City : plus de 0,5 buts (déjà atteint)",
           "pick": "home:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Coventry City."
+          "reason": "Déjà 2 but(s) pour Coventry City."
         },
         {
           "market": "TEAM_OU",
-          "label": "Coventry City : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Coventry City a 1 but(s) à la 80e, projection d'environ 1,1."
+          "label": "Coventry City : plus de 1,5 buts (déjà atteint)",
+          "pick": "home:O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) pour Coventry City."
         },
         {
           "market": "TEAM_OU",
           "label": "Ipswich Town : moins de 1,5 buts",
           "pick": "away:U1.5",
           "confidence": "Moyenne",
-          "reason": "Ipswich Town a 0 but(s) à la 80e, projection d'environ 0,0."
+          "reason": "Ipswich Town a 0 but(s) à la 93e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
           "label": "Ipswich Town : moins de 2,5 buts",
           "pick": "away:U2.5",
           "confidence": "Moyenne",
-          "reason": "Ipswich Town a 0 but(s) à la 80e, projection d'environ 0,0."
+          "reason": "Ipswich Town a 0 but(s) à la 93e, projection d'environ 0,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 8,5 corners (déjà atteint)",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 4–5 (total 9)."
+          "reason": "Corners actuels : 4–7 (total 11)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners (déjà atteint)",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 4–7 (total 11)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners (déjà atteint)",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 4–7 (total 11)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners (déjà atteint)",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 4–7 (total 11)."
         },
         {
           "market": "CARDS",
           "label": "Moins de 3,5 cartons",
           "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 80e, projection d'environ 2,2."
+          "reason": "2 carton(s) à la 93e, projection d'environ 2,0."
         },
         {
           "market": "CARDS",
           "label": "Moins de 4,5 cartons",
           "pick": "U4.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 80e, projection d'environ 2,2."
+          "reason": "2 carton(s) à la 93e, projection d'environ 2,0."
         },
         {
           "market": "CARDS",
           "label": "Moins de 5,5 cartons",
           "pick": "U5.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 80e, projection d'environ 2,2."
+          "reason": "2 carton(s) à la 93e, projection d'environ 2,0."
         },
         {
           "market": "CARDS",
           "label": "Moins de 6,5 cartons",
           "pick": "U6.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 80e, projection d'environ 2,2."
-        }
-      ],
-      "signals": [
-        {
-          "market": "SECOND_OU",
-          "pick": "U1.5",
-          "label": "Moins de 1,5 buts en 2e MT",
-          "short": "-1,5 2MT",
-          "confidence": "Élevée",
-          "reason": "0 but(s) en 2e mi-temps à la 80e, rythme offensif limité.",
-          "side": null,
-          "line": 1.5,
-          "matchId": "19722079",
-          "home": "Coventry City",
-          "away": "Ipswich Town",
-          "league": "Premier League",
-          "minute": 80,
-          "status": "LIVE",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "htScore": {
-            "home": 1,
-            "away": 0
-          },
-          "key": "19722079:sig:SECOND_OU:U1.5"
+          "reason": "2 carton(s) à la 93e, projection d'environ 2,0."
         }
       ],
       "picks": [
@@ -400,33 +482,13 @@
           "label": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.2,
-          "status": "pending"
+          "status": "won"
         }
       ]
     }
   ],
   "upcoming": [],
-  "signals": [
-    {
-      "key": "19722079:sig:SECOND_OU:U1.5",
-      "matchId": "19722079",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "league": "Premier League",
-      "minute": 80,
-      "status": "LIVE",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "market": "SECOND_OU",
-      "pick": "U1.5",
-      "label": "Moins de 1,5 buts en 2e MT",
-      "short": "-1,5 2MT",
-      "confidence": "Élevée",
-      "reason": "0 but(s) en 2e mi-temps à la 80e, rythme offensif limité."
-    }
-  ],
+  "signals": [],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
   "tipStatus": [
     {
@@ -582,12 +644,12 @@
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.2,
-          "status": "pending",
+          "status": "won",
           "score": {
-            "home": 1,
+            "home": 2,
             "away": 0
           },
-          "minute": 80,
+          "minute": 93,
           "matchStatus": "LIVE",
           "covered": true
         }
