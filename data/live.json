@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:09:44+01:00",
+  "generatedAt": "2026-12-01T19:53:29+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-01",
   "source": "SportMonks",
@@ -56,6 +56,30 @@
       "venue": "The Coventry Building Society Arena",
       "status": "NS",
       "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ],
       "picks": [
         {
           "source": "ticket",
@@ -226,7 +250,10 @@
           "market": "O1.5",
           "odds": 1.2,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
