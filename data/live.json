@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T05:53:46+01:00",
+  "generatedAt": "2026-12-01T13:09:44+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-01",
   "source": "SportMonks",
@@ -44,7 +44,7 @@
   "upcoming": [
     {
       "id": "19722079",
-      "matchId": "coventry-city-ipswich-town",
+      "matchId": "coventry-ipswich-2026-12-01",
       "sportmonksId": 19722079,
       "home": "Coventry City",
       "away": "Ipswich Town",
@@ -58,18 +58,9 @@
       "stateLabel": "À venir",
       "picks": [
         {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.2,
-          "status": "pending"
-        },
-        {
           "source": "ticket",
           "bundleId": "us-a",
-          "bundleTitle": "Ultra-safe A — Mix vérifié (4 matchs)",
+          "bundleTitle": "Ultra-safe A — Mix vérifié (5 matchs)",
           "label": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.2,
@@ -83,37 +74,15 @@
   "tipStatus": [
     {
       "title": "Top Tip IA du jour",
-      "totalOdds": 1.2,
+      "totalOdds": 2.43,
       "status": "pending",
       "legs": [
         {
-          "matchId": "coventry-city-ipswich-town",
-          "label": "Coventry City – Ipswich Town",
+          "matchId": "bayern-munchen-hertha-bsc-2026-12-01",
+          "label": "Bayern Munich – Hertha BSC",
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
-          "odds": 1.2,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": "NS",
-          "covered": true
-        }
-      ]
-    }
-  ],
-  "ticketStatus": [
-    {
-      "id": "us-a",
-      "title": "Ultra-safe A — Mix vérifié (4 matchs)",
-      "totalOdds": 2.91,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "holstein-kiel-1-fc-koln-2026-12-01",
-          "label": "Holstein Kiel – 1. FC Cologne",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.56,
+          "odds": 1.08,
           "status": "pending",
           "score": null,
           "minute": null,
@@ -121,11 +90,35 @@
           "covered": false
         },
         {
-          "matchId": "cambridge-united-leicester-2026-12-01",
-          "label": "Cambridge United – Leicester City",
-          "pick": "Double chance X2",
-          "market": "X2",
-          "odds": 1.33,
+          "matchId": "huddersfield-stevenage-2026-12-01",
+          "label": "Huddersfield Town – Stevenage FC",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.13,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "barnsley-wycombe-2026-12-01",
+          "label": "Barnsley FC – Wycombe Wanderers",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.14,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "chesterfield-exeter-city-2026-12-01",
+          "label": "Chesterfield FC – Exeter City",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.14,
           "status": "pending",
           "score": null,
           "minute": null,
@@ -137,7 +130,7 @@
           "label": "Grimsby Town – Colchester United",
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
-          "odds": 1.17,
+          "odds": 1.15,
           "status": "pending",
           "score": null,
           "minute": null,
@@ -145,25 +138,63 @@
           "covered": false
         },
         {
-          "matchId": "coventry-city-ipswich-town",
-          "label": "Coventry City – Ipswich Town",
+          "matchId": "inter-genoa-2026-12-01",
+          "label": "Inter Milano – Genoa CFC",
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
-          "odds": 1.2,
+          "odds": 1.15,
           "status": "pending",
           "score": null,
           "minute": null,
-          "matchStatus": "NS",
-          "covered": true
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "leyton-orient-peterborough-2026-12-01",
+          "label": "Leyton Orient London – Peterborough United",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
-    },
+    }
+  ],
+  "ticketStatus": [
     {
-      "id": "us-b",
-      "title": "Ultra-safe B — Double chance + buts (4 matchs)",
-      "totalOdds": 1.78,
+      "id": "us-a",
+      "title": "Ultra-safe A — Mix vérifié (5 matchs)",
+      "totalOdds": 3.21,
       "status": "pending",
       "legs": [
+        {
+          "matchId": "holstein-kiel-1-fc-koln-2026-12-01",
+          "label": "Holstein Kiel – 1. FC Cologne",
+          "pick": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.49,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "cambridge-united-leicester-2026-12-01",
+          "label": "Cambridge United – Leicester City",
+          "pick": "Double chance X2",
+          "market": "X2",
+          "odds": 1.3,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
         {
           "matchId": "leyton-orient-peterborough-2026-12-01",
           "label": "Leyton Orient London – Peterborough United",
@@ -181,7 +212,51 @@
           "label": "Barnet FC – Rotherham United",
           "pick": "Double chance 1X",
           "market": "1X",
-          "odds": 1.17,
+          "odds": 1.19,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "coventry-ipswich-2026-12-01",
+          "label": "Coventry City – Ipswich Town",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.2,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        }
+      ]
+    },
+    {
+      "id": "us-b",
+      "title": "Ultra-safe B — Buts + double chance (6 matchs)",
+      "totalOdds": 2.1,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "bayern-munchen-hertha-bsc-2026-12-01",
+          "label": "Bayern Munich – Hertha BSC",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.08,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "barnsley-wycombe-2026-12-01",
+          "label": "Barnsley FC – Wycombe Wanderers",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.14,
           "status": "pending",
           "score": null,
           "minute": null,
@@ -193,6 +268,18 @@
           "label": "Chesterfield FC – Exeter City",
           "pick": "Double chance 1X",
           "market": "1X",
+          "odds": 1.14,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "grimsby-colchester-2026-12-01",
+          "label": "Grimsby Town – Colchester United",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
           "odds": 1.15,
           "status": "pending",
           "score": null,
@@ -205,7 +292,19 @@
           "label": "Huddersfield Town – Stevenage FC",
           "pick": "Double chance 1X",
           "market": "1X",
-          "odds": 1.14,
+          "odds": 1.13,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "inter-genoa-2026-12-01",
+          "label": "Inter Milano – Genoa CFC",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.15,
           "status": "pending",
           "score": null,
           "minute": null,
