@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T23:54:52+01:00",
+  "generatedAt": "2026-12-03T00:15:01+01:00",
   "timezone": "Europe/Paris",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "SportMonks",
   "planNote": "Abonnement détecté : Growth - Trialing until 2026-12-14 16:55:03. Championnats football accessibles : Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs. Les autres championnats et certaines données (cotes in-play, xG, prédictions) n'apparaissent que s'ils sont inclus dans l'abonnement.",
   "subscription": {
@@ -41,424 +41,246 @@
     "addOns": []
   },
   "matches": [],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "id": "19908343",
+      "sportmonksId": 19908343,
+      "home": "New England",
+      "away": "Philadelphia Union",
+      "kickoffParis": "01:00",
+      "kickoffIso": "2026-12-03T01:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Major League Soccer",
+      "venue": "Boston Stadium",
+      "status": "NS",
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
+    },
+    {
+      "id": "19621700",
+      "sportmonksId": 19621700,
+      "home": "Remo",
+      "away": "Corinthians",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Estadual Jornalista Edgar Augusto Proença",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621701",
+      "sportmonksId": 19621701,
+      "home": "Bahia",
+      "away": "Atlético Mineiro",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Arena Fonte Nova",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621702",
+      "sportmonksId": 19621702,
+      "home": "Athletico PR",
+      "away": "São Paulo",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Arena de Baixada",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621703",
+      "sportmonksId": 19621703,
+      "home": "Grêmio",
+      "away": "Mirassol",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Arena do Grêmio",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621704",
+      "sportmonksId": 19621704,
+      "home": "Cruzeiro",
+      "away": "Internacional",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Governador Magalhães Pinto",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621705",
+      "sportmonksId": 19621705,
+      "home": "Bragantino",
+      "away": "Fluminense",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Cicero de Souza Marques",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621706",
+      "sportmonksId": 19621706,
+      "home": "Palmeiras",
+      "away": "Coritiba",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Allianz Parque",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621707",
+      "sportmonksId": 19621707,
+      "home": "Santos",
+      "away": "Botafogo",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Urbano Caldeira",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621708",
+      "sportmonksId": 19621708,
+      "home": "Vasco da Gama",
+      "away": "Vitória",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Club de Regatas Vasco da Gama",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19621709",
+      "sportmonksId": 19621709,
+      "home": "Flamengo",
+      "away": "Chapecoense",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estadio Jornalista Mário Filho",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19908345",
+      "sportmonksId": 19908345,
+      "home": "St. Louis City",
+      "away": "Los Angeles FC",
+      "kickoffParis": "02:30",
+      "kickoffIso": "2026-12-03T02:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Major League Soccer",
+      "venue": "Energizer Park",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19902653",
+      "sportmonksId": 19902653,
+      "home": "Toluca",
+      "away": "Cruz Azul",
+      "kickoffParis": "03:00",
+      "kickoffIso": "2026-12-03T03:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Liga MX",
+      "venue": "Estadio Nemesio Díez",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19908349",
+      "sportmonksId": 19908349,
+      "home": "SJ Earthquakes",
+      "away": "Houston Dynamo",
+      "kickoffParis": "04:00",
+      "kickoffIso": "2026-12-03T04:00:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Major League Soccer",
+      "venue": "PayPal Park",
+      "status": "NS",
+      "stateLabel": "À venir"
+    },
+    {
+      "id": "19722074",
+      "sportmonksId": 19722074,
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "kickoffParis": "21:00",
+      "kickoffIso": "2026-12-03T21:00:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "Tottenham Hotspur Stadium",
+      "status": "NS",
+      "stateLabel": "À venir"
+    }
+  ],
   "signals": [],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
-  "tipStatus": [
-    {
-      "title": "Top Tip IA du jour",
-      "totalOdds": 4.58,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "fortuna-sittard-fc-twente-enschede-2026-12-02",
-          "label": "Fortuna Sittard – FC Twente Enschede",
-          "pick": "Double chance X2",
-          "market": "X2",
-          "odds": 1.11,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "chelsea-fc-crystal-palace-2026-12-02",
-          "label": "Chelsea FC – Crystal Palace",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.15,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
-          "label": "Kilmarnock FC – Hibernian FC",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.17,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "manchester-city-leeds-united-2026-12-02",
-          "label": "Manchester City – Leeds United",
-          "pick": "Double chance 1X",
-          "market": "1X",
-          "odds": 1.21,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
-          "label": "CE Sabadell FC – Sporting Gijon",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.23,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
-          "label": "1 FC Kaiserslautern – SC Freiburg",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.42,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
-          "label": "AFC Bournemouth – Brighton & Hove Albion",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.45,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    }
-  ],
-  "ticketStatus": [
-    {
-      "id": "us-a",
-      "title": "Ultra-safe A — Europe + Mexique (6 matchs)",
-      "totalOdds": 2.11,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "glasgow-rangers-dundee-united-2026-12-02",
-          "label": "Glasgow Rangers – Dundee United",
-          "pick": "Double chance 1X",
-          "market": "1X",
-          "odds": 1.07,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "bayer-leverkusen-rb-leipzig-2026-12-02",
-          "label": "Bayer Leverkusen – RB Leipzig",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.06,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "real-sociedad-san-sebastian-real-madrid-2026-12-02",
-          "label": "Real Sociedad San Sebastian – Real Madrid",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.07,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "fc-barcelona-atletico-madrid-2026-12-02",
-          "label": "FC Barcelona – Atletico Madrid",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.08,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "club-deportivo-eldense-tenerife-cd-2026-12-02",
-          "label": "Club Deportivo Eldense – Tenerife CD",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.4,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "deportivo-toluca-fc-cf-cruz-azul-2026-12-02",
-          "label": "Deportivo Toluca FC – CF Cruz Azul",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.15,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    },
-    {
-      "id": "us-b",
-      "title": "Ultra-safe B — Brésil (6 matchs)",
-      "totalOdds": 2.59,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "cr-flamengo-rj-chapecoense-sc-2026-12-02",
-          "label": "CR Flamengo RJ – Chapecoense SC",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.04,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "cruzeiro-ec-mg-sc-internacional-rs-2026-12-02",
-          "label": "Cruzeiro EC MG – SC Internacional RS",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.14,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "santos-fc-sp-botafogo-fr-rj-2026-12-02",
-          "label": "Santos FC SP – Botafogo FR RJ",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.14,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "cr-vasco-da-gama-rj-ec-vitoria-ba-2026-12-02",
-          "label": "CR Vasco da Gama RJ – EC Vitoria BA",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.19,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "gremio-fb-porto-alegrense-rs-mirassol-fc-sp-2026-12-02",
-          "label": "Gremio FB Porto Alegrense RS – Mirassol FC SP",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.27,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "ca-paranaense-pr-sao-paulo-fc-sp-2026-12-02",
-          "label": "CA Paranaense PR – Sao Paulo FC SP",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.27,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    },
-    {
-      "id": "us-c",
-      "title": "Ultra-safe C — Amériques mix (4 matchs)",
-      "totalOdds": 2.85,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "san-jose-earthquakes-houston-dynamo-2026-12-02",
-          "label": "San Jose Earthquakes – Houston Dynamo",
-          "pick": "Double chance 1X",
-          "market": "1X",
-          "odds": 1.31,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "new-england-revolution-philadelphia-union-2026-12-02",
-          "label": "New England Revolution – Philadelphia Union",
-          "pick": "Double chance 12",
-          "market": "12",
-          "odds": 1.32,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
-          "label": "Clube do Remo PA – SC Corinthians SP",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.33,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "red-bull-bragantino-sp-fluminense-fc-rj-2026-12-02",
-          "label": "Red Bull Bragantino SP – Fluminense FC RJ",
-          "pick": "Double chance 12",
-          "market": "12",
-          "odds": 1.24,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    },
-    {
-      "id": "gc",
-      "title": "Grosse cote — RISQUÉ (petite mise)",
-      "totalOdds": 22.43,
-      "status": "pending",
-      "legs": [
-        {
-          "matchId": "falkirk-fc-motherwell-fc-2026-12-02",
-          "label": "Falkirk FC – Motherwell FC",
-          "pick": "Victoire domicile (1)",
-          "market": "1",
-          "odds": 2.35,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "vfl-bochum-fc-augsburg-2026-12-02",
-          "label": "VfL Bochum – FC Augsburg",
-          "pick": "Double chance 1X",
-          "market": "1X",
-          "odds": 1.73,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
-          "label": "1 FC Kaiserslautern – SC Freiburg",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.42,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
-          "label": "AFC Bournemouth – Brighton & Hove Albion",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.45,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "club-deportivo-eldense-tenerife-cd-2026-12-02",
-          "label": "Club Deportivo Eldense – Tenerife CD",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.4,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
-          "label": "Clube do Remo PA – SC Corinthians SP",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.33,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
-          "label": "CE Sabadell FC – Sporting Gijon",
-          "pick": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.23,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        },
-        {
-          "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
-          "label": "Kilmarnock FC – Hibernian FC",
-          "pick": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.17,
-          "status": "pending",
-          "score": null,
-          "minute": null,
-          "matchStatus": null,
-          "covered": false
-        }
-      ]
-    }
-  ],
+  "tipStatus": [],
+  "ticketStatus": [],
   "emptyReason": "Aucun match en direct parmi les championnats couverts par votre abonnement SportMonks (Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs). Les autres championnats apparaîtront après un passage à un plan payant.",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
