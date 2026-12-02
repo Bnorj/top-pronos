@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:29:31+01:00",
+  "generatedAt": "2026-12-02T22:39:11+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-02",
   "source": "SportMonks",
@@ -42,727 +42,144 @@
   },
   "matches": [
     {
-      "id": "19722731",
-      "sportmonksId": 19722731,
-      "home": "Hearts",
-      "away": "Aberdeen",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "Tynecastle Park",
+      "id": "19732516",
+      "matchId": "fc-barcelona-atletico-madrid-2026-12-02",
+      "sportmonksId": 19732516,
+      "home": "FC Barcelona",
+      "away": "Atlético de Madrid",
+      "kickoffParis": "21:30",
+      "kickoffIso": "2026-12-02T21:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "La Liga",
+      "venue": "Spotify Camp Nou",
       "status": "LIVE",
-      "stateLabel": "85ʹ",
-      "minute": 85,
+      "stateLabel": "47ʹ",
+      "minute": 47,
       "score": {
-        "home": 4,
-        "away": 1
+        "home": 1,
+        "away": 0
       },
       "htScore": {
-        "home": 3,
-        "away": 1
+        "home": 1,
+        "away": 0
       },
       "stats": {
         "corners": {
-          "away": 4,
-          "home": 8
+          "away": 5,
+          "home": 4
         },
         "shotsOffTarget": {
-          "away": 3,
-          "home": 6
+          "away": 4,
+          "home": 3
         },
         "shotsTotal": {
-          "away": 8,
-          "home": 28
+          "away": 5,
+          "home": 5
         },
         "attacks": {
-          "away": 90,
-          "home": 79
+          "away": 49,
+          "home": 67
         },
         "dangerousAttacks": {
-          "away": 30,
-          "home": 47
+          "away": 23,
+          "home": 35
         },
         "possession": {
-          "away": 48,
-          "home": 52
+          "away": 44,
+          "home": 56
         },
         "shotsInsideBox": {
-          "away": 7,
-          "home": 18
+          "away": 3,
+          "home": 4
         },
         "shotsOutsideBox": {
-          "away": 1,
-          "home": 10
+          "away": 2,
+          "home": 1
         },
         "goals": {
-          "away": 1,
-          "home": 4
+          "away": 0,
+          "home": 1
         },
         "goalAttempts": {
           "away": 3,
-          "home": 13
+          "home": 4
         },
         "fouls": {
-          "away": 22,
-          "home": 8
+          "away": 7,
+          "home": 4
         },
         "saves": {
-          "away": 7,
+          "away": 1,
           "home": 1
         },
-        "shotsBlocked": {
-          "away": 3,
-          "home": 11
-        },
-        "assists": {
-          "away": 1,
-          "home": 2
-        },
         "yellowCards": {
-          "away": 4,
-          "home": 2
+          "away": 0,
+          "home": 1
         },
         "shotsOnTarget": {
-          "away": 2,
-          "home": 11
+          "away": 1,
+          "home": 2
         }
       },
       "events": [
         {
-          "id": 158860584,
+          "id": 158861576,
           "type": "penalty",
           "typeId": 16,
           "team": "home",
-          "player": "Cláudio Braga",
+          "player": "Raphinha",
           "relatedPlayer": null,
-          "minute": 8,
+          "minute": 27,
           "extraMinute": null,
-          "minuteLabel": "8",
+          "minuteLabel": "27",
           "result": "1-0",
           "info": "Penalty",
           "addition": "1st Penalty"
         },
         {
-          "id": 158860765,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Pierre Landry Kaboré",
-          "relatedPlayer": "Cláudio Braga",
-          "minute": 18,
-          "extraMinute": null,
-          "minuteLabel": "18",
-          "result": "2-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158860908,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Ayoub Mouloua",
-          "relatedPlayer": "Brad Lyons",
-          "minute": 28,
-          "extraMinute": null,
-          "minuteLabel": "28",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158861075,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Blair Spittal",
-          "relatedPlayer": "Jordi Altena",
-          "minute": 37,
-          "extraMinute": null,
-          "minuteLabel": "37",
-          "result": "3-0",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158861112,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Ayoub Mouloua",
-          "relatedPlayer": "Nicky Devlin",
-          "minute": 40,
-          "extraMinute": null,
-          "minuteLabel": "40",
-          "result": "3-1",
-          "info": "Right foot shot",
-          "addition": "3rd Goal"
-        },
-        {
-          "id": 158861441,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Stuart Armstrong",
-          "relatedPlayer": "Afeez Aremu",
-          "minute": 46,
-          "extraMinute": null,
-          "minuteLabel": "46",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158861591,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Christian Borchgrevink",
-          "relatedPlayer": "Rogers Mato",
-          "minute": 56,
-          "extraMinute": null,
-          "minuteLabel": "56",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158861592,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Ageu",
-          "relatedPlayer": "Blair Spittal",
-          "minute": 57,
-          "extraMinute": null,
-          "minuteLabel": "57",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158861596,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Sabah Kerjota",
-          "relatedPlayer": "Severin Sabri Guendouz",
-          "minute": 57,
-          "extraMinute": null,
-          "minuteLabel": "57",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158861629,
+          "id": 158861641,
           "type": "yellow",
           "typeId": 19,
           "team": "home",
-          "player": "Stuart Findlay",
+          "player": "Lamine Yamal",
           "relatedPlayer": null,
-          "minute": 59,
+          "minute": 32,
           "extraMinute": null,
-          "minuteLabel": "59",
+          "minuteLabel": "32",
           "result": null,
-          "info": "Argument",
+          "info": "Foul",
           "addition": "1st Yellowcard"
         },
         {
-          "id": 158861630,
+          "id": 158862221,
           "type": "yellow",
           "typeId": 19,
-          "team": "away",
-          "player": "Ayoub Mouloua",
+          "team": "home",
+          "player": "Gerard Martín",
           "relatedPlayer": null,
-          "minute": 59,
+          "minute": 48,
           "extraMinute": null,
-          "minuteLabel": "59",
+          "minuteLabel": "48",
           "result": null,
-          "info": "Argument",
+          "info": null,
           "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158861664,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Nesta Guinness-Walker",
-          "relatedPlayer": null,
-          "minute": 61,
-          "extraMinute": null,
-          "minuteLabel": "61",
-          "result": null,
-          "info": "Foul",
-          "addition": "3rd Yellowcard"
-        },
-        {
-          "id": 158861750,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Lewis Smith",
-          "relatedPlayer": "Alexander Briedl",
-          "minute": 66,
-          "extraMinute": null,
-          "minuteLabel": "66",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158861751,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Tony Yogane",
-          "relatedPlayer": "Hicham Mahou",
-          "minute": 66,
-          "extraMinute": null,
-          "minuteLabel": "66",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158861833,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Marius Müller",
-          "relatedPlayer": null,
-          "minute": 66,
-          "extraMinute": null,
-          "minuteLabel": "66",
-          "result": null,
-          "info": "Argument",
-          "addition": "4th Yellowcard"
-        },
-        {
-          "id": 158861765,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Lewis Smith",
-          "relatedPlayer": null,
-          "minute": 67,
-          "extraMinute": null,
-          "minuteLabel": "67",
-          "result": null,
-          "info": "Foul",
-          "addition": "5th Yellowcard"
-        },
-        {
-          "id": 158861832,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "James Wilson",
-          "relatedPlayer": "Josh McPake",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
-        },
-        {
-          "id": 158861861,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "James Wilson",
-          "relatedPlayer": null,
-          "minute": 73,
-          "extraMinute": null,
-          "minuteLabel": "73",
-          "result": null,
-          "info": "Foul",
-          "addition": "6th Yellowcard"
-        },
-        {
-          "id": 158861912,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Cooper Masson",
-          "relatedPlayer": "Findlay Marshall",
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": null,
-          "info": null,
-          "addition": "9th Substitution"
-        },
-        {
-          "id": 158862028,
-          "type": "penalty",
-          "typeId": 16,
-          "team": "home",
-          "player": "Cláudio Braga",
-          "relatedPlayer": null,
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": "4-1",
-          "info": "Penalty",
-          "addition": "2nd Penalty"
-        },
-        {
-          "id": 158862053,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Leart Kabashi",
-          "relatedPlayer": "Ageu",
-          "minute": 84,
-          "extraMinute": null,
-          "minuteLabel": "84",
-          "result": null,
-          "info": null,
-          "addition": "10th Substitution"
         }
       ],
       "suggestions": [
         {
           "market": "FIRST_SCORER",
-          "label": "Premier buteur : Cláudio Braga (Hearts)",
-          "pick": "Cláudio Braga",
+          "label": "Premier buteur : Raphinha (FC Barcelona)",
+          "pick": "Raphinha",
           "confidence": "Élevée",
-          "reason": "But enregistré à la 8e minute (buteur). Donnée issue des événements du match, non inventée."
+          "reason": "But enregistré à la 27e minute (buteur). Donnée issue des événements du match, non inventée."
         },
         {
           "market": "HT_RESULT",
-          "label": "Résultat MT : Hearts",
+          "label": "Résultat MT : FC Barcelona",
           "pick": "1",
           "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 3–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 4 · buts en 2e mi-temps pour l'instant : 1",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Hearts",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 52–48, tirs cadrés 11–2, tirs 28–8, attaques dangereuses 47–30, corners 8–4). Aberdeen est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Aberdeen (mené) marque encore",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Aberdeen est mené 4–1 à la 85e minute (5 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Victoire de Aberdeen (retour de 3 buts)",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Écart important (4–1) à la 85e."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 4–1 (5 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 4–1 (5 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 4–1 (5 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 3,5 buts (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 4–1 (5 buts), ligne 3,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 4,5 buts (déjà atteint)",
-          "pick": "O4.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 4–1 (5 buts), ligne 4,5 dépassée."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 4–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 1re mi-temps",
-          "pick": "1H",
-          "confidence": "Moyenne",
-          "reason": "4 but(s) en 1re mi-temps, 1 en 2e à la 85e, projection d'environ 1,1 en 2e période."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Hearts : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 4 but(s) pour Hearts."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Hearts : plus de 1,5 buts (déjà atteint)",
-          "pick": "home:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 4 but(s) pour Hearts."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Hearts : plus de 2,5 buts (déjà atteint)",
-          "pick": "home:O2.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 4 but(s) pour Hearts."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Aberdeen : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Aberdeen."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Aberdeen : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Aberdeen a 1 but(s) à la 85e, projection d'environ 1,1."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–4 (total 12)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners (déjà atteint)",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–4 (total 12)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners (déjà atteint)",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–4 (total 12)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners (déjà atteint)",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–4 (total 12)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners (déjà atteint)",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–4 (total 12)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–4 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 3,5 cartons (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–4 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 4,5 cartons (déjà atteint)",
-          "pick": "O4.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–4 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 5,5 cartons (déjà atteint)",
-          "pick": "O5.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–4 (jaunes/rouges disponibles)."
-        }
-      ]
-    },
-    {
-      "id": "19722081",
-      "sportmonksId": 19722081,
-      "home": "Brentford",
-      "away": "Arsenal",
-      "kickoffParis": "21:15",
-      "kickoffIso": "2026-12-02T21:15:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "Gtech Community Stadium",
-      "status": "LIVE",
-      "stateLabel": "56ʹ",
-      "minute": 56,
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "htScore": {
-        "home": 0,
-        "away": 1
-      },
-      "stats": {
-        "corners": {
-          "away": 1,
-          "home": 2
-        },
-        "shotsOffTarget": {
-          "away": 5,
-          "home": 5
-        },
-        "shotsTotal": {
-          "away": 12,
-          "home": 9
-        },
-        "attacks": {
-          "away": 60,
-          "home": 47
-        },
-        "dangerousAttacks": {
-          "away": 43,
-          "home": 20
-        },
-        "possession": {
-          "away": 55,
-          "home": 45
-        },
-        "shotsInsideBox": {
-          "away": 8,
-          "home": 7
-        },
-        "shotsOutsideBox": {
-          "away": 4,
-          "home": 2
-        },
-        "offsides": {
-          "away": 1,
-          "home": 1
-        },
-        "goals": {
-          "away": 1,
-          "home": 0
-        },
-        "goalAttempts": {
-          "away": 6,
-          "home": 3
-        },
-        "fouls": {
-          "away": 4,
-          "home": 3
-        },
-        "saves": {
-          "away": 2,
-          "home": 2
-        },
-        "shotsBlocked": {
-          "away": 3,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 2,
-          "home": 0
-        },
-        "shotsOnTarget": {
-          "away": 4,
-          "home": 3
-        }
-      },
-      "events": [
-        {
-          "id": 158861148,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Bruno Guimarães",
-          "relatedPlayer": null,
-          "minute": 13,
-          "extraMinute": null,
-          "minuteLabel": "13",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158861361,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Eberechi Eze",
-          "relatedPlayer": null,
-          "minute": 29,
-          "extraMinute": null,
-          "minuteLabel": "29",
-          "result": "0-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158861600,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "William Saliba",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": 1,
-          "minuteLabel": "45+1",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Eberechi Eze (Arsenal)",
-          "pick": "Eberechi Eze",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 29e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Arsenal",
-          "pick": "2",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–1."
+          "reason": "Score à la mi-temps : 1–0."
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
@@ -773,139 +190,146 @@
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Arsenal",
-          "pick": "away",
+          "label": "Prochain but le plus probable : FC Barcelona",
+          "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 45–55, tirs cadrés 3–4, tirs 9–12, attaques dangereuses 20–43, corners 2–1). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 56–44, tirs cadrés 2–1, attaques dangereuses 35–23, corners 4–5). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
-          "label": "Brentford (mené) marque encore",
-          "pick": "home",
+          "label": "Atlético de Madrid (mené) marque encore",
+          "pick": "away",
           "confidence": "Moyenne",
-          "reason": "Brentford est mené 0–1 à la 56e minute (34 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Atlético de Madrid est mené 1–0 à la 47e minute (43 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Brentford revient)",
+          "label": "Match nul encore possible (Atlético de Madrid revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Brentford est mené 0–1 à la 56e minute (34 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Écart d'un but uniquement. Atlético de Madrid est mené 1–0 à la 47e minute (43 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de Atlético de Madrid",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Atlético de Madrid est mené 1–0 à la 47e minute (43 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
           "label": "Plus de 0,5 buts (déjà atteint)",
           "pick": "O0.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
+          "reason": "Score actuel 1–0 (1 buts), ligne 0,5 dépassée."
         },
         {
           "market": "OU",
-          "label": "Moins de 2,5 buts",
-          "pick": "U2.5",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 56 minutes, projection d'environ 1,6 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 47 minutes, projection d'environ 1,9 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Brentford n'a pas encore marqué à la 56e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Atlético de Madrid n'a pas encore marqué à la 47e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
-          "label": "Arsenal : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
+          "label": "FC Barcelona : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Arsenal."
+          "reason": "Déjà 1 but(s) pour FC Barcelona."
         },
         {
           "market": "CORNERS",
-          "label": "Moins de 8,5 corners",
-          "pick": "U8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 56e, projection d'environ 4,8."
+          "label": "Plus de 8,5 corners (déjà atteint)",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 4–5 (total 9)."
         },
         {
           "market": "CORNERS",
-          "label": "Moins de 9,5 corners",
-          "pick": "U9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 56e, projection d'environ 4,8."
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–5 (total 9) à la 47e, projection d'environ 17,2."
         },
         {
           "market": "CORNERS",
-          "label": "Moins de 10 corners",
-          "pick": "U10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 56e, projection d'environ 4,8."
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–5 (total 9) à la 47e, projection d'environ 17,2."
         },
         {
           "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 56e, projection d'environ 4,8."
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–5 (total 9) à la 47e, projection d'environ 17,2."
         },
         {
           "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 56e, projection d'environ 4,8."
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–5 (total 9) à la 47e, projection d'environ 17,2."
         }
       ],
       "signals": [
         {
-          "market": "FT_OU",
-          "pick": "O1.5",
-          "label": "Plus de 1,5 buts",
-          "short": "+1,5",
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : FC Barcelona",
+          "short": "Bar. p.but",
           "confidence": "Élevée",
-          "reason": "But attendu : score 0–1 à la 56e, 7 tirs cadrés, 63 att. dangereuses, 21 tirs.",
-          "side": null,
-          "line": 1.5,
-          "matchId": "19722081",
-          "home": "Brentford",
-          "away": "Arsenal",
-          "league": "Premier League",
-          "minute": 56,
+          "reason": "Prochain but le plus probable pour FC Barcelona (possession 56–44, tirs cadrés 2–1, attaques dangereuses 35–23, corners 4–5).",
+          "side": "home",
+          "line": null,
+          "matchId": "19732516",
+          "home": "FC Barcelona",
+          "away": "Atlético de Madrid",
+          "league": "La Liga",
+          "minute": 47,
           "status": "LIVE",
           "score": {
-            "home": 0,
-            "away": 1
+            "home": 1,
+            "away": 0
           },
           "htScore": {
-            "home": 0,
-            "away": 1
+            "home": 1,
+            "away": 0
           },
-          "key": "19722081:sig:FT_OU:O1.5"
+          "key": "19732516:sig:NEXT_GOAL:home"
         },
         {
-          "market": "NEXT_GOAL",
-          "pick": "away",
-          "label": "Prochain but : Arsenal",
-          "short": "Ars. p.but",
+          "market": "CORNERS",
+          "pick": "O12.5",
+          "label": "Plus de 12,5 corners",
+          "short": "+12,5 cor",
           "confidence": "Élevée",
-          "reason": "Les indicateurs disponibles penchent pour Arsenal (possession 45–55, tirs cadrés 3–4, tirs 9–12, attaques dangereuses 20–43, corners 2–1).",
-          "side": "away",
-          "line": null,
-          "matchId": "19722081",
-          "home": "Brentford",
-          "away": "Arsenal",
-          "league": "Premier League",
-          "minute": 56,
+          "reason": "Corners 4–5 (total 9) à la 47e, projection d'environ 17,2.",
+          "side": null,
+          "line": 12.5,
+          "matchId": "19732516",
+          "home": "FC Barcelona",
+          "away": "Atlético de Madrid",
+          "league": "La Liga",
+          "minute": 47,
           "status": "LIVE",
           "score": {
-            "home": 0,
-            "away": 1
+            "home": 1,
+            "away": 0
           },
           "htScore": {
-            "home": 0,
-            "away": 1
+            "home": 1,
+            "away": 0
           },
-          "key": "19722081:sig:NEXT_GOAL:away"
+          "key": "19732516:sig:CORNERS:O12.5"
         },
         {
           "market": "SECOND_OU",
@@ -913,466 +337,35 @@
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
           "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 56e, 7 tirs cadrés.",
+          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 47e, 3 tirs cadrés.",
           "side": null,
           "line": 0.5,
-          "matchId": "19722081",
-          "home": "Brentford",
-          "away": "Arsenal",
-          "league": "Premier League",
-          "minute": 56,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19722081:sig:SECOND_OU:O0.5"
-        }
-      ]
-    },
-    {
-      "id": "19722078",
-      "sportmonksId": 19722078,
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "kickoffParis": "20:30",
-      "kickoffIso": "2026-12-02T20:30:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "MKM Stadium",
-      "status": "LIVE",
-      "stateLabel": "92ʹ",
-      "minute": 92,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "htScore": {
-        "home": 1,
-        "away": 1
-      },
-      "stats": {
-        "corners": {
-          "away": 2,
-          "home": 8
-        },
-        "shotsOffTarget": {
-          "away": 7,
-          "home": 7
-        },
-        "shotsTotal": {
-          "away": 12,
-          "home": 17
-        },
-        "attacks": {
-          "away": 117,
-          "home": 107
-        },
-        "dangerousAttacks": {
-          "away": 44,
-          "home": 44
-        },
-        "possession": {
-          "away": 63,
-          "home": 37
-        },
-        "shotsInsideBox": {
-          "away": 5,
-          "home": 11
-        },
-        "shotsOutsideBox": {
-          "away": 7,
-          "home": 6
-        },
-        "goals": {
-          "away": 1,
-          "home": 1
-        },
-        "goalAttempts": {
-          "away": 10,
-          "home": 10
-        },
-        "fouls": {
-          "away": 11,
-          "home": 10
-        },
-        "saves": {
-          "away": 5,
-          "home": 3
-        },
-        "shotsBlocked": {
-          "away": 1,
-          "home": 4
-        },
-        "assists": {
-          "away": 1,
-          "home": 0
-        },
-        "yellowCards": {
-          "away": 1,
-          "home": 3
-        },
-        "shotsOnTarget": {
-          "away": 4,
-          "home": 6
-        }
-      },
-      "events": [
-        {
-          "id": 158860892,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Ryan Yates",
-          "relatedPlayer": "Morgan Gibbs-White",
-          "minute": 43,
-          "extraMinute": null,
-          "minuteLabel": "43",
-          "result": "0-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158860959,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Nobel Mendy",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": 3,
-          "minuteLabel": "45+3",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158861088,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Liam Delap",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": 10,
-          "minuteLabel": "45+10",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158861101,
-          "type": "penalty",
-          "typeId": 16,
-          "team": "home",
-          "player": "Oli McBurnie",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": 10,
-          "minuteLabel": "45+10",
-          "result": "1-1",
-          "info": "Penalty",
-          "addition": "1st Penalty"
-        },
-        {
-          "id": 158861335,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Ryan Giles",
-          "relatedPlayer": "Elliot Stroud",
-          "minute": 46,
-          "extraMinute": null,
-          "minuteLabel": "46",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158861380,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Matt Crooks",
-          "relatedPlayer": null,
-          "minute": 48,
-          "extraMinute": null,
-          "minuteLabel": "48",
-          "result": null,
-          "info": "Foul",
-          "addition": "3rd Yellowcard"
-        },
-        {
-          "id": 158861543,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Chris Wood",
-          "relatedPlayer": "Liam Delap",
-          "minute": 60,
-          "extraMinute": null,
-          "minuteLabel": "60",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158861575,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Oli McBurnie",
-          "relatedPlayer": null,
-          "minute": 62,
-          "extraMinute": null,
-          "minuteLabel": "62",
-          "result": null,
-          "info": "Argument",
-          "addition": "4th Yellowcard"
-        },
-        {
-          "id": 158861693,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Lucas Gourna-Douath",
-          "relatedPlayer": "Matt Crooks",
-          "minute": 70,
-          "extraMinute": null,
-          "minuteLabel": "70",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158861745,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Arnaud Kalimuendo",
-          "relatedPlayer": "Igor Jesus",
-          "minute": 73,
-          "extraMinute": null,
-          "minuteLabel": "73",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158861789,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Mohamed-Ali Cho",
-          "relatedPlayer": "Lewie Coyle",
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158861790,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Brooke Norton-Cuffy",
-          "relatedPlayer": "Mohamed Belloumi",
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158861900,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Ibrahim Sangaré",
-          "relatedPlayer": "Ryan Yates",
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Ryan Yates (Nottingham Forest)",
-          "pick": "Ryan Yates",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 43e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 1–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Hull City",
-          "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 37–63, tirs cadrés 6–4, tirs 17–12, corners 8–2). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–1 (2 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–1 (2 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 2 but(s) en 92 minutes, projection d'environ 2,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 1–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 1re mi-temps",
-          "pick": "1H",
-          "confidence": "Moyenne",
-          "reason": "2 but(s) en 1re mi-temps, 0 en 2e à la 92e, projection d'environ 0,0 en 2e période."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Hull City : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Hull City."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Hull City : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Hull City a 1 but(s) à la 92e, projection d'environ 1,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Nottingham Forest : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Nottingham Forest."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Nottingham Forest : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Nottingham Forest a 1 but(s) à la 92e, projection d'environ 1,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–2 (total 10)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners (déjà atteint)",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–2 (total 10)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 8–2 (total 10) à la 92e, projection d'environ 10,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–1 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 3,5 cartons (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–1 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 5,5 cartons",
-          "pick": "U5.5",
-          "confidence": "Moyenne",
-          "reason": "4 carton(s) à la 92e, projection d'environ 4,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "4 carton(s) à la 92e, projection d'environ 4,0."
-        }
-      ],
-      "signals": [
-        {
-          "market": "SECOND_OU",
-          "pick": "U1.5",
-          "label": "Moins de 1,5 buts en 2e MT",
-          "short": "-1,5 2MT",
-          "confidence": "Élevée",
-          "reason": "0 but(s) en 2e mi-temps à la 92e, rythme offensif limité.",
-          "side": null,
-          "line": 1.5,
-          "matchId": "19722078",
-          "home": "Hull City",
-          "away": "Nottingham Forest",
-          "league": "Premier League",
-          "minute": 92,
+          "matchId": "19732516",
+          "home": "FC Barcelona",
+          "away": "Atlético de Madrid",
+          "league": "La Liga",
+          "minute": 47,
           "status": "LIVE",
           "score": {
             "home": 1,
-            "away": 1
+            "away": 0
           },
           "htScore": {
             "home": 1,
-            "away": 1
+            "away": 0
           },
-          "key": "19722078:sig:SECOND_OU:U1.5"
+          "key": "19732516:sig:SECOND_OU:O0.5"
+        }
+      ],
+      "picks": [
+        {
+          "source": "ticket",
+          "bundleId": "us-a",
+          "bundleTitle": "Ultra-safe A — Europe + Mexique (6 matchs)",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.08,
+          "status": "pending"
         }
       ]
     },
@@ -1388,10 +381,10 @@
       "league": "Premier League",
       "venue": "Villa Park",
       "status": "LIVE",
-      "stateLabel": "54ʹ",
-      "minute": 54,
+      "stateLabel": "63ʹ",
+      "minute": 63,
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "htScore": {
@@ -1401,35 +394,35 @@
       "stats": {
         "corners": {
           "away": 5,
-          "home": 4
+          "home": 6
         },
         "shotsOffTarget": {
           "away": 7,
-          "home": 2
+          "home": 3
         },
         "shotsTotal": {
-          "away": 11,
-          "home": 5
+          "away": 12,
+          "home": 8
         },
         "attacks": {
           "away": 49,
-          "home": 60
+          "home": 75
         },
         "dangerousAttacks": {
-          "away": 31,
-          "home": 33
+          "away": 34,
+          "home": 41
         },
         "possession": {
-          "away": 45,
-          "home": 55
+          "away": 42,
+          "home": 58
         },
         "shotsInsideBox": {
-          "away": 8,
-          "home": 5
+          "away": 9,
+          "home": 6
         },
         "shotsOutsideBox": {
           "away": 3,
-          "home": 0
+          "home": 2
         },
         "offsides": {
           "away": 1,
@@ -1437,7 +430,7 @@
         },
         "goals": {
           "away": 1,
-          "home": 0
+          "home": 1
         },
         "goalAttempts": {
           "away": 6,
@@ -1445,11 +438,11 @@
         },
         "fouls": {
           "away": 6,
-          "home": 4
+          "home": 5
         },
         "saves": {
-          "away": 0,
-          "home": 1
+          "away": 1,
+          "home": 2
         },
         "shotsBlocked": {
           "away": 2,
@@ -1461,11 +454,11 @@
         },
         "yellowCards": {
           "away": 0,
-          "home": 1
+          "home": 2
         },
         "shotsOnTarget": {
-          "away": 2,
-          "home": 1
+          "away": 3,
+          "home": 3
         }
       },
       "events": [
@@ -1524,6 +517,34 @@
           "result": null,
           "info": null,
           "addition": "1st Substitution"
+        },
+        {
+          "id": 158862175,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "João Gomes",
+          "relatedPlayer": null,
+          "minute": 60,
+          "extraMinute": null,
+          "minuteLabel": "60",
+          "result": "1-1",
+          "info": "Right foot shot",
+          "addition": "2nd Goal"
+        },
+        {
+          "id": 158862218,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Emiliano Buendía",
+          "relatedPlayer": null,
+          "minute": 63,
+          "extraMinute": null,
+          "minuteLabel": "63",
+          "result": null,
+          "info": "Roughing",
+          "addition": "2nd Yellowcard"
         }
       ],
       "suggestions": [
@@ -1543,2133 +564,17 @@
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 0",
+          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 1",
           "pick": null,
           "confidence": "Élevée",
           "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Everton",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 55–45, tirs cadrés 1–2, tirs 5–11, attaques dangereuses 33–31, corners 4–5). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Aston Villa (mené) marque encore",
+          "label": "Prochain but le plus probable : Aston Villa",
           "pick": "home",
           "confidence": "Moyenne",
-          "reason": "Aston Villa est mené 0–1 à la 54e minute (36 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Aston Villa revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Aston Villa est mené 0–1 à la 54e minute (36 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de Aston Villa",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Aston Villa est mené 0–1 à la 54e minute (36 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 2,5 buts",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 54 minutes, projection d'environ 1,7 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Aston Villa n'a pas encore marqué à la 54e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Everton : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Everton."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 4–5 (total 9)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–5 (total 9) à la 54e, projection d'environ 15,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–5 (total 9) à la 54e, projection d'environ 15,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–5 (total 9) à la 54e, projection d'environ 15,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–5 (total 9) à la 54e, projection d'environ 15,0."
-        }
-      ],
-      "signals": [
-        {
-          "market": "CORNERS",
-          "pick": "O12.5",
-          "label": "Plus de 12,5 corners",
-          "short": "+12,5 cor",
-          "confidence": "Élevée",
-          "reason": "Corners 4–5 (total 9) à la 54e, projection d'environ 15,0.",
-          "side": null,
-          "line": 12.5,
-          "matchId": "19722082",
-          "home": "Aston Villa",
-          "away": "Everton",
-          "league": "Premier League",
-          "minute": 54,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19722082:sig:CORNERS:O12.5"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 54e, 3 tirs cadrés.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19722082",
-          "home": "Aston Villa",
-          "away": "Everton",
-          "league": "Premier League",
-          "minute": 54,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19722082:sig:SECOND_OU:O0.5"
-        }
-      ]
-    },
-    {
-      "id": "19722729",
-      "matchId": "glasgow-rangers-dundee-united-2026-12-02",
-      "sportmonksId": 19722729,
-      "home": "Rangers",
-      "away": "Dundee United",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "Ibrox Stadium",
-      "status": "LIVE",
-      "stateLabel": "85ʹ",
-      "minute": 85,
-      "score": {
-        "home": 3,
-        "away": 0
-      },
-      "htScore": {
-        "home": 1,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 2,
-          "home": 4
-        },
-        "shotsOffTarget": {
-          "away": 2,
-          "home": 7
-        },
-        "shotsTotal": {
-          "away": 4,
-          "home": 15
-        },
-        "attacks": {
-          "away": 70,
-          "home": 95
-        },
-        "dangerousAttacks": {
-          "away": 26,
-          "home": 54
-        },
-        "possession": {
-          "away": 52,
-          "home": 48
-        },
-        "shotsInsideBox": {
-          "away": 1,
-          "home": 8
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 7
-        },
-        "offsides": {
-          "away": 2,
-          "home": 0
-        },
-        "goals": {
-          "away": 0,
-          "home": 3
-        },
-        "goalAttempts": {
-          "away": 3,
-          "home": 10
-        },
-        "fouls": {
-          "away": 8,
-          "home": 13
-        },
-        "saves": {
-          "away": 2,
-          "home": 2
-        },
-        "shotsBlocked": {
-          "away": 0,
-          "home": 3
-        },
-        "assists": {
-          "away": 0,
-          "home": 2
-        },
-        "yellowCards": {
-          "away": 1,
-          "home": 1
-        },
-        "shotsOnTarget": {
-          "away": 2,
-          "home": 5
-        }
-      },
-      "events": [
-        {
-          "id": 158861106,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Olwethu Makhanya",
-          "relatedPlayer": null,
-          "minute": 38,
-          "extraMinute": null,
-          "minuteLabel": "38",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158861191,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Nicolas Raskin",
-          "relatedPlayer": null,
-          "minute": 41,
-          "extraMinute": null,
-          "minuteLabel": "41",
-          "result": "1-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158861453,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Dylan Tait",
-          "relatedPlayer": null,
-          "minute": 46,
-          "extraMinute": null,
-          "minuteLabel": "46",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158861588,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Badredine Bouanani",
-          "relatedPlayer": "Djeidi Gassama",
-          "minute": 57,
-          "extraMinute": null,
-          "minuteLabel": "57",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158861655,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Badredine Bouanani",
-          "relatedPlayer": "Olwethu Makhanya",
-          "minute": 61,
-          "extraMinute": null,
-          "minuteLabel": "61",
-          "result": "2-0",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158861685,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Mehdi Merghem",
-          "relatedPlayer": "Daniel Bennie",
-          "minute": 62,
-          "extraMinute": null,
-          "minuteLabel": "62",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158861690,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Abdoulaye Yoro",
-          "relatedPlayer": "Emmanuel Agyei",
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158861774,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Panutche Camara",
-          "relatedPlayer": "Dylan Tait",
-          "minute": 68,
-          "extraMinute": null,
-          "minuteLabel": "68",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158861783,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Idjessi Metsoko",
-          "relatedPlayer": "Zachary Sapsford",
-          "minute": 68,
-          "extraMinute": null,
-          "minuteLabel": "68",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158861794,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Tuur Rommens",
-          "relatedPlayer": "Kevin Kelsy",
-          "minute": 68,
-          "extraMinute": null,
-          "minuteLabel": "68",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158861915,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Min-su Kim",
-          "relatedPlayer": "Tuur Rommens",
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": "3-0",
-          "info": "Right foot shot",
-          "addition": "3rd Goal"
-        },
-        {
-          "id": 158862023,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Kosta Nedeljkovic",
-          "relatedPlayer": "Dujon Sterling",
-          "minute": 83,
-          "extraMinute": null,
-          "minuteLabel": "83",
-          "result": null,
-          "info": null,
-          "addition": "9th Substitution"
-        },
-        {
-          "id": 158862034,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Findlay Curtis",
-          "relatedPlayer": "Min-su Kim",
-          "minute": 83,
-          "extraMinute": null,
-          "minuteLabel": "83",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158862041,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Vanja Dragojevic",
-          "relatedPlayer": "Nicolas Raskin",
-          "minute": 83,
-          "extraMinute": null,
-          "minuteLabel": "83",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
-        },
-        {
-          "id": 158862076,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Dario Naamo",
-          "relatedPlayer": "Jesse Randall",
-          "minute": 85,
-          "extraMinute": null,
-          "minuteLabel": "85",
-          "result": null,
-          "info": null,
-          "addition": "10th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Nicolas Raskin (Rangers)",
-          "pick": "Nicolas Raskin",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 41e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Rangers",
-          "pick": "1",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 1–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 2",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Rangers",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 48–52, tirs cadrés 5–2, tirs 15–4, attaques dangereuses 54–26, corners 4–2). Dundee United est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Dundee United (mené) marque encore",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Dundee United est mené 3–0 à la 85e minute (5 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Victoire de Dundee United (retour de 3 buts)",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Écart important (3–0) à la 85e."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 3–0 (3 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 3–0 (3 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 3–0 (3 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 4,5 buts",
-          "pick": "U4.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 3 but(s) en 85 minutes, projection d'environ 3,2 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent : de moins en moins probable",
-          "pick": "no",
-          "confidence": "Faible",
-          "reason": "Dundee United n'a pas encore marqué à la 85e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 2e mi-temps",
-          "pick": "2H",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, 2 déjà en 2e, projection d'environ 2,2 en 2e période."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Rangers : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Rangers."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Rangers : plus de 1,5 buts (déjà atteint)",
-          "pick": "home:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Rangers."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Rangers : plus de 2,5 buts (déjà atteint)",
-          "pick": "home:O2.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Rangers."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Dundee United : moins de 1,5 buts",
-          "pick": "away:U1.5",
-          "confidence": "Moyenne",
-          "reason": "Dundee United a 0 but(s) à la 85e, projection d'environ 0,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Dundee United : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Dundee United a 0 but(s) à la 85e, projection d'environ 0,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 8,5 corners",
-          "pick": "U8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–2 (total 6) à la 85e, projection d'environ 6,4."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 9,5 corners",
-          "pick": "U9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–2 (total 6) à la 85e, projection d'environ 6,4."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10 corners",
-          "pick": "U10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–2 (total 6) à la 85e, projection d'environ 6,4."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–2 (total 6) à la 85e, projection d'environ 6,4."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–2 (total 6) à la 85e, projection d'environ 6,4."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 3,5 cartons",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 85e, projection d'environ 2,1."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 4,5 cartons",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 85e, projection d'environ 2,1."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 5,5 cartons",
-          "pick": "U5.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 85e, projection d'environ 2,1."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 85e, projection d'environ 2,1."
-        }
-      ],
-      "picks": [
-        {
-          "source": "ticket",
-          "bundleId": "us-a",
-          "bundleTitle": "Ultra-safe A — Europe + Mexique (6 matchs)",
-          "label": "Double chance 1X",
-          "market": "1X",
-          "odds": 1.07,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19722728",
-      "sportmonksId": 19722728,
-      "home": "St. Johnstone",
-      "away": "St. Mirren",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "McDiarmid Park",
-      "status": "LIVE",
-      "stateLabel": "87ʹ",
-      "minute": 87,
-      "score": {
-        "home": 1,
-        "away": 3
-      },
-      "htScore": {
-        "home": 0,
-        "away": 2
-      },
-      "stats": {
-        "corners": {
-          "away": 3,
-          "home": 6
-        },
-        "shotsOffTarget": {
-          "away": 3,
-          "home": 8
-        },
-        "shotsTotal": {
-          "away": 12,
-          "home": 23
-        },
-        "attacks": {
-          "away": 50,
-          "home": 160
-        },
-        "dangerousAttacks": {
-          "away": 12,
-          "home": 93
-        },
-        "possession": {
-          "away": 28,
-          "home": 72
-        },
-        "shotsInsideBox": {
-          "away": 9,
-          "home": 11
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 12
-        },
-        "offsides": {
-          "away": 1,
-          "home": 0
-        },
-        "goals": {
-          "away": 3,
-          "home": 1
-        },
-        "goalAttempts": {
-          "away": 5,
-          "home": 6
-        },
-        "fouls": {
-          "away": 13,
-          "home": 12
-        },
-        "saves": {
-          "away": 2,
-          "home": 1
-        },
-        "shotsBlocked": {
-          "away": 5,
-          "home": 12
-        },
-        "assists": {
-          "away": 3,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 2,
-          "home": 1
-        },
-        "shotsOnTarget": {
-          "away": 4,
-          "home": 3
-        }
-      },
-      "events": [
-        {
-          "id": 158860503,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Eseosa Sule",
-          "relatedPlayer": "Killian Phillips",
-          "minute": 2,
-          "extraMinute": null,
-          "minuteLabel": "2",
-          "result": "0-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158861083,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Declan John",
-          "relatedPlayer": "Ismeal Kabia",
-          "minute": 39,
-          "extraMinute": null,
-          "minuteLabel": "39",
-          "result": "0-2",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158861405,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Josh Fowler",
-          "relatedPlayer": "J. Holt",
-          "minute": 46,
-          "extraMinute": null,
-          "minuteLabel": "46",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158861496,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Marcus Fraser",
-          "relatedPlayer": null,
-          "minute": 52,
-          "extraMinute": null,
-          "minuteLabel": "52",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158861613,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Reece McAlear",
-          "relatedPlayer": "Danny Schmidt",
-          "minute": 61,
-          "extraMinute": null,
-          "minuteLabel": "61",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158861659,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Kai Fotheringham",
-          "relatedPlayer": "Logan Chalmers",
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": "1-2",
-          "info": "Right foot shot",
-          "addition": "3rd Goal"
-        },
-        {
-          "id": 158861671,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Jake Young",
-          "relatedPlayer": "Ismeal Kabia",
-          "minute": 64,
-          "extraMinute": null,
-          "minuteLabel": "64",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158861740,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Liam Smith",
-          "relatedPlayer": null,
-          "minute": 68,
-          "extraMinute": null,
-          "minuteLabel": "68",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158861769,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Ryan Carr",
-          "relatedPlayer": null,
-          "minute": 70,
-          "extraMinute": null,
-          "minuteLabel": "70",
-          "result": null,
-          "info": "Foul",
-          "addition": "3rd Yellowcard"
-        },
-        {
-          "id": 158861799,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Chris Mochrie",
-          "relatedPlayer": "Eseosa Sule",
-          "minute": 72,
-          "extraMinute": null,
-          "minuteLabel": "72",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158861933,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Jake Young",
-          "relatedPlayer": "Richard King",
-          "minute": 80,
-          "extraMinute": null,
-          "minuteLabel": "80",
-          "result": "1-3",
-          "info": "Right foot shot",
-          "addition": "4th Goal"
-        },
-        {
-          "id": 158861955,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "R. Paton",
-          "relatedPlayer": "Joel Cotterill",
-          "minute": 80,
-          "extraMinute": null,
-          "minuteLabel": "80",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Eseosa Sule (St. Mirren)",
-          "pick": "Eseosa Sule",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 2e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : St. Mirren",
-          "pick": "2",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–2."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 2",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : St. Johnstone",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 72–28, tirs cadrés 3–4, tirs 23–12, attaques dangereuses 93–12, corners 6–3). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "St. Johnstone (mené) marque encore",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "St. Johnstone est mené 1–3 à la 87e minute et les statistiques disponibles lui sont favorables (possession 72–28, tirs cadrés 3–4, tirs 23–12, attaques dangereuses 93–12, corners 6–3)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Victoire de St. Johnstone (retour de 2 buts)",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Écart important (1–3) à la 87e."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–3 (4 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–3 (4 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–3 (4 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 3,5 buts (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–3 (4 buts), ligne 3,5 dépassée."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 1–3."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "St. Johnstone : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour St. Johnstone."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "St. Johnstone : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "St. Johnstone a 1 but(s) à la 87e, projection d'environ 1,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "St. Mirren : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour St. Mirren."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "St. Mirren : plus de 1,5 buts (déjà atteint)",
-          "pick": "away:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour St. Mirren."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "St. Mirren : plus de 2,5 buts (déjà atteint)",
-          "pick": "away:O2.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour St. Mirren."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 6–3 (total 9)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 6–3 (total 9) à la 87e, projection d'environ 9,3."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 1–2 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 4,5 cartons",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 87e, projection d'environ 3,1."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 5,5 cartons",
-          "pick": "U5.5",
-          "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 87e, projection d'environ 3,1."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 87e, projection d'environ 3,1."
-        }
-      ]
-    },
-    {
-      "id": "19722083",
-      "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
-      "sportmonksId": 19722083,
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion",
-      "kickoffParis": "21:15",
-      "kickoffIso": "2026-12-02T21:15:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "Vitality Stadium",
-      "status": "LIVE",
-      "stateLabel": "58ʹ",
-      "minute": 58,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 2,
-          "home": 1
-        },
-        "shotsOffTarget": {
-          "away": 4,
-          "home": 4
-        },
-        "shotsTotal": {
-          "away": 9,
-          "home": 7
-        },
-        "attacks": {
-          "away": 95,
-          "home": 55
-        },
-        "dangerousAttacks": {
-          "away": 31,
-          "home": 30
-        },
-        "possession": {
-          "away": 54,
-          "home": 46
-        },
-        "shotsInsideBox": {
-          "away": 6,
-          "home": 5
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 2
-        },
-        "offsides": {
-          "away": 1,
-          "home": 1
-        },
-        "goalAttempts": {
-          "away": 6,
-          "home": 4
-        },
-        "fouls": {
-          "away": 14,
-          "home": 10
-        },
-        "saves": {
-          "away": 2,
-          "home": 3
-        },
-        "shotsBlocked": {
-          "away": 2,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 2,
-          "home": 0
-        },
-        "shotsOnTarget": {
-          "away": 3,
-          "home": 2
-        }
-      },
-      "events": [
-        {
-          "id": 158861389,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Luka Vuskovic",
-          "relatedPlayer": null,
-          "minute": 31,
-          "extraMinute": null,
-          "minuteLabel": "31",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158861954,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Maxim De Cuyper",
-          "relatedPlayer": null,
-          "minute": 51,
-          "extraMinute": null,
-          "minuteLabel": "51",
-          "result": null,
-          "info": "Argument",
-          "addition": "2nd Yellowcard"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Brighton & Hove Albion",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 46–54, tirs cadrés 2–3, tirs 7–9, attaques dangereuses 30–31, corners 1–2). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 1,5 buts",
-          "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 58 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "AFC Bournemouth et Brighton & Hove Albion n'a pas encore marqué à la 58e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 8,5 corners",
-          "pick": "U8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–2 (total 3) à la 58e, projection d'environ 4,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 9,5 corners",
-          "pick": "U9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–2 (total 3) à la 58e, projection d'environ 4,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10 corners",
-          "pick": "U10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–2 (total 3) à la 58e, projection d'environ 4,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–2 (total 3) à la 58e, projection d'environ 4,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–2 (total 3) à la 58e, projection d'environ 4,7."
-        }
-      ],
-      "signals": [
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e à la 58e, 5 tirs cadrés.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19722083",
-          "home": "AFC Bournemouth",
-          "away": "Brighton & Hove Albion",
-          "league": "Premier League",
-          "minute": 58,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19722083:sig:SECOND_OU:O0.5"
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.45,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "gc",
-          "bundleTitle": "Grosse cote — RISQUÉ (petite mise)",
-          "label": "Moins de 3,5 buts",
-          "market": "U3.5",
-          "odds": 1.45,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19722733",
-      "sportmonksId": 19722733,
-      "home": "Dundee",
-      "away": "Celtic",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "Kilmac Stadium at Dens Park",
-      "status": "LIVE",
-      "stateLabel": "86ʹ",
-      "minute": 86,
-      "score": {
-        "home": 1,
-        "away": 3
-      },
-      "htScore": {
-        "home": 1,
-        "away": 1
-      },
-      "stats": {
-        "corners": {
-          "away": 7,
-          "home": 1
-        },
-        "shotsOffTarget": {
-          "away": 13,
-          "home": 1
-        },
-        "shotsTotal": {
-          "away": 25,
-          "home": 4
-        },
-        "attacks": {
-          "away": 125,
-          "home": 60
-        },
-        "dangerousAttacks": {
-          "away": 77,
-          "home": 12
-        },
-        "possession": {
-          "away": 68,
-          "home": 32
-        },
-        "shotsInsideBox": {
-          "away": 18,
-          "home": 1
-        },
-        "shotsOutsideBox": {
-          "away": 7,
-          "home": 3
-        },
-        "offsides": {
-          "away": 1,
-          "home": 1
-        },
-        "goals": {
-          "away": 3,
-          "home": 1
-        },
-        "goalAttempts": {
-          "away": 13,
-          "home": 3
-        },
-        "fouls": {
-          "away": 11,
-          "home": 10
-        },
-        "saves": {
-          "away": 2,
-          "home": 5
-        },
-        "shotsBlocked": {
-          "away": 5,
-          "home": 0
-        },
-        "assists": {
-          "away": 0,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 1,
-          "home": 0
-        },
-        "shotsOnTarget": {
-          "away": 7,
-          "home": 3
-        }
-      },
-      "events": [
-        {
-          "id": 158860769,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Owen Bevan",
-          "relatedPlayer": "Charlie Reilly",
-          "minute": 19,
-          "extraMinute": null,
-          "minuteLabel": "19",
-          "result": "1-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158860915,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Camilo Durán",
-          "relatedPlayer": null,
-          "minute": 29,
-          "extraMinute": null,
-          "minuteLabel": "29",
-          "result": "1-1",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158861020,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Callum McGregor",
-          "relatedPlayer": null,
-          "minute": 36,
-          "extraMinute": null,
-          "minuteLabel": "36",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158861536,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Joe Wright",
-          "relatedPlayer": "Owen Bevan",
-          "minute": 53,
-          "extraMinute": null,
-          "minuteLabel": "53",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158861601,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Joe Bevan",
-          "relatedPlayer": "Alan Forrest",
-          "minute": 58,
-          "extraMinute": null,
-          "minuteLabel": "58",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158861602,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Bradley Fink",
-          "relatedPlayer": "Joe Westley",
-          "minute": 58,
-          "extraMinute": null,
-          "minuteLabel": "58",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158861821,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Oliver Sørensen",
-          "relatedPlayer": "Luke McCowan",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158861822,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Alex Oxlade-Chamberlain",
-          "relatedPlayer": "Joël van den Berg",
-          "minute": 72,
-          "extraMinute": null,
-          "minuteLabel": "72",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158861823,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Auston Trusty",
-          "relatedPlayer": "Kieran Tierney",
-          "minute": 72,
-          "extraMinute": null,
-          "minuteLabel": "72",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158861878,
-          "type": "penalty",
-          "typeId": 16,
-          "team": "away",
-          "player": "Camilo Durán",
-          "relatedPlayer": null,
-          "minute": 75,
-          "extraMinute": null,
-          "minuteLabel": "75",
-          "result": "1-2",
-          "info": "Penalty",
-          "addition": "1st Penalty"
-        },
-        {
-          "id": 158861910,
-          "type": "own-goal",
-          "typeId": 15,
-          "team": "away",
-          "player": "Ryan Astley",
-          "relatedPlayer": null,
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": "1-3",
-          "info": "Own Goal",
-          "addition": "1st Own Goal"
-        },
-        {
-          "id": 158861958,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "James Forrest",
-          "relatedPlayer": "Jota",
-          "minute": 79,
-          "extraMinute": null,
-          "minuteLabel": "79",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158861959,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Shumaira Mheuka",
-          "relatedPlayer": "Camilo Durán",
-          "minute": 79,
-          "extraMinute": null,
-          "minuteLabel": "79",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
-        },
-        {
-          "id": 158862068,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Zan Besir",
-          "relatedPlayer": "Ryan Finnigan",
-          "minute": 85,
-          "extraMinute": null,
-          "minuteLabel": "85",
-          "result": null,
-          "info": null,
-          "addition": "9th Substitution"
-        },
-        {
-          "id": 158862069,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Alfie Harrison",
-          "relatedPlayer": "Charlie Reilly",
-          "minute": 85,
-          "extraMinute": null,
-          "minuteLabel": "85",
-          "result": null,
-          "info": null,
-          "addition": "10th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Owen Bevan (Dundee)",
-          "pick": "Owen Bevan",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 19e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 1–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 2",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Celtic",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 32–68, tirs cadrés 3–7, tirs 4–25, attaques dangereuses 12–77, corners 1–7). Dundee est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Dundee (mené) marque encore",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Dundee est mené 1–3 à la 86e minute (4 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Victoire de Dundee (retour de 2 buts)",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Écart important (1–3) à la 86e."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–3 (4 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–3 (4 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–3 (4 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 3,5 buts (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–3 (4 buts), ligne 3,5 dépassée."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 1–3."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Dundee : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Dundee."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Dundee : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Dundee a 1 but(s) à la 86e, projection d'environ 1,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Celtic : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Celtic."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Celtic : plus de 1,5 buts (déjà atteint)",
-          "pick": "away:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Celtic."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Celtic : plus de 2,5 buts (déjà atteint)",
-          "pick": "away:O2.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Celtic."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10 corners",
-          "pick": "U10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–7 (total 8) à la 86e, projection d'environ 8,4."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–7 (total 8) à la 86e, projection d'environ 8,4."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–7 (total 8) à la 86e, projection d'environ 8,4."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 2,5 cartons",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 86e, projection d'environ 1,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 3,5 cartons",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 86e, projection d'environ 1,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 4,5 cartons",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 86e, projection d'environ 1,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 5,5 cartons",
-          "pick": "U5.5",
-          "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 86e, projection d'environ 1,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 86e, projection d'environ 1,0."
-        }
-      ]
-    },
-    {
-      "id": "19722732",
-      "matchId": "falkirk-fc-motherwell-fc-2026-12-02",
-      "sportmonksId": 19722732,
-      "home": "Falkirk",
-      "away": "Motherwell",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "Falkirk Community Stadium",
-      "status": "LIVE",
-      "stateLabel": "89ʹ",
-      "minute": 89,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 8,
-          "home": 4
-        },
-        "shotsOffTarget": {
-          "away": 3,
-          "home": 5
-        },
-        "shotsTotal": {
-          "away": 15,
-          "home": 10
-        },
-        "attacks": {
-          "away": 86,
-          "home": 91
-        },
-        "dangerousAttacks": {
-          "away": 44,
-          "home": 44
-        },
-        "possession": {
-          "away": 47,
-          "home": 53
-        },
-        "shotsInsideBox": {
-          "away": 10,
-          "home": 9
-        },
-        "shotsOutsideBox": {
-          "away": 5,
-          "home": 1
-        },
-        "offsides": {
-          "away": 2,
-          "home": 1
-        },
-        "goals": {
-          "away": 1,
-          "home": 1
-        },
-        "goalAttempts": {
-          "away": 6,
-          "home": 6
-        },
-        "fouls": {
-          "away": 12,
-          "home": 10
-        },
-        "saves": {
-          "away": 2,
-          "home": 4
-        },
-        "shotsBlocked": {
-          "away": 6,
-          "home": 2
-        },
-        "assists": {
-          "away": 0,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 3,
-          "home": 1
-        },
-        "shotsOnTarget": {
-          "away": 6,
-          "home": 3
-        }
-      },
-      "events": [
-        {
-          "id": 158861483,
-          "type": "var",
-          "typeId": 10,
-          "team": "away",
-          "player": "Jake Girdwood-Reich",
-          "relatedPlayer": null,
-          "minute": 51,
-          "extraMinute": null,
-          "minuteLabel": "51",
-          "result": null,
-          "info": null,
-          "addition": "Penalty awarded"
-        },
-        {
-          "id": 158861490,
-          "type": "penalty",
-          "typeId": 16,
-          "team": "away",
-          "player": "Lukas Fadinger",
-          "relatedPlayer": null,
-          "minute": 52,
-          "extraMinute": null,
-          "minuteLabel": "52",
-          "result": "0-1",
-          "info": "Penalty",
-          "addition": "1st Penalty"
-        },
-        {
-          "id": 158861636,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Regan Charles-Cook",
-          "relatedPlayer": null,
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158861717,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Joe Hodge",
-          "relatedPlayer": null,
-          "minute": 67,
-          "extraMinute": null,
-          "minuteLabel": "67",
-          "result": null,
-          "info": "Time wasting",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158861725,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Keelan Adams",
-          "relatedPlayer": null,
-          "minute": 68,
-          "extraMinute": null,
-          "minuteLabel": "68",
-          "result": null,
-          "info": "Foul",
-          "addition": "3rd Yellowcard"
-        },
-        {
-          "id": 158861756,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Ross MacIver",
-          "relatedPlayer": "Ben Parkinson",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158861766,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Joe Gardner",
-          "relatedPlayer": "Ben Krauhaus",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158861767,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Dylan Levitt",
-          "relatedPlayer": "Oscar Priestman",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158861771,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Callum Hendry",
-          "relatedPlayer": "Seb Palmer-Houlden",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158861772,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Jardell Kanga",
-          "relatedPlayer": "Regan Charles-Cook",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158861809,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Callum Hendry",
-          "relatedPlayer": null,
-          "minute": 74,
-          "extraMinute": null,
-          "minuteLabel": "74",
-          "result": null,
-          "info": "Foul",
-          "addition": "4th Yellowcard"
-        },
-        {
-          "id": 158861885,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Scott Tanser",
-          "relatedPlayer": "Keelan Adams",
-          "minute": 79,
-          "extraMinute": null,
-          "minuteLabel": "79",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158861908,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Connor McLeod",
-          "relatedPlayer": "Ethan Ross",
-          "minute": 79,
-          "extraMinute": null,
-          "minuteLabel": "79",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158861969,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Ethan Laidlaw",
-          "relatedPlayer": "Finley Barbrook",
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
-        },
-        {
-          "id": 158862008,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Jordan McGhee",
-          "relatedPlayer": "Tawanda Maswanhise",
-          "minute": 84,
-          "extraMinute": null,
-          "minuteLabel": "84",
-          "result": null,
-          "info": null,
-          "addition": "9th Substitution"
-        },
-        {
-          "id": 158862051,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Ethan Laidlaw",
-          "relatedPlayer": "Scott Tanser",
-          "minute": 87,
-          "extraMinute": null,
-          "minuteLabel": "87",
-          "result": "1-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Lukas Fadinger (Motherwell)",
-          "pick": "Lukas Fadinger",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 52e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 2",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Motherwell",
-          "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 53–47, tirs cadrés 3–6, tirs 10–15, corners 4–8). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 58–42, tirs 8–12, attaques dangereuses 41–34, corners 6–5). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
@@ -3687,10 +592,10 @@
         },
         {
           "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
+          "label": "Moins de 4,5 buts",
+          "pick": "U4.5",
           "confidence": "Élevée",
-          "reason": "Rythme observé : 2 but(s) en 89 minutes, projection d'environ 2,0 buts à 90 minutes."
+          "reason": "Rythme observé : 2 but(s) en 63 minutes, projection d'environ 2,9 buts à 90 minutes."
         },
         {
           "market": "BTTS",
@@ -3704,237 +609,384 @@
           "label": "Plus de buts en 2e mi-temps",
           "pick": "2H",
           "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, 2 déjà en 2e, projection d'environ 2,0 en 2e période."
+          "reason": "1 but(s) en 1re mi-temps, 1 déjà en 2e, projection d'environ 2,5 en 2e période."
         },
         {
           "market": "TEAM_OU",
-          "label": "Falkirk : plus de 0,5 buts (déjà atteint)",
+          "label": "Aston Villa : plus de 0,5 buts (déjà atteint)",
           "pick": "home:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Falkirk."
+          "reason": "Déjà 1 but(s) pour Aston Villa."
         },
         {
           "market": "TEAM_OU",
-          "label": "Falkirk : moins de 2,5 buts",
+          "label": "Aston Villa : moins de 2,5 buts",
           "pick": "home:U2.5",
           "confidence": "Moyenne",
-          "reason": "Falkirk a 1 but(s) à la 89e, projection d'environ 1,0."
+          "reason": "Aston Villa a 1 but(s) à la 63e, projection d'environ 1,4."
         },
         {
           "market": "TEAM_OU",
-          "label": "Motherwell : plus de 0,5 buts (déjà atteint)",
+          "label": "Everton : plus de 0,5 buts (déjà atteint)",
           "pick": "away:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Motherwell."
+          "reason": "Déjà 1 but(s) pour Everton."
         },
         {
           "market": "TEAM_OU",
-          "label": "Motherwell : moins de 2,5 buts",
+          "label": "Everton : moins de 2,5 buts",
           "pick": "away:U2.5",
           "confidence": "Moyenne",
-          "reason": "Motherwell a 1 but(s) à la 89e, projection d'environ 1,0."
+          "reason": "Everton a 1 but(s) à la 63e, projection d'environ 1,4."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 8,5 corners (déjà atteint)",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 4–8 (total 12)."
+          "reason": "Corners actuels : 6–5 (total 11)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners (déjà atteint)",
           "pick": "O9.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 4–8 (total 12)."
+          "reason": "Corners actuels : 6–5 (total 11)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners (déjà atteint)",
           "pick": "O10",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 4–8 (total 12)."
+          "reason": "Corners actuels : 6–5 (total 11)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners (déjà atteint)",
           "pick": "O10.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 4–8 (total 12)."
+          "reason": "Corners actuels : 6–5 (total 11)."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 11,5 corners (déjà atteint)",
+          "label": "Plus de 11,5 corners",
           "pick": "O11.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 4–8 (total 12)."
+          "reason": "Corners actuels 6–5 (total 11) à la 63e, projection d'environ 15,7."
         },
         {
           "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 1–3 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 3,5 cartons (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 1–3 (jaunes/rouges disponibles)."
+          "label": "Moins de 4,5 cartons",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 63e, projection d'environ 2,9."
         },
         {
           "market": "CARDS",
           "label": "Moins de 5,5 cartons",
           "pick": "U5.5",
           "confidence": "Moyenne",
-          "reason": "4 carton(s) à la 89e, projection d'environ 4,0."
+          "reason": "2 carton(s) à la 63e, projection d'environ 2,9."
         },
         {
           "market": "CARDS",
           "label": "Moins de 6,5 cartons",
           "pick": "U6.5",
           "confidence": "Moyenne",
-          "reason": "4 carton(s) à la 89e, projection d'environ 4,0."
+          "reason": "2 carton(s) à la 63e, projection d'environ 2,9."
         }
       ],
-      "picks": [
+      "signals": [
         {
-          "source": "ticket",
-          "bundleId": "gc",
-          "bundleTitle": "Grosse cote — RISQUÉ (petite mise)",
-          "label": "Victoire domicile (1)",
-          "market": "1",
-          "odds": 2.35,
-          "status": "pending"
+          "market": "CORNERS",
+          "pick": "O12.5",
+          "label": "Plus de 12,5 corners",
+          "short": "+12,5 cor",
+          "confidence": "Élevée",
+          "reason": "Corners 6–5 (total 11) à la 63e, projection d'environ 15,7.",
+          "side": null,
+          "line": 12.5,
+          "matchId": "19722082",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "league": "Premier League",
+          "minute": 63,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722082:sig:CORNERS:O12.5"
+        },
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Aston Villa va marquer",
+          "short": "Aston. but",
+          "confidence": "Moyenne",
+          "reason": "score 1–1 à la 63e, possession 58–42, tirs 8–12, attaques dangereuses 41–34, corners 6–5.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722082",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "league": "Premier League",
+          "minute": 63,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722082:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Aston Villa",
+          "short": "Ast. p.but",
+          "confidence": "Moyenne",
+          "reason": "Prochain but le plus probable pour Aston Villa (possession 58–42, tirs 8–12, attaques dangereuses 41–34, corners 6–5).",
+          "side": "home",
+          "line": null,
+          "matchId": "19722082",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "league": "Premier League",
+          "minute": 63,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722082:sig:NEXT_GOAL:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Aston Villa)",
+          "short": "DC 1X",
+          "confidence": "Moyenne",
+          "reason": "score 1–1 à la 63e, possession 58–42, tirs 8–12, attaques dangereuses 41–34, corners 6–5.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722082",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "league": "Premier League",
+          "minute": 63,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722082:sig:DOUBLE_CHANCE:1X"
         }
       ]
     },
     {
-      "id": "19732516",
-      "matchId": "fc-barcelona-atletico-madrid-2026-12-02",
-      "sportmonksId": 19732516,
-      "home": "FC Barcelona",
-      "away": "Atlético de Madrid",
-      "kickoffParis": "21:30",
-      "kickoffIso": "2026-12-02T21:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "La Liga",
-      "venue": "Spotify Camp Nou",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
+      "id": "19722081",
+      "sportmonksId": 19722081,
+      "home": "Brentford",
+      "away": "Arsenal",
+      "kickoffParis": "21:15",
+      "kickoffIso": "2026-12-02T21:15:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "Gtech Community Stadium",
+      "status": "LIVE",
+      "stateLabel": "65ʹ",
+      "minute": 65,
       "score": {
-        "home": 1,
-        "away": 0
+        "home": 0,
+        "away": 1
       },
       "htScore": {
-        "home": 1,
-        "away": 0
+        "home": 0,
+        "away": 1
       },
       "stats": {
         "corners": {
-          "away": 5,
-          "home": 4
-        },
-        "shotsOffTarget": {
-          "away": 3,
+          "away": 1,
           "home": 3
         },
+        "shotsOffTarget": {
+          "away": 5,
+          "home": 6
+        },
         "shotsTotal": {
-          "away": 4,
-          "home": 5
+          "away": 13,
+          "home": 11
         },
         "attacks": {
-          "away": 49,
-          "home": 67
+          "away": 65,
+          "home": 57
         },
         "dangerousAttacks": {
-          "away": 23,
-          "home": 35
+          "away": 45,
+          "home": 23
         },
         "possession": {
-          "away": 44,
-          "home": 56
+          "away": 53,
+          "home": 47
         },
         "shotsInsideBox": {
-          "away": 3,
-          "home": 4
+          "away": 9,
+          "home": 8
         },
         "shotsOutsideBox": {
+          "away": 4,
+          "home": 3
+        },
+        "offsides": {
           "away": 1,
           "home": 1
         },
         "goals": {
-          "away": 0,
-          "home": 1
+          "away": 1,
+          "home": 0
         },
         "goalAttempts": {
-          "away": 3,
-          "home": 4
+          "away": 6,
+          "home": 3
         },
         "fouls": {
           "away": 7,
-          "home": 2
+          "home": 4
         },
         "saves": {
-          "away": 1,
-          "home": 1
+          "away": 2,
+          "home": 3
+        },
+        "shotsBlocked": {
+          "away": 3,
+          "home": 2
         },
         "yellowCards": {
-          "away": 0,
-          "home": 1
+          "away": 2,
+          "home": 0
         },
         "shotsOnTarget": {
-          "away": 1,
-          "home": 2
+          "away": 5,
+          "home": 3
         }
       },
       "events": [
         {
-          "id": 158861576,
-          "type": "penalty",
-          "typeId": 16,
-          "team": "home",
-          "player": "Raphinha",
-          "relatedPlayer": null,
-          "minute": 27,
-          "extraMinute": null,
-          "minuteLabel": "27",
-          "result": "1-0",
-          "info": "Penalty",
-          "addition": "1st Penalty"
-        },
-        {
-          "id": 158861641,
+          "id": 158861148,
           "type": "yellow",
           "typeId": 19,
-          "team": "home",
-          "player": "Lamine Yamal",
+          "team": "away",
+          "player": "Bruno Guimarães",
           "relatedPlayer": null,
-          "minute": 32,
+          "minute": 13,
           "extraMinute": null,
-          "minuteLabel": "32",
+          "minuteLabel": "13",
           "result": null,
           "info": "Foul",
           "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158861361,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Eberechi Eze",
+          "relatedPlayer": null,
+          "minute": 29,
+          "extraMinute": null,
+          "minuteLabel": "29",
+          "result": "0-1",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        },
+        {
+          "id": 158861600,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "William Saliba",
+          "relatedPlayer": null,
+          "minute": 45,
+          "extraMinute": 1,
+          "minuteLabel": "45+1",
+          "result": null,
+          "info": "Foul",
+          "addition": "2nd Yellowcard"
+        },
+        {
+          "id": 158862152,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Declan Rice",
+          "relatedPlayer": "Bruno Guimarães",
+          "minute": 61,
+          "extraMinute": null,
+          "minuteLabel": "61",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
+        },
+        {
+          "id": 158862158,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Jurriën Timber",
+          "relatedPlayer": "Ben White",
+          "minute": 61,
+          "extraMinute": null,
+          "minuteLabel": "61",
+          "result": null,
+          "info": null,
+          "addition": "2nd Substitution"
+        },
+        {
+          "id": 158862219,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Yegor Yarmolyuk",
+          "relatedPlayer": "Mamadou Sangaré",
+          "minute": 65,
+          "extraMinute": null,
+          "minuteLabel": "65",
+          "result": null,
+          "info": null,
+          "addition": "3rd Substitution"
         }
       ],
       "suggestions": [
         {
           "market": "FIRST_SCORER",
-          "label": "Premier buteur : Raphinha (FC Barcelona)",
-          "pick": "Raphinha",
+          "label": "Premier buteur : Eberechi Eze (Arsenal)",
+          "pick": "Eberechi Eze",
           "confidence": "Élevée",
-          "reason": "But enregistré à la 27e minute (buteur). Donnée issue des événements du match, non inventée."
+          "reason": "But enregistré à la 29e minute (buteur). Donnée issue des événements du match, non inventée."
         },
         {
           "market": "HT_RESULT",
-          "label": "Résultat MT : FC Barcelona",
-          "pick": "1",
+          "label": "Résultat MT : Arsenal",
+          "pick": "2",
           "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 1–0."
+          "reason": "Score à la mi-temps : 0–1."
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
@@ -3945,157 +997,206 @@
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : FC Barcelona",
-          "pick": "home",
+          "label": "Prochain but le plus probable : Arsenal",
+          "pick": "away",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 56–44, tirs cadrés 2–1, tirs 5–4, attaques dangereuses 35–23, corners 4–5). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 47–53, tirs cadrés 3–5, tirs 11–13, attaques dangereuses 23–45, corners 3–1). Brentford est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
-          "label": "Atlético de Madrid (mené) marque encore",
-          "pick": "away",
+          "label": "Brentford (mené) marque encore",
+          "pick": "home",
           "confidence": "Moyenne",
-          "reason": "Atlético de Madrid est mené 1–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Brentford est mené 0–1 à la 65e minute (25 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Atlético de Madrid revient)",
+          "label": "Match nul encore possible (Brentford revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Atlético de Madrid est mené 1–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de Atlético de Madrid",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Atlético de Madrid est mené 1–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Écart d'un but uniquement. Brentford est mené 0–1 à la 65e minute (25 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
           "label": "Plus de 0,5 buts (déjà atteint)",
           "pick": "O0.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 1–0 (1 buts), ligne 0,5 dépassée."
+          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
         },
         {
           "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
+          "label": "Moins de 2,5 buts",
+          "pick": "U2.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 45 minutes, projection d'environ 2,0 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 65 minutes, projection d'environ 1,4 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Atlético de Madrid n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Brentford n'a pas encore marqué à la 65e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
-          "label": "FC Barcelona : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
+          "label": "Brentford : moins de 1,5 buts",
+          "pick": "home:U1.5",
+          "confidence": "Moyenne",
+          "reason": "Brentford a 0 but(s) à la 65e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Brentford : moins de 2,5 buts",
+          "pick": "home:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Brentford a 0 but(s) à la 65e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Arsenal : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour FC Barcelona."
+          "reason": "Déjà 1 but(s) pour Arsenal."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Arsenal : moins de 2,5 buts",
+          "pick": "away:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Arsenal a 1 but(s) à la 65e, projection d'environ 1,4."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 4–5 (total 9)."
+          "label": "Moins de 8,5 corners",
+          "pick": "U8.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 3–1 (total 4) à la 65e, projection d'environ 5,5."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–5 (total 9) à la 45e, projection d'environ 18,0."
+          "label": "Moins de 9,5 corners",
+          "pick": "U9.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 3–1 (total 4) à la 65e, projection d'environ 5,5."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–5 (total 9) à la 45e, projection d'environ 18,0."
+          "label": "Moins de 10 corners",
+          "pick": "U10",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 3–1 (total 4) à la 65e, projection d'environ 5,5."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–5 (total 9) à la 45e, projection d'environ 18,0."
+          "label": "Moins de 10,5 corners",
+          "pick": "U10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 3–1 (total 4) à la 65e, projection d'environ 5,5."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–5 (total 9) à la 45e, projection d'environ 18,0."
+          "label": "Moins de 11,5 corners",
+          "pick": "U11.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 3–1 (total 4) à la 65e, projection d'environ 5,5."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 4,5 cartons",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 65e, projection d'environ 2,8."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 5,5 cartons",
+          "pick": "U5.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 65e, projection d'environ 2,8."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 6,5 cartons",
+          "pick": "U6.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 65e, projection d'environ 2,8."
         }
       ],
       "signals": [
         {
-          "market": "CORNERS",
-          "pick": "O12.5",
-          "label": "Plus de 12,5 corners",
-          "short": "+12,5 cor",
+          "market": "FT_OU",
+          "pick": "O1.5",
+          "label": "Plus de 1,5 buts",
+          "short": "+1,5",
           "confidence": "Élevée",
-          "reason": "Corners 4–5 (total 9) à la 45e, projection d'environ 18,0.",
+          "reason": "But attendu : score 0–1 à la 65e, 8 tirs cadrés, 68 att. dangereuses, 24 tirs.",
           "side": null,
-          "line": 12.5,
-          "matchId": "19732516",
-          "home": "FC Barcelona",
-          "away": "Atlético de Madrid",
-          "league": "La Liga",
-          "minute": 45,
-          "status": "HT",
+          "line": 1.5,
+          "matchId": "19722081",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "league": "Premier League",
+          "minute": 65,
+          "status": "LIVE",
           "score": {
-            "home": 1,
-            "away": 0
+            "home": 0,
+            "away": 1
           },
           "htScore": {
-            "home": 1,
-            "away": 0
+            "home": 0,
+            "away": 1
           },
-          "key": "19732516:sig:CORNERS:O12.5"
+          "key": "19722081:sig:FT_OU:O1.5"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "away",
+          "label": "Prochain but : Arsenal",
+          "short": "Ars. p.but",
+          "confidence": "Élevée",
+          "reason": "Les indicateurs disponibles penchent pour Arsenal (possession 47–53, tirs cadrés 3–5, tirs 11–13, attaques dangereuses 23–45, corners 3–1).",
+          "side": "away",
+          "line": null,
+          "matchId": "19722081",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "league": "Premier League",
+          "minute": 65,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722081:sig:NEXT_GOAL:away"
         },
         {
           "market": "SECOND_OU",
           "pick": "O0.5",
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 3 tirs cadrés.",
+          "confidence": "Élevée",
+          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 65e, 8 tirs cadrés.",
           "side": null,
           "line": 0.5,
-          "matchId": "19732516",
-          "home": "FC Barcelona",
-          "away": "Atlético de Madrid",
-          "league": "La Liga",
-          "minute": 45,
-          "status": "HT",
+          "matchId": "19722081",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "league": "Premier League",
+          "minute": 65,
+          "status": "LIVE",
           "score": {
-            "home": 1,
-            "away": 0
+            "home": 0,
+            "away": 1
           },
           "htScore": {
-            "home": 1,
-            "away": 0
+            "home": 0,
+            "away": 1
           },
-          "key": "19732516:sig:SECOND_OU:O0.5"
-        }
-      ],
-      "picks": [
-        {
-          "source": "ticket",
-          "bundleId": "us-a",
-          "bundleTitle": "Ultra-safe A — Europe + Mexique (6 matchs)",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.08,
-          "status": "pending"
+          "key": "19722081:sig:SECOND_OU:O0.5"
         }
       ]
     },
@@ -4111,8 +1212,8 @@
       "league": "Premier League",
       "venue": "St. James' Park",
       "status": "LIVE",
-      "stateLabel": "57ʹ",
-      "minute": 57,
+      "stateLabel": "66ʹ",
+      "minute": 66,
       "score": {
         "home": 1,
         "away": 0
@@ -4123,35 +1224,35 @@
       },
       "stats": {
         "corners": {
-          "away": 0,
+          "away": 1,
           "home": 3
         },
         "shotsOffTarget": {
-          "away": 4,
+          "away": 6,
           "home": 3
         },
         "shotsTotal": {
-          "away": 6,
+          "away": 11,
           "home": 8
         },
         "attacks": {
-          "away": 83,
-          "home": 75
+          "away": 93,
+          "home": 77
         },
         "dangerousAttacks": {
-          "away": 19,
-          "home": 21
+          "away": 27,
+          "home": 23
         },
         "possession": {
-          "away": 58,
-          "home": 42
+          "away": 60,
+          "home": 40
         },
         "shotsInsideBox": {
-          "away": 4,
+          "away": 7,
           "home": 7
         },
         "shotsOutsideBox": {
-          "away": 2,
+          "away": 4,
           "home": 1
         },
         "offsides": {
@@ -4172,10 +1273,10 @@
         },
         "saves": {
           "away": 2,
-          "home": 1
+          "home": 2
         },
         "shotsBlocked": {
-          "away": 1,
+          "away": 3,
           "home": 1
         },
         "assists": {
@@ -4183,11 +1284,11 @@
           "home": 1
         },
         "yellowCards": {
-          "away": 1,
+          "away": 2,
           "home": 3
         },
         "shotsOnTarget": {
-          "away": 1,
+          "away": 2,
           "home": 4
         }
       },
@@ -4275,6 +1376,76 @@
           "result": null,
           "info": "Foul",
           "addition": "4th Yellowcard"
+        },
+        {
+          "id": 158862142,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Matheus Cunha",
+          "relatedPlayer": "Amad Diallo",
+          "minute": 61,
+          "extraMinute": null,
+          "minuteLabel": "61",
+          "result": null,
+          "info": null,
+          "addition": "2nd Substitution"
+        },
+        {
+          "id": 158862167,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Bruno Fernandes",
+          "relatedPlayer": null,
+          "minute": 63,
+          "extraMinute": null,
+          "minuteLabel": "63",
+          "result": null,
+          "info": "Argument",
+          "addition": "5th Yellowcard"
+        },
+        {
+          "id": 158862208,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Nico González",
+          "relatedPlayer": "Jacob Ramsey",
+          "minute": 65,
+          "extraMinute": null,
+          "minuteLabel": "65",
+          "result": null,
+          "info": null,
+          "addition": "3rd Substitution"
+        },
+        {
+          "id": 158862216,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Jacob Murphy",
+          "relatedPlayer": "Joe Willock",
+          "minute": 66,
+          "extraMinute": null,
+          "minuteLabel": "66",
+          "result": null,
+          "info": null,
+          "addition": "4th Substitution"
+        },
+        {
+          "id": 158862217,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Yoane Wissa",
+          "relatedPlayer": "William Osula",
+          "minute": 66,
+          "extraMinute": null,
+          "minuteLabel": "66",
+          "result": null,
+          "info": null,
+          "addition": "5th Substitution"
         }
       ],
       "suggestions": [
@@ -4301,24 +1472,24 @@
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Newcastle United",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 42–58, tirs cadrés 4–1, tirs 8–6, attaques dangereuses 21–19, corners 3–0). Aucun chiffre n'a été inventé."
+          "label": "Prochain but le plus probable : Manchester United",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 40–60, tirs cadrés 4–2, tirs 8–11, attaques dangereuses 23–27, corners 3–1). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Manchester United (mené) marque encore",
           "pick": "away",
           "confidence": "Moyenne",
-          "reason": "Manchester United est mené 1–0 à la 57e minute (33 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Manchester United est mené 1–0 à la 66e minute et les statistiques disponibles lui sont favorables (possession 40–60, tirs cadrés 4–2, tirs 8–11, attaques dangereuses 23–27, corners 3–1)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Manchester United revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Manchester United est mené 1–0 à la 57e minute (33 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Écart d'un but uniquement. Manchester United est mené 1–0 à la 66e minute et les statistiques disponibles lui sont favorables (possession 40–60, tirs cadrés 4–2, tirs 8–11, attaques dangereuses 23–27, corners 3–1)."
         },
         {
           "market": "OU",
@@ -4332,14 +1503,14 @@
           "label": "Moins de 2,5 buts",
           "pick": "U2.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 57 minutes, projection d'environ 1,6 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 66 minutes, projection d'environ 1,4 buts à 90 minutes."
         },
         {
           "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Manchester United n'a pas encore marqué à la 57e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "label": "Les deux équipes marquent : de moins en moins probable",
+          "pick": "no",
+          "confidence": "Faible",
+          "reason": "Manchester United n'a pas encore marqué à la 66e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
@@ -4349,102 +1520,105 @@
           "reason": "Déjà 1 but(s) pour Newcastle United."
         },
         {
+          "market": "TEAM_OU",
+          "label": "Newcastle United : moins de 2,5 buts",
+          "pick": "home:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Newcastle United a 1 but(s) à la 66e, projection d'environ 1,4."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Manchester United : moins de 1,5 buts",
+          "pick": "away:U1.5",
+          "confidence": "Moyenne",
+          "reason": "Manchester United a 0 but(s) à la 66e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Manchester United : moins de 2,5 buts",
+          "pick": "away:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Manchester United a 0 but(s) à la 66e, projection d'environ 0,0."
+        },
+        {
           "market": "CORNERS",
           "label": "Moins de 8,5 corners",
           "pick": "U8.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 3–1 (total 4) à la 66e, projection d'environ 5,5."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 9,5 corners",
           "pick": "U9.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 3–1 (total 4) à la 66e, projection d'environ 5,5."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 10 corners",
           "pick": "U10",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 3–1 (total 4) à la 66e, projection d'environ 5,5."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 10,5 corners",
           "pick": "U10.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 3–1 (total 4) à la 66e, projection d'environ 5,5."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 11,5 corners",
           "pick": "U11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 3–1 (total 4) à la 66e, projection d'environ 5,5."
         },
         {
           "market": "CARDS",
           "label": "Plus de 2,5 cartons (déjà atteint)",
           "pick": "O2.5",
           "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–1 (jaunes/rouges disponibles)."
+          "reason": "Cartons recensés : 3–2 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
           "label": "Plus de 3,5 cartons (déjà atteint)",
           "pick": "O3.5",
           "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–1 (jaunes/rouges disponibles)."
+          "reason": "Cartons recensés : 3–2 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
-          "label": "Plus de 4,5 cartons",
+          "label": "Plus de 4,5 cartons (déjà atteint)",
           "pick": "O4.5",
+          "confidence": "Élevée",
+          "reason": "Cartons recensés : 3–2 (jaunes/rouges disponibles)."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 5,5 cartons",
+          "pick": "O5.5",
           "confidence": "Moyenne",
-          "reason": "4 carton(s) à la 57e, projection d'environ 6,3."
+          "reason": "5 carton(s) à la 66e, projection d'environ 6,8."
         }
       ],
       "signals": [
         {
-          "market": "NEXT_GOAL",
-          "pick": "home",
-          "label": "Prochain but : Newcastle United",
-          "short": "New. p.but",
+          "market": "FT_OU",
+          "pick": "O1.5",
+          "label": "Plus de 1,5 buts",
+          "short": "+1,5",
           "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour Newcastle United (possession 42–58, tirs cadrés 4–1, tirs 8–6, attaques dangereuses 21–19, corners 3–0).",
-          "side": "home",
-          "line": null,
-          "matchId": "19722075",
-          "home": "Newcastle United",
-          "away": "Manchester United",
-          "league": "Premier League",
-          "minute": 57,
-          "status": "LIVE",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "htScore": {
-            "home": 1,
-            "away": 0
-          },
-          "key": "19722075:sig:NEXT_GOAL:home"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 57e, 5 tirs cadrés.",
+          "reason": "But attendu : score 1–0 à la 66e, 6 tirs cadrés, 50 att. dangereuses, 19 tirs.",
           "side": null,
-          "line": 0.5,
+          "line": 1.5,
           "matchId": "19722075",
           "home": "Newcastle United",
           "away": "Manchester United",
           "league": "Premier League",
-          "minute": 57,
+          "minute": 66,
           "status": "LIVE",
           "score": {
             "home": 1,
@@ -4454,22 +1628,22 @@
             "home": 1,
             "away": 0
           },
-          "key": "19722075:sig:SECOND_OU:O0.5"
+          "key": "19722075:sig:FT_OU:O1.5"
         },
         {
           "market": "CARDS",
           "pick": "O5.5",
           "label": "Plus de 5,5 cartons",
           "short": "+5,5 ctn",
-          "confidence": "Moyenne",
-          "reason": "4 carton(s) à la 57e d'après les statistiques, 19 fautes, projection d'environ 6,3.",
+          "confidence": "Élevée",
+          "reason": "5 carton(s) à la 66e d'après les statistiques, 19 fautes, projection d'environ 6,8.",
           "side": null,
           "line": 5.5,
           "matchId": "19722075",
           "home": "Newcastle United",
           "away": "Manchester United",
           "league": "Premier League",
-          "minute": 57,
+          "minute": 66,
           "status": "LIVE",
           "score": {
             "home": 1,
@@ -4480,27 +1654,52 @@
             "away": 0
           },
           "key": "19722075:sig:CARDS:O5.5"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 66e, 6 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19722075",
+          "home": "Newcastle United",
+          "away": "Manchester United",
+          "league": "Premier League",
+          "minute": 66,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "key": "19722075:sig:SECOND_OU:O0.5"
         }
       ]
     },
     {
-      "id": "19722730",
-      "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
-      "sportmonksId": 19722730,
-      "home": "Kilmarnock",
-      "away": "Hibernian",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "Rugby Park",
+      "id": "19722083",
+      "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
+      "sportmonksId": 19722083,
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "kickoffParis": "21:15",
+      "kickoffIso": "2026-12-02T21:15:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "Vitality Stadium",
       "status": "LIVE",
-      "stateLabel": "87ʹ",
-      "minute": 87,
+      "stateLabel": "67ʹ",
+      "minute": 67,
       "score": {
-        "home": 1,
-        "away": 2
+        "home": 0,
+        "away": 0
       },
       "htScore": {
         "home": 0,
@@ -4508,266 +1707,125 @@
       },
       "stats": {
         "corners": {
-          "away": 6,
-          "home": 3
+          "away": 3,
+          "home": 1
         },
         "shotsOffTarget": {
-          "away": 0,
-          "home": 6
+          "away": 5,
+          "home": 5
         },
         "shotsTotal": {
-          "away": 10,
-          "home": 10
+          "away": 11,
+          "home": 9
         },
         "attacks": {
-          "away": 103,
-          "home": 101
+          "away": 113,
+          "home": 64
         },
         "dangerousAttacks": {
-          "away": 54,
-          "home": 51
+          "away": 45,
+          "home": 32
         },
         "possession": {
-          "away": 49,
-          "home": 51
+          "away": 55,
+          "home": 45
         },
         "shotsInsideBox": {
-          "away": 6,
+          "away": 8,
           "home": 6
         },
         "shotsOutsideBox": {
-          "away": 4,
-          "home": 4
-        },
-        "offsides": {
-          "away": 2,
-          "home": 1
-        },
-        "goals": {
-          "away": 2,
-          "home": 0
-        },
-        "goalAttempts": {
-          "away": 3,
-          "home": 4
-        },
-        "fouls": {
-          "away": 8,
-          "home": 11
-        },
-        "saves": {
           "away": 3,
           "home": 3
         },
-        "shotsBlocked": {
-          "away": 6,
+        "offsides": {
+          "away": 1,
           "home": 1
         },
-        "redCards": {
-          "away": 1,
-          "home": 0
+        "goalAttempts": {
+          "away": 6,
+          "home": 4
+        },
+        "fouls": {
+          "away": 14,
+          "home": 10
+        },
+        "saves": {
+          "away": 4,
+          "home": 3
+        },
+        "shotsBlocked": {
+          "away": 3,
+          "home": 1
         },
         "yellowCards": {
-          "away": 1,
+          "away": 2,
           "home": 0
         },
         "shotsOnTarget": {
-          "away": 4,
+          "away": 3,
           "home": 3
         }
       },
       "events": [
         {
-          "id": 158861149,
+          "id": 158861389,
           "type": "yellow",
           "typeId": 19,
           "team": "away",
-          "player": "Miguel Chaiwa",
+          "player": "Luka Vuskovic",
           "relatedPlayer": null,
-          "minute": 43,
+          "minute": 31,
           "extraMinute": null,
-          "minuteLabel": "43",
+          "minuteLabel": "31",
           "result": null,
-          "info": "Delay of game",
+          "info": "Foul",
           "addition": "1st Yellowcard"
         },
         {
-          "id": 158861456,
-          "type": "goal",
-          "typeId": 14,
+          "id": 158861954,
+          "type": "yellow",
+          "typeId": 19,
           "team": "away",
-          "player": "Jamie McGrath",
-          "relatedPlayer": "Martin Boyle",
-          "minute": 48,
-          "extraMinute": null,
-          "minuteLabel": "48",
-          "result": "0-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158861534,
-          "type": "red",
-          "typeId": 20,
-          "team": "away",
-          "player": "Joe Newell",
+          "player": "Maxim De Cuyper",
           "relatedPlayer": null,
-          "minute": 55,
+          "minute": 51,
           "extraMinute": null,
-          "minuteLabel": "55",
+          "minuteLabel": "51",
           "result": null,
-          "info": "Professional foul last man",
-          "addition": "1st Redcard"
+          "info": "Argument",
+          "addition": "2nd Yellowcard"
         },
         {
-          "id": 158861618,
+          "id": 158862138,
           "type": "sub",
           "typeId": 18,
-          "team": "away",
-          "player": "Jacob Devaney",
-          "relatedPlayer": "Martin Boyle",
-          "minute": 61,
+          "team": "home",
+          "player": "Marcus Tavernier",
+          "relatedPlayer": "Junior Kroupi",
+          "minute": 62,
           "extraMinute": null,
-          "minuteLabel": "61",
+          "minuteLabel": "62",
           "result": null,
           "info": null,
           "addition": "1st Substitution"
         },
         {
-          "id": 158861665,
+          "id": 158862161,
           "type": "sub",
           "typeId": 18,
-          "team": "home",
-          "player": "Michael Schjönning-Larsen",
-          "relatedPlayer": "Jamie Brandon",
-          "minute": 64,
+          "team": "away",
+          "player": "Georginio Rutter",
+          "relatedPlayer": "Charalampos Kostoulas",
+          "minute": 63,
           "extraMinute": null,
-          "minuteLabel": "64",
+          "minuteLabel": "63",
           "result": null,
           "info": null,
           "addition": "2nd Substitution"
-        },
-        {
-          "id": 158861803,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Rory McKenzie",
-          "relatedPlayer": "Tom Lowery",
-          "minute": 72,
-          "extraMinute": null,
-          "minuteLabel": "72",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158861811,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Nicky Cadden",
-          "relatedPlayer": "Jamie McGrath",
-          "minute": 73,
-          "extraMinute": null,
-          "minuteLabel": "73",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158861837,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Owen Elding",
-          "relatedPlayer": "Callum Wright",
-          "minute": 74,
-          "extraMinute": null,
-          "minuteLabel": "74",
-          "result": "0-2",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158861923,
-          "type": "var",
-          "typeId": 10,
-          "team": "home",
-          "player": "Tyreece John-Jules",
-          "relatedPlayer": null,
-          "minute": 75,
-          "extraMinute": null,
-          "minuteLabel": "75",
-          "result": null,
-          "info": null,
-          "addition": "Penalty disallowed"
-        },
-        {
-          "id": 158861922,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Jonathan Meier",
-          "relatedPlayer": "Robbie Deas",
-          "minute": 79,
-          "extraMinute": null,
-          "minuteLabel": "79",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158861966,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Thibault Klidjé",
-          "relatedPlayer": "Owen Elding",
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158861982,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Grant Hanley",
-          "relatedPlayer": "Miguel Chaiwa",
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158861983,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Alex Williams",
-          "relatedPlayer": "Callum Wright",
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
         }
       ],
       "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Jamie McGrath (Hibernian)",
-          "pick": "Jamie McGrath",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 48e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
@@ -4777,143 +1835,217 @@
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 3",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
           "pick": null,
           "confidence": "Élevée",
           "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Hibernian",
+          "label": "Prochain but le plus probable : Brighton & Hove Albion",
           "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 51–49, tirs cadrés 3–4, attaques dangereuses 51–54, corners 3–6). Kilmarnock est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Kilmarnock (mené) marque encore",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Kilmarnock est mené 1–2 à la 87e minute (3 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Kilmarnock revient)",
-          "pick": "X",
-          "confidence": "Faible",
-          "reason": "Écart d'un but uniquement. Kilmarnock est mené 1–2 à la 87e minute (3 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 45–55, tirs 9–11, attaques dangereuses 32–45, corners 1–3). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
+          "label": "Moins de 1,5 buts",
+          "pick": "U1.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 1–2 (3 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–2 (3 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–2 (3 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 4,5 buts",
-          "pick": "U4.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 3 but(s) en 87 minutes, projection d'environ 3,1 buts à 90 minutes."
+          "reason": "Rythme observé : 0 but(s) en 67 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 1–2."
+          "label": "Les deux équipes marquent : de moins en moins probable",
+          "pick": "no",
+          "confidence": "Faible",
+          "reason": "AFC Bournemouth et Brighton & Hove Albion n'a pas encore marqué à la 67e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 2e mi-temps",
-          "pick": "2H",
+          "market": "TEAM_OU",
+          "label": "AFC Bournemouth : moins de 1,5 buts",
+          "pick": "home:U1.5",
           "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, 3 déjà en 2e, projection d'environ 3,2 en 2e période."
+          "reason": "AFC Bournemouth a 0 but(s) à la 67e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
-          "label": "Kilmarnock : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Kilmarnock."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Kilmarnock : moins de 2,5 buts",
+          "label": "AFC Bournemouth : moins de 2,5 buts",
           "pick": "home:U2.5",
           "confidence": "Moyenne",
-          "reason": "Kilmarnock a 1 but(s) à la 87e, projection d'environ 1,0."
+          "reason": "AFC Bournemouth a 0 but(s) à la 67e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
-          "label": "Hibernian : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) pour Hibernian."
+          "label": "Brighton & Hove Albion : moins de 1,5 buts",
+          "pick": "away:U1.5",
+          "confidence": "Moyenne",
+          "reason": "Brighton & Hove Albion a 0 but(s) à la 67e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
-          "label": "Hibernian : plus de 1,5 buts (déjà atteint)",
-          "pick": "away:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) pour Hibernian."
+          "label": "Brighton & Hove Albion : moins de 2,5 buts",
+          "pick": "away:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Brighton & Hove Albion a 0 but(s) à la 67e, projection d'environ 0,0."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 3–6 (total 9)."
+          "label": "Moins de 8,5 corners",
+          "pick": "U8.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–3 (total 4) à la 67e, projection d'environ 5,4."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 9,5 corners",
+          "pick": "U9.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–3 (total 4) à la 67e, projection d'environ 5,4."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 10 corners",
+          "pick": "U10",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–3 (total 4) à la 67e, projection d'environ 5,4."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 10,5 corners",
+          "pick": "U10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–3 (total 4) à la 67e, projection d'environ 5,4."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 11,5 corners",
           "pick": "U11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–6 (total 9) à la 87e, projection d'environ 9,3."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 3,5 cartons",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 87e, projection d'environ 2,1."
+          "reason": "Corners actuels 1–3 (total 4) à la 67e, projection d'environ 5,4."
         },
         {
           "market": "CARDS",
           "label": "Moins de 4,5 cartons",
           "pick": "U4.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 87e, projection d'environ 2,1."
+          "reason": "2 carton(s) à la 67e, projection d'environ 2,7."
         },
         {
           "market": "CARDS",
           "label": "Moins de 5,5 cartons",
           "pick": "U5.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 87e, projection d'environ 2,1."
+          "reason": "2 carton(s) à la 67e, projection d'environ 2,7."
         },
         {
           "market": "CARDS",
           "label": "Moins de 6,5 cartons",
           "pick": "U6.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 87e, projection d'environ 2,1."
+          "reason": "2 carton(s) à la 67e, projection d'environ 2,7."
+        }
+      ],
+      "signals": [
+        {
+          "market": "FT_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 buts",
+          "short": "+0,5",
+          "confidence": "Élevée",
+          "reason": "But attendu : score 0–0 à la 67e, 6 tirs cadrés, 77 att. dangereuses, 20 tirs.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19722083",
+          "home": "AFC Bournemouth",
+          "away": "Brighton & Hove Albion",
+          "league": "Premier League",
+          "minute": 67,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722083:sig:FT_OU:O0.5"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "away",
+          "label": "Prochain but : Brighton & Hove Albion",
+          "short": "Bri. p.but",
+          "confidence": "Élevée",
+          "reason": "Les indicateurs disponibles penchent pour Brighton & Hove Albion (possession 45–55, tirs 9–11, attaques dangereuses 32–45, corners 1–3).",
+          "side": "away",
+          "line": null,
+          "matchId": "19722083",
+          "home": "AFC Bournemouth",
+          "away": "Brighton & Hove Albion",
+          "league": "Premier League",
+          "minute": 67,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722083:sig:NEXT_GOAL:away"
+        },
+        {
+          "market": "TEAM_SCORE",
+          "pick": "away",
+          "label": "Brighton & Hove Albion va marquer",
+          "short": "Brigh. but",
+          "confidence": "Moyenne",
+          "reason": "Brighton & Hove Albion pousse malgré le score 0–0 à la 67e (possession 45–55, tirs 9–11, attaques dangereuses 32–45, corners 1–3).",
+          "side": "away",
+          "line": null,
+          "matchId": "19722083",
+          "home": "AFC Bournemouth",
+          "away": "Brighton & Hove Albion",
+          "league": "Premier League",
+          "minute": 67,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722083:sig:TEAM_SCORE:away"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e à la 67e, 6 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19722083",
+          "home": "AFC Bournemouth",
+          "away": "Brighton & Hove Albion",
+          "league": "Premier League",
+          "minute": 67,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722083:sig:SECOND_OU:O0.5"
         }
       ],
       "picks": [
@@ -4921,19 +2053,19 @@
           "source": "topTip",
           "bundleId": null,
           "bundleTitle": "Top Tip IA du jour",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.17,
-          "status": "won"
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.45,
+          "status": "pending"
         },
         {
           "source": "ticket",
           "bundleId": "gc",
           "bundleTitle": "Grosse cote — RISQUÉ (petite mise)",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.17,
-          "status": "won"
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.45,
+          "status": "pending"
         }
       ]
     }
@@ -4941,12 +2073,145 @@
   "upcoming": [],
   "signals": [
     {
+      "key": "19732516:sig:NEXT_GOAL:home",
+      "matchId": "19732516",
+      "home": "FC Barcelona",
+      "away": "Atlético de Madrid",
+      "league": "La Liga",
+      "minute": 47,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : FC Barcelona",
+      "short": "Bar. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour FC Barcelona (possession 56–44, tirs cadrés 2–1, attaques dangereuses 35–23, corners 4–5)."
+    },
+    {
+      "key": "19732516:sig:CORNERS:O12.5",
+      "matchId": "19732516",
+      "home": "FC Barcelona",
+      "away": "Atlético de Madrid",
+      "league": "La Liga",
+      "minute": 47,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "market": "CORNERS",
+      "pick": "O12.5",
+      "label": "Plus de 12,5 corners",
+      "short": "+12,5 cor",
+      "confidence": "Élevée",
+      "reason": "Corners 4–5 (total 9) à la 47e, projection d'environ 17,2."
+    },
+    {
+      "key": "19732516:sig:SECOND_OU:O0.5",
+      "matchId": "19732516",
+      "home": "FC Barcelona",
+      "away": "Atlético de Madrid",
+      "league": "La Liga",
+      "minute": 47,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Moyenne",
+      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 47e, 3 tirs cadrés."
+    },
+    {
+      "key": "19722082:sig:CORNERS:O12.5",
+      "matchId": "19722082",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "Premier League",
+      "minute": 63,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "CORNERS",
+      "pick": "O12.5",
+      "label": "Plus de 12,5 corners",
+      "short": "+12,5 cor",
+      "confidence": "Élevée",
+      "reason": "Corners 6–5 (total 11) à la 63e, projection d'environ 15,7."
+    },
+    {
+      "key": "19722082:sig:TEAM_SCORE:home",
+      "matchId": "19722082",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "Premier League",
+      "minute": 63,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "TEAM_SCORE",
+      "pick": "home",
+      "label": "Aston Villa va marquer",
+      "short": "Aston. but",
+      "confidence": "Moyenne",
+      "reason": "score 1–1 à la 63e, possession 58–42, tirs 8–12, attaques dangereuses 41–34, corners 6–5."
+    },
+    {
+      "key": "19722082:sig:NEXT_GOAL:home",
+      "matchId": "19722082",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "Premier League",
+      "minute": 63,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Aston Villa",
+      "short": "Ast. p.but",
+      "confidence": "Moyenne",
+      "reason": "Prochain but le plus probable pour Aston Villa (possession 58–42, tirs 8–12, attaques dangereuses 41–34, corners 6–5)."
+    },
+    {
+      "key": "19722082:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19722082",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "Premier League",
+      "minute": 63,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (Aston Villa)",
+      "short": "DC 1X",
+      "confidence": "Moyenne",
+      "reason": "score 1–1 à la 63e, possession 58–42, tirs 8–12, attaques dangereuses 41–34, corners 6–5."
+    },
+    {
       "key": "19722081:sig:FT_OU:O1.5",
       "matchId": "19722081",
       "home": "Brentford",
       "away": "Arsenal",
       "league": "Premier League",
-      "minute": 56,
+      "minute": 65,
       "status": "LIVE",
       "score": {
         "home": 0,
@@ -4957,7 +2222,7 @@
       "label": "Plus de 1,5 buts",
       "short": "+1,5",
       "confidence": "Élevée",
-      "reason": "But attendu : score 0–1 à la 56e, 7 tirs cadrés, 63 att. dangereuses, 21 tirs."
+      "reason": "But attendu : score 0–1 à la 65e, 8 tirs cadrés, 68 att. dangereuses, 24 tirs."
     },
     {
       "key": "19722081:sig:NEXT_GOAL:away",
@@ -4965,7 +2230,7 @@
       "home": "Brentford",
       "away": "Arsenal",
       "league": "Premier League",
-      "minute": 56,
+      "minute": 65,
       "status": "LIVE",
       "score": {
         "home": 0,
@@ -4976,7 +2241,7 @@
       "label": "Prochain but : Arsenal",
       "short": "Ars. p.but",
       "confidence": "Élevée",
-      "reason": "Les indicateurs disponibles penchent pour Arsenal (possession 45–55, tirs cadrés 3–4, tirs 9–12, attaques dangereuses 20–43, corners 2–1)."
+      "reason": "Les indicateurs disponibles penchent pour Arsenal (possession 47–53, tirs cadrés 3–5, tirs 11–13, attaques dangereuses 23–45, corners 3–1)."
     },
     {
       "key": "19722081:sig:SECOND_OU:O0.5",
@@ -4984,7 +2249,7 @@
       "home": "Brentford",
       "away": "Arsenal",
       "league": "Premier League",
-      "minute": 56,
+      "minute": 65,
       "status": "LIVE",
       "score": {
         "home": 0,
@@ -4994,160 +2259,27 @@
       "pick": "O0.5",
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 56e, 7 tirs cadrés."
-    },
-    {
-      "key": "19722078:sig:SECOND_OU:U1.5",
-      "matchId": "19722078",
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "league": "Premier League",
-      "minute": 92,
-      "status": "LIVE",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "market": "SECOND_OU",
-      "pick": "U1.5",
-      "label": "Moins de 1,5 buts en 2e MT",
-      "short": "-1,5 2MT",
       "confidence": "Élevée",
-      "reason": "0 but(s) en 2e mi-temps à la 92e, rythme offensif limité."
+      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 65e, 8 tirs cadrés."
     },
     {
-      "key": "19722082:sig:CORNERS:O12.5",
-      "matchId": "19722082",
-      "home": "Aston Villa",
-      "away": "Everton",
-      "league": "Premier League",
-      "minute": 54,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "CORNERS",
-      "pick": "O12.5",
-      "label": "Plus de 12,5 corners",
-      "short": "+12,5 cor",
-      "confidence": "Élevée",
-      "reason": "Corners 4–5 (total 9) à la 54e, projection d'environ 15,0."
-    },
-    {
-      "key": "19722082:sig:SECOND_OU:O0.5",
-      "matchId": "19722082",
-      "home": "Aston Villa",
-      "away": "Everton",
-      "league": "Premier League",
-      "minute": 54,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 54e, 3 tirs cadrés."
-    },
-    {
-      "key": "19722083:sig:SECOND_OU:O0.5",
-      "matchId": "19722083",
-      "home": "AFC Bournemouth",
-      "away": "Brighton & Hove Albion",
-      "league": "Premier League",
-      "minute": 58,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e à la 58e, 5 tirs cadrés."
-    },
-    {
-      "key": "19732516:sig:CORNERS:O12.5",
-      "matchId": "19732516",
-      "home": "FC Barcelona",
-      "away": "Atlético de Madrid",
-      "league": "La Liga",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "market": "CORNERS",
-      "pick": "O12.5",
-      "label": "Plus de 12,5 corners",
-      "short": "+12,5 cor",
-      "confidence": "Élevée",
-      "reason": "Corners 4–5 (total 9) à la 45e, projection d'environ 18,0."
-    },
-    {
-      "key": "19732516:sig:SECOND_OU:O0.5",
-      "matchId": "19732516",
-      "home": "FC Barcelona",
-      "away": "Atlético de Madrid",
-      "league": "La Liga",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 3 tirs cadrés."
-    },
-    {
-      "key": "19722075:sig:NEXT_GOAL:home",
+      "key": "19722075:sig:FT_OU:O1.5",
       "matchId": "19722075",
       "home": "Newcastle United",
       "away": "Manchester United",
       "league": "Premier League",
-      "minute": 57,
+      "minute": 66,
       "status": "LIVE",
       "score": {
         "home": 1,
         "away": 0
       },
-      "market": "NEXT_GOAL",
-      "pick": "home",
-      "label": "Prochain but : Newcastle United",
-      "short": "New. p.but",
+      "market": "FT_OU",
+      "pick": "O1.5",
+      "label": "Plus de 1,5 buts",
+      "short": "+1,5",
       "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour Newcastle United (possession 42–58, tirs cadrés 4–1, tirs 8–6, attaques dangereuses 21–19, corners 3–0)."
-    },
-    {
-      "key": "19722075:sig:SECOND_OU:O0.5",
-      "matchId": "19722075",
-      "home": "Newcastle United",
-      "away": "Manchester United",
-      "league": "Premier League",
-      "minute": 57,
-      "status": "LIVE",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
-      "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 57e, 5 tirs cadrés."
+      "reason": "But attendu : score 1–0 à la 66e, 6 tirs cadrés, 50 att. dangereuses, 19 tirs."
     },
     {
       "key": "19722075:sig:CARDS:O5.5",
@@ -5155,7 +2287,7 @@
       "home": "Newcastle United",
       "away": "Manchester United",
       "league": "Premier League",
-      "minute": 57,
+      "minute": 66,
       "status": "LIVE",
       "score": {
         "home": 1,
@@ -5165,8 +2297,103 @@
       "pick": "O5.5",
       "label": "Plus de 5,5 cartons",
       "short": "+5,5 ctn",
+      "confidence": "Élevée",
+      "reason": "5 carton(s) à la 66e d'après les statistiques, 19 fautes, projection d'environ 6,8."
+    },
+    {
+      "key": "19722075:sig:SECOND_OU:O0.5",
+      "matchId": "19722075",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "league": "Premier League",
+      "minute": 66,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "4 carton(s) à la 57e d'après les statistiques, 19 fautes, projection d'environ 6,3."
+      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e à la 66e, 6 tirs cadrés."
+    },
+    {
+      "key": "19722083:sig:FT_OU:O0.5",
+      "matchId": "19722083",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "league": "Premier League",
+      "minute": 67,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "FT_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 buts",
+      "short": "+0,5",
+      "confidence": "Élevée",
+      "reason": "But attendu : score 0–0 à la 67e, 6 tirs cadrés, 77 att. dangereuses, 20 tirs."
+    },
+    {
+      "key": "19722083:sig:NEXT_GOAL:away",
+      "matchId": "19722083",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "league": "Premier League",
+      "minute": 67,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "away",
+      "label": "Prochain but : Brighton & Hove Albion",
+      "short": "Bri. p.but",
+      "confidence": "Élevée",
+      "reason": "Les indicateurs disponibles penchent pour Brighton & Hove Albion (possession 45–55, tirs 9–11, attaques dangereuses 32–45, corners 1–3)."
+    },
+    {
+      "key": "19722083:sig:TEAM_SCORE:away",
+      "matchId": "19722083",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "league": "Premier League",
+      "minute": 67,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "TEAM_SCORE",
+      "pick": "away",
+      "label": "Brighton & Hove Albion va marquer",
+      "short": "Brigh. but",
+      "confidence": "Moyenne",
+      "reason": "Brighton & Hove Albion pousse malgré le score 0–0 à la 67e (possession 45–55, tirs 9–11, attaques dangereuses 32–45, corners 1–3)."
+    },
+    {
+      "key": "19722083:sig:SECOND_OU:O0.5",
+      "matchId": "19722083",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "league": "Premier League",
+      "minute": 67,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Moyenne",
+      "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e à la 67e, 6 tirs cadrés."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
@@ -5214,8 +2441,8 @@
             "home": 1,
             "away": 2
           },
-          "minute": 87,
-          "matchStatus": "LIVE",
+          "minute": 94,
+          "matchStatus": "FT",
           "covered": true
         },
         {
@@ -5224,14 +2451,11 @@
           "pick": "Double chance 1X",
           "market": "1X",
           "odds": 1.21,
-          "status": "won",
-          "score": {
-            "home": 2,
-            "away": 0
-          },
-          "minute": 93,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
@@ -5268,7 +2492,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 58,
+          "minute": 67,
           "matchStatus": "LIVE",
           "covered": true
         }
@@ -5288,13 +2512,13 @@
           "pick": "Double chance 1X",
           "market": "1X",
           "odds": 1.07,
-          "status": "pending",
+          "status": "won",
           "score": {
             "home": 3,
             "away": 0
           },
-          "minute": 85,
-          "matchStatus": "LIVE",
+          "minute": 93,
+          "matchStatus": "FT",
           "covered": true
         },
         {
@@ -5332,8 +2556,8 @@
             "home": 1,
             "away": 0
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 47,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -5502,7 +2726,7 @@
       "id": "gc",
       "title": "Grosse cote — RISQUÉ (petite mise)",
       "totalOdds": 22.43,
-      "status": "pending",
+      "status": "lost",
       "legs": [
         {
           "matchId": "falkirk-fc-motherwell-fc-2026-12-02",
@@ -5510,13 +2734,13 @@
           "pick": "Victoire domicile (1)",
           "market": "1",
           "odds": 2.35,
-          "status": "pending",
+          "status": "lost",
           "score": {
             "home": 1,
             "away": 1
           },
-          "minute": 89,
-          "matchStatus": "LIVE",
+          "minute": 94,
+          "matchStatus": "FT",
           "covered": true
         },
         {
@@ -5554,7 +2778,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 58,
+          "minute": 67,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -5605,8 +2829,8 @@
             "home": 1,
             "away": 2
           },
-          "minute": 87,
-          "matchStatus": "LIVE",
+          "minute": 94,
+          "matchStatus": "FT",
           "covered": true
         }
       ]
