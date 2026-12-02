@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:50:42+01:00",
+  "generatedAt": "2026-12-02T21:14:44+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-02",
   "source": "SportMonks",
@@ -54,8 +54,8 @@
       "league": "Premiership",
       "venue": "Rugby Park",
       "status": "LIVE",
-      "stateLabel": "5ʹ",
-      "minute": 5,
+      "stateLabel": "29ʹ",
+      "minute": 29,
       "score": {
         "home": 0,
         "away": 0
@@ -65,1023 +65,21 @@
         "away": 0
       },
       "stats": {
-        "attacks": {
+        "corners": {
+          "away": 4,
+          "home": 0
+        },
+        "shotsTotal": {
           "away": 3,
+          "home": 1
+        },
+        "attacks": {
+          "away": 45,
+          "home": 36
+        },
+        "dangerousAttacks": {
+          "away": 29,
           "home": 7
-        },
-        "dangerousAttacks": {
-          "away": 3,
-          "home": 1
-        },
-        "possession": {
-          "away": 48,
-          "home": 52
-        }
-      },
-      "suggestions": [
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Kilmarnock",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 52–48, attaques dangereuses 1–3). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Kilmarnock et Hibernian n'a pas encore marqué à la 5e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 5e minute (40 min. réglementaires avant la pause)."
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.17,
-          "status": "pending"
-        },
-        {
-          "source": "ticket",
-          "bundleId": "gc",
-          "bundleTitle": "Grosse cote — RISQUÉ (petite mise)",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.17,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19722729",
-      "matchId": "glasgow-rangers-dundee-united-2026-12-02",
-      "sportmonksId": 19722729,
-      "home": "Rangers",
-      "away": "Dundee United",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "Ibrox Stadium",
-      "status": "LIVE",
-      "stateLabel": "2ʹ",
-      "minute": 2,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "attacks": {
-          "away": 2,
-          "home": 4
-        },
-        "possession": {
-          "away": 100,
-          "home": 0
-        }
-      },
-      "suggestions": [
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Dundee United",
-          "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 0–100). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Rangers et Dundee United n'a pas encore marqué à la 2e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 2e minute (43 min. réglementaires avant la pause)."
-        }
-      ],
-      "picks": [
-        {
-          "source": "ticket",
-          "bundleId": "us-a",
-          "bundleTitle": "Ultra-safe A — Europe + Mexique (6 matchs)",
-          "label": "Double chance 1X",
-          "market": "1X",
-          "odds": 1.07,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19722732",
-      "matchId": "falkirk-fc-motherwell-fc-2026-12-02",
-      "sportmonksId": 19722732,
-      "home": "Falkirk",
-      "away": "Motherwell",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "Falkirk Community Stadium",
-      "status": "LIVE",
-      "stateLabel": "6ʹ",
-      "minute": 6,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 1,
-          "home": 0
-        },
-        "shotsTotal": {
-          "away": 1,
-          "home": 0
-        },
-        "attacks": {
-          "away": 18,
-          "home": 2
-        },
-        "dangerousAttacks": {
-          "away": 2,
-          "home": 0
-        },
-        "possession": {
-          "away": 83,
-          "home": 17
-        },
-        "shotsInsideBox": {
-          "away": 1,
-          "home": 0
-        },
-        "fouls": {
-          "away": 0,
-          "home": 2
-        },
-        "saves": {
-          "away": 0,
-          "home": 1
-        },
-        "shotsBlocked": {
-          "away": 1,
-          "home": 0
-        }
-      },
-      "suggestions": [
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Motherwell",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 17–83, tirs 0–1, attaques dangereuses 0–2, corners 0–1). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Falkirk et Motherwell n'a pas encore marqué à la 6e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 6e minute (39 min. réglementaires avant la pause)."
-        }
-      ],
-      "picks": [
-        {
-          "source": "ticket",
-          "bundleId": "gc",
-          "bundleTitle": "Grosse cote — RISQUÉ (petite mise)",
-          "label": "Victoire domicile (1)",
-          "market": "1",
-          "odds": 2.35,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19732514",
-      "matchId": "real-sociedad-san-sebastian-real-madrid-2026-12-02",
-      "sportmonksId": 19732514,
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "kickoffParis": "19:00",
-      "kickoffIso": "2026-12-02T19:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "La Liga",
-      "venue": "Anoeta Stadium",
-      "status": "LIVE",
-      "stateLabel": "91ʹ",
-      "minute": 91,
-      "score": {
-        "home": 0,
-        "away": 4
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 12,
-          "home": 4
-        },
-        "shotsOffTarget": {
-          "away": 5,
-          "home": 1
-        },
-        "shotsTotal": {
-          "away": 16,
-          "home": 8
-        },
-        "attacks": {
-          "away": 108,
-          "home": 82
-        },
-        "dangerousAttacks": {
-          "away": 70,
-          "home": 25
-        },
-        "possession": {
-          "away": 55,
-          "home": 45
-        },
-        "shotsInsideBox": {
-          "away": 11,
-          "home": 3
-        },
-        "shotsOutsideBox": {
-          "away": 5,
-          "home": 5
-        },
-        "offsides": {
-          "away": 4,
-          "home": 2
-        },
-        "goals": {
-          "away": 4,
-          "home": 0
-        },
-        "goalAttempts": {
-          "away": 15,
-          "home": 3
-        },
-        "fouls": {
-          "away": 8,
-          "home": 10
-        },
-        "saves": {
-          "away": 3,
-          "home": 4
-        },
-        "shotsBlocked": {
-          "away": 2,
-          "home": 4
-        },
-        "assists": {
-          "away": 3,
-          "home": 0
-        },
-        "yellowCards": {
-          "away": 0,
-          "home": 3
-        },
-        "shotsOnTarget": {
-          "away": 9,
-          "home": 3
-        }
-      },
-      "events": [
-        {
-          "id": 158859593,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Héctor Fort",
-          "relatedPlayer": null,
-          "minute": 36,
-          "extraMinute": null,
-          "minuteLabel": "36",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158860143,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Eduardo Camavinga",
-          "relatedPlayer": "Yan Diomande",
-          "minute": 51,
-          "extraMinute": null,
-          "minuteLabel": "51",
-          "result": "0-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158860204,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Gonçalo Guedes",
-          "relatedPlayer": "Pablo Marín",
-          "minute": 59,
-          "extraMinute": null,
-          "minuteLabel": "59",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158860213,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Igor Zubeldia",
-          "relatedPlayer": null,
-          "minute": 59,
-          "extraMinute": null,
-          "minuteLabel": "59",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158860214,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Sergio Gómez",
-          "relatedPlayer": "Aihen Muñoz",
-          "minute": 59,
-          "extraMinute": null,
-          "minuteLabel": "59",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158860215,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Igor Zubeldia",
-          "relatedPlayer": "Héctor Fort",
-          "minute": 59,
-          "extraMinute": null,
-          "minuteLabel": "59",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158860267,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Antonio Rüdiger",
-          "relatedPlayer": "Arda Güler",
-          "minute": 65,
-          "extraMinute": null,
-          "minuteLabel": "65",
-          "result": "0-2",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158860299,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Jon Martín Vicente",
-          "relatedPlayer": null,
-          "minute": 68,
-          "extraMinute": null,
-          "minuteLabel": "68",
-          "result": null,
-          "info": "Foul",
-          "addition": "3rd Yellowcard"
-        },
-        {
-          "id": 158860324,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Arda Güler",
-          "relatedPlayer": null,
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": "0-3",
-          "info": "Right foot shot",
-          "addition": "3rd Goal"
-        },
-        {
-          "id": 158860391,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Vinicius Junior",
-          "relatedPlayer": "Arda Güler",
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": "0-4",
-          "info": "Right foot shot",
-          "addition": "4th Goal"
-        },
-        {
-          "id": 158860423,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Denzel Dumfries",
-          "relatedPlayer": "Yan Diomande",
-          "minute": 80,
-          "extraMinute": null,
-          "minuteLabel": "80",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158860424,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Bernardo Silva",
-          "relatedPlayer": "Arda Güler",
-          "minute": 80,
-          "extraMinute": null,
-          "minuteLabel": "80",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158860425,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Arsen Zakharyan",
-          "relatedPlayer": "Mikel Oyarzabal",
-          "minute": 80,
-          "extraMinute": null,
-          "minuteLabel": "80",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158860429,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Alex Lebarbier",
-          "relatedPlayer": "Beñat Turrientes",
-          "minute": 80,
-          "extraMinute": null,
-          "minuteLabel": "80",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158860448,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Éder Militão",
-          "relatedPlayer": "Dean Huijsen",
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": null,
-          "info": null,
-          "addition": "9th Substitution"
-        },
-        {
-          "id": 158860451,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Álvaro Carreras",
-          "relatedPlayer": "Marc Cucurella",
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
-        },
-        {
-          "id": 158860452,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Carlos Espí",
-          "relatedPlayer": "Kylian Mbappé",
-          "minute": 83,
-          "extraMinute": null,
-          "minuteLabel": "83",
-          "result": null,
-          "info": null,
-          "addition": "10th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Eduardo Camavinga (Real Madrid)",
-          "pick": "Eduardo Camavinga",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 51e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 4",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Real Madrid",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 45–55, tirs cadrés 3–9, tirs 8–16, attaques dangereuses 25–70, corners 4–12). Real Sociedad est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Real Sociedad (mené) marque encore",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Real Sociedad est mené 0–4 à la 91e minute (0 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Victoire de Real Sociedad (retour de 4 buts)",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Écart important (0–4) à la 91e."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–4 (4 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–4 (4 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–4 (4 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 3,5 buts (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–4 (4 buts), ligne 3,5 dépassée."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent : de moins en moins probable",
-          "pick": "no",
-          "confidence": "Faible",
-          "reason": "Real Sociedad n'a pas encore marqué à la 91e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 2e mi-temps",
-          "pick": "2H",
-          "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, 4 déjà en 2e, projection d'environ 4,0 en 2e période."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Real Sociedad : moins de 1,5 buts",
-          "pick": "home:U1.5",
-          "confidence": "Moyenne",
-          "reason": "Real Sociedad a 0 but(s) à la 91e, projection d'environ 0,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Real Sociedad : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Real Sociedad a 0 but(s) à la 91e, projection d'environ 0,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Real Madrid : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 4 but(s) pour Real Madrid."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Real Madrid : plus de 1,5 buts (déjà atteint)",
-          "pick": "away:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 4 but(s) pour Real Madrid."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Real Madrid : plus de 2,5 buts (déjà atteint)",
-          "pick": "away:O2.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 4 but(s) pour Real Madrid."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 4–12 (total 16)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners (déjà atteint)",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 4–12 (total 16)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners (déjà atteint)",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 4–12 (total 16)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners (déjà atteint)",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 4–12 (total 16)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners (déjà atteint)",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 4–12 (total 16)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–0 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 4,5 cartons",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 91e, projection d'environ 3,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 5,5 cartons",
-          "pick": "U5.5",
-          "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 91e, projection d'environ 3,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 91e, projection d'environ 3,0."
-        }
-      ],
-      "picks": [
-        {
-          "source": "ticket",
-          "bundleId": "us-a",
-          "bundleTitle": "Ultra-safe A — Europe + Mexique (6 matchs)",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.07,
-          "status": "won"
-        }
-      ]
-    },
-    {
-      "id": "19722080",
-      "matchId": "chelsea-fc-crystal-palace-2026-12-02",
-      "sportmonksId": 19722080,
-      "home": "Chelsea",
-      "away": "Crystal Palace",
-      "kickoffParis": "20:30",
-      "kickoffIso": "2026-12-02T20:30:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "Stamford Bridge",
-      "status": "LIVE",
-      "stateLabel": "20ʹ",
-      "minute": 20,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "shotsOffTarget": {
-          "away": 2,
-          "home": 1
-        },
-        "shotsTotal": {
-          "away": 2,
-          "home": 1
-        },
-        "attacks": {
-          "away": 17,
-          "home": 37
-        },
-        "dangerousAttacks": {
-          "away": 5,
-          "home": 15
-        },
-        "possession": {
-          "away": 31,
-          "home": 69
-        },
-        "shotsInsideBox": {
-          "away": 1,
-          "home": 0
-        },
-        "shotsOutsideBox": {
-          "away": 1,
-          "home": 1
-        },
-        "fouls": {
-          "away": 3,
-          "home": 0
-        }
-      },
-      "suggestions": [
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Chelsea",
-          "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 69–31, tirs 1–2, attaques dangereuses 15–5). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 20 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Chelsea et Crystal Palace n'a pas encore marqué à la 20e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 20e minute (25 min. réglementaires avant la pause)."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "home",
-          "label": "Chelsea va marquer",
-          "short": "Chels. but",
-          "confidence": "Moyenne",
-          "reason": "Chelsea était favori avant le match, score 0–0 à la 20e, possession 69–31, tirs 1–2, attaques dangereuses 15–5.",
-          "side": "home",
-          "line": null,
-          "matchId": "19722080",
-          "home": "Chelsea",
-          "away": "Crystal Palace",
-          "league": "Premier League",
-          "minute": 20,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19722080:sig:TEAM_SCORE:home"
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Plus de 1,5 buts",
-          "market": "O1.5",
-          "odds": 1.15,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19722076",
-      "matchId": "manchester-city-leeds-united-2026-12-02",
-      "sportmonksId": 19722076,
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "kickoffParis": "20:30",
-      "kickoffIso": "2026-12-02T20:30:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "Etihad Stadium",
-      "status": "LIVE",
-      "stateLabel": "19ʹ",
-      "minute": 19,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 0,
-          "home": 1
-        },
-        "shotsOffTarget": {
-          "away": 0,
-          "home": 1
-        },
-        "shotsTotal": {
-          "away": 0,
-          "home": 1
-        },
-        "attacks": {
-          "away": 18,
-          "home": 40
-        },
-        "dangerousAttacks": {
-          "away": 3,
-          "home": 15
-        },
-        "possession": {
-          "away": 32,
-          "home": 68
-        },
-        "shotsOutsideBox": {
-          "away": 0,
-          "home": 1
-        },
-        "fouls": {
-          "away": 4,
-          "home": 2
-        }
-      },
-      "suggestions": [
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Manchester City",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 68–32, tirs 1–0, attaques dangereuses 15–3, corners 1–0). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 19 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Manchester City et Leeds United n'a pas encore marqué à la 19e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 19e minute (26 min. réglementaires avant la pause)."
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Double chance 1X",
-          "market": "1X",
-          "odds": 1.21,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19722078",
-      "sportmonksId": 19722078,
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "kickoffParis": "20:30",
-      "kickoffIso": "2026-12-02T20:30:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "MKM Stadium",
-      "status": "LIVE",
-      "stateLabel": "20ʹ",
-      "minute": 20,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 2,
-          "home": 0
-        },
-        "shotsOffTarget": {
-          "away": 1,
-          "home": 1
-        },
-        "shotsTotal": {
-          "away": 3,
-          "home": 4
-        },
-        "attacks": {
-          "away": 32,
-          "home": 29
-        },
-        "dangerousAttacks": {
-          "away": 10,
-          "home": 6
         },
         "possession": {
           "away": 60,
@@ -1089,70 +87,127 @@
         },
         "shotsInsideBox": {
           "away": 2,
-          "home": 3
+          "home": 1
         },
         "shotsOutsideBox": {
           "away": 1,
+          "home": 0
+        },
+        "offsides": {
+          "away": 1,
           "home": 1
+        },
+        "fouls": {
+          "away": 2,
+          "home": 4
         },
         "saves": {
-          "away": 2,
-          "home": 2
+          "away": 1,
+          "home": 3
         },
         "shotsBlocked": {
-          "away": 0,
-          "home": 1
+          "away": 2,
+          "home": 0
         },
         "shotsOnTarget": {
-          "away": 2,
-          "home": 2
+          "away": 1,
+          "home": 1
         }
       },
       "suggestions": [
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Nottingham Forest",
+          "label": "Prochain but le plus probable : Hibernian",
           "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 40–60, tirs 4–3, attaques dangereuses 6–10, corners 0–2). Aucun chiffre n'a été inventé."
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 40–60, tirs 1–3, attaques dangereuses 7–29, corners 0–4). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
           "label": "Moins de 3,5 buts",
           "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 20 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "reason": "Rythme observé : 0 but(s) en 29 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Hull City et Nottingham Forest n'a pas encore marqué à la 20e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Kilmarnock et Hibernian n'a pas encore marqué à la 29e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 20e minute (25 min. réglementaires avant la pause)."
+          "confidence": "Moyenne",
+          "reason": "Score actuel 0–0 à la 29e minute (16 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 0,5 buts en 1re mi-temps",
+          "pick": "U0.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 1,5 buts en 1re mi-temps",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 2,5 buts en 1re mi-temps",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 0–4 (total 4) à la 29e, projection d'environ 12,4."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 0–4 (total 4) à la 29e, projection d'environ 12,4."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 0–4 (total 4) à la 29e, projection d'environ 12,4."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 0–4 (total 4) à la 29e, projection d'environ 12,4."
         }
       ],
       "signals": [
         {
           "market": "TEAM_SCORE",
           "pick": "away",
-          "label": "Nottingham Forest va marquer",
-          "short": "Notti. but",
-          "confidence": "Moyenne",
-          "reason": "score 0–0 à la 20e, possession 40–60, tirs 4–3, attaques dangereuses 6–10, corners 0–2.",
+          "label": "Hibernian va marquer",
+          "short": "Hiber. but",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 29e, possession 40–60, tirs 1–3, attaques dangereuses 7–29, corners 0–4.",
           "side": "away",
           "line": null,
-          "matchId": "19722078",
-          "home": "Hull City",
-          "away": "Nottingham Forest",
-          "league": "Premier League",
-          "minute": 20,
+          "matchId": "19722730",
+          "home": "Kilmarnock",
+          "away": "Hibernian",
+          "league": "Premiership",
+          "minute": 29,
           "status": "LIVE",
           "score": {
             "home": 0,
@@ -1162,7 +217,696 @@
             "home": 0,
             "away": 0
           },
-          "key": "19722078:sig:TEAM_SCORE:away"
+          "key": "19722730:sig:TEAM_SCORE:away"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "away",
+          "label": "Prochain but : Hibernian",
+          "short": "Hib. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Hibernian (possession 40–60, tirs 1–3, attaques dangereuses 7–29, corners 0–4).",
+          "side": "away",
+          "line": null,
+          "matchId": "19722730",
+          "home": "Kilmarnock",
+          "away": "Hibernian",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722730:sig:NEXT_GOAL:away"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "X2",
+          "label": "Double chance X2 (Hibernian)",
+          "short": "DC X2",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 29e, possession 40–60, tirs 1–3, attaques dangereuses 7–29, corners 0–4.",
+          "side": "away",
+          "line": null,
+          "matchId": "19722730",
+          "home": "Kilmarnock",
+          "away": "Hibernian",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722730:sig:DOUBLE_CHANCE:X2"
+        },
+        {
+          "market": "HT_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 1re MT",
+          "short": "+0,5 MT",
+          "confidence": "Moyenne",
+          "reason": "1re mi-temps : 0-0 à la 29e, 2 tirs cadrés, 36 att. dangereuses.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19722730",
+          "home": "Kilmarnock",
+          "away": "Hibernian",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722730:sig:HT_OU:O0.5"
+        }
+      ],
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.17,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "gc",
+          "bundleTitle": "Grosse cote — RISQUÉ (petite mise)",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.17,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19722733",
+      "sportmonksId": 19722733,
+      "home": "Dundee",
+      "away": "Celtic",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-02T20:45:00+01:00",
+      "country": "Écosse",
+      "countryCode": "GB",
+      "league": "Premiership",
+      "venue": "Kilmac Stadium at Dens Park",
+      "status": "LIVE",
+      "stateLabel": "29ʹ",
+      "minute": 29,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "htScore": {
+        "home": 1,
+        "away": 1
+      },
+      "stats": {
+        "corners": {
+          "away": 2,
+          "home": 1
+        },
+        "shotsOffTarget": {
+          "away": 5,
+          "home": 0
+        },
+        "shotsTotal": {
+          "away": 7,
+          "home": 2
+        },
+        "attacks": {
+          "away": 45,
+          "home": 15
+        },
+        "dangerousAttacks": {
+          "away": 24,
+          "home": 4
+        },
+        "possession": {
+          "away": 64,
+          "home": 36
+        },
+        "shotsInsideBox": {
+          "away": 3,
+          "home": 1
+        },
+        "shotsOutsideBox": {
+          "away": 2,
+          "home": 2
+        },
+        "goals": {
+          "away": 1,
+          "home": 1
+        },
+        "fouls": {
+          "away": 2,
+          "home": 1
+        },
+        "saves": {
+          "away": 2,
+          "home": 0
+        },
+        "assists": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 2,
+          "home": 2
+        }
+      },
+      "events": [
+        {
+          "id": 158860769,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Owen Bevan",
+          "relatedPlayer": "Charlie Reilly",
+          "minute": 19,
+          "extraMinute": null,
+          "minuteLabel": "19",
+          "result": "1-0",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Owen Bevan (Dundee)",
+          "pick": "Owen Bevan",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 19e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Celtic",
+          "pick": "away",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 36–64, tirs 2–7, attaques dangereuses 4–24, corners 1–2). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–1 (2 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–1 (2 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 4,5 buts",
+          "pick": "O4.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 2 but(s) en 29 minutes, projection d'environ 6,2 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes ont déjà marqué",
+          "pick": "yes",
+          "confidence": "Élevée",
+          "reason": "Score 1–1."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Score actuel 1–1 à la 29e minute (16 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 2,5 buts en 1re mi-temps",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 3,1 buts d'ici la pause, d'après le rythme observé."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Dundee : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Dundee."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Dundee : plus de 1,5 buts",
+          "pick": "home:O1.5",
+          "confidence": "Moyenne",
+          "reason": "Dundee a 1 but(s) à la 29e, projection d'environ 3,1."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Dundee : plus de 2,5 buts",
+          "pick": "home:O2.5",
+          "confidence": "Moyenne",
+          "reason": "Dundee a 1 but(s) à la 29e, projection d'environ 3,1."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Celtic : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Celtic."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Celtic : plus de 1,5 buts",
+          "pick": "away:O1.5",
+          "confidence": "Moyenne",
+          "reason": "Celtic a 1 but(s) à la 29e, projection d'environ 3,1."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Celtic : plus de 2,5 buts",
+          "pick": "away:O2.5",
+          "confidence": "Moyenne",
+          "reason": "Celtic a 1 but(s) à la 29e, projection d'environ 3,1."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "away",
+          "label": "Celtic va marquer",
+          "short": "Celtic but",
+          "confidence": "Élevée",
+          "reason": "score 1–1 à la 29e, possession 36–64, tirs 2–7, attaques dangereuses 4–24, corners 1–2.",
+          "side": "away",
+          "line": null,
+          "matchId": "19722733",
+          "home": "Dundee",
+          "away": "Celtic",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19722733:sig:TEAM_SCORE:away"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "away",
+          "label": "Prochain but : Celtic",
+          "short": "Cel. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Celtic (possession 36–64, tirs 2–7, attaques dangereuses 4–24, corners 1–2).",
+          "side": "away",
+          "line": null,
+          "matchId": "19722733",
+          "home": "Dundee",
+          "away": "Celtic",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19722733:sig:NEXT_GOAL:away"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "X2",
+          "label": "Double chance X2 (Celtic)",
+          "short": "DC X2",
+          "confidence": "Élevée",
+          "reason": "score 1–1 à la 29e, possession 36–64, tirs 2–7, attaques dangereuses 4–24, corners 1–2.",
+          "side": "away",
+          "line": null,
+          "matchId": "19722733",
+          "home": "Dundee",
+          "away": "Celtic",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19722733:sig:DOUBLE_CHANCE:X2"
+        }
+      ]
+    },
+    {
+      "id": "19722728",
+      "sportmonksId": 19722728,
+      "home": "St. Johnstone",
+      "away": "St. Mirren",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-02T20:45:00+01:00",
+      "country": "Écosse",
+      "countryCode": "GB",
+      "league": "Premiership",
+      "venue": "McDiarmid Park",
+      "status": "LIVE",
+      "stateLabel": "29ʹ",
+      "minute": 29,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "htScore": {
+        "home": 0,
+        "away": 1
+      },
+      "stats": {
+        "corners": {
+          "away": 0,
+          "home": 2
+        },
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 2
+        },
+        "shotsTotal": {
+          "away": 4,
+          "home": 5
+        },
+        "attacks": {
+          "away": 17,
+          "home": 51
+        },
+        "dangerousAttacks": {
+          "away": 3,
+          "home": 34
+        },
+        "possession": {
+          "away": 25,
+          "home": 75
+        },
+        "shotsInsideBox": {
+          "away": 3,
+          "home": 3
+        },
+        "shotsOutsideBox": {
+          "away": 1,
+          "home": 2
+        },
+        "offsides": {
+          "away": 1,
+          "home": 0
+        },
+        "goals": {
+          "away": 1,
+          "home": 0
+        },
+        "fouls": {
+          "away": 4,
+          "home": 2
+        },
+        "saves": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsBlocked": {
+          "away": 2,
+          "home": 2
+        },
+        "assists": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsOnTarget": {
+          "away": 1,
+          "home": 1
+        }
+      },
+      "events": [
+        {
+          "id": 158860503,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Eseosa Sule",
+          "relatedPlayer": "Killian Phillips",
+          "minute": 2,
+          "extraMinute": null,
+          "minuteLabel": "2",
+          "result": "0-1",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Eseosa Sule (St. Mirren)",
+          "pick": "Eseosa Sule",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 2e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : St. Johnstone",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "St. Johnstone (mené) marque encore",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "St. Johnstone est mené 0–1 à la 29e minute et les statistiques disponibles lui sont favorables (possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (St. Johnstone revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. St. Johnstone est mené 0–1 à la 29e minute et les statistiques disponibles lui sont favorables (possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de St. Johnstone",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). St. Johnstone est mené 0–1 à la 29e minute et les statistiques disponibles lui sont favorables (possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0)."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 1,5 buts",
+          "pick": "O1.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 1 but(s) en 29 minutes, projection d'environ 3,1 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 4,5 buts",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 1 but(s) en 29 minutes, projection d'environ 3,1 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "St. Johnstone n'a pas encore marqué à la 29e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : St. Mirren",
+          "pick": "2",
+          "confidence": "Moyenne",
+          "reason": "Score actuel 0–1 à la 29e minute (16 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 2,5 buts en 1re mi-temps",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 1,6 buts d'ici la pause."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "St. Mirren : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour St. Mirren."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "St. Mirren : plus de 1,5 buts",
+          "pick": "away:O1.5",
+          "confidence": "Moyenne",
+          "reason": "St. Mirren a 1 but(s) à la 29e, projection d'environ 3,1."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "St. Mirren : plus de 2,5 buts",
+          "pick": "away:O2.5",
+          "confidence": "Moyenne",
+          "reason": "St. Mirren a 1 but(s) à la 29e, projection d'environ 3,1."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "St. Johnstone va marquer",
+          "short": "St. J. but",
+          "confidence": "Élevée",
+          "reason": "mené 0–1 à la 29e, possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722728",
+          "home": "St. Johnstone",
+          "away": "St. Mirren",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722728:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : St. Johnstone",
+          "short": "St.. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour St. Johnstone (possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0).",
+          "side": "home",
+          "line": null,
+          "matchId": "19722728",
+          "home": "St. Johnstone",
+          "away": "St. Mirren",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722728:sig:NEXT_GOAL:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (St. Johnstone)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "mené 0–1 à la 29e, possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722728",
+          "home": "St. Johnstone",
+          "away": "St. Mirren",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722728:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "WINNER",
+          "pick": "home",
+          "label": "St. Johnstone va gagner",
+          "short": "St.. gagne",
+          "confidence": "Moyenne",
+          "reason": "mené 0–1 à la 29e, possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722728",
+          "home": "St. Johnstone",
+          "away": "St. Mirren",
+          "league": "Premiership",
+          "minute": 29,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722728:sig:WINNER:home"
         }
       ]
     },
@@ -1178,67 +922,75 @@
       "league": "Premier League",
       "venue": "Anfield",
       "status": "LIVE",
-      "stateLabel": "21ʹ",
-      "minute": 21,
+      "stateLabel": "45ʹ",
+      "minute": 45,
       "score": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "htScore": {
         "home": 1,
-        "away": 0
+        "away": 1
       },
       "stats": {
         "corners": {
           "away": 1,
-          "home": 3
+          "home": 4
         },
         "shotsOffTarget": {
-          "away": 1,
-          "home": 3
+          "away": 4,
+          "home": 7
         },
         "shotsTotal": {
-          "away": 1,
-          "home": 5
+          "away": 7,
+          "home": 12
         },
         "attacks": {
-          "away": 14,
-          "home": 18
+          "away": 36,
+          "home": 53
         },
         "dangerousAttacks": {
-          "away": 4,
-          "home": 20
+          "away": 15,
+          "home": 49
         },
         "possession": {
-          "away": 34,
-          "home": 66
+          "away": 36,
+          "home": 64
         },
         "shotsInsideBox": {
-          "away": 1,
-          "home": 3
+          "away": 5,
+          "home": 7
         },
         "shotsOutsideBox": {
-          "away": 0,
-          "home": 2
+          "away": 2,
+          "home": 5
         },
         "goals": {
-          "away": 0,
+          "away": 1,
           "home": 1
         },
         "fouls": {
-          "away": 2,
-          "home": 0
+          "away": 3,
+          "home": 1
         },
         "saves": {
           "away": 1,
           "home": 0
         },
+        "shotsBlocked": {
+          "away": 2,
+          "home": 3
+        },
         "assists": {
+          "away": 1,
+          "home": 1
+        },
+        "yellowCards": {
           "away": 0,
           "home": 1
         },
         "shotsOnTarget": {
-          "away": 0,
+          "away": 1,
           "home": 2
         }
       },
@@ -1268,8 +1020,22 @@
           "extraMinute": null,
           "minuteLabel": "21",
           "result": null,
-          "info": null,
+          "info": "Foul",
           "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158860723,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Wilson Isidor",
+          "relatedPlayer": "Trai Hume",
+          "minute": 33,
+          "extraMinute": null,
+          "minuteLabel": "33",
+          "result": "1-1",
+          "info": "Right foot shot",
+          "addition": "2nd Goal"
         }
       ],
       "suggestions": [
@@ -1285,70 +1051,63 @@
           "label": "Prochain but le plus probable : Liverpool",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 66–34, tirs cadrés 2–0, tirs 5–1, attaques dangereuses 20–4, corners 3–1). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Sunderland (mené) marque encore",
-          "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "Sunderland est mené 1–0 à la 21e minute (69 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Sunderland revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Sunderland est mené 1–0 à la 21e minute (69 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de Sunderland",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Sunderland est mené 1–0 à la 21e minute (69 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "D'après les statistiques disponibles (possession 64–36, tirs cadrés 2–1, tirs 12–7, attaques dangereuses 49–15, corners 4–1). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
           "label": "Plus de 0,5 buts (déjà atteint)",
           "pick": "O0.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 1–0 (1 buts), ligne 0,5 dépassée."
+          "reason": "Score actuel 1–1 (2 buts), ligne 0,5 dépassée."
         },
         {
           "market": "OU",
-          "label": "Plus de 3,5 buts",
-          "pick": "O3.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 21 minutes, projection d'environ 4,3 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–1 (2 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 2,5 buts",
+          "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 2 but(s) en 45 minutes, projection d'environ 4,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
         },
         {
           "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
+          "label": "Les deux équipes ont déjà marqué",
           "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Sunderland n'a pas encore marqué à la 21e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "confidence": "Élevée",
+          "reason": "Score 1–1."
         },
         {
           "market": "HT_RESULT",
-          "label": "Résultat MT : Liverpool",
-          "pick": "1",
-          "confidence": "Faible",
-          "reason": "Score actuel 1–0 à la 21e minute (24 min. réglementaires avant la pause)."
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–1 à la 45e minute (0 min. réglementaires avant la pause)."
         },
         {
           "market": "HT_OU",
           "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
           "pick": "O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) avant la pause."
+          "reason": "Déjà 2 but(s) avant la pause."
         },
         {
           "market": "HT_OU",
-          "label": "Plus de 1,5 buts en 1re mi-temps",
+          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
           "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 2,5 buts en 1re mi-temps",
+          "pick": "U2.5",
           "confidence": "Moyenne",
-          "reason": "Projection d'environ 2,1 buts d'ici la pause, d'après le rythme observé."
+          "reason": "Projection d'environ 2,0 buts d'ici la pause."
         },
         {
           "market": "TEAM_OU",
@@ -1359,244 +1118,94 @@
         },
         {
           "market": "TEAM_OU",
-          "label": "Liverpool : plus de 1,5 buts",
-          "pick": "home:O1.5",
-          "confidence": "Moyenne",
-          "reason": "Liverpool a 1 but(s) à la 21e, projection d'environ 4,3."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Liverpool : plus de 2,5 buts",
-          "pick": "home:O2.5",
-          "confidence": "Moyenne",
-          "reason": "Liverpool a 1 but(s) à la 21e, projection d'environ 4,3."
+          "label": "Sunderland : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Sunderland."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 8,5 corners",
           "pick": "O8.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 21e, projection d'environ 17,1."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 21e, projection d'environ 17,1."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 21e, projection d'environ 17,1."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 21e, projection d'environ 17,1."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 21e, projection d'environ 17,1."
-        }
-      ]
-    },
-    {
-      "id": "19722733",
-      "sportmonksId": 19722733,
-      "home": "Dundee",
-      "away": "Celtic",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "Kilmac Stadium at Dens Park",
-      "status": "LIVE",
-      "stateLabel": "5ʹ",
-      "minute": 5,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "attacks": {
-          "away": 6,
-          "home": 1
-        },
-        "dangerousAttacks": {
-          "away": 1,
-          "home": 0
-        },
-        "possession": {
-          "away": 89,
-          "home": 11
-        },
-        "fouls": {
-          "away": 1,
-          "home": 0
-        }
-      },
-      "suggestions": [
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Celtic",
-          "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 11–89, attaques dangereuses 0–1). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Dundee et Celtic n'a pas encore marqué à la 5e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 5e minute (40 min. réglementaires avant la pause)."
-        }
-      ]
-    },
-    {
-      "id": "19722728",
-      "sportmonksId": 19722728,
-      "home": "St. Johnstone",
-      "away": "St. Mirren",
-      "kickoffParis": "20:45",
-      "kickoffIso": "2026-12-02T20:45:00+01:00",
-      "country": "Écosse",
-      "countryCode": "GB",
-      "league": "Premiership",
-      "venue": "McDiarmid Park",
-      "status": "LIVE",
-      "stateLabel": "5ʹ",
-      "minute": 5,
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "htScore": {
-        "home": 0,
-        "away": 1
-      },
-      "stats": {
-        "shotsTotal": {
-          "away": 1,
-          "home": 0
-        },
-        "attacks": {
-          "away": 5,
-          "home": 6
-        },
-        "dangerousAttacks": {
-          "away": 0,
-          "home": 2
-        },
-        "possession": {
-          "away": 33,
-          "home": 67
-        },
-        "shotsInsideBox": {
-          "away": 1,
-          "home": 0
-        },
-        "goals": {
-          "away": 1,
-          "home": 0
-        },
-        "fouls": {
-          "away": 0,
-          "home": 1
-        },
-        "assists": {
-          "away": 1,
-          "home": 0
-        },
-        "shotsOnTarget": {
-          "away": 1,
-          "home": 0
-        }
-      },
-      "events": [
-        {
-          "id": 158860503,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Eseosa Sule",
-          "relatedPlayer": "Killian Phillips",
-          "minute": 2,
-          "extraMinute": null,
-          "minuteLabel": "2",
-          "result": "0-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
+          "reason": "Corners actuels 4–1 (total 5) à la 45e, projection d'environ 10,0."
         }
       ],
-      "suggestions": [
+      "signals": [
         {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Eseosa Sule (St. Mirren)",
-          "pick": "Eseosa Sule",
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Liverpool va marquer",
+          "short": "Liver. but",
           "confidence": "Élevée",
-          "reason": "But enregistré à la 2e minute (buteur). Donnée issue des événements du match, non inventée."
+          "reason": "score 1–1 à la 45e, possession 64–36, tirs cadrés 2–1, tirs 12–7, attaques dangereuses 49–15, corners 4–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722077",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "league": "Premier League",
+          "minute": 45,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19722077:sig:TEAM_SCORE:home"
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : St. Mirren",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 67–33, tirs cadrés 0–1, tirs 0–1, attaques dangereuses 2–0). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "St. Johnstone (mené) marque encore",
           "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "St. Johnstone est mené 0–1 à la 5e minute (85 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "label": "Prochain but : Liverpool",
+          "short": "Liv. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Liverpool (possession 64–36, tirs cadrés 2–1, tirs 12–7, attaques dangereuses 49–15, corners 4–1).",
+          "side": "home",
+          "line": null,
+          "matchId": "19722077",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "league": "Premier League",
+          "minute": 45,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19722077:sig:NEXT_GOAL:home"
         },
         {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (St. Johnstone revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. St. Johnstone est mené 0–1 à la 5e minute (85 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de St. Johnstone",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). St. Johnstone est mené 0–1 à la 5e minute (85 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "St. Johnstone n'a pas encore marqué à la 5e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : St. Mirren",
-          "pick": "2",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–1 à la 5e minute (40 min. réglementaires avant la pause)."
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Liverpool)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "score 1–1 à la 45e, possession 64–36, tirs cadrés 2–1, tirs 12–7, attaques dangereuses 49–15, corners 4–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722077",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "league": "Premier League",
+          "minute": 45,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19722077:sig:DOUBLE_CHANCE:1X"
         }
       ]
     },
@@ -1612,8 +1221,328 @@
       "league": "Premiership",
       "venue": "Tynecastle Park",
       "status": "LIVE",
-      "stateLabel": "4ʹ",
-      "minute": 4,
+      "stateLabel": "28ʹ",
+      "minute": 28,
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "htScore": {
+        "home": 2,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 2,
+          "home": 4
+        },
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 5
+        },
+        "shotsTotal": {
+          "away": 2,
+          "home": 13
+        },
+        "attacks": {
+          "away": 29,
+          "home": 28
+        },
+        "dangerousAttacks": {
+          "away": 4,
+          "home": 13
+        },
+        "possession": {
+          "away": 47,
+          "home": 53
+        },
+        "shotsInsideBox": {
+          "away": 2,
+          "home": 9
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 4
+        },
+        "goals": {
+          "away": 0,
+          "home": 2
+        },
+        "fouls": {
+          "away": 6,
+          "home": 1
+        },
+        "saves": {
+          "away": 3,
+          "home": 0
+        },
+        "shotsBlocked": {
+          "away": 1,
+          "home": 3
+        },
+        "assists": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 0,
+          "home": 5
+        }
+      },
+      "events": [
+        {
+          "id": 158860584,
+          "type": "penalty",
+          "typeId": 16,
+          "team": "home",
+          "player": "Cláudio Braga",
+          "relatedPlayer": null,
+          "minute": 8,
+          "extraMinute": null,
+          "minuteLabel": "8",
+          "result": "1-0",
+          "info": "Penalty",
+          "addition": "1st Penalty"
+        },
+        {
+          "id": 158860765,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Pierre Landry Kaboré",
+          "relatedPlayer": "Cláudio Braga",
+          "minute": 18,
+          "extraMinute": null,
+          "minuteLabel": "18",
+          "result": "2-0",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        },
+        {
+          "id": 158860908,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Ayoub Mouloua",
+          "relatedPlayer": "Brad Lyons",
+          "minute": 28,
+          "extraMinute": null,
+          "minuteLabel": "28",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Cláudio Braga (Hearts)",
+          "pick": "Cláudio Braga",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 8e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Hearts",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 53–47, tirs cadrés 5–0, tirs 13–2, attaques dangereuses 13–4, corners 4–2). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Aberdeen (mené) marque encore",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Aberdeen est mené 2–0 à la 28e minute (62 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Victoire de Aberdeen (retour de 2 buts)",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Écart important (2–0) à la 28e."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 2–0 (2 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 2–0 (2 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 4,5 buts",
+          "pick": "O4.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 2 but(s) en 28 minutes, projection d'environ 6,4 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Aberdeen n'a pas encore marqué à la 28e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Hearts",
+          "pick": "1",
+          "confidence": "Moyenne",
+          "reason": "Score actuel 2–0 à la 28e minute (17 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 2,5 buts en 1re mi-temps",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 3,2 buts d'ici la pause, d'après le rythme observé."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Hearts : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) pour Hearts."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Hearts : plus de 1,5 buts (déjà atteint)",
+          "pick": "home:O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) pour Hearts."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Hearts : plus de 2,5 buts",
+          "pick": "home:O2.5",
+          "confidence": "Moyenne",
+          "reason": "Hearts a 2 but(s) à la 28e, projection d'environ 6,4."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–2 (total 6) à la 28e, projection d'environ 19,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–2 (total 6) à la 28e, projection d'environ 19,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–2 (total 6) à la 28e, projection d'environ 19,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–2 (total 6) à la 28e, projection d'environ 19,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–2 (total 6) à la 28e, projection d'environ 19,3."
+        }
+      ],
+      "signals": [
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Hearts",
+          "short": "Hea. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Hearts (possession 53–47, tirs cadrés 5–0, tirs 13–2, attaques dangereuses 13–4, corners 4–2).",
+          "side": "home",
+          "line": null,
+          "matchId": "19722731",
+          "home": "Hearts",
+          "away": "Aberdeen",
+          "league": "Premiership",
+          "minute": 28,
+          "status": "LIVE",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "key": "19722731:sig:NEXT_GOAL:home"
+        },
+        {
+          "market": "CORNERS",
+          "pick": "O12.5",
+          "label": "Plus de 12,5 corners",
+          "short": "+12,5 cor",
+          "confidence": "Moyenne",
+          "reason": "Corners 4–2 (total 6) à la 28e, projection d'environ 19,3.",
+          "side": null,
+          "line": 12.5,
+          "matchId": "19722731",
+          "home": "Hearts",
+          "away": "Aberdeen",
+          "league": "Premiership",
+          "minute": 28,
+          "status": "LIVE",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "key": "19722731:sig:CORNERS:O12.5"
+        }
+      ]
+    },
+    {
+      "id": "19722080",
+      "matchId": "chelsea-fc-crystal-palace-2026-12-02",
+      "sportmonksId": 19722080,
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "kickoffParis": "20:30",
+      "kickoffIso": "2026-12-02T20:30:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "Stamford Bridge",
+      "status": "LIVE",
+      "stateLabel": "44ʹ",
+      "minute": 44,
       "score": {
         "home": 0,
         "away": 0
@@ -1627,19 +1556,301 @@
           "away": 0,
           "home": 1
         },
+        "shotsOffTarget": {
+          "away": 3,
+          "home": 2
+        },
+        "shotsTotal": {
+          "away": 3,
+          "home": 8
+        },
         "attacks": {
-          "away": 5,
-          "home": 6
+          "away": 31,
+          "home": 69
         },
         "dangerousAttacks": {
+          "away": 10,
+          "home": 35
+        },
+        "possession": {
+          "away": 26,
+          "home": 74
+        },
+        "shotsInsideBox": {
+          "away": 2,
+          "home": 5
+        },
+        "shotsOutsideBox": {
+          "away": 1,
+          "home": 3
+        },
+        "fouls": {
+          "away": 8,
+          "home": 2
+        },
+        "saves": {
+          "away": 3,
+          "home": 0
+        },
+        "shotsBlocked": {
+          "away": 0,
+          "home": 3
+        },
+        "yellowCards": {
+          "away": 2,
+          "home": 0
+        },
+        "shotsOnTarget": {
+          "away": 0,
+          "home": 3
+        }
+      },
+      "events": [
+        {
+          "id": 158860619,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Adam Wharton",
+          "relatedPlayer": null,
+          "minute": 28,
+          "extraMinute": null,
+          "minuteLabel": "28",
+          "result": null,
+          "info": "Foul",
+          "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158860893,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Chris Richards",
+          "relatedPlayer": null,
+          "minute": 43,
+          "extraMinute": null,
+          "minuteLabel": "43",
+          "result": null,
+          "info": "Foul",
+          "addition": "2nd Yellowcard"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Chelsea",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 74–26, tirs cadrés 3–0, tirs 8–3, attaques dangereuses 35–10, corners 1–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 1,5 buts",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 44 minutes, projection d'environ 0,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Chelsea et Crystal Palace n'a pas encore marqué à la 44e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–0 à la 44e minute (1 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 0,5 buts en 1re mi-temps",
+          "pick": "U0.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 1,5 buts en 1re mi-temps",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 2,5 buts en 1re mi-temps",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 2,5 cartons",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 44e, projection d'environ 4,1."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Chelsea va marquer",
+          "short": "Chels. but",
+          "confidence": "Élevée",
+          "reason": "Chelsea était favori avant le match, score 0–0 à la 44e, possession 74–26, tirs cadrés 3–0, tirs 8–3, attaques dangereuses 35–10, corners 1–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722080",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "league": "Premier League",
+          "minute": 44,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722080:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Chelsea",
+          "short": "Che. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Chelsea (possession 74–26, tirs cadrés 3–0, tirs 8–3, attaques dangereuses 35–10, corners 1–0).",
+          "side": "home",
+          "line": null,
+          "matchId": "19722080",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "league": "Premier League",
+          "minute": 44,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722080:sig:NEXT_GOAL:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Chelsea)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "Chelsea était favori avant le match, score 0–0 à la 44e, possession 74–26, tirs cadrés 3–0, tirs 8–3, attaques dangereuses 35–10, corners 1–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722080",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "league": "Premier League",
+          "minute": 44,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722080:sig:DOUBLE_CHANCE:1X"
+        }
+      ],
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.15,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19722729",
+      "matchId": "glasgow-rangers-dundee-united-2026-12-02",
+      "sportmonksId": 19722729,
+      "home": "Rangers",
+      "away": "Dundee United",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-02T20:45:00+01:00",
+      "country": "Écosse",
+      "countryCode": "GB",
+      "league": "Premiership",
+      "venue": "Ibrox Stadium",
+      "status": "LIVE",
+      "stateLabel": "26ʹ",
+      "minute": 26,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 1,
+          "home": 3
+        },
+        "shotsOffTarget": {
+          "away": 0,
+          "home": 2
+        },
+        "shotsTotal": {
           "away": 1,
           "home": 2
         },
+        "attacks": {
+          "away": 20,
+          "home": 34
+        },
+        "dangerousAttacks": {
+          "away": 10,
+          "home": 15
+        },
         "possession": {
-          "away": 30,
-          "home": 70
+          "away": 48,
+          "home": 52
+        },
+        "shotsInsideBox": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 2
+        },
+        "offsides": {
+          "away": 1,
+          "home": 0
         },
         "fouls": {
+          "away": 2,
+          "home": 1
+        },
+        "saves": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOnTarget": {
           "away": 1,
           "home": 0
         }
@@ -1647,24 +1858,1008 @@
       "suggestions": [
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Hearts",
+          "label": "Prochain but le plus probable : Rangers",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 70–30, attaques dangereuses 2–1, corners 1–0). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 52–48, tirs cadrés 0–1, tirs 2–1, attaques dangereuses 15–10, corners 3–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 26 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Hearts et Aberdeen n'a pas encore marqué à la 4e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Rangers et Dundee United n'a pas encore marqué à la 26e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Score actuel 0–0 à la 26e minute (19 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 0,5 buts en 1re mi-temps",
+          "pick": "U0.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 1,5 buts en 1re mi-temps",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 2,5 buts en 1re mi-temps",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–1 (total 4) à la 26e, projection d'environ 13,8."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–1 (total 4) à la 26e, projection d'environ 13,8."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–1 (total 4) à la 26e, projection d'environ 13,8."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–1 (total 4) à la 26e, projection d'environ 13,8."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–1 (total 4) à la 26e, projection d'environ 13,8."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Rangers va marquer",
+          "short": "Range. but",
+          "confidence": "Élevée",
+          "reason": "Rangers était favori avant le match, score 0–0 à la 26e, possession 52–48, tirs cadrés 0–1, tirs 2–1, attaques dangereuses 15–10, corners 3–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722729",
+          "home": "Rangers",
+          "away": "Dundee United",
+          "league": "Premiership",
+          "minute": 26,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722729:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Rangers",
+          "short": "Ran. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Rangers (possession 52–48, tirs cadrés 0–1, tirs 2–1, attaques dangereuses 15–10, corners 3–1).",
+          "side": "home",
+          "line": null,
+          "matchId": "19722729",
+          "home": "Rangers",
+          "away": "Dundee United",
+          "league": "Premiership",
+          "minute": 26,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722729:sig:NEXT_GOAL:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Rangers)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "Rangers était favori avant le match, score 0–0 à la 26e, possession 52–48, tirs cadrés 0–1, tirs 2–1, attaques dangereuses 15–10, corners 3–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722729",
+          "home": "Rangers",
+          "away": "Dundee United",
+          "league": "Premiership",
+          "minute": 26,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722729:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "HT_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 1re MT",
+          "short": "+0,5 MT",
+          "confidence": "Moyenne",
+          "reason": "1re mi-temps : 0-0 à la 26e, 1 tirs cadrés, 25 att. dangereuses.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19722729",
+          "home": "Rangers",
+          "away": "Dundee United",
+          "league": "Premiership",
+          "minute": 26,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722729:sig:HT_OU:O0.5"
+        }
+      ],
+      "picks": [
+        {
+          "source": "ticket",
+          "bundleId": "us-a",
+          "bundleTitle": "Ultra-safe A — Europe + Mexique (6 matchs)",
+          "label": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.07,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19722732",
+      "matchId": "falkirk-fc-motherwell-fc-2026-12-02",
+      "sportmonksId": 19722732,
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "kickoffParis": "20:45",
+      "kickoffIso": "2026-12-02T20:45:00+01:00",
+      "country": "Écosse",
+      "countryCode": "GB",
+      "league": "Premiership",
+      "venue": "Falkirk Community Stadium",
+      "status": "LIVE",
+      "stateLabel": "30ʹ",
+      "minute": 30,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 3,
+          "home": 0
+        },
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsTotal": {
+          "away": 6,
+          "home": 2
+        },
+        "attacks": {
+          "away": 36,
+          "home": 23
+        },
+        "dangerousAttacks": {
+          "away": 14,
+          "home": 7
+        },
+        "possession": {
+          "away": 52,
+          "home": 48
+        },
+        "shotsInsideBox": {
+          "away": 5,
+          "home": 2
+        },
+        "shotsOutsideBox": {
+          "away": 1,
+          "home": 0
+        },
+        "offsides": {
+          "away": 1,
+          "home": 0
+        },
+        "fouls": {
+          "away": 5,
+          "home": 4
+        },
+        "saves": {
+          "away": 0,
+          "home": 2
+        },
+        "shotsBlocked": {
+          "away": 3,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 2,
+          "home": 0
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Motherwell",
+          "pick": "away",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 48–52, tirs cadrés 0–2, tirs 2–6, attaques dangereuses 7–14, corners 0–3). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 2,5 buts",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 30 minutes, projection d'environ 0,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Falkirk et Motherwell n'a pas encore marqué à la 30e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Score actuel 0–0 à la 30e minute (15 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 0,5 buts en 1re mi-temps",
+          "pick": "U0.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 1,5 buts en 1re mi-temps",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 2,5 buts en 1re mi-temps",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 0,0 buts d'ici la pause."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "away",
+          "label": "Motherwell va marquer",
+          "short": "Mothe. but",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 30e, possession 48–52, tirs cadrés 0–2, tirs 2–6, attaques dangereuses 7–14, corners 0–3.",
+          "side": "away",
+          "line": null,
+          "matchId": "19722732",
+          "home": "Falkirk",
+          "away": "Motherwell",
+          "league": "Premiership",
+          "minute": 30,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722732:sig:TEAM_SCORE:away"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "away",
+          "label": "Prochain but : Motherwell",
+          "short": "Mot. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Motherwell (possession 48–52, tirs cadrés 0–2, tirs 2–6, attaques dangereuses 7–14, corners 0–3).",
+          "side": "away",
+          "line": null,
+          "matchId": "19722732",
+          "home": "Falkirk",
+          "away": "Motherwell",
+          "league": "Premiership",
+          "minute": 30,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722732:sig:NEXT_GOAL:away"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "X2",
+          "label": "Double chance X2 (Motherwell)",
+          "short": "DC X2",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 30e, possession 48–52, tirs cadrés 0–2, tirs 2–6, attaques dangereuses 7–14, corners 0–3.",
+          "side": "away",
+          "line": null,
+          "matchId": "19722732",
+          "home": "Falkirk",
+          "away": "Motherwell",
+          "league": "Premiership",
+          "minute": 30,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722732:sig:DOUBLE_CHANCE:X2"
+        },
+        {
+          "market": "HT_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 1re MT",
+          "short": "+0,5 MT",
+          "confidence": "Moyenne",
+          "reason": "1re mi-temps : 0-0 à la 30e, 2 tirs cadrés, 21 att. dangereuses.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19722732",
+          "home": "Falkirk",
+          "away": "Motherwell",
+          "league": "Premiership",
+          "minute": 30,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19722732:sig:HT_OU:O0.5"
+        }
+      ],
+      "picks": [
+        {
+          "source": "ticket",
+          "bundleId": "gc",
+          "bundleTitle": "Grosse cote — RISQUÉ (petite mise)",
+          "label": "Victoire domicile (1)",
+          "market": "1",
+          "odds": 2.35,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19722076",
+      "matchId": "manchester-city-leeds-united-2026-12-02",
+      "sportmonksId": 19722076,
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "kickoffParis": "20:30",
+      "kickoffIso": "2026-12-02T20:30:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "Etihad Stadium",
+      "status": "LIVE",
+      "stateLabel": "43ʹ",
+      "minute": 43,
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "htScore": {
+        "home": 2,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 2
+        },
+        "shotsTotal": {
+          "away": 4,
+          "home": 5
+        },
+        "attacks": {
+          "away": 50,
+          "home": 54
+        },
+        "dangerousAttacks": {
+          "away": 14,
+          "home": 20
+        },
+        "possession": {
+          "away": 43,
+          "home": 57
+        },
+        "shotsInsideBox": {
+          "away": 2,
+          "home": 3
+        },
+        "shotsOutsideBox": {
+          "away": 2,
+          "home": 2
+        },
+        "goals": {
+          "away": 0,
+          "home": 2
+        },
+        "fouls": {
+          "away": 6,
+          "home": 3
+        },
+        "shotsBlocked": {
+          "away": 3,
+          "home": 1
+        },
+        "assists": {
+          "away": 0,
+          "home": 2
+        },
+        "shotsOnTarget": {
+          "away": 0,
+          "home": 2
+        }
+      },
+      "events": [
+        {
+          "id": 158860632,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Enzo Fernández",
+          "relatedPlayer": "Jérémy Doku",
+          "minute": 28,
+          "extraMinute": null,
+          "minuteLabel": "28",
+          "result": "1-0",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        },
+        {
+          "id": 158860861,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Erling Haaland",
+          "relatedPlayer": "Iliman Ndiaye",
+          "minute": 40,
+          "extraMinute": null,
+          "minuteLabel": "40",
+          "result": "2-0",
+          "info": "Right foot shot",
+          "addition": "2nd Goal"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Enzo Fernández (Manchester City)",
+          "pick": "Enzo Fernández",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 28e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Manchester City",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 57–43, tirs cadrés 2–0, tirs 5–4, attaques dangereuses 20–14). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Leeds United (mené) marque encore",
+          "pick": "away",
           "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 4e minute (41 min. réglementaires avant la pause)."
+          "reason": "Leeds United est mené 2–0 à la 43e minute (47 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Victoire de Leeds United (retour de 2 buts)",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Écart important (2–0) à la 43e."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 2–0 (2 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 2–0 (2 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 2,5 buts",
+          "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 2 but(s) en 43 minutes, projection d'environ 4,2 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Leeds United n'a pas encore marqué à la 43e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Manchester City",
+          "pick": "1",
+          "confidence": "Élevée",
+          "reason": "Score actuel 2–0 à la 43e minute (2 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Manchester City : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) pour Manchester City."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Manchester City : plus de 1,5 buts (déjà atteint)",
+          "pick": "home:O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) pour Manchester City."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Manchester City : plus de 2,5 buts",
+          "pick": "home:O2.5",
+          "confidence": "Moyenne",
+          "reason": "Manchester City a 2 but(s) à la 43e, projection d'environ 4,2."
+        }
+      ],
+      "signals": [
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Manchester City",
+          "short": "Man. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Manchester City (possession 57–43, tirs cadrés 2–0, tirs 5–4, attaques dangereuses 20–14).",
+          "side": "home",
+          "line": null,
+          "matchId": "19722076",
+          "home": "Manchester City",
+          "away": "Leeds United",
+          "league": "Premier League",
+          "minute": 43,
+          "status": "LIVE",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "key": "19722076:sig:NEXT_GOAL:home"
+        }
+      ],
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.21,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19722078",
+      "sportmonksId": 19722078,
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "kickoffParis": "20:30",
+      "kickoffIso": "2026-12-02T20:30:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "MKM Stadium",
+      "status": "LIVE",
+      "stateLabel": "44ʹ",
+      "minute": 44,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "htScore": {
+        "home": 0,
+        "away": 1
+      },
+      "stats": {
+        "corners": {
+          "away": 2,
+          "home": 5
+        },
+        "shotsOffTarget": {
+          "away": 2,
+          "home": 2
+        },
+        "shotsTotal": {
+          "away": 5,
+          "home": 9
+        },
+        "attacks": {
+          "away": 46,
+          "home": 53
+        },
+        "dangerousAttacks": {
+          "away": 17,
+          "home": 20
+        },
+        "possession": {
+          "away": 59,
+          "home": 41
+        },
+        "shotsInsideBox": {
+          "away": 3,
+          "home": 5
+        },
+        "shotsOutsideBox": {
+          "away": 2,
+          "home": 4
+        },
+        "goals": {
+          "away": 1,
+          "home": 0
+        },
+        "fouls": {
+          "away": 3,
+          "home": 2
+        },
+        "saves": {
+          "away": 4,
+          "home": 2
+        },
+        "shotsBlocked": {
+          "away": 0,
+          "home": 3
+        },
+        "assists": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsOnTarget": {
+          "away": 3,
+          "home": 4
+        }
+      },
+      "events": [
+        {
+          "id": 158860892,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Ryan Yates",
+          "relatedPlayer": "Morgan Gibbs-White",
+          "minute": 43,
+          "extraMinute": null,
+          "minuteLabel": "43",
+          "result": "0-1",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Ryan Yates (Nottingham Forest)",
+          "pick": "Ryan Yates",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 43e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Hull City",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Hull City (mené) marque encore",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "Hull City est mené 0–1 à la 44e minute et les statistiques disponibles lui sont favorables (possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (Hull City revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. Hull City est mené 0–1 à la 44e minute et les statistiques disponibles lui sont favorables (possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de Hull City",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Hull City est mené 0–1 à la 44e minute et les statistiques disponibles lui sont favorables (possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2)."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 1 but(s) en 44 minutes, projection d'environ 2,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Hull City n'a pas encore marqué à la 44e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Nottingham Forest",
+          "pick": "2",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–1 à la 44e minute (1 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Moins de 2,5 buts en 1re mi-temps",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 1,0 buts d'ici la pause."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Nottingham Forest : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Nottingham Forest."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 5–2 (total 7) à la 44e, projection d'environ 14,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 5–2 (total 7) à la 44e, projection d'environ 14,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 5–2 (total 7) à la 44e, projection d'environ 14,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 5–2 (total 7) à la 44e, projection d'environ 14,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 5–2 (total 7) à la 44e, projection d'environ 14,3."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Hull City va marquer",
+          "short": "Hull . but",
+          "confidence": "Élevée",
+          "reason": "mené 0–1 à la 44e, possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722078",
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "league": "Premier League",
+          "minute": 44,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722078:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Hull City",
+          "short": "Hul. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Hull City (possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2).",
+          "side": "home",
+          "line": null,
+          "matchId": "19722078",
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "league": "Premier League",
+          "minute": 44,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722078:sig:NEXT_GOAL:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Hull City)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "mené 0–1 à la 44e, possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722078",
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "league": "Premier League",
+          "minute": 44,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722078:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "WINNER",
+          "pick": "home",
+          "label": "Hull City va gagner",
+          "short": "Hul. gagne",
+          "confidence": "Moyenne",
+          "reason": "mené 0–1 à la 44e, possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2.",
+          "side": "home",
+          "line": null,
+          "matchId": "19722078",
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "league": "Premier League",
+          "minute": 44,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19722078:sig:WINNER:home"
         }
       ]
     }
@@ -1690,6 +2885,12 @@
       "htScore": {
         "home": 0,
         "away": 0
+      },
+      "stats": {
+        "possession": {
+          "away": 50,
+          "home": 50
+        }
       },
       "suggestions": [
         {
@@ -1729,6 +2930,12 @@
         "home": 0,
         "away": 0
       },
+      "stats": {
+        "possession": {
+          "away": 50,
+          "home": 50
+        }
+      },
       "suggestions": [
         {
           "market": "HT_RESULT",
@@ -1766,6 +2973,12 @@
       "htScore": {
         "home": 0,
         "away": 0
+      },
+      "stats": {
+        "possession": {
+          "away": 50,
+          "home": 50
+        }
       },
       "suggestions": [
         {
@@ -1805,6 +3018,12 @@
       "htScore": {
         "home": 0,
         "away": 0
+      },
+      "stats": {
+        "possession": {
+          "away": 50,
+          "home": 50
+        }
       },
       "suggestions": [
         {
@@ -1896,12 +3115,316 @@
   ],
   "signals": [
     {
+      "key": "19722730:sig:TEAM_SCORE:away",
+      "matchId": "19722730",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "TEAM_SCORE",
+      "pick": "away",
+      "label": "Hibernian va marquer",
+      "short": "Hiber. but",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 29e, possession 40–60, tirs 1–3, attaques dangereuses 7–29, corners 0–4."
+    },
+    {
+      "key": "19722730:sig:NEXT_GOAL:away",
+      "matchId": "19722730",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "away",
+      "label": "Prochain but : Hibernian",
+      "short": "Hib. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Hibernian (possession 40–60, tirs 1–3, attaques dangereuses 7–29, corners 0–4)."
+    },
+    {
+      "key": "19722730:sig:DOUBLE_CHANCE:X2",
+      "matchId": "19722730",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "X2",
+      "label": "Double chance X2 (Hibernian)",
+      "short": "DC X2",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 29e, possession 40–60, tirs 1–3, attaques dangereuses 7–29, corners 0–4."
+    },
+    {
+      "key": "19722730:sig:HT_OU:O0.5",
+      "matchId": "19722730",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "HT_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 1re MT",
+      "short": "+0,5 MT",
+      "confidence": "Moyenne",
+      "reason": "1re mi-temps : 0-0 à la 29e, 2 tirs cadrés, 36 att. dangereuses."
+    },
+    {
+      "key": "19722733:sig:TEAM_SCORE:away",
+      "matchId": "19722733",
+      "home": "Dundee",
+      "away": "Celtic",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "TEAM_SCORE",
+      "pick": "away",
+      "label": "Celtic va marquer",
+      "short": "Celtic but",
+      "confidence": "Élevée",
+      "reason": "score 1–1 à la 29e, possession 36–64, tirs 2–7, attaques dangereuses 4–24, corners 1–2."
+    },
+    {
+      "key": "19722733:sig:NEXT_GOAL:away",
+      "matchId": "19722733",
+      "home": "Dundee",
+      "away": "Celtic",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "NEXT_GOAL",
+      "pick": "away",
+      "label": "Prochain but : Celtic",
+      "short": "Cel. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Celtic (possession 36–64, tirs 2–7, attaques dangereuses 4–24, corners 1–2)."
+    },
+    {
+      "key": "19722733:sig:DOUBLE_CHANCE:X2",
+      "matchId": "19722733",
+      "home": "Dundee",
+      "away": "Celtic",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "X2",
+      "label": "Double chance X2 (Celtic)",
+      "short": "DC X2",
+      "confidence": "Élevée",
+      "reason": "score 1–1 à la 29e, possession 36–64, tirs 2–7, attaques dangereuses 4–24, corners 1–2."
+    },
+    {
+      "key": "19722728:sig:TEAM_SCORE:home",
+      "matchId": "19722728",
+      "home": "St. Johnstone",
+      "away": "St. Mirren",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "market": "TEAM_SCORE",
+      "pick": "home",
+      "label": "St. Johnstone va marquer",
+      "short": "St. J. but",
+      "confidence": "Élevée",
+      "reason": "mené 0–1 à la 29e, possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0."
+    },
+    {
+      "key": "19722728:sig:NEXT_GOAL:home",
+      "matchId": "19722728",
+      "home": "St. Johnstone",
+      "away": "St. Mirren",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : St. Johnstone",
+      "short": "St.. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour St. Johnstone (possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0)."
+    },
+    {
+      "key": "19722728:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19722728",
+      "home": "St. Johnstone",
+      "away": "St. Mirren",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (St. Johnstone)",
+      "short": "DC 1X",
+      "confidence": "Élevée",
+      "reason": "mené 0–1 à la 29e, possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0."
+    },
+    {
+      "key": "19722728:sig:WINNER:home",
+      "matchId": "19722728",
+      "home": "St. Johnstone",
+      "away": "St. Mirren",
+      "league": "Premiership",
+      "minute": 29,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "market": "WINNER",
+      "pick": "home",
+      "label": "St. Johnstone va gagner",
+      "short": "St.. gagne",
+      "confidence": "Moyenne",
+      "reason": "mené 0–1 à la 29e, possession 75–25, tirs 5–4, attaques dangereuses 34–3, corners 2–0."
+    },
+    {
+      "key": "19722077:sig:TEAM_SCORE:home",
+      "matchId": "19722077",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "minute": 45,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "TEAM_SCORE",
+      "pick": "home",
+      "label": "Liverpool va marquer",
+      "short": "Liver. but",
+      "confidence": "Élevée",
+      "reason": "score 1–1 à la 45e, possession 64–36, tirs cadrés 2–1, tirs 12–7, attaques dangereuses 49–15, corners 4–1."
+    },
+    {
+      "key": "19722077:sig:NEXT_GOAL:home",
+      "matchId": "19722077",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "minute": 45,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Liverpool",
+      "short": "Liv. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Liverpool (possession 64–36, tirs cadrés 2–1, tirs 12–7, attaques dangereuses 49–15, corners 4–1)."
+    },
+    {
+      "key": "19722077:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19722077",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "minute": 45,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (Liverpool)",
+      "short": "DC 1X",
+      "confidence": "Élevée",
+      "reason": "score 1–1 à la 45e, possession 64–36, tirs cadrés 2–1, tirs 12–7, attaques dangereuses 49–15, corners 4–1."
+    },
+    {
+      "key": "19722731:sig:NEXT_GOAL:home",
+      "matchId": "19722731",
+      "home": "Hearts",
+      "away": "Aberdeen",
+      "league": "Premiership",
+      "minute": 28,
+      "status": "LIVE",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Hearts",
+      "short": "Hea. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Hearts (possession 53–47, tirs cadrés 5–0, tirs 13–2, attaques dangereuses 13–4, corners 4–2)."
+    },
+    {
+      "key": "19722731:sig:CORNERS:O12.5",
+      "matchId": "19722731",
+      "home": "Hearts",
+      "away": "Aberdeen",
+      "league": "Premiership",
+      "minute": 28,
+      "status": "LIVE",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "market": "CORNERS",
+      "pick": "O12.5",
+      "label": "Plus de 12,5 corners",
+      "short": "+12,5 cor",
+      "confidence": "Moyenne",
+      "reason": "Corners 4–2 (total 6) à la 28e, projection d'environ 19,3."
+    },
+    {
       "key": "19722080:sig:TEAM_SCORE:home",
       "matchId": "19722080",
       "home": "Chelsea",
       "away": "Crystal Palace",
       "league": "Premier League",
-      "minute": 20,
+      "minute": 44,
       "status": "LIVE",
       "score": {
         "home": 0,
@@ -1911,16 +3434,130 @@
       "pick": "home",
       "label": "Chelsea va marquer",
       "short": "Chels. but",
-      "confidence": "Moyenne",
-      "reason": "Chelsea était favori avant le match, score 0–0 à la 20e, possession 69–31, tirs 1–2, attaques dangereuses 15–5."
+      "confidence": "Élevée",
+      "reason": "Chelsea était favori avant le match, score 0–0 à la 44e, possession 74–26, tirs cadrés 3–0, tirs 8–3, attaques dangereuses 35–10, corners 1–0."
     },
     {
-      "key": "19722078:sig:TEAM_SCORE:away",
-      "matchId": "19722078",
-      "home": "Hull City",
-      "away": "Nottingham Forest",
+      "key": "19722080:sig:NEXT_GOAL:home",
+      "matchId": "19722080",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
       "league": "Premier League",
-      "minute": 20,
+      "minute": 44,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Chelsea",
+      "short": "Che. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Chelsea (possession 74–26, tirs cadrés 3–0, tirs 8–3, attaques dangereuses 35–10, corners 1–0)."
+    },
+    {
+      "key": "19722080:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19722080",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "minute": 44,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (Chelsea)",
+      "short": "DC 1X",
+      "confidence": "Élevée",
+      "reason": "Chelsea était favori avant le match, score 0–0 à la 44e, possession 74–26, tirs cadrés 3–0, tirs 8–3, attaques dangereuses 35–10, corners 1–0."
+    },
+    {
+      "key": "19722729:sig:TEAM_SCORE:home",
+      "matchId": "19722729",
+      "home": "Rangers",
+      "away": "Dundee United",
+      "league": "Premiership",
+      "minute": 26,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "TEAM_SCORE",
+      "pick": "home",
+      "label": "Rangers va marquer",
+      "short": "Range. but",
+      "confidence": "Élevée",
+      "reason": "Rangers était favori avant le match, score 0–0 à la 26e, possession 52–48, tirs cadrés 0–1, tirs 2–1, attaques dangereuses 15–10, corners 3–1."
+    },
+    {
+      "key": "19722729:sig:NEXT_GOAL:home",
+      "matchId": "19722729",
+      "home": "Rangers",
+      "away": "Dundee United",
+      "league": "Premiership",
+      "minute": 26,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Rangers",
+      "short": "Ran. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Rangers (possession 52–48, tirs cadrés 0–1, tirs 2–1, attaques dangereuses 15–10, corners 3–1)."
+    },
+    {
+      "key": "19722729:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19722729",
+      "home": "Rangers",
+      "away": "Dundee United",
+      "league": "Premiership",
+      "minute": 26,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (Rangers)",
+      "short": "DC 1X",
+      "confidence": "Élevée",
+      "reason": "Rangers était favori avant le match, score 0–0 à la 26e, possession 52–48, tirs cadrés 0–1, tirs 2–1, attaques dangereuses 15–10, corners 3–1."
+    },
+    {
+      "key": "19722729:sig:HT_OU:O0.5",
+      "matchId": "19722729",
+      "home": "Rangers",
+      "away": "Dundee United",
+      "league": "Premiership",
+      "minute": 26,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "HT_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 1re MT",
+      "short": "+0,5 MT",
+      "confidence": "Moyenne",
+      "reason": "1re mi-temps : 0-0 à la 26e, 1 tirs cadrés, 25 att. dangereuses."
+    },
+    {
+      "key": "19722732:sig:TEAM_SCORE:away",
+      "matchId": "19722732",
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "league": "Premiership",
+      "minute": 30,
       "status": "LIVE",
       "score": {
         "home": 0,
@@ -1928,10 +3565,162 @@
       },
       "market": "TEAM_SCORE",
       "pick": "away",
-      "label": "Nottingham Forest va marquer",
-      "short": "Notti. but",
+      "label": "Motherwell va marquer",
+      "short": "Mothe. but",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 30e, possession 48–52, tirs cadrés 0–2, tirs 2–6, attaques dangereuses 7–14, corners 0–3."
+    },
+    {
+      "key": "19722732:sig:NEXT_GOAL:away",
+      "matchId": "19722732",
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "league": "Premiership",
+      "minute": 30,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "away",
+      "label": "Prochain but : Motherwell",
+      "short": "Mot. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Motherwell (possession 48–52, tirs cadrés 0–2, tirs 2–6, attaques dangereuses 7–14, corners 0–3)."
+    },
+    {
+      "key": "19722732:sig:DOUBLE_CHANCE:X2",
+      "matchId": "19722732",
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "league": "Premiership",
+      "minute": 30,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "X2",
+      "label": "Double chance X2 (Motherwell)",
+      "short": "DC X2",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 30e, possession 48–52, tirs cadrés 0–2, tirs 2–6, attaques dangereuses 7–14, corners 0–3."
+    },
+    {
+      "key": "19722732:sig:HT_OU:O0.5",
+      "matchId": "19722732",
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "league": "Premiership",
+      "minute": 30,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "HT_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 1re MT",
+      "short": "+0,5 MT",
       "confidence": "Moyenne",
-      "reason": "score 0–0 à la 20e, possession 40–60, tirs 4–3, attaques dangereuses 6–10, corners 0–2."
+      "reason": "1re mi-temps : 0-0 à la 30e, 2 tirs cadrés, 21 att. dangereuses."
+    },
+    {
+      "key": "19722076:sig:NEXT_GOAL:home",
+      "matchId": "19722076",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "league": "Premier League",
+      "minute": 43,
+      "status": "LIVE",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Manchester City",
+      "short": "Man. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Manchester City (possession 57–43, tirs cadrés 2–0, tirs 5–4, attaques dangereuses 20–14)."
+    },
+    {
+      "key": "19722078:sig:TEAM_SCORE:home",
+      "matchId": "19722078",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "minute": 44,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "market": "TEAM_SCORE",
+      "pick": "home",
+      "label": "Hull City va marquer",
+      "short": "Hull . but",
+      "confidence": "Élevée",
+      "reason": "mené 0–1 à la 44e, possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2."
+    },
+    {
+      "key": "19722078:sig:NEXT_GOAL:home",
+      "matchId": "19722078",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "minute": 44,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Hull City",
+      "short": "Hul. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Hull City (possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2)."
+    },
+    {
+      "key": "19722078:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19722078",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "minute": 44,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (Hull City)",
+      "short": "DC 1X",
+      "confidence": "Élevée",
+      "reason": "mené 0–1 à la 44e, possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2."
+    },
+    {
+      "key": "19722078:sig:WINNER:home",
+      "matchId": "19722078",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "minute": 44,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "market": "WINNER",
+      "pick": "home",
+      "label": "Hull City va gagner",
+      "short": "Hul. gagne",
+      "confidence": "Moyenne",
+      "reason": "mené 0–1 à la 44e, possession 41–59, tirs cadrés 4–3, tirs 9–5, attaques dangereuses 20–17, corners 5–2."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
@@ -1964,7 +3753,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 20,
+          "minute": 44,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1979,7 +3768,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 5,
+          "minute": 29,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1991,10 +3780,10 @@
           "odds": 1.21,
           "status": "pending",
           "score": {
-            "home": 0,
+            "home": 2,
             "away": 0
           },
-          "minute": 19,
+          "minute": 43,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -2058,7 +3847,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 2,
+          "minute": 26,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -2080,14 +3869,11 @@
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.07,
-          "status": "won",
-          "score": {
-            "home": 0,
-            "away": 4
-          },
-          "minute": 91,
-          "matchStatus": "LIVE",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "fc-barcelona-atletico-madrid-2026-12-02",
@@ -2283,7 +4069,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 6,
+          "minute": 30,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -2373,7 +4159,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 5,
+          "minute": 29,
           "matchStatus": "LIVE",
           "covered": true
         }
