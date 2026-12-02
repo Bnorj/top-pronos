@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:14:06+01:00",
+  "generatedAt": "2026-12-02T19:26:20+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-02",
   "source": "SportMonks",
@@ -54,8 +54,8 @@
       "league": "La Liga",
       "venue": "Anoeta Stadium",
       "status": "LIVE",
-      "stateLabel": "12ʹ",
-      "minute": 12,
+      "stateLabel": "24ʹ",
+      "minute": 24,
       "score": {
         "home": 0,
         "away": 0
@@ -66,40 +66,56 @@
       },
       "stats": {
         "corners": {
-          "away": 1,
-          "home": 0
+          "away": 4,
+          "home": 1
         },
         "shotsOffTarget": {
-          "away": 0,
+          "away": 1,
           "home": 1
         },
         "shotsTotal": {
-          "away": 0,
+          "away": 3,
           "home": 1
         },
         "attacks": {
-          "away": 19,
-          "home": 13
+          "away": 43,
+          "home": 17
         },
         "dangerousAttacks": {
-          "away": 8,
-          "home": 1
+          "away": 26,
+          "home": 3
         },
         "possession": {
-          "away": 65,
-          "home": 35
+          "away": 67,
+          "home": 33
+        },
+        "shotsInsideBox": {
+          "away": 1,
+          "home": 0
         },
         "shotsOutsideBox": {
-          "away": 0,
+          "away": 2,
           "home": 1
         },
         "offsides": {
           "away": 1,
           "home": 0
         },
+        "goalAttempts": {
+          "away": 4,
+          "home": 1
+        },
         "fouls": {
-          "away": 2,
+          "away": 4,
           "home": 2
+        },
+        "saves": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 2,
+          "home": 0
         }
       },
       "suggestions": [
@@ -107,29 +123,91 @@
           "market": "NEXT_GOAL",
           "label": "Prochain but le plus probable : Real Madrid",
           "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 35–65, tirs 1–0, attaques dangereuses 1–8, corners 0–1). Aucun chiffre n'a été inventé."
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 33–67, tirs cadrés 0–2, tirs 1–3, attaques dangereuses 3–26, corners 1–4). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
           "label": "Moins de 3,5 buts",
           "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 12 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "reason": "Rythme observé : 0 but(s) en 24 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Real Sociedad et Real Madrid n'a pas encore marqué à la 12e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Real Sociedad et Real Madrid n'a pas encore marqué à la 24e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
           "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 12e minute (33 min. réglementaires avant la pause)."
+          "reason": "Score actuel 0–0 à la 24e minute (21 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–4 (total 5) à la 24e, projection d'environ 18,8."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–4 (total 5) à la 24e, projection d'environ 18,8."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–4 (total 5) à la 24e, projection d'environ 18,8."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–4 (total 5) à la 24e, projection d'environ 18,8."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 1–4 (total 5) à la 24e, projection d'environ 18,8."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "away",
+          "label": "Real Madrid va marquer",
+          "short": "Madrid but",
+          "confidence": "Élevée",
+          "reason": "Real Madrid était favori avant le match, score 0–0 à la 24e, possession 33–67, tirs cadrés 0–2, tirs 1–3, attaques dangereuses 3–26, corners 1–4.",
+          "side": "away",
+          "line": null,
+          "matchId": "19732514",
+          "home": "Real Sociedad",
+          "away": "Real Madrid",
+          "league": "La Liga",
+          "minute": 24,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19732514:sig:TEAM_SCORE:away"
         }
       ],
       "picks": [
@@ -160,6 +238,30 @@
       "venue": "Etihad Stadium",
       "status": "NS",
       "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ],
       "picks": [
         {
           "source": "topTip",
@@ -184,7 +286,31 @@
       "league": "Premier League",
       "venue": "Anfield",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19722078",
@@ -198,7 +324,31 @@
       "league": "Premier League",
       "venue": "MKM Stadium",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19722080",
@@ -214,6 +364,30 @@
       "venue": "Stamford Bridge",
       "status": "NS",
       "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ],
       "picks": [
         {
           "source": "topTip",
@@ -459,7 +633,27 @@
       ]
     }
   ],
-  "signals": [],
+  "signals": [
+    {
+      "key": "19732514:sig:TEAM_SCORE:away",
+      "matchId": "19732514",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "league": "La Liga",
+      "minute": 24,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "TEAM_SCORE",
+      "pick": "away",
+      "label": "Real Madrid va marquer",
+      "short": "Madrid but",
+      "confidence": "Élevée",
+      "reason": "Real Madrid était favori avant le match, score 0–0 à la 24e, possession 33–67, tirs cadrés 0–2, tirs 1–3, attaques dangereuses 3–26, corners 1–4."
+    }
+  ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
   "tipStatus": [
     {
@@ -486,7 +680,10 @@
           "market": "O1.5",
           "odds": 1.15,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -510,7 +707,10 @@
           "market": "1X",
           "odds": 1.21,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -596,7 +796,7 @@
             "home": 0,
             "away": 0
           },
-          "minute": 12,
+          "minute": 24,
           "matchStatus": "LIVE",
           "covered": true
         },
