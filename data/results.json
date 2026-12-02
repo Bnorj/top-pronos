@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:19:23+01:00",
+  "updatedAt": "2026-12-02T23:45:00+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -16758,143 +16758,721 @@
         "1-fc-kaiserslautern-sc-freiburg-2026-12-02": {
           "home": "1 FC Kaiserslautern",
           "away": "SC Freiburg",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "I. Kanaté",
+              "team": "home",
+              "minute": 54,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Y. Suzuki",
+              "team": "away",
+              "minute": 42,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "I. Matanović",
+              "team": "away",
+              "minute": 71,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Yuito Suzuki",
+              "team": "away",
+              "minute": 42,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ibrahim Kanate",
+              "team": "home",
+              "minute": 54,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Igor Matanovic",
+              "team": "away",
+              "minute": 71,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "I. Kanaté 54', Y. Suzuki 42', I. Matanović 71', Yuito Suzuki 42', Ibrahim Kanate 54', Igor Matanovic 71'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "bayer-leverkusen-rb-leipzig-2026-12-02": {
           "home": "Bayer Leverkusen",
           "away": "RB Leipzig",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 4,
+            "away": 5
+          },
+          "htScore": {
+            "home": 1,
+            "away": 2
+          },
+          "scorers": [
+            {
+              "name": "P. Schick",
+              "team": "home",
+              "minute": 17,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. Quansah",
+              "team": "home",
+              "minute": 53,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "I. Maza",
+              "team": "home",
+              "minute": 66,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "C. Kofane",
+              "team": "home",
+              "minute": 113,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "A. Nusa",
+              "team": "away",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "E. Banzuzi",
+              "team": "away",
+              "minute": 38,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "R. Reitz",
+              "team": "away",
+              "minute": 74,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "B. Henrichs",
+              "team": "away",
+              "minute": 105,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "C. Nkunku",
+              "team": "away",
+              "minute": 119,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Patrik Schick",
+              "team": "home",
+              "minute": 17,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Antonio Nusa",
+              "team": "away",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ezechiel Banzuzi",
+              "team": "away",
+              "minute": 38,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Jarell Quansah",
+              "team": "home",
+              "minute": 53,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ibrahim Maza",
+              "team": "home",
+              "minute": 66,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Rocco Reitz",
+              "team": "away",
+              "minute": 74,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Benjamin Henrichs",
+              "team": "away",
+              "minute": 105,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Christian Kofane",
+              "team": "home",
+              "minute": 113,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Christopher Nkunku",
+              "team": "away",
+              "minute": 119,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "P. Schick 17', J. Quansah 53', I. Maza 66', C. Kofane 113', A. Nusa 36', E. Banzuzi 38', R. Reitz 74', B. Henrichs 105', C. Nkunku 119', Patrik Schick 17', Antonio Nusa 36', Ezechiel Banzuzi 38', Jarell Quansah 53', Ibrahim Maza 66', Rocco Reitz 74', Benjamin Henrichs 105', Christian Kofane 113', Christopher Nkunku 119'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "real-sociedad-san-sebastian-real-madrid-2026-12-02": {
           "home": "Real Sociedad San Sebastian",
           "away": "Real Madrid",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 4
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "E. Camavinga",
+              "team": "away",
+              "minute": 51,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "A. Rüdiger",
+              "team": "away",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "A. Güler",
+              "team": "away",
+              "minute": 71,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Vinícius Júnior",
+              "team": "away",
+              "minute": 76,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Eduardo Camavinga",
+              "team": "away",
+              "minute": 51,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Antonio Rüdiger",
+              "team": "away",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Arda Güler",
+              "team": "away",
+              "minute": 71,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "E. Camavinga 51', A. Rüdiger 65', A. Güler 71', Vinícius Júnior 76', Eduardo Camavinga 51', Antonio Rüdiger 65', Arda Güler 71'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "club-deportivo-eldense-tenerife-cd-2026-12-02": {
           "home": "Club Deportivo Eldense",
           "away": "Tenerife CD",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "Aingeru Olabarrieta",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Marc Mateu",
+              "team": "away",
+              "minute": 33,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Noel López",
+              "team": "away",
+              "minute": 50,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Aingeru Olabarrieta 90', Marc Mateu 33' (sp), Noel López 50'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "ce-sabadell-fc-sporting-gijon-2026-12-02": {
           "home": "CE Sabadell FC",
           "away": "Sporting Gijon",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "E. Gularte",
+              "team": "away",
+              "minute": 18,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. Otero",
+              "team": "away",
+              "minute": 70,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "N. Iosifov",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Emanuel Gularte",
+              "team": "away",
+              "minute": 18,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Juan Otero",
+              "team": "away",
+              "minute": 70,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Nikita Iosifov",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "E. Gularte 18', J. Otero 70', N. Iosifov 90', Emanuel Gularte 18', Juan Otero 70', Nikita Iosifov 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "manchester-city-leeds-united-2026-12-02": {
           "home": "Manchester City",
           "away": "Leeds United",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "E. Fernández",
+              "team": "home",
+              "minute": 28,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "E. Haaland",
+              "team": "home",
+              "minute": 40,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Enzo Fernández",
+              "team": "home",
+              "minute": 28,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Erling Haaland",
+              "team": "home",
+              "minute": 40,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "E. Fernández 28', E. Haaland 40', Enzo Fernández 28', Erling Haaland 40'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "chelsea-fc-crystal-palace-2026-12-02": {
           "home": "Chelsea FC",
           "away": "Crystal Palace",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "L. Colwill",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Estêvão",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. Mateta",
+              "team": "away",
+              "minute": 49,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Jean-Philippe Mateta",
+              "team": "away",
+              "minute": 49,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Levi Colwill",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "L. Colwill 90', Estêvão 90', J. Mateta 49', Jean-Philippe Mateta 49', Levi Colwill 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "glasgow-rangers-dundee-united-2026-12-02": {
           "home": "Glasgow Rangers",
           "away": "Dundee United",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "N. Raskin",
+              "team": "home",
+              "minute": 41,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "B. Bouanani",
+              "team": "home",
+              "minute": 61,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kim Min-Su",
+              "team": "home",
+              "minute": 76,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Nicolas Raskin",
+              "team": "home",
+              "minute": 41,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Badredine Bouanani",
+              "team": "home",
+              "minute": 61,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "N. Raskin 41', B. Bouanani 61', Kim Min-Su 76', Nicolas Raskin 41', Badredine Bouanani 61'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "kilmarnock-fc-hibernian-fc-2026-12-02": {
           "home": "Kilmarnock FC",
           "away": "Hibernian FC",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "C. McCarthy",
+              "team": "home",
+              "minute": 88,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. McGrath",
+              "team": "away",
+              "minute": 48,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "O. Elding",
+              "team": "away",
+              "minute": 74,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Jamie McGrath",
+              "team": "away",
+              "minute": 48,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Owen Elding",
+              "team": "away",
+              "minute": 74,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Cathal McCarthy",
+              "team": "home",
+              "minute": 88,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "C. McCarthy 88', J. McGrath 48', O. Elding 74', Jamie McGrath 48', Owen Elding 74', Cathal McCarthy 88'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "falkirk-fc-motherwell-fc-2026-12-02": {
           "home": "Falkirk FC",
           "away": "Motherwell FC",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "E. Laidlaw",
+              "team": "home",
+              "minute": 87,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "L. Fadinger",
+              "team": "away",
+              "minute": 52,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Lukas Fadinger",
+              "team": "away",
+              "minute": 52,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Ethan Laidlaw",
+              "team": "home",
+              "minute": 87,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "E. Laidlaw 87', L. Fadinger 52' (sp), Lukas Fadinger 52' (sp), Ethan Laidlaw 87'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "vfl-bochum-fc-augsburg-2026-12-02": {
           "home": "VfL Bochum",
           "away": "FC Augsburg",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 2
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "K. Miyoshi",
+              "team": "home",
+              "minute": 14,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "M. Gregoritsch",
+              "team": "away",
+              "minute": 54,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "F. Rieder",
+              "team": "away",
+              "minute": 88,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Koji Miyoshi",
+              "team": "home",
+              "minute": 14,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Michael Gregoritsch",
+              "team": "away",
+              "minute": 54,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Fabian Rieder",
+              "team": "away",
+              "minute": 88,
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "scorerNote": "K. Miyoshi 14', M. Gregoritsch 54', F. Rieder 88' (sp), Koji Miyoshi 14', Michael Gregoritsch 54', Fabian Rieder 88' (sp)",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "fortuna-sittard-fc-twente-enschede-2026-12-02": {
           "home": "Fortuna Sittard",
           "away": "FC Twente Enschede",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Anthony Descotte",
+              "team": "home",
+              "minute": 68,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Anthony Descotte 68'",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261202",
           "note": null
@@ -16902,24 +17480,65 @@
         "afc-bournemouth-brighton-hove-albion-2026-12-02": {
           "home": "AFC Bournemouth",
           "away": "Brighton & Hove Albion",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
           "scorers": [],
           "scorerNote": null,
-          "source": "BBC Sport",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
         "fc-barcelona-atletico-madrid-2026-12-02": {
           "home": "FC Barcelona",
           "away": "Atletico Madrid",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Raphinha",
+              "team": "home",
+              "minute": 27,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Lamine Yamal",
+              "team": "home",
+              "minute": 50,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. David",
+              "team": "away",
+              "minute": 88,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Jonathan David",
+              "team": "away",
+              "minute": 88,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Raphinha 27' (sp), Lamine Yamal 50', J. David 88', Jonathan David 88'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
           "note": null
         },
@@ -17060,10 +17679,10 @@
         "title": "Top Tip IA du jour",
         "totalOdds": 4.58,
         "confidence": "Élevée",
-        "status": "pending",
-        "won": 0,
-        "lost": 0,
-        "pending": 7,
+        "status": "lost",
+        "won": 6,
+        "lost": 1,
+        "pending": 0,
         "unverified": 0,
         "legs": [
           {
@@ -17073,14 +17692,14 @@
             "pick": "Double chance X2",
             "market": "X2",
             "odds": 1.11,
-            "status": "pending",
-            "note": "Score en cours 0–0.",
+            "status": "lost",
+            "note": "Score 1–0.",
             "score": {
-              "home": 0,
+              "home": 1,
               "away": 0
             },
-            "scoreText": "0–0",
-            "matchStatus": "NS",
+            "scoreText": "1–0",
+            "matchStatus": "FT",
             "source": "ESPN"
           },
           {
@@ -17090,12 +17709,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.15,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 2–1 (total 3 > 1.5).",
+            "score": {
+              "home": 2,
+              "away": 1
+            },
+            "scoreText": "2–1",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
@@ -17104,12 +17726,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.17,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 1–2 (total 3 > 1.5).",
+            "score": {
+              "home": 1,
+              "away": 2
+            },
+            "scoreText": "1–2",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "manchester-city-leeds-united-2026-12-02",
@@ -17118,12 +17743,15 @@
             "pick": "Double chance 1X",
             "market": "1X",
             "odds": 1.21,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 2–0.",
+            "score": {
+              "home": 2,
+              "away": 0
+            },
+            "scoreText": "2–0",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
@@ -17132,12 +17760,15 @@
             "pick": "Moins de 3,5 buts",
             "market": "U3.5",
             "odds": 1.23,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 0–3 (total 3 ≤ 3.5).",
+            "score": {
+              "home": 0,
+              "away": 3
+            },
+            "scoreText": "0–3",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
@@ -17146,12 +17777,15 @@
             "pick": "Moins de 3,5 buts",
             "market": "U3.5",
             "odds": 1.42,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 1–2 (total 3 ≤ 3.5).",
+            "score": {
+              "home": 1,
+              "away": 2
+            },
+            "scoreText": "1–2",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
@@ -17160,12 +17794,15 @@
             "pick": "Moins de 3,5 buts",
             "market": "U3.5",
             "odds": 1.45,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 0–0 (total 0 ≤ 3.5).",
+            "score": {
+              "home": 0,
+              "away": 0
+            },
+            "scoreText": "0–0",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           }
         ]
       },
@@ -17178,9 +17815,9 @@
           "confidence": "Élevée",
           "kind": "ultra-safe",
           "status": "pending",
-          "won": 0,
+          "won": 5,
           "lost": 0,
-          "pending": 6,
+          "pending": 1,
           "unverified": 0,
           "legs": [
             {
@@ -17190,12 +17827,15 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.07,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 3–0.",
+              "score": {
+                "home": 3,
+                "away": 0
+              },
+              "scoreText": "3–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "bayer-leverkusen-rb-leipzig-2026-12-02",
@@ -17204,12 +17844,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.06,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 4–5 (total 9 > 1.5).",
+              "score": {
+                "home": 4,
+                "away": 5
+              },
+              "scoreText": "4–5",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "real-sociedad-san-sebastian-real-madrid-2026-12-02",
@@ -17218,12 +17861,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.07,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 0–4 (total 4 > 1.5).",
+              "score": {
+                "home": 0,
+                "away": 4
+              },
+              "scoreText": "0–4",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "fc-barcelona-atletico-madrid-2026-12-02",
@@ -17232,12 +17878,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.08,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 2–1 (total 3 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "club-deportivo-eldense-tenerife-cd-2026-12-02",
@@ -17246,12 +17895,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.4,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 1–2 (total 3 > 1.5).",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "deportivo-toluca-fc-cf-cruz-azul-2026-12-02",
@@ -17473,10 +18125,10 @@
           "totalOdds": 22.43,
           "confidence": "Faible",
           "kind": "grosse-cote",
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 8,
+          "status": "lost",
+          "won": 5,
+          "lost": 2,
+          "pending": 1,
           "unverified": 0,
           "legs": [
             {
@@ -17486,12 +18138,15 @@
               "pick": "Victoire domicile (1)",
               "market": "1",
               "odds": 2.35,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "lost",
+              "note": "Score 1–1.",
+              "score": {
+                "home": 1,
+                "away": 1
+              },
+              "scoreText": "1–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "vfl-bochum-fc-augsburg-2026-12-02",
@@ -17500,12 +18155,15 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.73,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "lost",
+              "note": "Score 1–2.",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
@@ -17514,12 +18172,15 @@
               "pick": "Moins de 3,5 buts",
               "market": "U3.5",
               "odds": 1.42,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 1–2 (total 3 ≤ 3.5).",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
@@ -17528,12 +18189,15 @@
               "pick": "Moins de 3,5 buts",
               "market": "U3.5",
               "odds": 1.45,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 0–0 (total 0 ≤ 3.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "club-deportivo-eldense-tenerife-cd-2026-12-02",
@@ -17542,12 +18206,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.4,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 1–2 (total 3 > 1.5).",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
@@ -17573,12 +18240,15 @@
               "pick": "Moins de 3,5 buts",
               "market": "U3.5",
               "odds": 1.23,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 0–3 (total 3 ≤ 3.5).",
+              "score": {
+                "home": 0,
+                "away": 3
+              },
+              "scoreText": "0–3",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
@@ -17587,12 +18257,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.17,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 1–2 (total 3 > 1.5).",
+              "score": {
+                "home": 1,
+                "away": 2
+              },
+              "scoreText": "1–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         }
@@ -17604,27 +18277,27 @@
     "to": "2026-12-02",
     "topTipTickets": {
       "won": 5,
-      "lost": 4,
-      "pending": 1,
+      "lost": 5,
+      "pending": 0,
       "unverified": 0,
-      "settled": 9,
-      "winRate": 55.6
+      "settled": 10,
+      "winRate": 50.0
     },
     "topTipLegs": {
-      "won": 57,
-      "lost": 5,
-      "pending": 7,
+      "won": 63,
+      "lost": 6,
+      "pending": 0,
       "unverified": 0,
-      "settled": 62,
-      "winRate": 91.9
+      "settled": 69,
+      "winRate": 91.3
     },
     "tickets": {
       "won": 5,
-      "lost": 26,
-      "pending": 4,
+      "lost": 27,
+      "pending": 3,
       "unverified": 0,
-      "settled": 31,
-      "winRate": 16.1
+      "settled": 32,
+      "winRate": 15.6
     },
     "ultraSafeTickets": {
       "won": 5,
@@ -17636,19 +18309,19 @@
     },
     "grosseCoteTickets": {
       "won": 0,
-      "lost": 7,
-      "pending": 1,
+      "lost": 8,
+      "pending": 0,
       "unverified": 0,
-      "settled": 7,
+      "settled": 8,
       "winRate": 0.0
     },
     "ticketLegs": {
-      "won": 178,
-      "lost": 45,
-      "pending": 24,
+      "won": 188,
+      "lost": 47,
+      "pending": 12,
       "unverified": 0,
-      "settled": 223,
-      "winRate": 79.8
+      "settled": 235,
+      "winRate": 80.0
     },
     "byDay": [
       {
@@ -17979,11 +18652,11 @@
       {
         "date": "2026-12-02",
         "dateLabel": "Mercredi 2 décembre 2026",
-        "topTip": "pending",
+        "topTip": "lost",
         "topTipOdds": 4.58,
-        "topTipWonLegs": 0,
-        "topTipLostLegs": 0,
-        "topTipPendingLegs": 7,
+        "topTipWonLegs": 6,
+        "topTipLostLegs": 1,
+        "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": [
           {
@@ -18011,7 +18684,7 @@
             "id": "gc",
             "title": "Grosse cote — RISQUÉ (petite mise)",
             "kind": "grosse-cote",
-            "status": "pending",
+            "status": "lost",
             "totalOdds": 22.43
           }
         ]
