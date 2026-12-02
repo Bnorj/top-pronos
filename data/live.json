@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:52:14+01:00",
+  "generatedAt": "2026-12-02T20:10:03+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-02",
   "source": "SportMonks",
@@ -53,12 +53,12 @@
       "countryCode": "",
       "league": "La Liga",
       "venue": "Anoeta Stadium",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
+      "status": "LIVE",
+      "stateLabel": "50ʹ",
+      "minute": 50,
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "htScore": {
         "home": 0,
@@ -67,43 +67,43 @@
       "stats": {
         "corners": {
           "away": 10,
-          "home": 1
+          "home": 2
         },
         "shotsOffTarget": {
-          "away": 3,
+          "away": 4,
           "home": 1
         },
         "shotsTotal": {
-          "away": 8,
-          "home": 2
+          "away": 9,
+          "home": 4
         },
         "attacks": {
-          "away": 70,
-          "home": 31
+          "away": 72,
+          "home": 37
         },
         "dangerousAttacks": {
-          "away": 47,
-          "home": 9
+          "away": 51,
+          "home": 10
         },
         "possession": {
-          "away": 60,
-          "home": 40
+          "away": 57,
+          "home": 43
         },
         "shotsInsideBox": {
-          "away": 5,
-          "home": 0
+          "away": 6,
+          "home": 1
         },
         "shotsOutsideBox": {
           "away": 3,
-          "home": 2
+          "home": 3
         },
         "offsides": {
-          "away": 2,
+          "away": 3,
           "home": 0
         },
         "goalAttempts": {
-          "away": 4,
-          "home": 1
+          "away": 8,
+          "home": 2
         },
         "fouls": {
           "away": 6,
@@ -115,7 +115,7 @@
         },
         "shotsBlocked": {
           "away": 1,
-          "home": 0
+          "home": 2
         },
         "yellowCards": {
           "away": 0,
@@ -152,7 +152,7 @@
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 1",
           "pick": null,
           "confidence": "Élevée",
           "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
@@ -162,108 +162,125 @@
           "label": "Prochain but le plus probable : Real Madrid",
           "pick": "away",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 40–60, tirs cadrés 1–4, tirs 2–8, attaques dangereuses 9–47, corners 1–10). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 43–57, tirs cadrés 1–4, tirs 4–9, attaques dangereuses 10–51, corners 2–10). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Real Sociedad (mené) marque encore",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "Real Sociedad est mené 0–1 à la 50e minute (40 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (Real Sociedad revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. Real Sociedad est mené 0–1 à la 50e minute (40 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de Real Sociedad",
+          "pick": "home",
+          "confidence": "Faible",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Real Sociedad est mené 0–1 à la 50e minute (40 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
-          "label": "Moins de 1,5 buts",
-          "pick": "U1.5",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 2,5 buts",
+          "pick": "U2.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 50 minutes, projection d'environ 1,8 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Real Sociedad et Real Madrid n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Real Sociedad n'a pas encore marqué à la 50e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "MORE_GOALS_HALF",
+          "label": "Plus de buts en 2e mi-temps",
+          "pick": "2H",
+          "confidence": "Faible",
+          "reason": "0 but(s) en 1re mi-temps, 1 déjà en 2e, projection d'environ 9,0 en 2e période."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Real Madrid : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Real Madrid."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 8,5 corners (déjà atteint)",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 1–10 (total 11)."
+          "reason": "Corners actuels : 2–10 (total 12)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners (déjà atteint)",
           "pick": "O9.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 1–10 (total 11)."
+          "reason": "Corners actuels : 2–10 (total 12)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners (déjà atteint)",
           "pick": "O10",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 1–10 (total 11)."
+          "reason": "Corners actuels : 2–10 (total 12)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners (déjà atteint)",
           "pick": "O10.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 1–10 (total 11)."
+          "reason": "Corners actuels : 2–10 (total 12)."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
+          "label": "Plus de 11,5 corners (déjà atteint)",
           "pick": "O11.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 1–10 (total 11) à la 45e, projection d'environ 22,0."
+          "reason": "Corners actuels : 2–10 (total 12)."
         }
       ],
       "signals": [
         {
-          "market": "TEAM_SCORE",
+          "market": "NEXT_GOAL",
           "pick": "away",
-          "label": "Real Madrid va marquer",
-          "short": "Madrid but",
+          "label": "Prochain but : Real Madrid",
+          "short": "Mad. p.but",
           "confidence": "Élevée",
-          "reason": "Real Madrid était favori avant le match, score 0–0 à la 45e, possession 40–60, tirs cadrés 1–4, tirs 2–8, attaques dangereuses 9–47, corners 1–10.",
+          "reason": "Prochain but le plus probable pour Real Madrid (possession 43–57, tirs cadrés 1–4, tirs 4–9, attaques dangereuses 10–51, corners 2–10).",
           "side": "away",
           "line": null,
           "matchId": "19732514",
           "home": "Real Sociedad",
           "away": "Real Madrid",
           "league": "La Liga",
-          "minute": 45,
-          "status": "HT",
+          "minute": 50,
+          "status": "LIVE",
           "score": {
             "home": 0,
-            "away": 0
+            "away": 1
           },
           "htScore": {
             "home": 0,
             "away": 0
           },
-          "key": "19732514:sig:TEAM_SCORE:away"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "X2",
-          "label": "Double chance X2 (Real Madrid)",
-          "short": "DC X2",
-          "confidence": "Élevée",
-          "reason": "Real Madrid était favori avant le match, score 0–0 à la 45e, possession 40–60, tirs cadrés 1–4, tirs 2–8, attaques dangereuses 9–47, corners 1–10.",
-          "side": "away",
-          "line": null,
-          "matchId": "19732514",
-          "home": "Real Sociedad",
-          "away": "Real Madrid",
-          "league": "La Liga",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19732514:sig:DOUBLE_CHANCE:X2"
+          "key": "19732514:sig:NEXT_GOAL:away"
         },
         {
           "market": "CORNERS",
@@ -271,18 +288,18 @@
           "label": "Plus de 12,5 corners",
           "short": "+12,5 cor",
           "confidence": "Élevée",
-          "reason": "Corners 1–10 (total 11) à la 45e, projection d'environ 22,0.",
+          "reason": "Corners 2–10 (total 12) à la 50e, projection d'environ 21,6.",
           "side": null,
           "line": 12.5,
           "matchId": "19732514",
           "home": "Real Sociedad",
           "away": "Real Madrid",
           "league": "La Liga",
-          "minute": 45,
-          "status": "HT",
+          "minute": 50,
+          "status": "LIVE",
           "score": {
             "home": 0,
-            "away": 0
+            "away": 1
           },
           "htScore": {
             "home": 0,
@@ -292,28 +309,28 @@
         },
         {
           "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
+          "pick": "O1.5",
+          "label": "Plus de 1,5 buts en 2e MT",
+          "short": "+1,5 2MT",
           "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 5 tirs cadrés.",
+          "reason": "Déjà 1 but en 2e mi-temps à la 50e (score 0–1).",
           "side": null,
-          "line": 0.5,
+          "line": 1.5,
           "matchId": "19732514",
           "home": "Real Sociedad",
           "away": "Real Madrid",
           "league": "La Liga",
-          "minute": 45,
-          "status": "HT",
+          "minute": 50,
+          "status": "LIVE",
           "score": {
             "home": 0,
-            "away": 0
+            "away": 1
           },
           "htScore": {
             "home": 0,
             "away": 0
           },
-          "key": "19732514:sig:SECOND_OU:O0.5"
+          "key": "19732514:sig:SECOND_OU:O1.5"
         }
       ],
       "picks": [
@@ -791,7 +808,31 @@
       "league": "Premier League",
       "venue": "St. James' Park",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19722081",
@@ -805,7 +846,31 @@
       "league": "Premier League",
       "venue": "Gtech Community Stadium",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19722082",
@@ -819,7 +884,31 @@
       "league": "Premier League",
       "venue": "Villa Park",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19722083",
@@ -835,6 +924,30 @@
       "venue": "Vitality Stadium",
       "status": "NS",
       "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ],
       "picks": [
         {
           "source": "topTip",
@@ -885,42 +998,23 @@
   ],
   "signals": [
     {
-      "key": "19732514:sig:TEAM_SCORE:away",
+      "key": "19732514:sig:NEXT_GOAL:away",
       "matchId": "19732514",
       "home": "Real Sociedad",
       "away": "Real Madrid",
       "league": "La Liga",
-      "minute": 45,
-      "status": "HT",
+      "minute": 50,
+      "status": "LIVE",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
-      "market": "TEAM_SCORE",
+      "market": "NEXT_GOAL",
       "pick": "away",
-      "label": "Real Madrid va marquer",
-      "short": "Madrid but",
+      "label": "Prochain but : Real Madrid",
+      "short": "Mad. p.but",
       "confidence": "Élevée",
-      "reason": "Real Madrid était favori avant le match, score 0–0 à la 45e, possession 40–60, tirs cadrés 1–4, tirs 2–8, attaques dangereuses 9–47, corners 1–10."
-    },
-    {
-      "key": "19732514:sig:DOUBLE_CHANCE:X2",
-      "matchId": "19732514",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "league": "La Liga",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "DOUBLE_CHANCE",
-      "pick": "X2",
-      "label": "Double chance X2 (Real Madrid)",
-      "short": "DC X2",
-      "confidence": "Élevée",
-      "reason": "Real Madrid était favori avant le match, score 0–0 à la 45e, possession 40–60, tirs cadrés 1–4, tirs 2–8, attaques dangereuses 9–47, corners 1–10."
+      "reason": "Prochain but le plus probable pour Real Madrid (possession 43–57, tirs cadrés 1–4, tirs 4–9, attaques dangereuses 10–51, corners 2–10)."
     },
     {
       "key": "19732514:sig:CORNERS:O12.5",
@@ -928,37 +1022,37 @@
       "home": "Real Sociedad",
       "away": "Real Madrid",
       "league": "La Liga",
-      "minute": 45,
-      "status": "HT",
+      "minute": 50,
+      "status": "LIVE",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "market": "CORNERS",
       "pick": "O12.5",
       "label": "Plus de 12,5 corners",
       "short": "+12,5 cor",
       "confidence": "Élevée",
-      "reason": "Corners 1–10 (total 11) à la 45e, projection d'environ 22,0."
+      "reason": "Corners 2–10 (total 12) à la 50e, projection d'environ 21,6."
     },
     {
-      "key": "19732514:sig:SECOND_OU:O0.5",
+      "key": "19732514:sig:SECOND_OU:O1.5",
       "matchId": "19732514",
       "home": "Real Sociedad",
       "away": "Real Madrid",
       "league": "La Liga",
-      "minute": 45,
-      "status": "HT",
+      "minute": 50,
+      "status": "LIVE",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
+      "pick": "O1.5",
+      "label": "Plus de 1,5 buts en 2e MT",
+      "short": "+1,5 2MT",
       "confidence": "Moyenne",
-      "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 5 tirs cadrés."
+      "reason": "Déjà 1 but en 2e mi-temps à la 50e (score 0–1)."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
@@ -1056,7 +1150,10 @@
           "market": "U3.5",
           "odds": 1.45,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
@@ -1107,10 +1204,10 @@
           "status": "pending",
           "score": {
             "home": 0,
-            "away": 0
+            "away": 1
           },
-          "minute": 45,
-          "matchStatus": "HT",
+          "minute": 50,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1339,7 +1436,10 @@
           "market": "U3.5",
           "odds": 1.45,
           "status": "pending",
-          "score": null,
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "minute": null,
           "matchStatus": "NS",
           "covered": true
