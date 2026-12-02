@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:21:25+01:00",
+  "generatedAt": "2026-12-02T20:37:20+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-02",
   "source": "SportMonks",
@@ -54,11 +54,11 @@
       "league": "La Liga",
       "venue": "Anoeta Stadium",
       "status": "LIVE",
-      "stateLabel": "62ʹ",
-      "minute": 62,
+      "stateLabel": "78ʹ",
+      "minute": 78,
       "score": {
         "home": 0,
-        "away": 1
+        "away": 4
       },
       "htScore": {
         "home": 0,
@@ -66,72 +66,72 @@
       },
       "stats": {
         "corners": {
-          "away": 10,
-          "home": 2
+          "away": 11,
+          "home": 4
         },
         "shotsOffTarget": {
-          "away": 4,
+          "away": 5,
           "home": 1
         },
         "shotsTotal": {
-          "away": 10,
-          "home": 4
+          "away": 16,
+          "home": 7
         },
         "attacks": {
-          "away": 78,
-          "home": 53
+          "away": 89,
+          "home": 71
         },
         "dangerousAttacks": {
-          "away": 52,
-          "home": 14
+          "away": 62,
+          "home": 20
         },
         "possession": {
           "away": 54,
           "home": 46
         },
         "shotsInsideBox": {
-          "away": 7,
-          "home": 1
+          "away": 11,
+          "home": 2
         },
         "shotsOutsideBox": {
-          "away": 3,
-          "home": 3
+          "away": 5,
+          "home": 5
         },
         "offsides": {
           "away": 4,
-          "home": 0
+          "home": 1
         },
         "goals": {
-          "away": 1,
+          "away": 4,
           "home": 0
         },
         "goalAttempts": {
-          "away": 8,
-          "home": 2
-        },
-        "fouls": {
-          "away": 6,
-          "home": 8
-        },
-        "saves": {
-          "away": 1,
+          "away": 15,
           "home": 3
         },
+        "fouls": {
+          "away": 7,
+          "home": 10
+        },
+        "saves": {
+          "away": 3,
+          "home": 4
+        },
         "shotsBlocked": {
-          "away": 1,
-          "home": 2
+          "away": 2,
+          "home": 3
         },
         "assists": {
-          "away": 1,
+          "away": 2,
           "home": 0
         },
         "yellowCards": {
           "away": 0,
-          "home": 2
+          "home": 3
         },
         "shotsOnTarget": {
-          "away": 5,
-          "home": 1
+          "away": 9,
+          "home": 3
         }
       },
       "events": [
@@ -218,6 +218,62 @@
           "result": null,
           "info": null,
           "addition": "3rd Substitution"
+        },
+        {
+          "id": 158860267,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Antonio Rüdiger",
+          "relatedPlayer": "Arda Güler",
+          "minute": 65,
+          "extraMinute": null,
+          "minuteLabel": "65",
+          "result": "0-2",
+          "info": "Right foot shot",
+          "addition": "2nd Goal"
+        },
+        {
+          "id": 158860299,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Jon Martín Vicente",
+          "relatedPlayer": null,
+          "minute": 68,
+          "extraMinute": null,
+          "minuteLabel": "68",
+          "result": null,
+          "info": "Foul",
+          "addition": "3rd Yellowcard"
+        },
+        {
+          "id": 158860324,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Arda Güler",
+          "relatedPlayer": null,
+          "minute": 71,
+          "extraMinute": null,
+          "minuteLabel": "71",
+          "result": "0-3",
+          "info": "Right foot shot",
+          "addition": "3rd Goal"
+        },
+        {
+          "id": 158860391,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Vinicius Junior",
+          "relatedPlayer": "Arda Güler",
+          "minute": 76,
+          "extraMinute": null,
+          "minuteLabel": "76",
+          "result": "0-4",
+          "info": "Right foot shot",
+          "addition": "4th Goal"
         }
       ],
       "suggestions": [
@@ -237,7 +293,7 @@
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 1",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 4",
           "pick": null,
           "confidence": "Élevée",
           "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
@@ -247,235 +303,181 @@
           "label": "Prochain but le plus probable : Real Madrid",
           "pick": "away",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 46–54, tirs cadrés 1–5, tirs 4–10, attaques dangereuses 14–52, corners 2–10). Real Sociedad est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 46–54, tirs cadrés 3–9, tirs 7–16, attaques dangereuses 20–62, corners 4–11). Real Sociedad est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Real Sociedad (mené) marque encore",
           "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "Real Sociedad est mené 0–1 à la 62e minute (28 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "confidence": "Faible",
+          "reason": "Real Sociedad est mené 0–4 à la 78e minute (12 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Real Sociedad revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Real Sociedad est mené 0–1 à la 62e minute (28 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "market": "TRAILING_WIN",
+          "label": "Victoire de Real Sociedad (retour de 4 buts)",
+          "pick": "home",
+          "confidence": "Faible",
+          "reason": "Écart important (0–4) à la 78e."
         },
         {
           "market": "OU",
           "label": "Plus de 0,5 buts (déjà atteint)",
           "pick": "O0.5",
           "confidence": "Élevée",
-          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
+          "reason": "Score actuel 0–4 (4 buts), ligne 0,5 dépassée."
         },
         {
           "market": "OU",
-          "label": "Moins de 2,5 buts",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 62 minutes, projection d'environ 1,5 buts à 90 minutes."
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–4 (4 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 2,5 buts (déjà atteint)",
+          "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–4 (4 buts), ligne 2,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 3,5 buts (déjà atteint)",
+          "pick": "O3.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–4 (4 buts), ligne 3,5 dépassée."
         },
         {
           "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Real Sociedad n'a pas encore marqué à la 62e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "label": "Les deux équipes marquent : de moins en moins probable",
+          "pick": "no",
+          "confidence": "Faible",
+          "reason": "Real Sociedad n'a pas encore marqué à la 78e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "MORE_GOALS_HALF",
           "label": "Plus de buts en 2e mi-temps",
           "pick": "2H",
           "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, 1 déjà en 2e, projection d'environ 2,6 en 2e période."
+          "reason": "0 but(s) en 1re mi-temps, 4 déjà en 2e, projection d'environ 5,5 en 2e période."
         },
         {
           "market": "TEAM_OU",
           "label": "Real Sociedad : moins de 1,5 buts",
           "pick": "home:U1.5",
           "confidence": "Moyenne",
-          "reason": "Real Sociedad a 0 but(s) à la 62e, projection d'environ 0,0."
+          "reason": "Real Sociedad a 0 but(s) à la 78e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
           "label": "Real Sociedad : moins de 2,5 buts",
           "pick": "home:U2.5",
           "confidence": "Moyenne",
-          "reason": "Real Sociedad a 0 but(s) à la 62e, projection d'environ 0,0."
+          "reason": "Real Sociedad a 0 but(s) à la 78e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
           "label": "Real Madrid : plus de 0,5 buts (déjà atteint)",
           "pick": "away:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Real Madrid."
+          "reason": "Déjà 4 but(s) pour Real Madrid."
         },
         {
           "market": "TEAM_OU",
-          "label": "Real Madrid : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Real Madrid a 1 but(s) à la 62e, projection d'environ 1,5."
+          "label": "Real Madrid : plus de 1,5 buts (déjà atteint)",
+          "pick": "away:O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 4 but(s) pour Real Madrid."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Real Madrid : plus de 2,5 buts (déjà atteint)",
+          "pick": "away:O2.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 4 but(s) pour Real Madrid."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 8,5 corners (déjà atteint)",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
+          "reason": "Corners actuels : 4–11 (total 15)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners (déjà atteint)",
           "pick": "O9.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
+          "reason": "Corners actuels : 4–11 (total 15)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners (déjà atteint)",
           "pick": "O10",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
+          "reason": "Corners actuels : 4–11 (total 15)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners (déjà atteint)",
           "pick": "O10.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
+          "reason": "Corners actuels : 4–11 (total 15)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 11,5 corners (déjà atteint)",
           "pick": "O11.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 2–10 (total 12)."
+          "reason": "Corners actuels : 4–11 (total 15)."
         },
         {
           "market": "CARDS",
-          "label": "Moins de 4,5 cartons",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 62e, projection d'environ 2,9."
+          "label": "Plus de 2,5 cartons (déjà atteint)",
+          "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Cartons recensés : 3–0 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
           "label": "Moins de 5,5 cartons",
           "pick": "U5.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 62e, projection d'environ 2,9."
+          "reason": "3 carton(s) à la 78e, projection d'environ 3,5."
         },
         {
           "market": "CARDS",
           "label": "Moins de 6,5 cartons",
           "pick": "U6.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 62e, projection d'environ 2,9."
+          "reason": "3 carton(s) à la 78e, projection d'environ 3,5."
         }
       ],
       "signals": [
-        {
-          "market": "FT_OU",
-          "pick": "O1.5",
-          "label": "Plus de 1,5 buts",
-          "short": "+1,5",
-          "confidence": "Élevée",
-          "reason": "But attendu : score 0–1 à la 62e, 6 tirs cadrés, 66 att. dangereuses, 14 tirs.",
-          "side": null,
-          "line": 1.5,
-          "matchId": "19732514",
-          "home": "Real Sociedad",
-          "away": "Real Madrid",
-          "league": "La Liga",
-          "minute": 62,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19732514:sig:FT_OU:O1.5"
-        },
         {
           "market": "NEXT_GOAL",
           "pick": "away",
           "label": "Prochain but : Real Madrid",
           "short": "Mad. p.but",
           "confidence": "Élevée",
-          "reason": "Les indicateurs disponibles penchent pour Real Madrid (possession 46–54, tirs cadrés 1–5, tirs 4–10, attaques dangereuses 14–52, corners 2–10).",
+          "reason": "Prochain but le plus probable pour Real Madrid (possession 46–54, tirs cadrés 3–9, tirs 7–16, attaques dangereuses 20–62, corners 4–11).",
           "side": "away",
           "line": null,
           "matchId": "19732514",
           "home": "Real Sociedad",
           "away": "Real Madrid",
           "league": "La Liga",
-          "minute": 62,
+          "minute": 78,
           "status": "LIVE",
           "score": {
             "home": 0,
-            "away": 1
+            "away": 4
           },
           "htScore": {
             "home": 0,
             "away": 0
           },
           "key": "19732514:sig:NEXT_GOAL:away"
-        },
-        {
-          "market": "CORNERS",
-          "pick": "O12.5",
-          "label": "Plus de 12,5 corners",
-          "short": "+12,5 cor",
-          "confidence": "Élevée",
-          "reason": "Corners 2–10 (total 12) à la 62e, projection d'environ 17,4.",
-          "side": null,
-          "line": 12.5,
-          "matchId": "19732514",
-          "home": "Real Sociedad",
-          "away": "Real Madrid",
-          "league": "La Liga",
-          "minute": 62,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19732514:sig:CORNERS:O12.5"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "O1.5",
-          "label": "Plus de 1,5 buts en 2e MT",
-          "short": "+1,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "Déjà 1 but en 2e mi-temps à la 62e (score 0–1).",
-          "side": null,
-          "line": 1.5,
-          "matchId": "19732514",
-          "home": "Real Sociedad",
-          "away": "Real Madrid",
-          "league": "La Liga",
-          "minute": 62,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19732514:sig:SECOND_OU:O1.5"
         }
       ],
       "picks": [
@@ -486,135 +488,7 @@
           "label": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.07,
-          "status": "pending"
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "19722076",
-      "matchId": "manchester-city-leeds-united-2026-12-02",
-      "sportmonksId": 19722076,
-      "home": "Manchester City",
-      "away": "Leeds United",
-      "kickoffParis": "20:30",
-      "kickoffIso": "2026-12-02T20:30:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "Etihad Stadium",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ],
-      "picks": [
-        {
-          "source": "topTip",
-          "bundleId": null,
-          "bundleTitle": "Top Tip IA du jour",
-          "label": "Double chance 1X",
-          "market": "1X",
-          "odds": 1.21,
-          "status": "pending"
-        }
-      ]
-    },
-    {
-      "id": "19722077",
-      "sportmonksId": 19722077,
-      "home": "Liverpool",
-      "away": "Sunderland",
-      "kickoffParis": "20:30",
-      "kickoffIso": "2026-12-02T20:30:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "Anfield",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
-    {
-      "id": "19722078",
-      "sportmonksId": 19722078,
-      "home": "Hull City",
-      "away": "Nottingham Forest",
-      "kickoffParis": "20:30",
-      "kickoffIso": "2026-12-02T20:30:00+01:00",
-      "country": "Angleterre",
-      "countryCode": "EN",
-      "league": "Premier League",
-      "venue": "MKM Stadium",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "status": "won"
         }
       ]
     },
@@ -630,8 +504,9 @@
       "countryCode": "EN",
       "league": "Premier League",
       "venue": "Stamford Bridge",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "7ʹ",
+      "minute": 7,
       "score": {
         "home": 0,
         "away": 0
@@ -640,20 +515,45 @@
         "home": 0,
         "away": 0
       },
+      "stats": {
+        "attacks": {
+          "away": 5,
+          "home": 17
+        },
+        "dangerousAttacks": {
+          "away": 0,
+          "home": 4
+        },
+        "possession": {
+          "away": 14,
+          "home": 86
+        },
+        "fouls": {
+          "away": 2,
+          "home": 0
+        }
+      },
       "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Chelsea",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 86–14, attaques dangereuses 4–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Chelsea et Crystal Palace n'a pas encore marqué à la 7e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 7e minute (38 min. réglementaires avant la pause)."
         }
       ],
       "picks": [
@@ -668,6 +568,236 @@
         }
       ]
     },
+    {
+      "id": "19722076",
+      "matchId": "manchester-city-leeds-united-2026-12-02",
+      "sportmonksId": 19722076,
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "kickoffParis": "20:30",
+      "kickoffIso": "2026-12-02T20:30:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "Etihad Stadium",
+      "status": "LIVE",
+      "stateLabel": "6ʹ",
+      "minute": 6,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "attacks": {
+          "away": 10,
+          "home": 8
+        },
+        "dangerousAttacks": {
+          "away": 0,
+          "home": 1
+        },
+        "possession": {
+          "away": 58,
+          "home": 42
+        },
+        "fouls": {
+          "away": 1,
+          "home": 1
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Leeds United",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 42–58, attaques dangereuses 1–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Manchester City et Leeds United n'a pas encore marqué à la 6e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 6e minute (39 min. réglementaires avant la pause)."
+        }
+      ],
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.21,
+          "status": "pending"
+        }
+      ]
+    },
+    {
+      "id": "19722078",
+      "sportmonksId": 19722078,
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "kickoffParis": "20:30",
+      "kickoffIso": "2026-12-02T20:30:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "MKM Stadium",
+      "status": "LIVE",
+      "stateLabel": "6ʹ",
+      "minute": 6,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "shotsOffTarget": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsTotal": {
+          "away": 0,
+          "home": 1
+        },
+        "attacks": {
+          "away": 12,
+          "home": 15
+        },
+        "dangerousAttacks": {
+          "away": 0,
+          "home": 2
+        },
+        "possession": {
+          "away": 63,
+          "home": 37
+        },
+        "shotsInsideBox": {
+          "away": 0,
+          "home": 1
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Hull City",
+          "pick": "home",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 37–63, tirs 1–0, attaques dangereuses 2–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Hull City et Nottingham Forest n'a pas encore marqué à la 6e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 6e minute (39 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
+      "id": "19722077",
+      "sportmonksId": 19722077,
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "kickoffParis": "20:30",
+      "kickoffIso": "2026-12-02T20:30:00+01:00",
+      "country": "Angleterre",
+      "countryCode": "EN",
+      "league": "Premier League",
+      "venue": "Anfield",
+      "status": "LIVE",
+      "stateLabel": "8ʹ",
+      "minute": 8,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOffTarget": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsTotal": {
+          "away": 0,
+          "home": 1
+        },
+        "attacks": {
+          "away": 0,
+          "home": 14
+        },
+        "dangerousAttacks": {
+          "away": 0,
+          "home": 9
+        },
+        "possession": {
+          "away": 13,
+          "home": 87
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 1
+        },
+        "fouls": {
+          "away": 1,
+          "home": 0
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Liverpool",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 87–13, tirs 1–0, attaques dangereuses 9–0, corners 1–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Liverpool et Sunderland n'a pas encore marqué à la 8e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 8e minute (37 min. réglementaires avant la pause)."
+        }
+      ]
+    }
+  ],
+  "upcoming": [
     {
       "id": "19722728",
       "sportmonksId": 19722728,
@@ -1167,80 +1297,23 @@
   ],
   "signals": [
     {
-      "key": "19732514:sig:FT_OU:O1.5",
-      "matchId": "19732514",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "league": "La Liga",
-      "minute": 62,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "FT_OU",
-      "pick": "O1.5",
-      "label": "Plus de 1,5 buts",
-      "short": "+1,5",
-      "confidence": "Élevée",
-      "reason": "But attendu : score 0–1 à la 62e, 6 tirs cadrés, 66 att. dangereuses, 14 tirs."
-    },
-    {
       "key": "19732514:sig:NEXT_GOAL:away",
       "matchId": "19732514",
       "home": "Real Sociedad",
       "away": "Real Madrid",
       "league": "La Liga",
-      "minute": 62,
+      "minute": 78,
       "status": "LIVE",
       "score": {
         "home": 0,
-        "away": 1
+        "away": 4
       },
       "market": "NEXT_GOAL",
       "pick": "away",
       "label": "Prochain but : Real Madrid",
       "short": "Mad. p.but",
       "confidence": "Élevée",
-      "reason": "Les indicateurs disponibles penchent pour Real Madrid (possession 46–54, tirs cadrés 1–5, tirs 4–10, attaques dangereuses 14–52, corners 2–10)."
-    },
-    {
-      "key": "19732514:sig:CORNERS:O12.5",
-      "matchId": "19732514",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "league": "La Liga",
-      "minute": 62,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "CORNERS",
-      "pick": "O12.5",
-      "label": "Plus de 12,5 corners",
-      "short": "+12,5 cor",
-      "confidence": "Élevée",
-      "reason": "Corners 2–10 (total 12) à la 62e, projection d'environ 17,4."
-    },
-    {
-      "key": "19732514:sig:SECOND_OU:O1.5",
-      "matchId": "19732514",
-      "home": "Real Sociedad",
-      "away": "Real Madrid",
-      "league": "La Liga",
-      "minute": 62,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "SECOND_OU",
-      "pick": "O1.5",
-      "label": "Plus de 1,5 buts en 2e MT",
-      "short": "+1,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "Déjà 1 but en 2e mi-temps à la 62e (score 0–1)."
+      "reason": "Prochain but le plus probable pour Real Madrid (possession 46–54, tirs cadrés 3–9, tirs 7–16, attaques dangereuses 20–62, corners 4–11)."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
@@ -1273,8 +1346,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 7,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1303,8 +1376,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 6,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -1389,12 +1462,12 @@
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.07,
-          "status": "pending",
+          "status": "won",
           "score": {
             "home": 0,
-            "away": 1
+            "away": 4
           },
-          "minute": 62,
+          "minute": 78,
           "matchStatus": "LIVE",
           "covered": true
         },
