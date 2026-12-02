@@ -1,12 +1,12 @@
 {
- "date": "2026-12-01",
- "dateLabel": "Mardi 1er décembre 2026",
- "generatedAt": "2026-12-01T10:16:00+01:00",
+ "date": "2026-12-02",
+ "dateLabel": "Mercredi 2 décembre 2026",
+ "generatedAt": "2026-12-02T10:18+01:00",
  "timezone": "Europe/Paris",
- "timezoneNote": "Heures en heure de Paris.",
- "oddsSource": "betPawa Cameroun (cotes principales)",
- "context": "Relevé betPawa Cameroun du 01/12 à 10h15 (Paris) : 160 matchs jusqu'au 02/12 06h00, dont l'Amérique (Colombie, Bolivie, Venezuela, CONCACAF féminine). Seuls les matchs avec statistiques réelles disponibles (SportMonks / football-stats.co.uk) ont été vérifiés : 44 fiches, 11 matchs avec au moins un marché validé. Aucune victoire sèche (1 ou 2) n'a passé le contrôle aujourd'hui : pas de ticket « Victoires sèches ». Ticket « Grosse cote » (20+) non publié : impossible sans sélections non vérifiées. Matchs d'Amérique : pas de statistiques vérifiables dans nos sources, non retenus.",
- "sourcesNote": "Cotes : betPawa Cameroun (API publique, 01/12/2026 10h15 Paris). Vérification : SportMonks (30 ligues de l'abonnement) + football-stats.co.uk pour les autres compétitions. Pronostics publics : voir consensus par match.",
+ "timezoneNote": "Heures affichées : heure de Paris (UTC+1).",
+ "oddsSource": "betPawa Cameroun (https://www.betpawa.cm)",
+ "context": "Relevé betPawa Cameroun du 02/12 (≈10h15 Paris) : 183 matchs entre maintenant et le 03/12 06h00 (Europe, coupes, Asie, Afrique, Amériques). Vérifiés avec statistiques réelles : 39 fiches football-stats.co.uk (Europe) et 30 matchs SportMonks (Premier League, Écosse, LaLiga, Brasileirão, MLS, Liga MX). 25 matchs retenus avec un marché validé. Victoires sèches : une seule validée (Falkirk) — pas de ticket « Victoires sèches » (3 requises). Palmeiras – Coritiba écarté (cotes betPawa en contradiction avec la forme : rotation probable, dernière journée). Autres matchs d'Amérique du Sud (Argentine, Colombie, Chili, Bolivie, Paraguay) et CONCACAF : pas de statistiques vérifiables dans nos sources, non retenus.",
+ "sourcesNote": "Cotes : betPawa Cameroun (API publique, 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks API v3 + football-stats.co.uk. Pronostics publics : voir consensus par match (collect_sources).",
  "responsibleGambling": {
   "title": "Jeu responsable — 18 ans et plus",
   "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
@@ -14,15 +14,16 @@
  },
  "matches": [
   {
-   "id": "holstein-kiel-1-fc-koln-2026-12-01",
+   "id": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
    "kickoffParis": "18:00",
-   "kickoffIso": "2026-12-01T17:00:00+00:00",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T17:00:00+00:00",
    "country": "Allemagne",
    "countryCode": "DE",
    "league": "Coupe d'Allemagne",
    "round": null,
-   "home": "Holstein Kiel",
-   "away": "1. FC Cologne",
+   "home": "1 FC Kaiserslautern",
+   "away": "SC Freiburg",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -32,48 +33,49 @@
    "prediction": {
     "market": "U3.5",
     "label": "Moins de 3,5 buts",
-    "odds": 1.49,
+    "odds": 1.42,
     "confidence": "Élevée",
-    "explanation": "Validé : Holstein Kiel -3,5 dans 5/5 ; 1. FC Köln -3,5 dans 4/5 ; Holstein Kiel 2.2 buts/match ; 1. FC Köln 2.6 buts/match ; H2H -3,5 3/5. Cote betPawa.",
+    "explanation": "Validé : 1. FC Kaiserslautern -3,5 dans 4/5 ; SC Freiburg -3,5 dans 4/5 ; 1. FC Kaiserslautern 2.6 buts/match ; SC Freiburg 2.4 buts/match ; H2H -3,5 5/5. Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Holstein Kiel -3,5 dans 5/5",
-      "✔ 1. FC Köln -3,5 dans 4/5",
-      "✔ Holstein Kiel 2.2 buts/match",
-      "✔ 1. FC Köln 2.6 buts/match",
-      "✔ H2H -3,5 3/5"
+      "✔ 1. FC Kaiserslautern -3,5 dans 4/5",
+      "✔ SC Freiburg -3,5 dans 4/5",
+      "✔ 1. FC Kaiserslautern 2.6 buts/match",
+      "✔ SC Freiburg 2.4 buts/match",
+      "✔ H2H -3,5 5/5"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
-   "isTop": false,
-   "form": "Holstein Kiel : W Holstein Kiel 3–0 1. FC Kaiserslautern ; L VfL Wolfsburg 3–0 Holstein Kiel ; L Holstein Kiel 1–2 Arminia Bielefeld ; L SpVgg Greuther Fürth 1–0 Holstein Kiel ; W Holstein Kiel 3–0 Dynamo Dresden | 1. FC Köln : W 1. FC Köln 5–0 SV Elversberg ; D Bayern München 1–1 1. FC Köln ; L 1. FC Köln 1–2 Bayer Leverkusen ; D Union Berlin 1–1 1. FC Köln ; D 1. FC Köln 0–0 FC Schalke 04",
-   "homeAwayForm": "Holstein Kiel VDVNN (SportMonks 5 derniers dom) · 1. FC Köln NNDDD (SportMonks 5 derniers ext)",
-   "h2h": "5 derniers (football-stats) : 1 V Holstein Kiel, 1 N, 3 V 1. FC Köln",
-   "standings": "non disponible (coupe ou classement absent)",
+   "isTop": true,
+   "form": "1 FC Kaiserslautern : L Holstein Kiel 3–0 1. FC Kaiserslautern ; D 1. FC Kaiserslautern 2–2 Dynamo Dresden ; W VfL Osnabrück 0–1 1. FC Kaiserslautern ; L 1. FC Kaiserslautern 0–3 Hertha BSC ; W 1. FC Nürnberg 0–1 1. FC Kaiserslautern | SC Freiburg : D SC Freiburg 2–2 RB Leipzig ; W SC Freiburg 2–1 Twente ; W SV Elversberg 0–1 SC Freiburg ; W SC Freiburg 2–0 Union Berlin ; W Trabzonspor 0–1 SC Freiburg",
+   "homeAwayForm": "1 FC Kaiserslautern NDVVV (SportMonks 5 derniers dom) · SC Freiburg VVDNV (SportMonks 5 derniers ext)",
+   "h2h": "5 derniers (football-stats) : 1 V 1 FC Kaiserslautern, 0 N, 4 V SC Freiburg",
+   "standings": "non disponible (coupe)",
    "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Holstein Kiel -3,5 dans 5/5 ; ✔ 1. FC Köln -3,5 dans 4/5 ; ✔ Holstein Kiel 2.2 buts/match ; ✔ 1. FC Köln 2.6 buts/match ; ✔ H2H -3,5 3/5",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk.",
+   "verificationSummary": "✔ 1. FC Kaiserslautern -3,5 dans 4/5 ; ✔ SC Freiburg -3,5 dans 4/5 ; ✔ 1. FC Kaiserslautern 2.6 buts/match ; ✔ SC Freiburg 2.4 buts/match ; ✔ H2H -3,5 5/5",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39129312",
    "odds1x2": {
-    "home": 4.31,
-    "draw": 4.02,
+    "home": 4.48,
+    "draw": 3.88,
     "away": 1.73
    },
    "markets": {
     "1X": 2.01,
-    "X2": 1.23,
-    "12": 1.26,
-    "bttsYes": 1.6,
-    "bttsNo": 2.2,
-    "over15": 1.18,
-    "under15": 4.56,
-    "over25": 1.61,
-    "under25": 2.24,
-    "over35": 2.52,
-    "under35": 1.49
+    "X2": 1.22,
+    "12": 1.27,
+    "bttsYes": 1.67,
+    "bttsNo": 2.08,
+    "over15": 1.2,
+    "under15": 4.17,
+    "over25": 1.69,
+    "under25": 2.09,
+    "over35": 2.73,
+    "under35": 1.42
    },
    "validatedMarkets": [
     "U3.5"
@@ -101,15 +103,16 @@
    }
   },
   {
-   "id": "leyton-orient-peterborough-2026-12-01",
-   "kickoffParis": "20:00",
-   "kickoffIso": "2026-12-01T19:00:00+00:00",
-   "country": "Angleterre",
-   "countryCode": "EN",
-   "league": "League One",
+   "id": "bayer-leverkusen-rb-leipzig-2026-12-02",
+   "kickoffParis": "18:00",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T17:00:00+00:00",
+   "country": "Allemagne",
+   "countryCode": "DE",
+   "league": "Coupe d'Allemagne",
    "round": null,
-   "home": "Leyton Orient London",
-   "away": "Peterborough United",
+   "home": "Bayer Leverkusen",
+   "away": "RB Leipzig",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -119,48 +122,49 @@
    "prediction": {
     "market": "O1.5",
     "label": "Plus de 1,5 buts",
-    "odds": 1.16,
-    "confidence": "Élevée",
-    "explanation": "Validé : Leyton Orient +1,5 dans 4/5 derniers ; Peterborough +1,5 dans 5/5 derniers ; Leyton Orient 3.1 buts/match (football-stats saison dom) ; Peterborough 2.8 buts/match (football-stats saison ext) ; H2H +1,5 3/5. Cote betPawa.",
+    "odds": 1.06,
+    "confidence": "Moyenne",
+    "explanation": "Validé : Bayer Leverkusen +1,5 dans 4/5 derniers ; RB Leipzig +1,5 dans 5/5 derniers ; Bayer Leverkusen 3.8 buts/match (SportMonks 5 derniers dom) ; RB Leipzig 4.2 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 5/5. Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Leyton Orient +1,5 dans 4/5 derniers",
-      "✔ Peterborough +1,5 dans 5/5 derniers",
-      "✔ Leyton Orient 3.1 buts/match (football-stats saison dom)",
-      "✔ Peterborough 2.8 buts/match (football-stats saison ext)",
-      "✔ H2H +1,5 3/5"
+      "✔ Bayer Leverkusen +1,5 dans 4/5 derniers",
+      "✔ RB Leipzig +1,5 dans 5/5 derniers",
+      "✔ Bayer Leverkusen 3.8 buts/match (SportMonks 5 derniers dom)",
+      "✔ RB Leipzig 4.2 buts/match (SportMonks 5 derniers ext)",
+      "✔ H2H +1,5 5/5"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
    "isTop": false,
-   "form": "Leyton Orient : W Stockport County 1–2 Leyton Orient ; W Leyton Orient 4–1 AFC Wimbledon ; W Leyton Orient 3–0 Cambridge United ; L Burton Albion 2–1 Leyton Orient ; L Reading 1–0 Leyton Orient | Peterborough : L Peterborough 1–2 Cambridge United ; W Plymouth 0–2 Peterborough ; L Peterborough 0–2 Luton ; D Bromley 1–1 Peterborough ; L Huddersfield 4–1 Peterborough",
-   "homeAwayForm": "Leyton Orient 4V-0N-4D (football-stats saison dom) · Peterborough 2V-2N-4D (football-stats saison ext)",
-   "h2h": "5 derniers (football-stats) : 2 V Leyton Orient, 2 N, 1 V Peterborough",
-   "standings": "11e vs 22e",
+   "form": "Bayer Leverkusen : W Borussia Dortmund 1–2 Bayer Leverkusen ; W Dinamo Zagreb 0–2 Bayer Leverkusen ; W Bayer Leverkusen 4–0 SC Paderborn 07 ; W 1. FC Köln 1–2 Bayer Leverkusen ; L Bayer Leverkusen 0–1 Marseille | RB Leipzig : D SC Freiburg 2–2 RB Leipzig ; W RB Leipzig 3–1 Lens ; W Union Berlin 1–5 RB Leipzig ; W RB Leipzig 5–2 FC Augsburg ; L RB Leipzig 2–3 Manchester City",
+   "homeAwayForm": "Bayer Leverkusen VDVVV (SportMonks 5 derniers dom) · RB Leipzig NVVDD (SportMonks 5 derniers ext)",
+   "h2h": "5 derniers (SportMonks) : 3 V Bayer Leverkusen, 1 N, 1 V RB Leipzig",
+   "standings": "non disponible (coupe)",
    "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Leyton Orient +1,5 dans 4/5 derniers ; ✔ Peterborough +1,5 dans 5/5 derniers ; ✔ Leyton Orient 3.1 buts/match (football-stats saison dom) ; ✔ Peterborough 2.8 buts/match (football-stats saison ext) ; ✔ H2H +1,5 3/5",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk.",
+   "verificationSummary": "✔ Bayer Leverkusen +1,5 dans 4/5 derniers ; ✔ RB Leipzig +1,5 dans 5/5 derniers ; ✔ Bayer Leverkusen 3.8 buts/match (SportMonks 5 derniers dom) ; ✔ RB Leipzig 4.2 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 5/5",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39129313",
    "odds1x2": {
-    "home": 2.12,
-    "draw": 3.79,
-    "away": 3.08
+    "home": 1.9,
+    "draw": 4.19,
+    "away": 3.4
    },
    "markets": {
-    "1X": 1.38,
-    "X2": 1.68,
-    "12": 1.29,
-    "bttsYes": 1.5,
-    "bttsNo": 2.42,
-    "over15": 1.16,
-    "under15": 4.76,
-    "over25": 1.57,
-    "under25": 2.32,
-    "over35": 2.42,
-    "under35": 1.52
+    "1X": 1.32,
+    "X2": 1.84,
+    "12": 1.25,
+    "bttsYes": 1.28,
+    "bttsNo": 3.33,
+    "over15": 1.06,
+    "under15": 8.04,
+    "over25": 1.27,
+    "under25": 3.52,
+    "over35": 1.7,
+    "under35": 2.08
    },
    "validatedMarkets": [
     "O1.5"
@@ -188,15 +192,287 @@
    }
   },
   {
-   "id": "barnet-rotherham-2026-12-01",
-   "kickoffParis": "20:45",
-   "kickoffIso": "2026-12-01T19:45:00+00:00",
+   "id": "real-sociedad-san-sebastian-real-madrid-2026-12-02",
+   "kickoffParis": "19:00",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T18:00:00+00:00",
+   "country": "Espagne",
+   "countryCode": "ES",
+   "league": "LaLiga",
+   "round": null,
+   "home": "Real Sociedad San Sebastian",
+   "away": "Real Madrid",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.07,
+    "confidence": "Moyenne",
+    "explanation": "Validé : Real Sociedad +1,5 dans 4/5 derniers ; Real Madrid +1,5 dans 5/5 derniers ; Real Sociedad 3.6 buts/match (SportMonks 5 derniers dom) ; Real Madrid 3.4 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 5/5 ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Real Sociedad à domicile ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Real Madrid à l'extérieur ; SportMonks : ✔ H2H 5/5 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.00 buts. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Real Sociedad +1,5 dans 4/5 derniers",
+      "✔ Real Madrid +1,5 dans 5/5 derniers",
+      "✔ Real Sociedad 3.6 buts/match (SportMonks 5 derniers dom)",
+      "✔ Real Madrid 3.4 buts/match (SportMonks 5 derniers ext)",
+      "✔ H2H +1,5 5/5",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Real Sociedad à domicile",
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de Real Madrid à l'extérieur",
+      "SportMonks : ✔ H2H 5/5",
+      "SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.00 buts"
+     ],
+     "source": "football-stats.co.uk + SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "Real Sociedad San Sebastian 10 derniers : DDVDVVVVDV | Real Madrid 10 derniers : DVVVVVVDVV",
+   "homeAwayForm": "Real Sociedad San Sebastian dom DVVVD (3V-0N-2D, 8-10) · Real Madrid ext VVVDV (4V-0N-1D, 12-5) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 0 V Real Sociedad San Sebastian, 0 N, 5 V Real Madrid",
+   "standings": "6e vs 3e",
+   "absences": "Rodrygo (Cruciate Ligament Tear); Raúl Asencio (Fatigue Fracture); Ander Barrenetxea (Torn Thigh Muscle) — clé; Endrick (Muscle Injury); Ibrahima Konaté (Injury) — clé",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk + SportMonks.",
+   "verificationSummary": "✔ Real Sociedad +1,5 dans 4/5 derniers ; ✔ Real Madrid +1,5 dans 5/5 derniers ; ✔ Real Sociedad 3.6 buts/match (SportMonks 5 derniers dom) ; ✔ Real Madrid 3.4 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 5/5 ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Real Sociedad à domicile ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Real Madrid à l'extérieur ; SportMonks : ✔ H2H 5/5 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.00 buts",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39214926",
+   "odds1x2": {
+    "home": 6.54,
+    "draw": 5.83,
+    "away": 1.38
+   },
+   "markets": {
+    "1X": 2.8,
+    "X2": 1.14,
+    "12": 1.16,
+    "bttsYes": 1.47,
+    "bttsNo": 2.64,
+    "over15": 1.07,
+    "under15": 7.96,
+    "over25": 1.28,
+    "under25": 3.55,
+    "over35": 1.73,
+    "under35": 2.07
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "club-deportivo-eldense-tenerife-cd-2026-12-02",
+   "kickoffParis": "20:00",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T19:00:00+00:00",
+   "country": "Espagne",
+   "countryCode": "ES",
+   "league": "Coupe du Roi",
+   "round": null,
+   "home": "Club Deportivo Eldense",
+   "away": "Tenerife CD",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.4,
+    "confidence": "Moyenne",
+    "explanation": "Validé : Eldense +1,5 dans 5/5 derniers ; Tenerife +1,5 dans 4/5 derniers ; Eldense 3.4 buts/match (SportMonks 5 derniers dom) ; Tenerife 3.6 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 3/5. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Eldense +1,5 dans 5/5 derniers",
+      "✔ Tenerife +1,5 dans 4/5 derniers",
+      "✔ Eldense 3.4 buts/match (SportMonks 5 derniers dom)",
+      "✔ Tenerife 3.6 buts/match (SportMonks 5 derniers ext)",
+      "✔ H2H +1,5 3/5"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "Club Deportivo Eldense : W Eldense 3–2 Girona ; L Castellón 2–0 Eldense ; W Eldense 2–0 Sabadell ; L Las Palmas 2–0 Eldense ; L Eldense 0–2 Granada CF | Tenerife CD : L Albacete 4–0 Tenerife ; D Tenerife 0–0 Mallorca ; W Tenerife 2–0 AD Ceuta FC ; D Tenerife 2–2 FC Andorra ; D Sabadell 1–1 Tenerife",
+   "homeAwayForm": "Club Deportivo Eldense VVDVV (SportMonks 5 derniers dom) · Tenerife CD DNNDD (SportMonks 5 derniers ext)",
+   "h2h": "5 derniers (football-stats) : 2 V Club Deportivo Eldense, 0 N, 3 V Tenerife CD",
+   "standings": "non disponible (coupe)",
+   "absences": "aucun absent signalé (football-stats)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk.",
+   "verificationSummary": "✔ Eldense +1,5 dans 5/5 derniers ; ✔ Tenerife +1,5 dans 4/5 derniers ; ✔ Eldense 3.4 buts/match (SportMonks 5 derniers dom) ; ✔ Tenerife 3.6 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 3/5",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39629560",
+   "odds1x2": {
+    "home": 2.31,
+    "draw": 3.09,
+    "away": 3.3
+   },
+   "markets": {
+    "1X": 1.34,
+    "X2": 1.59,
+    "12": 1.38,
+    "bttsYes": 1.95,
+    "bttsNo": 1.76,
+    "over15": 1.4,
+    "under15": 2.8,
+    "over25": 2.3,
+    "under25": 1.57,
+    "over35": 4.3,
+    "under35": 1.19
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "ce-sabadell-fc-sporting-gijon-2026-12-02",
+   "kickoffParis": "20:00",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T19:00:00+00:00",
+   "country": "Espagne",
+   "countryCode": "ES",
+   "league": "Coupe du Roi",
+   "round": null,
+   "home": "CE Sabadell FC",
+   "away": "Sporting Gijon",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "U3.5",
+    "label": "Moins de 3,5 buts",
+    "odds": 1.23,
+    "confidence": "Élevée",
+    "explanation": "Validé : Sabadell -3,5 dans 5/5 ; Sporting Gijón -3,5 dans 4/5 ; Sabadell 1.6 buts/match ; Sporting Gijón 2.4 buts/match ; H2H -3,5 2/3. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Sabadell -3,5 dans 5/5",
+      "✔ Sporting Gijón -3,5 dans 4/5",
+      "✔ Sabadell 1.6 buts/match",
+      "✔ Sporting Gijón 2.4 buts/match",
+      "✔ H2H -3,5 2/3"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": true,
+   "form": "CE Sabadell FC : D Leganés 0–0 Sabadell ; D Sabadell 1–1 Granada CF ; L Eldense 2–0 Sabadell ; D Sabadell 0–0 Real Sociedad II ; L Albacete 2–1 Sabadell | Sporting Gijon : L Almería 1–0 Sporting Gijón ; L Sporting Gijón 0–2 Las Palmas ; D Real Sociedad II 2–2 Sporting Gijón ; L Sporting Gijón 1–2 Valladolid ; W AD Ceuta FC 0–2 Sporting Gijón",
+   "homeAwayForm": "CE Sabadell FC NNNNV (SportMonks 5 derniers dom) · Sporting Gijon DNVDV (SportMonks 5 derniers ext)",
+   "h2h": "3 derniers (football-stats) : 0 V CE Sabadell FC, 2 N, 1 V Sporting Gijon",
+   "standings": "non disponible (coupe)",
+   "absences": "aucun absent signalé (football-stats)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk.",
+   "verificationSummary": "✔ Sabadell -3,5 dans 5/5 ; ✔ Sporting Gijón -3,5 dans 4/5 ; ✔ Sabadell 1.6 buts/match ; ✔ Sporting Gijón 2.4 buts/match ; ✔ H2H -3,5 2/3",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39629551",
+   "odds1x2": {
+    "home": 2.17,
+    "draw": 3.18,
+    "away": 3.51
+   },
+   "markets": {
+    "1X": 1.31,
+    "X2": 1.65,
+    "12": 1.36,
+    "bttsYes": 1.87,
+    "bttsNo": 1.84,
+    "over15": 1.35,
+    "under15": 3.03,
+    "over25": 2.15,
+    "under25": 1.65,
+    "over35": 3.86,
+    "under35": 1.23
+   },
+   "validatedMarkets": [
+    "U3.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "manchester-city-leeds-united-2026-12-02",
+   "kickoffParis": "20:30",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T19:30:00+00:00",
    "country": "Angleterre",
    "countryCode": "EN",
-   "league": "League Two",
+   "league": "Premier League",
    "round": null,
-   "home": "Barnet FC",
-   "away": "Rotherham United",
+   "home": "Manchester City",
+   "away": "Leeds United",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -206,47 +482,52 @@
    "prediction": {
     "market": "1X",
     "label": "Double chance 1X",
-    "odds": 1.19,
+    "odds": 1.21,
     "confidence": "Élevée",
-    "explanation": "Validé : Barnet 5V-2N-1D (football-stats saison dom) ≤ 20 % défaites ; Rotherham 1V-2N-5D ≤ 40 % victoires ; Barnet 1 défaite(s) sur 5 toutes comp. ; H2H Rotherham 1 victoire(s). Cote betPawa.",
+    "explanation": "Validé : Manchester City NDVVV (SportMonks 5 derniers dom) ≤ 20 % défaites ; Leeds VDNDN ≤ 40 % victoires ; Manchester City 1 défaite(s) sur 5 toutes comp. ; H2H Leeds 0 victoire(s) ; SportMonks : ✔ Manchester City 1 défaite(s) sur 5 à domicile (NDVVV) ; SportMonks : ✔ Leeds United 1/5 victoires à l'extérieur ; SportMonks : ✔ H2H Leeds United 0 victoire(s) sur 5 ; SportMonks : ✔ saison à domicile (football-stats) 1 défaite(s)/6. Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Barnet 5V-2N-1D (football-stats saison dom) ≤ 20 % défaites",
-      "✔ Rotherham 1V-2N-5D ≤ 40 % victoires",
-      "✔ Barnet 1 défaite(s) sur 5 toutes comp.",
-      "✔ H2H Rotherham 1 victoire(s)"
+      "✔ Manchester City NDVVV (SportMonks 5 derniers dom) ≤ 20 % défaites",
+      "✔ Leeds VDNDN ≤ 40 % victoires",
+      "✔ Manchester City 1 défaite(s) sur 5 toutes comp.",
+      "✔ H2H Leeds 0 victoire(s)",
+      "SportMonks : ✔ Manchester City 1 défaite(s) sur 5 à domicile (NDVVV)",
+      "SportMonks : ✔ Leeds United 1/5 victoires à l'extérieur",
+      "SportMonks : ✔ H2H Leeds United 0 victoire(s) sur 5",
+      "SportMonks : ✔ saison à domicile (football-stats) 1 défaite(s)/6"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "football-stats.co.uk + SportMonks + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
-   "isTop": false,
-   "form": "Barnet : L Rochdale 2–1 Barnet ; D Crawley Town 0–0 Barnet ; W Barnet 2–1 Port Vale ; D Crewe 1–1 Barnet ; W Barnet 3–1 York | Rotherham : W Rotherham 5–0 Oldham ; D Grimsby 0–0 Rotherham ; L Swindon Town 2–1 Rotherham ; D Rotherham 3–3 Shrewsbury ; D Rotherham 2–2 Newport County",
-   "homeAwayForm": "Barnet 5V-2N-1D (football-stats saison dom) · Rotherham 1V-2N-5D (football-stats saison ext)",
-   "h2h": "5 derniers (football-stats) : 1 V Barnet, 3 N, 1 V Rotherham",
-   "standings": "2e vs 22e",
-   "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Barnet 5V-2N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Rotherham 1V-2N-5D ≤ 40 % victoires ; ✔ Barnet 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Rotherham 1 victoire(s)",
+   "isTop": true,
+   "form": "Manchester City 10 derniers : NNDDDVVVVV | Leeds United 10 derniers : VVVDNNDNVN",
+   "homeAwayForm": "Manchester City dom NDVVV (3V-1N-1D, 10-7) · Leeds United ext VDNDN (1V-2N-2D, 6-6) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 5 V Manchester City, 0 N, 0 V Leeds United",
+   "standings": "2e vs 7e",
+   "absences": "Mateo Joseph (Cruciate Ligament Tear); Antoine Semenyo (Knee Injury) — clé",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk + SportMonks.",
+   "verificationSummary": "✔ Manchester City NDVVV (SportMonks 5 derniers dom) ≤ 20 % défaites ; ✔ Leeds VDNDN ≤ 40 % victoires ; ✔ Manchester City 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Leeds 0 victoire(s) ; SportMonks : ✔ Manchester City 1 défaite(s) sur 5 à domicile (NDVVV) ; SportMonks : ✔ Leeds United 1/5 victoires à l'extérieur ; SportMonks : ✔ H2H Leeds United 0 victoire(s) sur 5 ; SportMonks : ✔ saison à domicile (football-stats) 1 défaite(s)/6",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39481129",
    "odds1x2": {
-    "home": 1.62,
-    "draw": 4.04,
-    "away": 4.61
+    "home": 1.68,
+    "draw": 4.11,
+    "away": 4.71
    },
    "markets": {
-    "1X": 1.19,
-    "X2": 2.02,
-    "12": 1.23,
-    "bttsYes": 1.59,
-    "bttsNo": 2.12,
-    "over15": 1.17,
-    "under15": 4.43,
-    "over25": 1.58,
-    "under25": 2.23,
-    "over35": 2.44,
-    "under35": 1.49
+    "1X": 1.21,
+    "X2": 2.09,
+    "12": 1.25,
+    "bttsYes": 1.68,
+    "bttsNo": 2.16,
+    "over15": 1.2,
+    "under15": 4.46,
+    "over25": 1.65,
+    "under25": 2.21,
+    "over35": 2.61,
+    "under35": 1.48
    },
    "validatedMarkets": [
     "1X"
@@ -274,15 +555,16 @@
    }
   },
   {
-   "id": "barnsley-wycombe-2026-12-01",
-   "kickoffParis": "20:45",
-   "kickoffIso": "2026-12-01T19:45:00+00:00",
+   "id": "chelsea-fc-crystal-palace-2026-12-02",
+   "kickoffParis": "20:30",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T19:30:00+00:00",
    "country": "Angleterre",
    "countryCode": "EN",
-   "league": "League One",
+   "league": "Premier League",
    "round": null,
-   "home": "Barnsley FC",
-   "away": "Wycombe Wanderers",
+   "home": "Chelsea FC",
+   "away": "Crystal Palace",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -292,48 +574,53 @@
    "prediction": {
     "market": "O1.5",
     "label": "Plus de 1,5 buts",
-    "odds": 1.14,
+    "odds": 1.15,
     "confidence": "Élevée",
-    "explanation": "Validé : Barnsley +1,5 dans 5/5 derniers ; Wycombe +1,5 dans 5/5 derniers ; Barnsley 2.9 buts/match (football-stats saison dom) ; Wycombe 3.6 buts/match (football-stats saison ext) ; H2H +1,5 4/5. Cote betPawa.",
+    "explanation": "Validé : Chelsea +1,5 dans 4/5 derniers ; Crystal Palace +1,5 dans 5/5 derniers ; Chelsea 3.8 buts/match (SportMonks 5 derniers dom) ; Crystal Palace 3.4 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 3/4 ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Chelsea à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Crystal Palace à l'extérieur ; SportMonks : ✔ H2H 3/4 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.75 buts. Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Barnsley +1,5 dans 5/5 derniers",
-      "✔ Wycombe +1,5 dans 5/5 derniers",
-      "✔ Barnsley 2.9 buts/match (football-stats saison dom)",
-      "✔ Wycombe 3.6 buts/match (football-stats saison ext)",
-      "✔ H2H +1,5 4/5"
+      "✔ Chelsea +1,5 dans 4/5 derniers",
+      "✔ Crystal Palace +1,5 dans 5/5 derniers",
+      "✔ Chelsea 3.8 buts/match (SportMonks 5 derniers dom)",
+      "✔ Crystal Palace 3.4 buts/match (SportMonks 5 derniers ext)",
+      "✔ H2H +1,5 3/4",
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de Chelsea à domicile",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Crystal Palace à l'extérieur",
+      "SportMonks : ✔ H2H 3/4",
+      "SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.75 buts"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "football-stats.co.uk + SportMonks + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
-   "isTop": false,
-   "form": "Barnsley : L AFC Wimbledon 2–0 Barnsley ; L Bradford 3–0 Barnsley ; L Barnsley 1–2 Sheffield Wednesday ; L Wigan 2–1 Barnsley ; D Barnsley 1–1 Oxford United | Wycombe : D Wycombe 2–2 Bradford ; D Bromley 1–1 Wycombe ; L Oxford United 4–3 Wycombe ; W Wycombe 2–0 Burton Albion ; D AFC Wimbledon 1–1 Wycombe",
-   "homeAwayForm": "Barnsley 1V-2N-4D (football-stats saison dom) · Wycombe 2V-4N-2D (football-stats saison ext)",
-   "h2h": "5 derniers (football-stats) : 1 V Barnsley, 2 N, 2 V Wycombe",
-   "standings": "24e vs 15e",
-   "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Barnsley +1,5 dans 5/5 derniers ; ✔ Wycombe +1,5 dans 5/5 derniers ; ✔ Barnsley 2.9 buts/match (football-stats saison dom) ; ✔ Wycombe 3.6 buts/match (football-stats saison ext) ; ✔ H2H +1,5 4/5",
+   "isTop": true,
+   "form": "Chelsea FC 10 derniers : DDDVDVVDND | Crystal Palace 10 derniers : DDDDDDVNDV",
+   "homeAwayForm": "Chelsea FC dom DVDVN (2V-1N-2D, 10-9) · Crystal Palace ext DDDNV (1V-1N-3D, 5-12) (SportMonks 5 derniers)",
+   "h2h": "4 derniers (SportMonks) : 1 V Chelsea FC, 3 N, 0 V Crystal Palace",
+   "standings": "11e vs 20e",
+   "absences": "Chadi Riad (Cruciate Ligament Tear); Reece James (Knee Surgery)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk + SportMonks.",
+   "verificationSummary": "✔ Chelsea +1,5 dans 4/5 derniers ; ✔ Crystal Palace +1,5 dans 5/5 derniers ; ✔ Chelsea 3.8 buts/match (SportMonks 5 derniers dom) ; ✔ Crystal Palace 3.4 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 3/4 ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Chelsea à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Crystal Palace à l'extérieur ; SportMonks : ✔ H2H 3/4 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.75 buts",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39481239",
    "odds1x2": {
-    "home": 2.87,
-    "draw": 3.78,
-    "away": 2.24
+    "home": 1.61,
+    "draw": 4.43,
+    "away": 4.88
    },
    "markets": {
-    "1X": 1.62,
-    "X2": 1.42,
-    "12": 1.29,
-    "bttsYes": 1.44,
-    "bttsNo": 2.59,
-    "over15": 1.14,
-    "under15": 5.24,
-    "over25": 1.5,
-    "under25": 2.47,
-    "over35": 2.26,
-    "under35": 1.6
+    "1X": 1.2,
+    "X2": 2.2,
+    "12": 1.23,
+    "bttsYes": 1.58,
+    "bttsNo": 2.34,
+    "over15": 1.15,
+    "under15": 5.27,
+    "over25": 1.51,
+    "under25": 2.51,
+    "over35": 2.28,
+    "under35": 1.61
    },
    "validatedMarkets": [
     "O1.5"
@@ -361,15 +648,297 @@
    }
   },
   {
-   "id": "bayern-munchen-hertha-bsc-2026-12-01",
+   "id": "glasgow-rangers-dundee-united-2026-12-02",
    "kickoffParis": "20:45",
-   "kickoffIso": "2026-12-01T19:45:00+00:00",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T19:45:00+00:00",
+   "country": "Écosse",
+   "countryCode": "SC",
+   "league": "Premiership",
+   "round": null,
+   "home": "Glasgow Rangers",
+   "away": "Dundee United",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "1X",
+    "label": "Double chance 1X",
+    "odds": 1.07,
+    "confidence": "Moyenne",
+    "explanation": "Validé : Rangers NVNVV (SportMonks 5 derniers dom) ≤ 20 % défaites ; Dundee United VNNVD ≤ 40 % victoires ; Rangers 0 défaite(s) sur 5 toutes comp. ; H2H Dundee United 0 victoire(s) ; SportMonks : ✔ Rangers 0 défaite(s) sur 5 à domicile (VVVVV) ; SportMonks : ✔ Dundee United 2/5 victoires à l'extérieur ; SportMonks : ✔ H2H Dundee United 0 victoire(s) sur 5 ; SportMonks : ✔ saison à domicile (football-stats) 1 défaite(s)/7. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Rangers NVNVV (SportMonks 5 derniers dom) ≤ 20 % défaites",
+      "✔ Dundee United VNNVD ≤ 40 % victoires",
+      "✔ Rangers 0 défaite(s) sur 5 toutes comp.",
+      "✔ H2H Dundee United 0 victoire(s)",
+      "SportMonks : ✔ Rangers 0 défaite(s) sur 5 à domicile (VVVVV)",
+      "SportMonks : ✔ Dundee United 2/5 victoires à l'extérieur",
+      "SportMonks : ✔ H2H Dundee United 0 victoire(s) sur 5",
+      "SportMonks : ✔ saison à domicile (football-stats) 1 défaite(s)/7"
+     ],
+     "source": "football-stats.co.uk + SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "Glasgow Rangers 10 derniers : VVVVNVNVVV | Dundee United 10 derniers : DVNNVNVVND",
+   "homeAwayForm": "Glasgow Rangers dom VVVVV (5V-0N-0D, 13-4) · Dundee United ext VNNVD (2V-2N-1D, 10-6) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 2 V Glasgow Rangers, 3 N, 0 V Dundee United",
+   "standings": "1e vs 6e",
+   "absences": "Youssef Chermiti (Cruciate Ligament Tear); Lawrence Shankland (Torn Thigh Muscle); Daisuke Yokota (Groin Surgery); John Souttar (Unknown Injury); Will Ferry (Muscle Injury)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk + SportMonks.",
+   "verificationSummary": "✔ Rangers NVNVV (SportMonks 5 derniers dom) ≤ 20 % défaites ; ✔ Dundee United VNNVD ≤ 40 % victoires ; ✔ Rangers 0 défaite(s) sur 5 toutes comp. ; ✔ H2H Dundee United 0 victoire(s) ; SportMonks : ✔ Rangers 0 défaite(s) sur 5 à domicile (VVVVV) ; SportMonks : ✔ Dundee United 2/5 victoires à l'extérieur ; SportMonks : ✔ H2H Dundee United 0 victoire(s) sur 5 ; SportMonks : ✔ saison à domicile (football-stats) 1 défaite(s)/7",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39481198",
+   "odds1x2": {
+    "home": 1.2,
+    "draw": 7.48,
+    "away": 10.42
+   },
+   "markets": {
+    "1X": 1.07,
+    "X2": 3.73,
+    "12": 1.11,
+    "bttsYes": 1.6,
+    "bttsNo": 2.2,
+    "over15": 1.06,
+    "under15": 8.09,
+    "over25": 1.26,
+    "under25": 3.64,
+    "over35": 1.69,
+    "under35": 2.09
+   },
+   "validatedMarkets": [
+    "1X"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "kilmarnock-fc-hibernian-fc-2026-12-02",
+   "kickoffParis": "20:45",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T19:45:00+00:00",
+   "country": "Écosse",
+   "countryCode": "SC",
+   "league": "Premiership",
+   "round": null,
+   "home": "Kilmarnock FC",
+   "away": "Hibernian FC",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.17,
+    "confidence": "Élevée",
+    "explanation": "Validé : Kilmarnock +1,5 dans 4/5 derniers ; Hibernian +1,5 dans 5/5 derniers ; Kilmarnock 3.6 buts/match (SportMonks 5 derniers dom) ; Hibernian 2.6 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 4/5 ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Kilmarnock à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Hibernian à l'extérieur ; SportMonks : ✔ H2H 4/5 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.36 buts. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Kilmarnock +1,5 dans 4/5 derniers",
+      "✔ Hibernian +1,5 dans 5/5 derniers",
+      "✔ Kilmarnock 3.6 buts/match (SportMonks 5 derniers dom)",
+      "✔ Hibernian 2.6 buts/match (SportMonks 5 derniers ext)",
+      "✔ H2H +1,5 4/5",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Kilmarnock à domicile",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Hibernian à l'extérieur",
+      "SportMonks : ✔ H2H 4/5",
+      "SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.36 buts"
+     ],
+     "source": "football-stats.co.uk + SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": true,
+   "form": "Kilmarnock FC 10 derniers : VDDNDDVDNV | Hibernian FC 10 derniers : DVDVNDDDND",
+   "homeAwayForm": "Kilmarnock FC dom DNVND (1V-2N-2D, 8-10) · Hibernian FC ext DVNDD (1V-1N-3D, 6-7) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 1 V Kilmarnock FC, 2 N, 2 V Hibernian FC",
+   "standings": "12e vs 10e",
+   "absences": "Rocky Bushiri (Achilles tendon problems); Maksymilian Stryjek (Knee Injury)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk + SportMonks.",
+   "verificationSummary": "✔ Kilmarnock +1,5 dans 4/5 derniers ; ✔ Hibernian +1,5 dans 5/5 derniers ; ✔ Kilmarnock 3.6 buts/match (SportMonks 5 derniers dom) ; ✔ Hibernian 2.6 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 4/5 ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Kilmarnock à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Hibernian à l'extérieur ; SportMonks : ✔ H2H 4/5 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.36 buts",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39481138",
+   "odds1x2": {
+    "home": 3.01,
+    "draw": 3.57,
+    "away": 2.23
+   },
+   "markets": {
+    "1X": 1.62,
+    "X2": 1.39,
+    "12": 1.31,
+    "bttsYes": 1.5,
+    "bttsNo": 2.41,
+    "over15": 1.17,
+    "under15": 4.66,
+    "over25": 1.6,
+    "under25": 2.24,
+    "over35": 2.48,
+    "under35": 1.5
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "falkirk-fc-motherwell-fc-2026-12-02",
+   "kickoffParis": "20:45",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T19:45:00+00:00",
+   "country": "Écosse",
+   "countryCode": "SC",
+   "league": "Premiership",
+   "round": null,
+   "home": "Falkirk FC",
+   "away": "Motherwell FC",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "1",
+    "label": "Victoire domicile (1)",
+    "odds": 2.35,
+    "confidence": "Moyenne",
+    "explanation": "Validé : Falkirk VVVDV (SportMonks 5 derniers dom) ≥ 65 % victoires ; Motherwell NNDDD (SportMonks 5 derniers ext) ≤ 30 % victoires ; Falkirk 5 derniers toutes comp. 4V 1D ; H2H 3-0 ; classement 4e vs 9e ; absents Falkirk : 0 ; SportMonks : ✔ Falkirk 4/5 victoires à domicile (VVVDV) ; SportMonks : ✔ Motherwell 0/5 victoires à l'extérieur ; SportMonks : ✔ H2H 3V-2N-0D pour Falkirk ; SportMonks : ✔ saison à domicile (football-stats) 4V-0N-3D ; SportMonks : ✔ Falkirk 4e contre 9e ; SportMonks : ✔ aucun absent clé chez Falkirk. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Falkirk VVVDV (SportMonks 5 derniers dom) ≥ 65 % victoires",
+      "✔ Motherwell NNDDD (SportMonks 5 derniers ext) ≤ 30 % victoires",
+      "✔ Falkirk 5 derniers toutes comp. 4V 1D",
+      "✔ H2H 3-0",
+      "✔ classement 4e vs 9e",
+      "✔ absents Falkirk : 0",
+      "SportMonks : ✔ Falkirk 4/5 victoires à domicile (VVVDV)",
+      "SportMonks : ✔ Motherwell 0/5 victoires à l'extérieur",
+      "SportMonks : ✔ H2H 3V-2N-0D pour Falkirk",
+      "SportMonks : ✔ saison à domicile (football-stats) 4V-0N-3D",
+      "SportMonks : ✔ Falkirk 4e contre 9e",
+      "SportMonks : ✔ aucun absent clé chez Falkirk"
+     ],
+     "source": "football-stats.co.uk + SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "Falkirk FC 10 derniers : DVVVVVVDNV | Motherwell FC 10 derniers : VDNVNDDDDD",
+   "homeAwayForm": "Falkirk FC dom VVVDV (4V-0N-1D, 10-4) · Motherwell FC ext NNDDD (0V-2N-3D, 6-9) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 3 V Falkirk FC, 2 N, 0 V Motherwell FC",
+   "standings": "4e vs 9e",
+   "absences": "Paul McGinn (Knee Surgery)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk + SportMonks.",
+   "verificationSummary": "✔ Falkirk VVVDV (SportMonks 5 derniers dom) ≥ 65 % victoires ; ✔ Motherwell NNDDD (SportMonks 5 derniers ext) ≤ 30 % victoires ; ✔ Falkirk 5 derniers toutes comp. 4V 1D ; ✔ H2H 3-0 ; ✔ classement 4e vs 9e ; ✔ absents Falkirk : 0 ; SportMonks : ✔ Falkirk 4/5 victoires à domicile (VVVDV) ; SportMonks : ✔ Motherwell 0/5 victoires à l'extérieur ; SportMonks : ✔ H2H 3V-2N-0D pour Falkirk ; SportMonks : ✔ saison à domicile (football-stats) 4V-0N-3D ; SportMonks : ✔ Falkirk 4e contre 9e ; SportMonks : ✔ aucun absent clé chez Falkirk",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39481194",
+   "odds1x2": {
+    "home": 2.35,
+    "draw": 3.5,
+    "away": 2.87
+   },
+   "markets": {
+    "1X": 1.42,
+    "X2": 1.57,
+    "12": 1.32,
+    "bttsYes": 1.61,
+    "bttsNo": 2.18,
+    "over15": 1.22,
+    "under15": 3.96,
+    "over25": 1.75,
+    "under25": 2.0,
+    "over35": 2.86,
+    "under35": 1.39
+   },
+   "validatedMarkets": [
+    "1"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "vfl-bochum-fc-augsburg-2026-12-02",
+   "kickoffParis": "20:45",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T19:45:00+00:00",
    "country": "Allemagne",
    "countryCode": "DE",
    "league": "Coupe d'Allemagne",
    "round": null,
-   "home": "Bayern Munich",
-   "away": "Hertha BSC",
+   "home": "VfL Bochum",
+   "away": "FC Augsburg",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -377,53 +946,53 @@
    "score": null,
    "htScore": null,
    "prediction": {
-    "market": "O1.5",
-    "label": "Plus de 1,5 buts",
-    "odds": 1.08,
-    "confidence": "Élevée",
-    "explanation": "Validé : Bayern München +1,5 dans 4/5 derniers ; Hertha BSC +1,5 dans 4/5 derniers ; Bayern München 5.2 buts/match (SportMonks 5 derniers dom) ; Hertha BSC 2.8 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 4/5. Cote betPawa.",
+    "market": "1X",
+    "label": "Double chance 1X",
+    "odds": 1.73,
+    "confidence": "Moyenne",
+    "explanation": "Validé : VfL Bochum VVNDN (SportMonks 5 derniers dom) ≤ 20 % défaites ; FC Augsburg VDDDV ≤ 40 % victoires ; VfL Bochum 1 défaite(s) sur 5 toutes comp. ; H2H FC Augsburg 2 victoire(s). Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Bayern München +1,5 dans 4/5 derniers",
-      "✔ Hertha BSC +1,5 dans 4/5 derniers",
-      "✔ Bayern München 5.2 buts/match (SportMonks 5 derniers dom)",
-      "✔ Hertha BSC 2.8 buts/match (SportMonks 5 derniers ext)",
-      "✔ H2H +1,5 4/5"
+      "✔ VfL Bochum VVNDN (SportMonks 5 derniers dom) ≤ 20 % défaites",
+      "✔ FC Augsburg VDDDV ≤ 40 % victoires",
+      "✔ VfL Bochum 1 défaite(s) sur 5 toutes comp.",
+      "✔ H2H FC Augsburg 2 victoire(s)"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
    "isTop": false,
-   "form": "Bayern München : D Hamburger SV 0–0 Bayern München ; L Lille 2–1 Bayern München ; D Bayern München 1–1 1. FC Köln ; W FSV Mainz 05 1–2 Bayern München ; W Atlético Madrid 0–2 Bayern München | Hertha BSC : W Hertha BSC 4–0 Karlsruher SC ; W Energie Cottbus 0–4 Hertha BSC ; W Hertha BSC 2–1 VfL Wolfsburg ; W 1. FC Kaiserslautern 0–3 Hertha BSC ; W Hertha BSC 1–0 Arminia Bielefeld",
-   "homeAwayForm": "Bayern München NNVVV (SportMonks 5 derniers dom) · Hertha BSC VVNVV (SportMonks 5 derniers ext)",
-   "h2h": "5 derniers (football-stats) : 5 V Bayern München, 0 N, 0 V Hertha BSC",
-   "standings": "non disponible (coupe ou classement absent)",
+   "form": "VfL Bochum : W VfL Bochum 2–0 SV Darmstadt 98 ; L FC St. Pauli 2–0 VfL Bochum ; W VfL Bochum 3–2 Karlsruher SC ; W Energie Cottbus 1–2 VfL Bochum ; D VfL Bochum 1–1 VfL Wolfsburg | FC Augsburg : W 1899 Hoffenheim 0–4 FC Augsburg ; W FC Augsburg 3–1 FSV Mainz 05 ; L RB Leipzig 5–2 FC Augsburg ; L FC Augsburg 1–2 SC Freiburg ; D FC Augsburg 1–1 Union Berlin",
+   "homeAwayForm": "VfL Bochum VVNDN (SportMonks 5 derniers dom) · FC Augsburg VDDDV (SportMonks 5 derniers ext)",
+   "h2h": "5 derniers (football-stats) : 1 V VfL Bochum, 2 N, 2 V FC Augsburg",
+   "standings": "non disponible (coupe)",
    "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Bayern München +1,5 dans 4/5 derniers ; ✔ Hertha BSC +1,5 dans 4/5 derniers ; ✔ Bayern München 5.2 buts/match (SportMonks 5 derniers dom) ; ✔ Hertha BSC 2.8 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 4/5",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk.",
+   "verificationSummary": "✔ VfL Bochum VVNDN (SportMonks 5 derniers dom) ≤ 20 % défaites ; ✔ FC Augsburg VDDDV ≤ 40 % victoires ; ✔ VfL Bochum 1 défaite(s) sur 5 toutes comp. ; ✔ H2H FC Augsburg 2 victoire(s)",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39110725",
    "odds1x2": {
-    "home": 1.28,
-    "draw": 6.57,
-    "away": 8.04
+    "home": 3.28,
+    "draw": 3.75,
+    "away": 2.05
    },
    "markets": {
-    "1X": 1.1,
-    "X2": 3.23,
-    "12": 1.13,
-    "bttsYes": 1.6,
-    "bttsNo": 2.2,
-    "over15": 1.08,
-    "under15": 6.88,
-    "over25": 1.33,
-    "under25": 3.17,
-    "over35": 1.86,
-    "under35": 1.87
+    "1X": 1.73,
+    "X2": 1.34,
+    "12": 1.29,
+    "bttsYes": 1.44,
+    "bttsNo": 2.59,
+    "over15": 1.13,
+    "under15": 5.33,
+    "over25": 1.49,
+    "under25": 2.49,
+    "over35": 2.22,
+    "under35": 1.62
    },
    "validatedMarkets": [
-    "O1.5"
+    "1X"
    ],
    "externalSources": [
     {
@@ -448,15 +1017,16 @@
    }
   },
   {
-   "id": "cambridge-united-leicester-2026-12-01",
-   "kickoffParis": "20:45",
-   "kickoffIso": "2026-12-01T19:45:00+00:00",
-   "country": "Angleterre",
-   "countryCode": "EN",
-   "league": "League One",
+   "id": "fortuna-sittard-fc-twente-enschede-2026-12-02",
+   "kickoffParis": "21:00",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T20:00:00+00:00",
+   "country": "Pays-Bas",
+   "countryCode": "NL",
+   "league": "KNVB beker",
    "round": null,
-   "home": "Cambridge United",
-   "away": "Leicester City",
+   "home": "Fortuna Sittard",
+   "away": "FC Twente Enschede",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -466,47 +1036,48 @@
    "prediction": {
     "market": "X2",
     "label": "Double chance X2",
-    "odds": 1.3,
+    "odds": 1.11,
     "confidence": "Élevée",
-    "explanation": "Validé : Leicester 3V-4N-1D (football-stats saison ext) ≤ 20 % défaites ; Cambridge United 3V-2N-3D ≤ 40 % victoires ; Leicester 0 défaite(s) sur 5 toutes comp. ; H2H Cambridge United 0 victoire(s). Cote betPawa.",
+    "explanation": "Validé : Twente VVVNN (SportMonks 5 derniers ext) ≤ 20 % défaites ; Fortuna Sittard DNVND ≤ 40 % victoires ; Twente 1 défaite(s) sur 5 toutes comp. ; H2H Fortuna Sittard 0 victoire(s). Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Leicester 3V-4N-1D (football-stats saison ext) ≤ 20 % défaites",
-      "✔ Cambridge United 3V-2N-3D ≤ 40 % victoires",
-      "✔ Leicester 0 défaite(s) sur 5 toutes comp.",
-      "✔ H2H Cambridge United 0 victoire(s)"
+      "✔ Twente VVVNN (SportMonks 5 derniers ext) ≤ 20 % défaites",
+      "✔ Fortuna Sittard DNVND ≤ 40 % victoires",
+      "✔ Twente 1 défaite(s) sur 5 toutes comp.",
+      "✔ H2H Fortuna Sittard 0 victoire(s)"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
-   "isTop": false,
-   "form": "Cambridge United : W Peterborough 1–2 Cambridge United ; L Cambridge United 0–3 Stockport County ; L Leyton Orient 3–0 Cambridge United ; D Sheffield Wednesday 1–1 Cambridge United ; L Cambridge United 2–3 Plymouth | Leicester : W Leicester 1–0 Mansfield Town ; D Blackpool 1–1 Leicester ; W Huddersfield 0–1 Leicester ; D Leicester 2–2 Stevenage ; W Leicester 3–0 Wigan",
-   "homeAwayForm": "Cambridge United 3V-2N-3D (football-stats saison dom) · Leicester 3V-4N-1D (football-stats saison ext)",
-   "h2h": "non disponible",
-   "standings": "9e vs 7e",
+   "isTop": true,
+   "form": "Fortuna Sittard : L Fortuna Sittard 1–2 Heerenveen ; W GO Ahead Eagles 0–1 Fortuna Sittard ; D Fortuna Sittard 2–2 Telstar ; D Feyenoord 1–1 Fortuna Sittard ; W Fortuna Sittard 1–0 Excelsior | FC Twente Enschede : W NEC Nijmegen 0–1 Twente ; L SC Freiburg 2–1 Twente ; W Twente 2–1 Willem II ; D Twente 2–2 Ajax ; W Twente 3–1 Pafos",
+   "homeAwayForm": "Fortuna Sittard DNVND (SportMonks 5 derniers dom) · FC Twente Enschede VVVNN (SportMonks 5 derniers ext)",
+   "h2h": "5 derniers (SportMonks) : 0 V Fortuna Sittard, 2 N, 3 V FC Twente Enschede",
+   "standings": "non disponible (coupe)",
    "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Leicester 3V-4N-1D (football-stats saison ext) ≤ 20 % défaites ; ✔ Cambridge United 3V-2N-3D ≤ 40 % victoires ; ✔ Leicester 0 défaite(s) sur 5 toutes comp. ; ✔ H2H Cambridge United 0 victoire(s)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk.",
+   "verificationSummary": "✔ Twente VVVNN (SportMonks 5 derniers ext) ≤ 20 % défaites ; ✔ Fortuna Sittard DNVND ≤ 40 % victoires ; ✔ Twente 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Fortuna Sittard 0 victoire(s)",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39538237",
    "odds1x2": {
-    "home": 3.59,
-    "draw": 3.64,
-    "away": 1.97
+    "home": 6.76,
+    "draw": 5.21,
+    "away": 1.35
    },
    "markets": {
-    "1X": 1.78,
-    "X2": 1.3,
-    "12": 1.3,
-    "bttsYes": 1.6,
-    "bttsNo": 2.2,
-    "over15": 1.2,
-    "under15": 4.23,
-    "over25": 1.68,
-    "under25": 2.1,
-    "over35": 2.7,
-    "under35": 1.43
+    "1X": 2.6,
+    "X2": 1.11,
+    "12": 1.15,
+    "bttsYes": 1.65,
+    "bttsNo": 2.06,
+    "over15": 1.12,
+    "under15": 5.31,
+    "over25": 1.44,
+    "under25": 2.6,
+    "over35": 2.12,
+    "under35": 1.64
    },
    "validatedMarkets": [
     "X2"
@@ -534,15 +1105,16 @@
    }
   },
   {
-   "id": "chesterfield-exeter-city-2026-12-01",
-   "kickoffParis": "20:45",
-   "kickoffIso": "2026-12-01T19:45:00+00:00",
+   "id": "afc-bournemouth-brighton-hove-albion-2026-12-02",
+   "kickoffParis": "21:15",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T20:15:00+00:00",
    "country": "Angleterre",
    "countryCode": "EN",
-   "league": "League Two",
+   "league": "Premier League",
    "round": null,
-   "home": "Chesterfield FC",
-   "away": "Exeter City",
+   "home": "AFC Bournemouth",
+   "away": "Brighton & Hove Albion",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -550,52 +1122,58 @@
    "score": null,
    "htScore": null,
    "prediction": {
-    "market": "1X",
-    "label": "Double chance 1X",
-    "odds": 1.14,
+    "market": "U3.5",
+    "label": "Moins de 3,5 buts",
+    "odds": 1.45,
     "confidence": "Élevée",
-    "explanation": "Validé : Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; Exeter City 1V-2N-5D ≤ 40 % victoires ; Chesterfield 1 défaite(s) sur 5 toutes comp. ; H2H Exeter City 2 victoire(s). Cote betPawa.",
+    "explanation": "Validé : Bournemouth -3,5 dans 4/5 ; Brighton -3,5 dans 4/5 ; Bournemouth 2.2 buts/match ; Brighton 2.4 buts/match ; H2H -3,5 4/4 ; SportMonks : ✔ -3,5 buts : 4/5 matchs de AFC Bournemouth à domicile ; SportMonks : ✔ -3,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur ; SportMonks : ✔ H2H 4/4 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 2.67 buts. Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites",
-      "✔ Exeter City 1V-2N-5D ≤ 40 % victoires",
-      "✔ Chesterfield 1 défaite(s) sur 5 toutes comp.",
-      "✔ H2H Exeter City 2 victoire(s)"
+      "✔ Bournemouth -3,5 dans 4/5",
+      "✔ Brighton -3,5 dans 4/5",
+      "✔ Bournemouth 2.2 buts/match",
+      "✔ Brighton 2.4 buts/match",
+      "✔ H2H -3,5 4/4",
+      "SportMonks : ✔ -3,5 buts : 4/5 matchs de AFC Bournemouth à domicile",
+      "SportMonks : ✔ -3,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur",
+      "SportMonks : ✔ H2H 4/4",
+      "SportMonks : ✔ moyenne saison dom/ext (football-stats) 2.67 buts"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "football-stats.co.uk + SportMonks + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
-   "isTop": false,
-   "form": "Chesterfield : W Swindon Town 0–2 Chesterfield ; W Chesterfield 4–1 Shrewsbury ; W Bristol Rovers 0–2 Chesterfield ; L Newport County 4–1 Chesterfield ; W Chesterfield 5–1 Crewe | Exeter City : D Exeter City 0–0 Crawley Town ; D Oldham 1–1 Exeter City ; W Exeter City 1–0 Cheltenham ; L Salford City 2–1 Exeter City ; W Exeter City 2–1 Fleetwood Town",
-   "homeAwayForm": "Chesterfield 4V-3N-1D (football-stats saison dom) · Exeter City 1V-2N-5D (football-stats saison ext)",
-   "h2h": "5 derniers (football-stats) : 2 V Chesterfield, 1 N, 2 V Exeter City",
-   "standings": "3e vs 8e",
-   "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Exeter City 1V-2N-5D ≤ 40 % victoires ; ✔ Chesterfield 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Exeter City 2 victoire(s)",
+   "isTop": true,
+   "form": "AFC Bournemouth 10 derniers : VVVVVVDDNN | Brighton & Hove Albion 10 derniers : DDVVDVVVVN",
+   "homeAwayForm": "AFC Bournemouth dom VVVDN (3V-1N-1D, 8-3) · Brighton & Hove Albion ext DVDVV (3V-0N-2D, 8-4) (SportMonks 5 derniers)",
+   "h2h": "4 derniers (SportMonks) : 1 V AFC Bournemouth, 1 N, 2 V Brighton & Hove Albion",
+   "standings": "5e vs 3e",
+   "absences": "Alex Tóth (Hamstring Injury); Juanlu Sánchez (Ankle Injury); Jaouen Hadjam (Unknown Injury); Malick Yalcouyé (Knee Injury)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk + SportMonks.",
+   "verificationSummary": "✔ Bournemouth -3,5 dans 4/5 ; ✔ Brighton -3,5 dans 4/5 ; ✔ Bournemouth 2.2 buts/match ; ✔ Brighton 2.4 buts/match ; ✔ H2H -3,5 4/4 ; SportMonks : ✔ -3,5 buts : 4/5 matchs de AFC Bournemouth à domicile ; SportMonks : ✔ -3,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur ; SportMonks : ✔ H2H 4/4 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 2.67 buts",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39481178",
    "odds1x2": {
-    "home": 1.51,
-    "draw": 4.15,
-    "away": 5.6
+    "home": 2.15,
+    "draw": 3.57,
+    "away": 3.28
    },
    "markets": {
-    "1X": 1.14,
-    "X2": 2.22,
-    "12": 1.21,
-    "bttsYes": 1.84,
-    "bttsNo": 1.8,
-    "over15": 1.24,
-    "under15": 3.68,
-    "over25": 1.76,
-    "under25": 1.95,
-    "over35": 2.91,
-    "under35": 1.36
+    "1X": 1.35,
+    "X2": 1.68,
+    "12": 1.31,
+    "bttsYes": 1.6,
+    "bttsNo": 2.3,
+    "over15": 1.21,
+    "under15": 4.31,
+    "over25": 1.7,
+    "under25": 2.13,
+    "over35": 2.7,
+    "under35": 1.45
    },
    "validatedMarkets": [
-    "1X"
+    "U3.5"
    ],
    "externalSources": [
     {
@@ -620,15 +1198,16 @@
    }
   },
   {
-   "id": "grimsby-colchester-2026-12-01",
-   "kickoffParis": "20:45",
-   "kickoffIso": "2026-12-01T19:45:00+00:00",
-   "country": "Angleterre",
-   "countryCode": "EN",
-   "league": "League Two",
+   "id": "fc-barcelona-atletico-madrid-2026-12-02",
+   "kickoffParis": "21:30",
+   "kickoffDate": "2026-12-02",
+   "kickoffIso": "2026-12-02T20:30:00+00:00",
+   "country": "Espagne",
+   "countryCode": "ES",
+   "league": "LaLiga",
    "round": null,
-   "home": "Grimsby Town",
-   "away": "Colchester United",
+   "home": "FC Barcelona",
+   "away": "Atletico Madrid",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -638,48 +1217,53 @@
    "prediction": {
     "market": "O1.5",
     "label": "Plus de 1,5 buts",
-    "odds": 1.15,
-    "confidence": "Élevée",
-    "explanation": "Validé : Grimsby +1,5 dans 4/5 derniers ; Colchester +1,5 dans 5/5 derniers ; Grimsby 2.6 buts/match (football-stats saison dom) ; Colchester 2.8 buts/match (football-stats saison ext) ; H2H +1,5 3/5. Cote betPawa.",
+    "odds": 1.08,
+    "confidence": "Moyenne",
+    "explanation": "Validé : Barcelona +1,5 dans 5/5 derniers ; Atlético Madrid +1,5 dans 5/5 derniers ; Barcelona 5.4 buts/match (SportMonks 5 derniers dom) ; Atlético Madrid 2.8 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 5/5 ; SportMonks : ✔ +1,5 buts : 5/5 matchs de FC Barcelona à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Atlético de Madrid à l'extérieur ; SportMonks : ✔ H2H 5/5 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 4.07 buts. Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Grimsby +1,5 dans 4/5 derniers",
-      "✔ Colchester +1,5 dans 5/5 derniers",
-      "✔ Grimsby 2.6 buts/match (football-stats saison dom)",
-      "✔ Colchester 2.8 buts/match (football-stats saison ext)",
-      "✔ H2H +1,5 3/5"
+      "✔ Barcelona +1,5 dans 5/5 derniers",
+      "✔ Atlético Madrid +1,5 dans 5/5 derniers",
+      "✔ Barcelona 5.4 buts/match (SportMonks 5 derniers dom)",
+      "✔ Atlético Madrid 2.8 buts/match (SportMonks 5 derniers ext)",
+      "✔ H2H +1,5 5/5",
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de FC Barcelona à domicile",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Atlético de Madrid à l'extérieur",
+      "SportMonks : ✔ H2H 5/5",
+      "SportMonks : ✔ moyenne saison dom/ext (football-stats) 4.07 buts"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "football-stats.co.uk + SportMonks + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
    "isTop": false,
-   "form": "Grimsby : W Crewe 2–3 Grimsby ; D Grimsby 0–0 Rotherham ; W Swindon Town 1–4 Grimsby ; W Grimsby 5–2 York ; W Gillingham 1–4 Grimsby | Colchester : W Colchester 2–1 York ; L Tranmere 2–1 Colchester ; W Colchester 2–0 Gillingham ; L Colchester 1–3 Walsall ; L Northampton 2–0 Colchester",
-   "homeAwayForm": "Grimsby 4V-2N-2D (football-stats saison dom) · Colchester 0V-3N-5D (football-stats saison ext)",
-   "h2h": "5 derniers (football-stats) : 2 V Grimsby, 0 N, 3 V Colchester",
-   "standings": "4e vs 20e",
-   "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Grimsby +1,5 dans 4/5 derniers ; ✔ Colchester +1,5 dans 5/5 derniers ; ✔ Grimsby 2.6 buts/match (football-stats saison dom) ; ✔ Colchester 2.8 buts/match (football-stats saison ext) ; ✔ H2H +1,5 3/5",
+   "form": "FC Barcelona 10 derniers : VVVVDVVVVV | Atletico Madrid 10 derniers : VVDVVVVVVV",
+   "homeAwayForm": "FC Barcelona dom VVDVV (4V-0N-1D, 20-7) · Atletico Madrid ext VVVVV (5V-0N-0D, 11-3) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 4 V FC Barcelona, 0 N, 1 V Atletico Madrid",
+   "standings": "1e vs 2e",
+   "absences": "Roony Bardghji (Cruciate Ligament Tear); Xavi Espart (Ankle Injury) — clé; Ademola Lookman (Knee Injury) — clé; Fermín López (Red Card Suspension) — clé; Marc Bernal (Injury); Frenkie de Jong (Calf Injury)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : football-stats.co.uk + SportMonks.",
+   "verificationSummary": "✔ Barcelona +1,5 dans 5/5 derniers ; ✔ Atlético Madrid +1,5 dans 5/5 derniers ; ✔ Barcelona 5.4 buts/match (SportMonks 5 derniers dom) ; ✔ Atlético Madrid 2.8 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 5/5 ; SportMonks : ✔ +1,5 buts : 5/5 matchs de FC Barcelona à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Atlético de Madrid à l'extérieur ; SportMonks : ✔ H2H 5/5 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 4.07 buts",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39214925",
    "odds1x2": {
-    "home": 1.53,
-    "draw": 4.32,
-    "away": 5.18
+    "home": 1.37,
+    "draw": 5.87,
+    "away": 6.79
    },
    "markets": {
-    "1X": 1.16,
-    "X2": 2.17,
-    "12": 1.21,
-    "bttsYes": 1.59,
-    "bttsNo": 2.12,
-    "over15": 1.15,
-    "under15": 4.72,
-    "over25": 1.53,
-    "under25": 2.34,
-    "over35": 2.32,
-    "under35": 1.54
+    "1X": 1.13,
+    "X2": 2.86,
+    "12": 1.16,
+    "bttsYes": 1.51,
+    "bttsNo": 2.52,
+    "over15": 1.08,
+    "under15": 7.5,
+    "over25": 1.31,
+    "under25": 3.39,
+    "over35": 1.79,
+    "under35": 1.99
    },
    "validatedMarkets": [
     "O1.5"
@@ -707,15 +1291,16 @@
    }
   },
   {
-   "id": "huddersfield-stevenage-2026-12-01",
-   "kickoffParis": "20:45",
-   "kickoffIso": "2026-12-01T19:45:00+00:00",
-   "country": "Angleterre",
-   "countryCode": "EN",
-   "league": "League One",
+   "id": "new-england-revolution-philadelphia-union-2026-12-02",
+   "kickoffParis": "01:00",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:00:00+00:00",
+   "country": "États-Unis",
+   "countryCode": "US",
+   "league": "Major League Soccer",
    "round": null,
-   "home": "Huddersfield Town",
-   "away": "Stevenage FC",
+   "home": "New England Revolution",
+   "away": "Philadelphia Union",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -723,52 +1308,51 @@
    "score": null,
    "htScore": null,
    "prediction": {
-    "market": "1X",
-    "label": "Double chance 1X",
-    "odds": 1.13,
-    "confidence": "Élevée",
-    "explanation": "Validé : Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; Stevenage 2V-3N-2D ≤ 40 % victoires ; Huddersfield 1 défaite(s) sur 5 toutes comp. ; H2H Stevenage 1 victoire(s). Cote betPawa.",
+    "market": "12",
+    "label": "Double chance 12",
+    "odds": 1.32,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ peu de nuls (New England 0/5 dom, Philadelphia Union 1/5 ext) ; SportMonks : ✔ H2H 0 nul(s). Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites",
-      "✔ Stevenage 2V-3N-2D ≤ 40 % victoires",
-      "✔ Huddersfield 1 défaite(s) sur 5 toutes comp.",
-      "✔ H2H Stevenage 1 victoire(s)"
+      "SportMonks : ✔ peu de nuls (New England 0/5 dom, Philadelphia Union 1/5 ext)",
+      "SportMonks : ✔ H2H 0 nul(s)"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "SportMonks + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
    "isTop": false,
-   "form": "Huddersfield : W Doncaster 2–3 Huddersfield ; L Huddersfield 0–1 Leicester ; D Huddersfield 1–1 Luton ; W Bradford 0–3 Huddersfield ; W Huddersfield 2–1 Wigan | Stevenage : D Stevenage 0–0 Blackpool ; D Stevenage 0–0 Sheffield Wednesday ; W Notts County 0–1 Stevenage ; D Leicester 2–2 Stevenage ; L Stevenage 0–1 Milton Keynes Dons",
-   "homeAwayForm": "Huddersfield 4V-3N-1D (football-stats saison dom) · Stevenage 2V-3N-2D (football-stats saison ext)",
-   "h2h": "5 derniers (football-stats) : 3 V Huddersfield, 1 N, 1 V Stevenage",
-   "standings": "2e vs 13e",
-   "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; ✔ Stevenage 2V-3N-2D ≤ 40 % victoires ; ✔ Huddersfield 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Stevenage 1 victoire(s)",
+   "form": "New England Revolution 10 derniers : DVDDVVVVDD | Philadelphia Union 10 derniers : VDVDNDNVVV",
+   "homeAwayForm": "New England Revolution dom VDVVD (3V-0N-2D, 7-7) · Philadelphia Union ext DDNVV (2V-1N-2D, 7-7) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 3 V New England Revolution, 0 N, 2 V Philadelphia Union",
+   "standings": "3e vs 6e",
+   "absences": "Leonardo Campana (Hamstring Injury); Sal Olivas (No Eligibility)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ peu de nuls (New England 0/5 dom, Philadelphia Union 1/5 ext) ; SportMonks : ✔ H2H 0 nul(s)",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39781827",
    "odds1x2": {
-    "home": 1.47,
-    "draw": 4.24,
-    "away": 6.98
+    "home": 2.79,
+    "draw": 3.53,
+    "away": 2.39
    },
    "markets": {
-    "1X": 1.13,
-    "X2": 2.48,
-    "12": 1.24,
-    "bttsYes": 2.18,
-    "bttsNo": 1.61,
-    "over15": 1.32,
-    "under15": 3.2,
-    "over25": 2.02,
-    "under25": 1.74,
-    "over35": 3.6,
-    "under35": 1.26
+    "1X": 1.56,
+    "X2": 1.44,
+    "12": 1.32,
+    "bttsYes": 1.53,
+    "bttsNo": 2.35,
+    "over15": 1.19,
+    "under15": 4.42,
+    "over25": 1.64,
+    "under25": 2.17,
+    "over35": 2.59,
+    "under35": 1.46
    },
    "validatedMarkets": [
-    "1X"
+    "12"
    ],
    "externalSources": [
     {
@@ -793,15 +1377,16 @@
    }
   },
   {
-   "id": "coventry-ipswich-2026-12-01",
-   "kickoffParis": "21:00",
-   "kickoffIso": "2026-12-01T20:00:00+00:00",
-   "country": "Angleterre",
-   "countryCode": "EN",
-   "league": "Premier League",
+   "id": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
+   "kickoffParis": "01:30",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:30:00+00:00",
+   "country": "Brésil",
+   "countryCode": "BR",
+   "league": "Brasileiro Serie A",
    "round": null,
-   "home": "Coventry City",
-   "away": "Ipswich Town",
+   "home": "Clube do Remo PA",
+   "away": "SC Corinthians SP",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -811,47 +1396,567 @@
    "prediction": {
     "market": "O1.5",
     "label": "Plus de 1,5 buts",
-    "odds": 1.2,
-    "confidence": "Élevée",
-    "explanation": "Validé : Coventry +1,5 dans 4/5 derniers ; Ipswich +1,5 dans 5/5 derniers ; Coventry 4.0 buts/match (SportMonks 5 derniers dom) ; Ipswich 3.4 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 3/3. Cote betPawa.",
+    "odds": 1.33,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ +1,5 buts : 5/5 matchs de Remo à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Corinthians à l'extérieur ; SportMonks : · H2H : 1 match(s) seulement, non décisif. Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Coventry +1,5 dans 4/5 derniers",
-      "✔ Ipswich +1,5 dans 5/5 derniers",
-      "✔ Coventry 4.0 buts/match (SportMonks 5 derniers dom)",
-      "✔ Ipswich 3.4 buts/match (SportMonks 5 derniers ext)",
-      "✔ H2H +1,5 3/3"
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de Remo à domicile",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Corinthians à l'extérieur",
+      "SportMonks : · H2H : 1 match(s) seulement, non décisif"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "SportMonks + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
    "isTop": false,
-   "form": "Coventry : L Leeds 3–0 Coventry ; W Coventry 3–2 Crystal Palace ; L Everton 3–1 Coventry ; W Coventry 3–1 Sunderland ; L Coventry 0–1 Fulham | Ipswich : D Ipswich 2–2 Aston Villa ; L Tottenham 2–0 Ipswich ; L Ipswich 1–2 Bournemouth ; D Hull City 2–2 Ipswich ; D Ipswich 1–1 Nottingham Forest",
-   "homeAwayForm": "Coventry VVDVD (SportMonks 5 derniers dom) · Ipswich DNDDV (SportMonks 5 derniers ext)",
-   "h2h": "3 derniers (SportMonks) : 0 V Coventry, 0 N, 3 V Ipswich",
-   "standings": "16e vs 15e",
-   "absences": "A. Amenda (calf injury · will miss the match); T. Awoniyi (ankle injury · will miss the match); J. Eccles (ankle injury · will miss the match); L. Woolfenden (knee injury · will miss the match); H. Wright (muscle injury · will miss the match); C. Yirenkyi (injury · doubtful)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Coventry +1,5 dans 4/5 derniers ; ✔ Ipswich +1,5 dans 5/5 derniers ; ✔ Coventry 4.0 buts/match (SportMonks 5 derniers dom) ; ✔ Ipswich 3.4 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 3/3",
+   "form": "Clube do Remo PA 10 derniers : DDVDVDNNND | SC Corinthians SP 10 derniers : VNVNVDNDDD",
+   "homeAwayForm": "Clube do Remo PA dom VVNND (2V-2N-1D, 7-5) · SC Corinthians SP ext NNDDD (0V-2N-3D, 5-10) (SportMonks 5 derniers)",
+   "h2h": "1 derniers (SportMonks) : 0 V Clube do Remo PA, 0 N, 1 V SC Corinthians SP",
+   "standings": "19e vs 14e",
+   "absences": "Kayke (Torn Knee Ligaments); Zakaria Labyad (Cruciate Ligament Injury); Matheus Felipe (Hamstring Injury); Edson Fernando (Yellow Card Suspension); Tchamba (Yellow Card Suspension) — clé; Gabriel Paulista (Inner Ligament Stretch Of The Knee) — clé",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ +1,5 buts : 5/5 matchs de Remo à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Corinthians à l'extérieur ; SportMonks : · H2H : 1 match(s) seulement, non décisif",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39284372",
    "odds1x2": {
-    "home": 2.43,
-    "draw": 3.51,
-    "away": 2.82
+    "home": 4.96,
+    "draw": 3.77,
+    "away": 1.69
    },
    "markets": {
-    "1X": 1.43,
-    "X2": 1.55,
-    "12": 1.32,
-    "bttsYes": 1.57,
-    "bttsNo": 2.36,
-    "over15": 1.2,
-    "under15": 4.36,
-    "over25": 1.68,
-    "under25": 2.15,
-    "over35": 2.66,
+    "1X": 2.06,
+    "X2": 1.2,
+    "12": 1.28,
+    "bttsYes": 1.99,
+    "bttsNo": 1.73,
+    "over15": 1.33,
+    "under15": 3.14,
+    "over25": 2.05,
+    "under25": 1.72,
+    "over35": 3.69,
+    "under35": 1.25
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "gremio-fb-porto-alegrense-rs-mirassol-fc-sp-2026-12-02",
+   "kickoffParis": "01:30",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:30:00+00:00",
+   "country": "Brésil",
+   "countryCode": "BR",
+   "league": "Brasileiro Serie A",
+   "round": null,
+   "home": "Gremio FB Porto Alegrense RS",
+   "away": "Mirassol FC SP",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "U3.5",
+    "label": "Moins de 3,5 buts",
+    "odds": 1.27,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ -3,5 buts : 4/5 matchs de Grêmio à domicile ; SportMonks : ✔ -3,5 buts : 5/5 matchs de Mirassol à l'extérieur ; SportMonks : ✔ H2H 2/3. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ -3,5 buts : 4/5 matchs de Grêmio à domicile",
+      "SportMonks : ✔ -3,5 buts : 5/5 matchs de Mirassol à l'extérieur",
+      "SportMonks : ✔ H2H 2/3"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "Gremio FB Porto Alegrense RS 10 derniers : DVNDVVDNNN | Mirassol FC SP 10 derniers : VDNVDNVDNV",
+   "homeAwayForm": "Gremio FB Porto Alegrense RS dom NVDNN (1V-3N-1D, 5-5) · Mirassol FC SP ext DVDDN (1V-1N-3D, 3-6) (SportMonks 5 derniers)",
+   "h2h": "3 derniers (SportMonks) : 0 V Gremio FB Porto Alegrense RS, 0 N, 3 V Mirassol FC SP",
+   "standings": "18e vs 15e",
+   "absences": "Negueba (Torn Knee Ligaments); Juan Nardoni (Hamstring Injury); Wallace (Red Card Suspension)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ -3,5 buts : 4/5 matchs de Grêmio à domicile ; SportMonks : ✔ -3,5 buts : 5/5 matchs de Mirassol à l'extérieur ; SportMonks : ✔ H2H 2/3",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39048345",
+   "odds1x2": {
+    "home": 1.8,
+    "draw": 3.62,
+    "away": 4.37
+   },
+   "markets": {
+    "1X": 1.23,
+    "X2": 1.93,
+    "12": 1.3,
+    "bttsYes": 1.89,
+    "bttsNo": 1.82,
+    "over15": 1.31,
+    "under15": 3.25,
+    "over25": 2.0,
+    "under25": 1.75,
+    "over35": 3.56,
+    "under35": 1.27
+   },
+   "validatedMarkets": [
+    "U3.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "cruzeiro-ec-mg-sc-internacional-rs-2026-12-02",
+   "kickoffParis": "01:30",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:30:00+00:00",
+   "country": "Brésil",
+   "countryCode": "BR",
+   "league": "Brasileiro Serie A",
+   "round": null,
+   "home": "Cruzeiro EC MG",
+   "away": "SC Internacional RS",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.14,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ +1,5 buts : 4/5 matchs de Cruzeiro à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Internacional à l'extérieur ; SportMonks : ✔ H2H 3/5. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Cruzeiro à domicile",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Internacional à l'extérieur",
+      "SportMonks : ✔ H2H 3/5"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "Cruzeiro EC MG 10 derniers : VVVVVVVDVV | SC Internacional RS 10 derniers : VDDVDVDNVD",
+   "homeAwayForm": "Cruzeiro EC MG dom VVVVV (5V-0N-0D, 11-4) · SC Internacional RS ext DDDND (0V-1N-4D, 3-8) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 2 V Cruzeiro EC MG, 1 N, 2 V SC Internacional RS",
+   "standings": "3e vs 17e",
+   "absences": "Fabrizio Peralta (Cruciate Ligament Injury); Benjamin (Hamstring Injury); Luis Sinisterra (Hamstring Injury); João Marcelo (Knee Injury); Alexandro Bernabei (Inflammation Of Ligaments In The Knee) — clé; Diego Esser (Hand Injury); Keny Arroyo (Muscular problems) — clé; William (Broken Toe); Lucas Romero (Calf Problems) — clé; Gabriel Rojas (Knee Problems); Otávio Costa (Yellow Card Suspension) — clé; Jonathan Jesus (Red Card Suspension) — clé; Bruno Gomes (Yellow Card Suspension) — clé; Gabriel Mercado (Yellow Card Suspension) — clé",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ +1,5 buts : 4/5 matchs de Cruzeiro à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Internacional à l'extérieur ; SportMonks : ✔ H2H 3/5",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39305103",
+   "odds1x2": {
+    "home": 2.09,
+    "draw": 3.75,
+    "away": 3.18
+   },
+   "markets": {
+    "1X": 1.36,
+    "X2": 1.7,
+    "12": 1.29,
+    "bttsYes": 1.46,
+    "bttsNo": 2.52,
+    "over15": 1.14,
+    "under15": 5.09,
+    "over25": 1.53,
+    "under25": 2.41,
+    "over35": 2.3,
+    "under35": 1.57
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "red-bull-bragantino-sp-fluminense-fc-rj-2026-12-02",
+   "kickoffParis": "01:30",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:30:00+00:00",
+   "country": "Brésil",
+   "countryCode": "BR",
+   "league": "Brasileiro Serie A",
+   "round": null,
+   "home": "Red Bull Bragantino SP",
+   "away": "Fluminense FC RJ",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "12",
+    "label": "Double chance 12",
+    "odds": 1.24,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ peu de nuls (Bragantino 1/5 dom, Fluminense 0/5 ext) ; SportMonks : ✔ H2H 2 nul(s). Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ peu de nuls (Bragantino 1/5 dom, Fluminense 0/5 ext)",
+      "SportMonks : ✔ H2H 2 nul(s)"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "Red Bull Bragantino SP 10 derniers : DVDVVDNVND | Fluminense FC RJ 10 derniers : DVVVVDDDDV",
+   "homeAwayForm": "Red Bull Bragantino SP dom VVVVN (4V-1N-0D, 11-4) · Fluminense FC RJ ext VVDDV (3V-0N-2D, 8-4) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 1 V Red Bull Bragantino SP, 2 N, 2 V Fluminense FC RJ",
+   "standings": "9e vs 4e",
+   "absences": "Fabrício (Ankle Injury); Matheus Reis (Inflammation Of Ligaments In The Knee); Davi Gomes (Cruciate Ligament Tear); John Kennedy (Cruciate Ligament Tear) — clé; Alisson (Hip Flexor Problems); Patrick (Tonsillitis); Luciano Acosta (Yellow Card Suspension) — clé; Riquelme (Yellow Card Suspension); Rodrigo Castillo (Yellow Card Suspension) — clé; Samuel Xavier (Red Card Suspension); Alix (Yellow Card Suspension) — clé",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ peu de nuls (Bragantino 1/5 dom, Fluminense 0/5 ext) ; SportMonks : ✔ H2H 2 nul(s)",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39305102",
+   "odds1x2": {
+    "home": 1.57,
+    "draw": 4.3,
+    "away": 5.21
+   },
+   "markets": {
+    "1X": 1.18,
+    "X2": 2.24,
+    "12": 1.24,
+    "bttsYes": 1.69,
+    "bttsNo": 2.04,
+    "over15": 1.19,
+    "under15": 4.4,
+    "over25": 1.63,
+    "under25": 2.19,
+    "over35": 2.6,
+    "under35": 1.46
+   },
+   "validatedMarkets": [
+    "12"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "ca-paranaense-pr-sao-paulo-fc-sp-2026-12-02",
+   "kickoffParis": "01:30",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:30:00+00:00",
+   "country": "Brésil",
+   "countryCode": "BR",
+   "league": "Brasileiro Serie A",
+   "round": null,
+   "home": "CA Paranaense PR",
+   "away": "Sao Paulo FC SP",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.27,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ +1,5 buts : 5/5 matchs de Athletico PR à domicile ; SportMonks : ✔ +1,5 buts : 5/5 matchs de São Paulo à l'extérieur ; SportMonks : ✔ H2H 3/3. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de Athletico PR à domicile",
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de São Paulo à l'extérieur",
+      "SportMonks : ✔ H2H 3/3"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "CA Paranaense PR 10 derniers : DVDDDNDVNV | Sao Paulo FC SP 10 derniers : VNDNDNVVDD",
+   "homeAwayForm": "CA Paranaense PR dom VDDNV (2V-1N-2D, 9-10) · Sao Paulo FC SP ext NDNDD (0V-2N-3D, 4-9) (SportMonks 5 derniers)",
+   "h2h": "3 derniers (SportMonks) : 1 V CA Paranaense PR, 0 N, 2 V Sao Paulo FC SP",
+   "standings": "5e vs 11e",
+   "absences": "Gilberto Junior (Bruise On Ankle); Gonzalo Mastriani (Cruciate Ligament Tear); Aurélio Buta (Knee Problems); Domingos Duarte (Torn Knee Ligaments); Nicolas (Meniscus Injury); Claudinho (Cruciate Ligament Injury); Marcos Antônio (Ankle Injury) — clé; Sabino (Knee Surgery) — clé; Rafael Tolói (Adductor Injury)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ +1,5 buts : 5/5 matchs de Athletico PR à domicile ; SportMonks : ✔ +1,5 buts : 5/5 matchs de São Paulo à l'extérieur ; SportMonks : ✔ H2H 3/3",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39305105",
+   "odds1x2": {
+    "home": 1.5,
+    "draw": 4.24,
+    "away": 6.4
+   },
+   "markets": {
+    "1X": 1.14,
+    "X2": 2.41,
+    "12": 1.24,
+    "bttsYes": 2.0,
+    "bttsNo": 1.72,
+    "over15": 1.27,
+    "under15": 3.52,
+    "over25": 1.88,
+    "under25": 1.85,
+    "over35": 3.25,
+    "under35": 1.31
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "santos-fc-sp-botafogo-fr-rj-2026-12-02",
+   "kickoffParis": "01:30",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:30:00+00:00",
+   "country": "Brésil",
+   "countryCode": "BR",
+   "league": "Brasileiro Serie A",
+   "round": null,
+   "home": "Santos FC SP",
+   "away": "Botafogo FR RJ",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.14,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ +1,5 buts : 4/5 matchs de Santos à domicile ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Botafogo à l'extérieur ; SportMonks : ✔ H2H 2/3. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Santos à domicile",
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de Botafogo à l'extérieur",
+      "SportMonks : ✔ H2H 2/3"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "Santos FC SP 10 derniers : VDVDNNVDNV | Botafogo FR RJ 10 derniers : DNDVDDVNDD",
+   "homeAwayForm": "Santos FC SP dom DNNNV (1V-3N-1D, 5-6) · Botafogo FR RJ ext DDDND (0V-1N-4D, 2-12) (SportMonks 5 derniers)",
+   "h2h": "3 derniers (SportMonks) : 0 V Santos FC SP, 1 N, 2 V Botafogo FR RJ",
+   "standings": "7e vs 16e",
+   "absences": "Vinicius Lira (Cruciate Ligament Injury); Alexis Duarte (Cruciate Ligament Injury); Jordan Barrera (Inner Ankle Ligament Tear); Gabriel Brazão (Shoulder Injury) — clé; Álvaro Barreal (Hamstring Injury) — clé; Gonzalo Escobar (Yellow Card Suspension) — clé",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ +1,5 buts : 4/5 matchs de Santos à domicile ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Botafogo à l'extérieur ; SportMonks : ✔ H2H 2/3",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39305100",
+   "odds1x2": {
+    "home": 1.72,
+    "draw": 4.04,
+    "away": 4.35
+   },
+   "markets": {
+    "1X": 1.23,
+    "X2": 2.02,
+    "12": 1.26,
+    "bttsYes": 1.52,
+    "bttsNo": 2.37,
+    "over15": 1.14,
+    "under15": 5.18,
+    "over25": 1.51,
+    "under25": 2.44,
+    "over35": 2.28,
+    "under35": 1.59
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "cr-vasco-da-gama-rj-ec-vitoria-ba-2026-12-02",
+   "kickoffParis": "01:30",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:30:00+00:00",
+   "country": "Brésil",
+   "countryCode": "BR",
+   "league": "Brasileiro Serie A",
+   "round": null,
+   "home": "CR Vasco da Gama RJ",
+   "away": "EC Vitoria BA",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.19,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ +1,5 buts : 4/5 matchs de Vasco da Gama à domicile ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Vitória à l'extérieur ; SportMonks : ✔ H2H 3/5. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Vasco da Gama à domicile",
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de Vitória à l'extérieur",
+      "SportMonks : ✔ H2H 3/5"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "CR Vasco da Gama RJ 10 derniers : VDVVVDVDDV | EC Vitoria BA 10 derniers : DVVDDNNDVD",
+   "homeAwayForm": "CR Vasco da Gama RJ dom VDVDN (2V-1N-2D, 7-10) · EC Vitoria BA ext VDNDN (1V-2N-2D, 9-9) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 3 V CR Vasco da Gama RJ, 0 N, 2 V EC Vitoria BA",
+   "standings": "10e vs 13e",
+   "absences": "Dudu (Vertebral Injury); Edu Ribeiro (Achilles tendon rupture); Nathan Mendes (Inflammation Of Ligaments In The Knee); Fabiano Josué de Souza Silva (Knee Injury); Carlos Cuesta (Hip Flexor Problems); Cauan Barros (Cut); Tchê Tchê (Tendonitis); Lucas Silva (Ankle Sprain); Facundo Colidio (Knee Problems) — clé; Alan Saldivia (Foot Bruise); Zé Vitor (Yellow Card Suspension)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ +1,5 buts : 4/5 matchs de Vasco da Gama à domicile ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Vitória à l'extérieur ; SportMonks : ✔ H2H 3/5",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39305097",
+   "odds1x2": {
+    "home": 1.44,
+    "draw": 4.68,
+    "away": 6.65
+   },
+   "markets": {
+    "1X": 1.13,
+    "X2": 2.57,
+    "12": 1.21,
+    "bttsYes": 1.8,
+    "bttsNo": 1.91,
+    "over15": 1.19,
+    "under15": 4.41,
+    "over25": 1.63,
+    "under25": 2.19,
+    "over35": 2.6,
     "under35": 1.46
    },
    "validatedMarkets": [
@@ -880,15 +1985,103 @@
    }
   },
   {
-   "id": "inter-genoa-2026-12-01",
-   "kickoffParis": "21:00",
-   "kickoffIso": "2026-12-01T20:00:00+00:00",
-   "country": "Italie",
-   "countryCode": "IT",
-   "league": "Coupe d'Italie",
+   "id": "cr-flamengo-rj-chapecoense-sc-2026-12-02",
+   "kickoffParis": "01:30",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T00:30:00+00:00",
+   "country": "Brésil",
+   "countryCode": "BR",
+   "league": "Brasileiro Serie A",
    "round": null,
-   "home": "Inter Milano",
-   "away": "Genoa CFC",
+   "home": "CR Flamengo RJ",
+   "away": "Chapecoense SC",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.04,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ +1,5 buts : 4/5 matchs de Flamengo à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Chapecoense à l'extérieur ; SportMonks : · H2H : 1 match(s) seulement, non décisif. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Flamengo à domicile",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Chapecoense à l'extérieur",
+      "SportMonks : · H2H : 1 match(s) seulement, non décisif"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "CR Flamengo RJ 10 derniers : NNVVVVVNVN | Chapecoense SC 10 derniers : VDDDDDVDDD",
+   "homeAwayForm": "CR Flamengo RJ dom VVVVV (5V-0N-0D, 11-5) · Chapecoense SC ext DDDDN (0V-1N-4D, 1-11) (SportMonks 5 derniers)",
+   "h2h": "1 derniers (SportMonks) : 1 V CR Flamengo RJ, 0 N, 0 V Chapecoense SC",
+   "standings": "1e vs 20e",
+   "absences": "Carvalheira (Torn Knee Ligaments); Vinicius Balieiro (Inflammation Of Ligaments In The Knee); Maurício Garcez (Leg Injury); Yago Felipe (Hamstring Injury); Dylan Borrero (Hamstring Injury); Camilo (Yellow Card Suspension) — clé; Bruno Pacheco (Yellow Card Suspension) — clé; Léo Pereira (Muscular problems) — clé; Bruno Henrique (Eye Injury) — clé; Gonzalo Plata (Elbow Injury) — clé",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ +1,5 buts : 4/5 matchs de Flamengo à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Chapecoense à l'extérieur ; SportMonks : · H2H : 1 match(s) seulement, non décisif",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39305095",
+   "odds1x2": {
+    "home": 1.06,
+    "draw": 13.46,
+    "away": 25.46
+   },
+   "markets": {
+    "1X": 1.02,
+    "X2": 6.07,
+    "12": 1.05,
+    "bttsYes": 2.01,
+    "bttsNo": 1.71,
+    "over15": 1.04,
+    "under15": 9.28,
+    "over25": 1.21,
+    "under25": 4.15,
+    "over35": 1.57,
+    "under35": 2.3
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "deportivo-toluca-fc-cf-cruz-azul-2026-12-02",
+   "kickoffParis": "03:00",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T02:00:00+00:00",
+   "country": "Mexique",
+   "countryCode": "MX",
+   "league": "Liga MX, Apertura",
+   "round": null,
+   "home": "Deportivo Toluca FC",
+   "away": "CF Cruz Azul",
    "venue": null,
    "referee": null,
    "status": "NS",
@@ -899,51 +2092,136 @@
     "market": "O1.5",
     "label": "Plus de 1,5 buts",
     "odds": 1.15,
-    "confidence": "Élevée",
-    "explanation": "Validé : Inter +1,5 dans 5/5 derniers ; Genoa +1,5 dans 5/5 derniers ; Inter 4.0 buts/match (SportMonks 5 derniers dom) ; Genoa 2.8 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 4/5. Cote betPawa.",
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ +1,5 buts : 5/5 matchs de Toluca à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Cruz Azul à l'extérieur ; SportMonks : ✔ H2H 4/5. Cote betPawa.",
     "verification": {
      "verdict": "KEEP",
      "reasons": [
-      "✔ Inter +1,5 dans 5/5 derniers",
-      "✔ Genoa +1,5 dans 5/5 derniers",
-      "✔ Inter 4.0 buts/match (SportMonks 5 derniers dom)",
-      "✔ Genoa 2.8 buts/match (SportMonks 5 derniers ext)",
-      "✔ H2H +1,5 4/5"
+      "SportMonks : ✔ +1,5 buts : 5/5 matchs de Toluca à domicile",
+      "SportMonks : ✔ +1,5 buts : 4/5 matchs de Cruz Azul à l'extérieur",
+      "SportMonks : ✔ H2H 4/5"
      ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+     "source": "SportMonks + cotes betPawa Cameroun"
     }
    },
    "otherPicks": [],
    "isTop": false,
-   "form": "Inter : W Inter 4–0 Genoa ; W Inter 2–0 VfB Stuttgart ; D Atalanta 4–4 Inter ; W Inter 2–0 Como ; W Feyenoord 0–3 Inter | Genoa : L Inter 4–0 Genoa ; W Sassuolo 0–2 Genoa ; L Genoa 1–2 AC Milan ; W Lecce 1–2 Genoa ; W Genoa 2–0 Juventus",
-   "homeAwayForm": "Inter VVVVV (SportMonks 5 derniers dom) · Genoa DVVDD (SportMonks 5 derniers ext)",
-   "h2h": "5 derniers (SportMonks) : 4 V Inter, 1 N, 0 V Genoa",
-   "standings": "non disponible (coupe ou classement absent)",
-   "absences": "aucun absent signalé (football-stats)",
-   "sources": "Cotes : betPawa Cameroun (API publique betpawa.cm, relevé 01/12/2026 10h15 Paris). Vérification : football-stats.co.uk (forme, dom/ext, H2H, classement, absents) ; SportMonks si le match est dans les 30 championnats de l'abonnement.",
-   "verificationSummary": "✔ Inter +1,5 dans 5/5 derniers ; ✔ Genoa +1,5 dans 5/5 derniers ; ✔ Inter 4.0 buts/match (SportMonks 5 derniers dom) ; ✔ Genoa 2.8 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 4/5",
+   "form": "Deportivo Toluca FC 10 derniers : NVDVNNNNDN | CF Cruz Azul 10 derniers : NVDVVVVVNN",
+   "homeAwayForm": "Deportivo Toluca FC dom VVNND (2V-2N-1D, 11-6) · CF Cruz Azul ext VDVVV (4V-0N-1D, 12-5) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 0 V Deportivo Toluca FC, 4 N, 1 V CF Cruz Azul",
+   "standings": "5e vs 2e",
+   "absences": "Marcel Ruiz (Cruciate Ligament Tear); Amaury Morales (Cruciate Ligament Tear); Mateo Levy (Meniscus Injury); Cristian Jiménez (Cruciate Ligament Tear)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ +1,5 buts : 5/5 matchs de Toluca à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Cruz Azul à l'extérieur ; SportMonks : ✔ H2H 4/5",
    "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39766080",
    "odds1x2": {
-    "home": 1.23,
-    "draw": 6.36,
-    "away": 10.93
+    "home": 2.15,
+    "draw": 3.71,
+    "away": 3.07
    },
    "markets": {
-    "1X": 1.06,
-    "X2": 3.5,
-    "12": 1.11,
-    "bttsYes": 2.1,
-    "bttsNo": 1.66,
+    "1X": 1.38,
+    "X2": 1.67,
+    "12": 1.29,
+    "bttsYes": 1.46,
+    "bttsNo": 2.52,
     "over15": 1.15,
-    "under15": 4.93,
-    "over25": 1.54,
-    "under25": 2.38,
-    "over35": 2.38,
-    "under35": 1.54
+    "under15": 5.05,
+    "over25": 1.53,
+    "under25": 2.4,
+    "over35": 2.32,
+    "under35": 1.57
    },
    "validatedMarkets": [
-    "1X",
     "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "san-jose-earthquakes-houston-dynamo-2026-12-02",
+   "kickoffParis": "04:00",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T03:00:00+00:00",
+   "country": "États-Unis",
+   "countryCode": "US",
+   "league": "Major League Soccer",
+   "round": null,
+   "home": "San Jose Earthquakes",
+   "away": "Houston Dynamo",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "1X",
+    "label": "Double chance 1X",
+    "odds": 1.31,
+    "confidence": "Moyenne",
+    "explanation": "Validé : SportMonks : ✔ SJ Earthquakes 0 défaite(s) sur 5 à domicile (VVNNV) ; SportMonks : ✔ Houston Dynamo 1/5 victoires à l'extérieur ; SportMonks : ✔ H2H Houston Dynamo 1 victoire(s) sur 5. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ SJ Earthquakes 0 défaite(s) sur 5 à domicile (VVNNV)",
+      "SportMonks : ✔ Houston Dynamo 1/5 victoires à l'extérieur",
+      "SportMonks : ✔ H2H Houston Dynamo 1 victoire(s) sur 5"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": false,
+   "form": "San Jose Earthquakes 10 derniers : DVDVNDNNNV | Houston Dynamo 10 derniers : VDDDVNNNND",
+   "homeAwayForm": "San Jose Earthquakes dom VVNNV (3V-2N-0D, 10-6) · Houston Dynamo ext DDVNN (1V-2N-2D, 8-10) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 3 V San Jose Earthquakes, 1 N, 1 V Houston Dynamo",
+   "standings": "4e vs 5e",
+   "absences": "DeJuan Jones (Achilles tendon problems); Jimmy Maurer (Head Injury); Edwyn Mendoza (No Eligibility); Kaedren Spivey (No Eligibility); Rohan Rajagopal (No Eligibility)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-02T09:12+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ SJ Earthquakes 0 défaite(s) sur 5 à domicile (VVNNV) ; SportMonks : ✔ Houston Dynamo 1/5 victoires à l'extérieur ; SportMonks : ✔ H2H Houston Dynamo 1 victoire(s) sur 5",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39753078",
+   "odds1x2": {
+    "home": 2.05,
+    "draw": 3.49,
+    "away": 3.5
+   },
+   "markets": {
+    "1X": 1.31,
+    "X2": 1.73,
+    "12": 1.32,
+    "bttsYes": 1.65,
+    "bttsNo": 2.12,
+    "over15": 1.23,
+    "under15": 3.91,
+    "over25": 1.77,
+    "under25": 1.98,
+    "over35": 2.91,
+    "under35": 1.38
+   },
+   "validatedMarkets": [
+    "1X"
    ],
    "externalSources": [
     {
@@ -971,168 +2249,110 @@
  "tickets": [
   {
    "id": "us-a",
-   "title": "Ultra-safe A — Mix vérifié (5 matchs)",
-   "subtitle": "5 sélections",
-   "totalOdds": 3.21,
+   "title": "Ultra-safe A — Europe + Mexique (6 matchs)",
+   "subtitle": "6 sélections",
+   "totalOdds": 2.11,
    "confidence": "Élevée",
-   "note": "Sélections validées uniquement (forme, dom/ext, H2H, classement, absents) ; cotes betPawa Cameroun. Cote ≈ 6 inatteignable aujourd'hui sans ajouter de sélection non vérifiée. Aucun pari n'est garanti.",
+   "note": "Sélections validées uniquement (forme, dom/ext, H2H, classement, absents) ; cotes betPawa Cameroun. Cote ≈ 6 non atteinte sans ajouter de sélection fragile. Aucun pari n'est garanti.",
    "legs": [
     {
-     "matchId": "holstein-kiel-1-fc-koln-2026-12-01",
-     "home": "Holstein Kiel",
-     "away": "1. FC Cologne",
-     "label": "Holstein Kiel – 1. FC Cologne",
-     "country": "Allemagne",
-     "league": "Coupe d'Allemagne",
-     "leagueLabel": "Coupe d'Allemagne – Allemagne",
-     "kickoffIso": "2026-12-01T17:00:00+00:00",
-     "date": "2026-12-01",
-     "time": "18h00",
-     "pick": "Moins de 3,5 buts",
-     "market": "U3.5",
-     "odds": 1.49,
-     "source": "betPawa Cameroun",
-     "verification": {
-      "verdict": "KEEP",
-      "reasons": [
-       "✔ Holstein Kiel -3,5 dans 5/5",
-       "✔ 1. FC Köln -3,5 dans 4/5",
-       "✔ Holstein Kiel 2.2 buts/match",
-       "✔ 1. FC Köln 2.6 buts/match",
-       "✔ H2H -3,5 3/5"
-      ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-     }
-    },
-    {
-     "matchId": "cambridge-united-leicester-2026-12-01",
-     "home": "Cambridge United",
-     "away": "Leicester City",
-     "label": "Cambridge United – Leicester City",
-     "country": "Angleterre",
-     "league": "League One",
-     "leagueLabel": "League One – Angleterre",
-     "kickoffIso": "2026-12-01T19:45:00+00:00",
-     "date": "2026-12-01",
-     "time": "20h45",
-     "pick": "Double chance X2",
-     "market": "X2",
-     "odds": 1.3,
-     "source": "betPawa Cameroun",
-     "verification": {
-      "verdict": "KEEP",
-      "reasons": [
-       "✔ Leicester 3V-4N-1D (football-stats saison ext) ≤ 20 % défaites",
-       "✔ Cambridge United 3V-2N-3D ≤ 40 % victoires",
-       "✔ Leicester 0 défaite(s) sur 5 toutes comp.",
-       "✔ H2H Cambridge United 0 victoire(s)"
-      ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-     }
-    },
-    {
-     "matchId": "leyton-orient-peterborough-2026-12-01",
-     "home": "Leyton Orient London",
-     "away": "Peterborough United",
-     "label": "Leyton Orient London – Peterborough United",
-     "country": "Angleterre",
-     "league": "League One",
-     "leagueLabel": "League One – Angleterre",
-     "kickoffIso": "2026-12-01T19:00:00+00:00",
-     "date": "2026-12-01",
-     "time": "20h00",
-     "pick": "Plus de 1,5 buts",
-     "market": "O1.5",
-     "odds": 1.16,
-     "source": "betPawa Cameroun",
-     "verification": {
-      "verdict": "KEEP",
-      "reasons": [
-       "✔ Leyton Orient +1,5 dans 4/5 derniers",
-       "✔ Peterborough +1,5 dans 5/5 derniers",
-       "✔ Leyton Orient 3.1 buts/match (football-stats saison dom)",
-       "✔ Peterborough 2.8 buts/match (football-stats saison ext)",
-       "✔ H2H +1,5 3/5"
-      ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-     }
-    },
-    {
-     "matchId": "barnet-rotherham-2026-12-01",
-     "home": "Barnet FC",
-     "away": "Rotherham United",
-     "label": "Barnet FC – Rotherham United",
-     "country": "Angleterre",
-     "league": "League Two",
-     "leagueLabel": "League Two – Angleterre",
-     "kickoffIso": "2026-12-01T19:45:00+00:00",
-     "date": "2026-12-01",
+     "matchId": "glasgow-rangers-dundee-united-2026-12-02",
+     "home": "Glasgow Rangers",
+     "away": "Dundee United",
+     "label": "Glasgow Rangers – Dundee United",
+     "country": "Écosse",
+     "league": "Premiership",
+     "leagueLabel": "Premiership – Écosse",
+     "kickoffIso": "2026-12-02T19:45:00+00:00",
+     "date": "2026-12-02",
      "time": "20h45",
      "pick": "Double chance 1X",
      "market": "1X",
-     "odds": 1.19,
+     "odds": 1.07,
      "source": "betPawa Cameroun",
      "verification": {
       "verdict": "KEEP",
       "reasons": [
-       "✔ Barnet 5V-2N-1D (football-stats saison dom) ≤ 20 % défaites",
-       "✔ Rotherham 1V-2N-5D ≤ 40 % victoires",
-       "✔ Barnet 1 défaite(s) sur 5 toutes comp.",
-       "✔ H2H Rotherham 1 victoire(s)"
+       "✔ Rangers 0 défaite(s) sur 5 à domicile (VVVVV)",
+       "✔ Dundee United 2/5 victoires à l'extérieur",
+       "✔ H2H Dundee United 0 victoire(s) sur 5"
       ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+      "analysis": "data/analysis/19722729.json",
+      "validatedAlternatives": [
+       "1X",
+       "O1.5",
+       "O2.5"
+      ]
      }
     },
     {
-     "matchId": "coventry-ipswich-2026-12-01",
-     "home": "Coventry City",
-     "away": "Ipswich Town",
-     "label": "Coventry City – Ipswich Town",
-     "country": "Angleterre",
-     "league": "Premier League",
-     "leagueLabel": "Premier League – Angleterre",
-     "kickoffIso": "2026-12-01T20:00:00+00:00",
-     "date": "2026-12-01",
-     "time": "21h00",
+     "matchId": "bayer-leverkusen-rb-leipzig-2026-12-02",
+     "home": "Bayer Leverkusen",
+     "away": "RB Leipzig",
+     "label": "Bayer Leverkusen – RB Leipzig",
+     "country": "Allemagne",
+     "league": "Coupe d'Allemagne",
+     "leagueLabel": "Coupe d'Allemagne – Allemagne",
+     "kickoffIso": "2026-12-02T17:00:00+00:00",
+     "date": "2026-12-02",
+     "time": "18h00",
      "pick": "Plus de 1,5 buts",
      "market": "O1.5",
-     "odds": 1.2,
+     "odds": 1.06,
      "source": "betPawa Cameroun",
      "verification": {
       "verdict": "KEEP",
       "reasons": [
-       "✔ +1,5 buts : 4/5 matchs de Coventry City à domicile",
-       "✔ +1,5 buts : 4/5 matchs de Ipswich Town à l'extérieur",
-       "✔ H2H 3/3"
+       "✔ Bayer Leverkusen +1,5 dans 4/5 derniers",
+       "✔ RB Leipzig +1,5 dans 5/5 derniers",
+       "✔ Bayer Leverkusen 3.8 buts/match (SportMonks 5 derniers dom)",
+       "✔ RB Leipzig 4.2 buts/match (SportMonks 5 derniers ext)",
+       "✔ H2H +1,5 5/5"
       ],
-      "analysis": "data/analysis/19722079.json",
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "real-sociedad-san-sebastian-real-madrid-2026-12-02",
+     "home": "Real Sociedad San Sebastian",
+     "away": "Real Madrid",
+     "label": "Real Sociedad San Sebastian – Real Madrid",
+     "country": "Espagne",
+     "league": "LaLiga",
+     "leagueLabel": "LaLiga – Espagne",
+     "kickoffIso": "2026-12-02T18:00:00+00:00",
+     "date": "2026-12-02",
+     "time": "19h00",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.07,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ +1,5 buts : 4/5 matchs de Real Sociedad à domicile",
+       "✔ +1,5 buts : 5/5 matchs de Real Madrid à l'extérieur",
+       "✔ H2H 5/5"
+      ],
+      "analysis": "data/analysis/19732514.json",
       "validatedAlternatives": [
        "12",
-       "O1.5"
+       "O1.5",
+       "O2.5"
       ]
      }
-    }
-   ]
-  },
-  {
-   "id": "us-b",
-   "title": "Ultra-safe B — Buts + double chance (6 matchs)",
-   "subtitle": "6 sélections",
-   "totalOdds": 2.1,
-   "confidence": "Élevée",
-   "note": "Sélections validées uniquement (forme, dom/ext, H2H, classement, absents) ; cotes betPawa Cameroun. Cote ≈ 6 inatteignable aujourd'hui sans ajouter de sélection non vérifiée. Aucun pari n'est garanti.",
-   "legs": [
+    },
     {
-     "matchId": "bayern-munchen-hertha-bsc-2026-12-01",
-     "home": "Bayern Munich",
-     "away": "Hertha BSC",
-     "label": "Bayern Munich – Hertha BSC",
-     "country": "Allemagne",
-     "league": "Coupe d'Allemagne",
-     "leagueLabel": "Coupe d'Allemagne – Allemagne",
-     "kickoffIso": "2026-12-01T19:45:00+00:00",
-     "date": "2026-12-01",
-     "time": "20h45",
+     "matchId": "fc-barcelona-atletico-madrid-2026-12-02",
+     "home": "FC Barcelona",
+     "away": "Atletico Madrid",
+     "label": "FC Barcelona – Atletico Madrid",
+     "country": "Espagne",
+     "league": "LaLiga",
+     "leagueLabel": "LaLiga – Espagne",
+     "kickoffIso": "2026-12-02T20:30:00+00:00",
+     "date": "2026-12-02",
+     "time": "21h30",
      "pick": "Plus de 1,5 buts",
      "market": "O1.5",
      "odds": 1.08,
@@ -1140,132 +2360,55 @@
      "verification": {
       "verdict": "KEEP",
       "reasons": [
-       "✔ Bayern München +1,5 dans 4/5 derniers",
-       "✔ Hertha BSC +1,5 dans 4/5 derniers",
-       "✔ Bayern München 5.2 buts/match (SportMonks 5 derniers dom)",
-       "✔ Hertha BSC 2.8 buts/match (SportMonks 5 derniers ext)",
-       "✔ H2H +1,5 4/5"
+       "✔ +1,5 buts : 5/5 matchs de FC Barcelona à domicile",
+       "✔ +1,5 buts : 4/5 matchs de Atlético de Madrid à l'extérieur",
+       "✔ H2H 5/5"
       ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+      "analysis": "data/analysis/19732516.json",
+      "validatedAlternatives": [
+       "12",
+       "O1.5"
+      ]
      }
     },
     {
-     "matchId": "barnsley-wycombe-2026-12-01",
-     "home": "Barnsley FC",
-     "away": "Wycombe Wanderers",
-     "label": "Barnsley FC – Wycombe Wanderers",
-     "country": "Angleterre",
-     "league": "League One",
-     "leagueLabel": "League One – Angleterre",
-     "kickoffIso": "2026-12-01T19:45:00+00:00",
-     "date": "2026-12-01",
-     "time": "20h45",
+     "matchId": "club-deportivo-eldense-tenerife-cd-2026-12-02",
+     "home": "Club Deportivo Eldense",
+     "away": "Tenerife CD",
+     "label": "Club Deportivo Eldense – Tenerife CD",
+     "country": "Espagne",
+     "league": "Coupe du Roi",
+     "leagueLabel": "Coupe du Roi – Espagne",
+     "kickoffIso": "2026-12-02T19:00:00+00:00",
+     "date": "2026-12-02",
+     "time": "20h00",
      "pick": "Plus de 1,5 buts",
      "market": "O1.5",
-     "odds": 1.14,
+     "odds": 1.4,
      "source": "betPawa Cameroun",
      "verification": {
       "verdict": "KEEP",
       "reasons": [
-       "✔ Barnsley +1,5 dans 5/5 derniers",
-       "✔ Wycombe +1,5 dans 5/5 derniers",
-       "✔ Barnsley 2.9 buts/match (football-stats saison dom)",
-       "✔ Wycombe 3.6 buts/match (football-stats saison ext)",
-       "✔ H2H +1,5 4/5"
-      ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-     }
-    },
-    {
-     "matchId": "chesterfield-exeter-city-2026-12-01",
-     "home": "Chesterfield FC",
-     "away": "Exeter City",
-     "label": "Chesterfield FC – Exeter City",
-     "country": "Angleterre",
-     "league": "League Two",
-     "leagueLabel": "League Two – Angleterre",
-     "kickoffIso": "2026-12-01T19:45:00+00:00",
-     "date": "2026-12-01",
-     "time": "20h45",
-     "pick": "Double chance 1X",
-     "market": "1X",
-     "odds": 1.14,
-     "source": "betPawa Cameroun",
-     "verification": {
-      "verdict": "KEEP",
-      "reasons": [
-       "✔ Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites",
-       "✔ Exeter City 1V-2N-5D ≤ 40 % victoires",
-       "✔ Chesterfield 1 défaite(s) sur 5 toutes comp.",
-       "✔ H2H Exeter City 2 victoire(s)"
-      ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-     }
-    },
-    {
-     "matchId": "grimsby-colchester-2026-12-01",
-     "home": "Grimsby Town",
-     "away": "Colchester United",
-     "label": "Grimsby Town – Colchester United",
-     "country": "Angleterre",
-     "league": "League Two",
-     "leagueLabel": "League Two – Angleterre",
-     "kickoffIso": "2026-12-01T19:45:00+00:00",
-     "date": "2026-12-01",
-     "time": "20h45",
-     "pick": "Plus de 1,5 buts",
-     "market": "O1.5",
-     "odds": 1.15,
-     "source": "betPawa Cameroun",
-     "verification": {
-      "verdict": "KEEP",
-      "reasons": [
-       "✔ Grimsby +1,5 dans 4/5 derniers",
-       "✔ Colchester +1,5 dans 5/5 derniers",
-       "✔ Grimsby 2.6 buts/match (football-stats saison dom)",
-       "✔ Colchester 2.8 buts/match (football-stats saison ext)",
+       "✔ Eldense +1,5 dans 5/5 derniers",
+       "✔ Tenerife +1,5 dans 4/5 derniers",
+       "✔ Eldense 3.4 buts/match (SportMonks 5 derniers dom)",
+       "✔ Tenerife 3.6 buts/match (SportMonks 5 derniers ext)",
        "✔ H2H +1,5 3/5"
       ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
      }
     },
     {
-     "matchId": "huddersfield-stevenage-2026-12-01",
-     "home": "Huddersfield Town",
-     "away": "Stevenage FC",
-     "label": "Huddersfield Town – Stevenage FC",
-     "country": "Angleterre",
-     "league": "League One",
-     "leagueLabel": "League One – Angleterre",
-     "kickoffIso": "2026-12-01T19:45:00+00:00",
-     "date": "2026-12-01",
-     "time": "20h45",
-     "pick": "Double chance 1X",
-     "market": "1X",
-     "odds": 1.13,
-     "source": "betPawa Cameroun",
-     "verification": {
-      "verdict": "KEEP",
-      "reasons": [
-       "✔ Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites",
-       "✔ Stevenage 2V-3N-2D ≤ 40 % victoires",
-       "✔ Huddersfield 1 défaite(s) sur 5 toutes comp.",
-       "✔ H2H Stevenage 1 victoire(s)"
-      ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-     }
-    },
-    {
-     "matchId": "inter-genoa-2026-12-01",
-     "home": "Inter Milano",
-     "away": "Genoa CFC",
-     "label": "Inter Milano – Genoa CFC",
-     "country": "Italie",
-     "league": "Coupe d'Italie",
-     "leagueLabel": "Coupe d'Italie – Italie",
-     "kickoffIso": "2026-12-01T20:00:00+00:00",
-     "date": "2026-12-01",
-     "time": "21h00",
+     "matchId": "deportivo-toluca-fc-cf-cruz-azul-2026-12-02",
+     "home": "Deportivo Toluca FC",
+     "away": "CF Cruz Azul",
+     "label": "Deportivo Toluca FC – CF Cruz Azul",
+     "country": "Mexique",
+     "league": "Liga MX, Apertura",
+     "leagueLabel": "Liga MX, Apertura – Mexique",
+     "kickoffIso": "2026-12-03T02:00:00+00:00",
+     "date": "2026-12-03",
+     "time": "03h00",
      "pick": "Plus de 1,5 buts",
      "market": "O1.5",
      "odds": 1.15,
@@ -1273,20 +2416,732 @@
      "verification": {
       "verdict": "KEEP",
       "reasons": [
-       "✔ Inter +1,5 dans 5/5 derniers",
-       "✔ Genoa +1,5 dans 5/5 derniers",
-       "✔ Inter 4.0 buts/match (SportMonks 5 derniers dom)",
-       "✔ Genoa 2.8 buts/match (SportMonks 5 derniers ext)",
-       "✔ H2H +1,5 4/5"
+       "SportMonks : ✔ +1,5 buts : 5/5 matchs de Toluca à domicile",
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Cruz Azul à l'extérieur",
+       "SportMonks : ✔ H2H 4/5"
       ],
-      "source": "football-stats / SportMonks + cotes betPawa Cameroun"
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    }
+   ]
+  },
+  {
+   "id": "us-b",
+   "title": "Ultra-safe B — Brésil (6 matchs)",
+   "subtitle": "6 sélections",
+   "totalOdds": 2.59,
+   "confidence": "Élevée",
+   "note": "Sélections validées uniquement (forme, dom/ext, H2H, classement, absents) ; cotes betPawa Cameroun. Cote ≈ 6 non atteinte sans ajouter de sélection fragile. Aucun pari n'est garanti.",
+   "legs": [
+    {
+     "matchId": "cr-flamengo-rj-chapecoense-sc-2026-12-02",
+     "home": "CR Flamengo RJ",
+     "away": "Chapecoense SC",
+     "label": "CR Flamengo RJ – Chapecoense SC",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.04,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Flamengo à domicile",
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Chapecoense à l'extérieur",
+       "SportMonks : · H2H : 1 match(s) seulement, non décisif"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "cruzeiro-ec-mg-sc-internacional-rs-2026-12-02",
+     "home": "Cruzeiro EC MG",
+     "away": "SC Internacional RS",
+     "label": "Cruzeiro EC MG – SC Internacional RS",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.14,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Cruzeiro à domicile",
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Internacional à l'extérieur",
+       "SportMonks : ✔ H2H 3/5"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "santos-fc-sp-botafogo-fr-rj-2026-12-02",
+     "home": "Santos FC SP",
+     "away": "Botafogo FR RJ",
+     "label": "Santos FC SP – Botafogo FR RJ",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.14,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Santos à domicile",
+       "SportMonks : ✔ +1,5 buts : 5/5 matchs de Botafogo à l'extérieur",
+       "SportMonks : ✔ H2H 2/3"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "cr-vasco-da-gama-rj-ec-vitoria-ba-2026-12-02",
+     "home": "CR Vasco da Gama RJ",
+     "away": "EC Vitoria BA",
+     "label": "CR Vasco da Gama RJ – EC Vitoria BA",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.19,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Vasco da Gama à domicile",
+       "SportMonks : ✔ +1,5 buts : 5/5 matchs de Vitória à l'extérieur",
+       "SportMonks : ✔ H2H 3/5"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "gremio-fb-porto-alegrense-rs-mirassol-fc-sp-2026-12-02",
+     "home": "Gremio FB Porto Alegrense RS",
+     "away": "Mirassol FC SP",
+     "label": "Gremio FB Porto Alegrense RS – Mirassol FC SP",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Moins de 3,5 buts",
+     "market": "U3.5",
+     "odds": 1.27,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ -3,5 buts : 4/5 matchs de Grêmio à domicile",
+       "SportMonks : ✔ -3,5 buts : 5/5 matchs de Mirassol à l'extérieur",
+       "SportMonks : ✔ H2H 2/3"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "ca-paranaense-pr-sao-paulo-fc-sp-2026-12-02",
+     "home": "CA Paranaense PR",
+     "away": "Sao Paulo FC SP",
+     "label": "CA Paranaense PR – Sao Paulo FC SP",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.27,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ +1,5 buts : 5/5 matchs de Athletico PR à domicile",
+       "SportMonks : ✔ +1,5 buts : 5/5 matchs de São Paulo à l'extérieur",
+       "SportMonks : ✔ H2H 3/3"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    }
+   ]
+  },
+  {
+   "id": "us-c",
+   "title": "Ultra-safe C — Amériques mix (4 matchs)",
+   "subtitle": "4 sélections",
+   "totalOdds": 2.85,
+   "confidence": "Élevée",
+   "note": "Sélections validées uniquement (forme, dom/ext, H2H, classement, absents) ; cotes betPawa Cameroun. Cote ≈ 6 non atteinte sans ajouter de sélection fragile. Aucun pari n'est garanti.",
+   "legs": [
+    {
+     "matchId": "san-jose-earthquakes-houston-dynamo-2026-12-02",
+     "home": "San Jose Earthquakes",
+     "away": "Houston Dynamo",
+     "label": "San Jose Earthquakes – Houston Dynamo",
+     "country": "États-Unis",
+     "league": "Major League Soccer",
+     "leagueLabel": "Major League Soccer – États-Unis",
+     "kickoffIso": "2026-12-03T03:00:00+00:00",
+     "date": "2026-12-03",
+     "time": "04h00",
+     "pick": "Double chance 1X",
+     "market": "1X",
+     "odds": 1.31,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ SJ Earthquakes 0 défaite(s) sur 5 à domicile (VVNNV)",
+       "SportMonks : ✔ Houston Dynamo 1/5 victoires à l'extérieur",
+       "SportMonks : ✔ H2H Houston Dynamo 1 victoire(s) sur 5"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "new-england-revolution-philadelphia-union-2026-12-02",
+     "home": "New England Revolution",
+     "away": "Philadelphia Union",
+     "label": "New England Revolution – Philadelphia Union",
+     "country": "États-Unis",
+     "league": "Major League Soccer",
+     "leagueLabel": "Major League Soccer – États-Unis",
+     "kickoffIso": "2026-12-03T00:00:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h00",
+     "pick": "Double chance 12",
+     "market": "12",
+     "odds": 1.32,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ peu de nuls (New England 0/5 dom, Philadelphia Union 1/5 ext)",
+       "SportMonks : ✔ H2H 0 nul(s)"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
+     "home": "Clube do Remo PA",
+     "away": "SC Corinthians SP",
+     "label": "Clube do Remo PA – SC Corinthians SP",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.33,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ +1,5 buts : 5/5 matchs de Remo à domicile",
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Corinthians à l'extérieur",
+       "SportMonks : · H2H : 1 match(s) seulement, non décisif"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "red-bull-bragantino-sp-fluminense-fc-rj-2026-12-02",
+     "home": "Red Bull Bragantino SP",
+     "away": "Fluminense FC RJ",
+     "label": "Red Bull Bragantino SP – Fluminense FC RJ",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Double chance 12",
+     "market": "12",
+     "odds": 1.24,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ peu de nuls (Bragantino 1/5 dom, Fluminense 0/5 ext)",
+       "SportMonks : ✔ H2H 2 nul(s)"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gc",
+   "title": "Grosse cote — RISQUÉ (petite mise)",
+   "subtitle": "8 sélections",
+   "totalOdds": 22.43,
+   "confidence": "Faible",
+   "note": "Ticket risqué : 8 sélections validées individuellement, mais la combinaison reste très incertaine. Petite mise uniquement. Aucun pari n'est garanti.",
+   "legs": [
+    {
+     "matchId": "falkirk-fc-motherwell-fc-2026-12-02",
+     "home": "Falkirk FC",
+     "away": "Motherwell FC",
+     "label": "Falkirk FC – Motherwell FC",
+     "country": "Écosse",
+     "league": "Premiership",
+     "leagueLabel": "Premiership – Écosse",
+     "kickoffIso": "2026-12-02T19:45:00+00:00",
+     "date": "2026-12-02",
+     "time": "20h45",
+     "pick": "Victoire domicile (1)",
+     "market": "1",
+     "odds": 2.35,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ Falkirk 4/5 victoires à domicile (VVVDV)",
+       "✔ Motherwell 0/5 victoires à l'extérieur",
+       "✔ H2H 3V-2N-0D pour Falkirk",
+       "✔ Falkirk 4e contre 9e",
+       "✔ aucun absent clé chez Falkirk"
+      ],
+      "analysis": "data/analysis/19722732.json",
+      "validatedAlternatives": [
+       "1",
+       "1X"
+      ]
+     }
+    },
+    {
+     "matchId": "vfl-bochum-fc-augsburg-2026-12-02",
+     "home": "VfL Bochum",
+     "away": "FC Augsburg",
+     "label": "VfL Bochum – FC Augsburg",
+     "country": "Allemagne",
+     "league": "Coupe d'Allemagne",
+     "leagueLabel": "Coupe d'Allemagne – Allemagne",
+     "kickoffIso": "2026-12-02T19:45:00+00:00",
+     "date": "2026-12-02",
+     "time": "20h45",
+     "pick": "Double chance 1X",
+     "market": "1X",
+     "odds": 1.73,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ VfL Bochum VVNDN (SportMonks 5 derniers dom) ≤ 20 % défaites",
+       "✔ FC Augsburg VDDDV ≤ 40 % victoires",
+       "✔ VfL Bochum 1 défaite(s) sur 5 toutes comp.",
+       "✔ H2H FC Augsburg 2 victoire(s)"
+      ],
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
+     "home": "1 FC Kaiserslautern",
+     "away": "SC Freiburg",
+     "label": "1 FC Kaiserslautern – SC Freiburg",
+     "country": "Allemagne",
+     "league": "Coupe d'Allemagne",
+     "leagueLabel": "Coupe d'Allemagne – Allemagne",
+     "kickoffIso": "2026-12-02T17:00:00+00:00",
+     "date": "2026-12-02",
+     "time": "18h00",
+     "pick": "Moins de 3,5 buts",
+     "market": "U3.5",
+     "odds": 1.42,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ 1. FC Kaiserslautern -3,5 dans 4/5",
+       "✔ SC Freiburg -3,5 dans 4/5",
+       "✔ 1. FC Kaiserslautern 2.6 buts/match",
+       "✔ SC Freiburg 2.4 buts/match",
+       "✔ H2H -3,5 5/5"
+      ],
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
+     "home": "AFC Bournemouth",
+     "away": "Brighton & Hove Albion",
+     "label": "AFC Bournemouth – Brighton & Hove Albion",
+     "country": "Angleterre",
+     "league": "Premier League",
+     "leagueLabel": "Premier League – Angleterre",
+     "kickoffIso": "2026-12-02T20:15:00+00:00",
+     "date": "2026-12-02",
+     "time": "21h15",
+     "pick": "Moins de 3,5 buts",
+     "market": "U3.5",
+     "odds": 1.45,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ -3,5 buts : 4/5 matchs de AFC Bournemouth à domicile",
+       "✔ -3,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur",
+       "✔ H2H 4/4"
+      ],
+      "analysis": "data/analysis/19722083.json",
+      "validatedAlternatives": [
+       "12",
+       "O1.5",
+       "U3.5"
+      ]
+     }
+    },
+    {
+     "matchId": "club-deportivo-eldense-tenerife-cd-2026-12-02",
+     "home": "Club Deportivo Eldense",
+     "away": "Tenerife CD",
+     "label": "Club Deportivo Eldense – Tenerife CD",
+     "country": "Espagne",
+     "league": "Coupe du Roi",
+     "leagueLabel": "Coupe du Roi – Espagne",
+     "kickoffIso": "2026-12-02T19:00:00+00:00",
+     "date": "2026-12-02",
+     "time": "20h00",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.4,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ Eldense +1,5 dans 5/5 derniers",
+       "✔ Tenerife +1,5 dans 4/5 derniers",
+       "✔ Eldense 3.4 buts/match (SportMonks 5 derniers dom)",
+       "✔ Tenerife 3.6 buts/match (SportMonks 5 derniers ext)",
+       "✔ H2H +1,5 3/5"
+      ],
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
+     "home": "Clube do Remo PA",
+     "away": "SC Corinthians SP",
+     "label": "Clube do Remo PA – SC Corinthians SP",
+     "country": "Brésil",
+     "league": "Brasileiro Serie A",
+     "leagueLabel": "Brasileiro Serie A – Brésil",
+     "kickoffIso": "2026-12-03T00:30:00+00:00",
+     "date": "2026-12-03",
+     "time": "01h30",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.33,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ +1,5 buts : 5/5 matchs de Remo à domicile",
+       "SportMonks : ✔ +1,5 buts : 4/5 matchs de Corinthians à l'extérieur",
+       "SportMonks : · H2H : 1 match(s) seulement, non décisif"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
+     "home": "CE Sabadell FC",
+     "away": "Sporting Gijon",
+     "label": "CE Sabadell FC – Sporting Gijon",
+     "country": "Espagne",
+     "league": "Coupe du Roi",
+     "leagueLabel": "Coupe du Roi – Espagne",
+     "kickoffIso": "2026-12-02T19:00:00+00:00",
+     "date": "2026-12-02",
+     "time": "20h00",
+     "pick": "Moins de 3,5 buts",
+     "market": "U3.5",
+     "odds": 1.23,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ Sabadell -3,5 dans 5/5",
+       "✔ Sporting Gijón -3,5 dans 4/5",
+       "✔ Sabadell 1.6 buts/match",
+       "✔ Sporting Gijón 2.4 buts/match",
+       "✔ H2H -3,5 2/3"
+      ],
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
+     "home": "Kilmarnock FC",
+     "away": "Hibernian FC",
+     "label": "Kilmarnock FC – Hibernian FC",
+     "country": "Écosse",
+     "league": "Premiership",
+     "leagueLabel": "Premiership – Écosse",
+     "kickoffIso": "2026-12-02T19:45:00+00:00",
+     "date": "2026-12-02",
+     "time": "20h45",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.17,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ +1,5 buts : 4/5 matchs de Kilmarnock à domicile",
+       "✔ +1,5 buts : 4/5 matchs de Hibernian à l'extérieur",
+       "✔ H2H 4/5"
+      ],
+      "analysis": "data/analysis/19722730.json",
+      "validatedAlternatives": [
+       "O1.5"
+      ]
      }
     }
    ]
   }
  ],
+ "topTip": {
+  "title": "Top Tip IA du jour",
+  "subtitle": "7 sélections · une par match · les plus sûres",
+  "maxLegs": 7,
+  "totalOdds": 4.58,
+  "confidence": "Élevée",
+  "method": "Combiné de 7 matchs (maximum 7), une seule sélection par rencontre : le marché le plus probable et le plus sûr parmi les marchés déjà cotés, en privilégiant une victoire 1 ou 2 quand le favori est net. Le choix combine la probabilité implicite de la cote (1 ÷ cote) et l'analyse IA (forme, statistiques, absents, niveau de confiance). Les matchs où les sources publiques concordent avec les cotes sont privilégiés, puis triés par confiance décroissante. Aucune cote ni statistique n'a été inventée. Cote totale = produit des 7 cotes du matin.",
+  "legs": [
+   {
+    "matchId": "fortuna-sittard-fc-twente-enschede-2026-12-02",
+    "time": "21:00",
+    "home": "Fortuna Sittard",
+    "away": "FC Twente Enschede",
+    "country": "Pays-Bas",
+    "countryCode": "NL",
+    "league": "KNVB beker",
+    "pick": "Double chance X2",
+    "market": "X2",
+    "odds": 1.11,
+    "impliedProb": 0.9009,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : Twente VVVNN (SportMonks 5 derniers ext) ≤ 20 % défaites ; Fortuna Sittard DNVND ≤ 40 % victoires ; Twente 1 défaite(s) sur 5 toutes comp. ; H2H Fortuna Sittard 0 victoire(s). Cote betPawa. Probabilité implicite de la cote : 90 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Twente VVVNN (SportMonks 5 derniers ext) ≤ 20 % défaites",
+      "✔ Fortuna Sittard DNVND ≤ 40 % victoires",
+      "✔ Twente 1 défaite(s) sur 5 toutes comp.",
+      "✔ H2H Fortuna Sittard 0 victoire(s)"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   {
+    "matchId": "chelsea-fc-crystal-palace-2026-12-02",
+    "time": "20:30",
+    "home": "Chelsea FC",
+    "away": "Crystal Palace",
+    "country": "Angleterre",
+    "countryCode": "EN",
+    "league": "Premier League",
+    "pick": "Plus de 1,5 buts",
+    "market": "O1.5",
+    "odds": 1.15,
+    "impliedProb": 0.8696,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : Chelsea +1,5 dans 4/5 derniers ; Crystal Palace +1,5 dans 5/5 derniers ; Chelsea 3.8 buts/match (SportMonks 5 derniers dom) ; Crystal Palace 3.4 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 3/4 ; SportMonks : ✔ +1,5 buts : 5/5 matchs de Chelsea à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Crystal Palace à l'extérieur ; SportMonks : ✔ H2H 3/4 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.75 buts. Cote betPawa. Probabilité implicite de la cote : 87 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ +1,5 buts : 5/5 matchs de Chelsea à domicile",
+      "✔ +1,5 buts : 4/5 matchs de Crystal Palace à l'extérieur",
+      "✔ H2H 3/4"
+     ],
+     "analysis": "data/analysis/19722080.json",
+     "validatedAlternatives": [
+      "O1.5"
+     ]
+    }
+   },
+   {
+    "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
+    "time": "20:45",
+    "home": "Kilmarnock FC",
+    "away": "Hibernian FC",
+    "country": "Écosse",
+    "countryCode": "SC",
+    "league": "Premiership",
+    "pick": "Plus de 1,5 buts",
+    "market": "O1.5",
+    "odds": 1.17,
+    "impliedProb": 0.8547,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : Kilmarnock +1,5 dans 4/5 derniers ; Hibernian +1,5 dans 5/5 derniers ; Kilmarnock 3.6 buts/match (SportMonks 5 derniers dom) ; Hibernian 2.6 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 4/5 ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Kilmarnock à domicile ; SportMonks : ✔ +1,5 buts : 4/5 matchs de Hibernian à l'extérieur ; SportMonks : ✔ H2H 4/5 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 3.36 buts. Cote betPawa. Probabilité implicite de la cote : 85 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ +1,5 buts : 4/5 matchs de Kilmarnock à domicile",
+      "✔ +1,5 buts : 4/5 matchs de Hibernian à l'extérieur",
+      "✔ H2H 4/5"
+     ],
+     "analysis": "data/analysis/19722730.json",
+     "validatedAlternatives": [
+      "O1.5"
+     ]
+    }
+   },
+   {
+    "matchId": "manchester-city-leeds-united-2026-12-02",
+    "time": "20:30",
+    "home": "Manchester City",
+    "away": "Leeds United",
+    "country": "Angleterre",
+    "countryCode": "EN",
+    "league": "Premier League",
+    "pick": "Double chance 1X",
+    "market": "1X",
+    "odds": 1.21,
+    "impliedProb": 0.8264,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : Manchester City NDVVV (SportMonks 5 derniers dom) ≤ 20 % défaites ; Leeds VDNDN ≤ 40 % victoires ; Manchester City 1 défaite(s) sur 5 toutes comp. ; H2H Leeds 0 victoire(s) ; SportMonks : ✔ Manchester City 1 défaite(s) sur 5 à domicile (NDVVV) ; SportMonks : ✔ Leeds United 1/5 victoires à l'extérieur ; SportMonks : ✔ H2H Leeds United 0 victoire(s) sur 5 ; SportMonks : ✔ saison à domicile (football-stats) 1 défaite(s)/6. Cote betPawa. Probabilité implicite de la cote : 83 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Manchester City 1 défaite(s) sur 5 à domicile (NDVVV)",
+      "✔ Leeds United 1/5 victoires à l'extérieur",
+      "✔ H2H Leeds United 0 victoire(s) sur 2"
+     ],
+     "analysis": "data/analysis/19722076.json",
+     "validatedAlternatives": [
+      "1X"
+     ]
+    }
+   },
+   {
+    "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
+    "time": "20:00",
+    "home": "CE Sabadell FC",
+    "away": "Sporting Gijon",
+    "country": "Espagne",
+    "countryCode": "ES",
+    "league": "Coupe du Roi",
+    "pick": "Moins de 3,5 buts",
+    "market": "U3.5",
+    "odds": 1.23,
+    "impliedProb": 0.813,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : Sabadell -3,5 dans 5/5 ; Sporting Gijón -3,5 dans 4/5 ; Sabadell 1.6 buts/match ; Sporting Gijón 2.4 buts/match ; H2H -3,5 2/3. Cote betPawa. Probabilité implicite de la cote : 81 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Sabadell -3,5 dans 5/5",
+      "✔ Sporting Gijón -3,5 dans 4/5",
+      "✔ Sabadell 1.6 buts/match",
+      "✔ Sporting Gijón 2.4 buts/match",
+      "✔ H2H -3,5 2/3"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   {
+    "matchId": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
+    "time": "18:00",
+    "home": "1 FC Kaiserslautern",
+    "away": "SC Freiburg",
+    "country": "Allemagne",
+    "countryCode": "DE",
+    "league": "Coupe d'Allemagne",
+    "pick": "Moins de 3,5 buts",
+    "market": "U3.5",
+    "odds": 1.42,
+    "impliedProb": 0.7042,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : 1. FC Kaiserslautern -3,5 dans 4/5 ; SC Freiburg -3,5 dans 4/5 ; 1. FC Kaiserslautern 2.6 buts/match ; SC Freiburg 2.4 buts/match ; H2H -3,5 5/5. Cote betPawa. Probabilité implicite de la cote : 70 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ 1. FC Kaiserslautern -3,5 dans 4/5",
+      "✔ SC Freiburg -3,5 dans 4/5",
+      "✔ 1. FC Kaiserslautern 2.6 buts/match",
+      "✔ SC Freiburg 2.4 buts/match",
+      "✔ H2H -3,5 5/5"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   {
+    "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
+    "time": "21:15",
+    "home": "AFC Bournemouth",
+    "away": "Brighton & Hove Albion",
+    "country": "Angleterre",
+    "countryCode": "EN",
+    "league": "Premier League",
+    "pick": "Moins de 3,5 buts",
+    "market": "U3.5",
+    "odds": 1.45,
+    "impliedProb": 0.6897,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : Bournemouth -3,5 dans 4/5 ; Brighton -3,5 dans 4/5 ; Bournemouth 2.2 buts/match ; Brighton 2.4 buts/match ; H2H -3,5 4/4 ; SportMonks : ✔ -3,5 buts : 4/5 matchs de AFC Bournemouth à domicile ; SportMonks : ✔ -3,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur ; SportMonks : ✔ H2H 4/4 ; SportMonks : ✔ moyenne saison dom/ext (football-stats) 2.67 buts. Cote betPawa. Probabilité implicite de la cote : 69 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ -3,5 buts : 4/5 matchs de AFC Bournemouth à domicile",
+      "✔ -3,5 buts : 4/5 matchs de Brighton & Hove Albion à l'extérieur",
+      "✔ H2H 4/4"
+     ],
+     "analysis": "data/analysis/19722083.json",
+     "validatedAlternatives": [
+      "12",
+      "O1.5",
+      "U3.5"
+     ]
+    }
+   }
+  ]
+ },
+ "victoiresSeches": {
+  "status": "non publié",
+  "note": "Une seule victoire sèche validée (Falkirk – Motherwell, 1 @ 2,35) : ticket de 3 à 5 matchs impossible sans sélection non validée."
+ },
  "externalModels": {
-  "retrievedAt": "2026-12-01T09:16:19Z",
+  "retrievedAt": "2026-12-02T09:18:46Z",
   "sourcesTried": [
    {
     "id": "forebet",
@@ -1302,210 +3157,6 @@
    }
   ],
   "note": "Pronostics d'IA / modèles spécialisés, uniquement en accès public. Les sources bloquées ou illisibles sont indiquées, sans chiffre inventé."
- },
- "topTip": {
-  "title": "Top Tip IA du jour",
-  "subtitle": "7 sélections · une par match · les plus sûres",
-  "maxLegs": 7,
-  "totalOdds": 2.43,
-  "confidence": "Élevée",
-  "method": "Combiné de 7 matchs (maximum 7), une seule sélection par rencontre : le marché le plus probable et le plus sûr parmi les marchés déjà cotés, en privilégiant une victoire 1 ou 2 quand le favori est net. Le choix combine la probabilité implicite de la cote (1 ÷ cote) et l'analyse IA (forme, statistiques, absents, niveau de confiance). Les matchs où les sources publiques concordent avec les cotes sont privilégiés, puis triés par confiance décroissante. Aucune cote ni statistique n'a été inventée. Cote totale = produit des 7 cotes du matin.",
-  "legs": [
-   {
-    "matchId": "bayern-munchen-hertha-bsc-2026-12-01",
-    "time": "20:45",
-    "home": "Bayern Munich",
-    "away": "Hertha BSC",
-    "country": "Allemagne",
-    "countryCode": "DE",
-    "league": "Coupe d'Allemagne",
-    "pick": "Plus de 1,5 buts",
-    "market": "O1.5",
-    "odds": 1.08,
-    "impliedProb": 0.9259,
-    "confidence": "Élevée",
-    "consensusScore": null,
-    "consensusNote": "Sources externes : non disponible",
-    "explanation": "Validé : Bayern München +1,5 dans 4/5 derniers ; Hertha BSC +1,5 dans 4/5 derniers ; Bayern München 5.2 buts/match (SportMonks 5 derniers dom) ; Hertha BSC 2.8 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 4/5. Cote betPawa. Probabilité implicite de la cote : 93 %. Consensus sources : Sources externes : non disponible",
-    "verification": {
-     "verdict": "KEEP",
-     "reasons": [
-      "✔ Bayern München +1,5 dans 4/5 derniers",
-      "✔ Hertha BSC +1,5 dans 4/5 derniers",
-      "✔ Bayern München 5.2 buts/match (SportMonks 5 derniers dom)",
-      "✔ Hertha BSC 2.8 buts/match (SportMonks 5 derniers ext)",
-      "✔ H2H +1,5 4/5"
-     ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-    }
-   },
-   {
-    "matchId": "huddersfield-stevenage-2026-12-01",
-    "time": "20:45",
-    "home": "Huddersfield Town",
-    "away": "Stevenage FC",
-    "country": "Angleterre",
-    "countryCode": "EN",
-    "league": "League One",
-    "pick": "Double chance 1X",
-    "market": "1X",
-    "odds": 1.13,
-    "impliedProb": 0.885,
-    "confidence": "Élevée",
-    "consensusScore": null,
-    "consensusNote": "Sources externes : non disponible",
-    "explanation": "Validé : Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; Stevenage 2V-3N-2D ≤ 40 % victoires ; Huddersfield 1 défaite(s) sur 5 toutes comp. ; H2H Stevenage 1 victoire(s). Cote betPawa. Probabilité implicite de la cote : 88 %. Consensus sources : Sources externes : non disponible",
-    "verification": {
-     "verdict": "KEEP",
-     "reasons": [
-      "✔ Huddersfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites",
-      "✔ Stevenage 2V-3N-2D ≤ 40 % victoires",
-      "✔ Huddersfield 1 défaite(s) sur 5 toutes comp.",
-      "✔ H2H Stevenage 1 victoire(s)"
-     ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-    }
-   },
-   {
-    "matchId": "barnsley-wycombe-2026-12-01",
-    "time": "20:45",
-    "home": "Barnsley FC",
-    "away": "Wycombe Wanderers",
-    "country": "Angleterre",
-    "countryCode": "EN",
-    "league": "League One",
-    "pick": "Plus de 1,5 buts",
-    "market": "O1.5",
-    "odds": 1.14,
-    "impliedProb": 0.8772,
-    "confidence": "Élevée",
-    "consensusScore": null,
-    "consensusNote": "Sources externes : non disponible",
-    "explanation": "Validé : Barnsley +1,5 dans 5/5 derniers ; Wycombe +1,5 dans 5/5 derniers ; Barnsley 2.9 buts/match (football-stats saison dom) ; Wycombe 3.6 buts/match (football-stats saison ext) ; H2H +1,5 4/5. Cote betPawa. Probabilité implicite de la cote : 88 %. Consensus sources : Sources externes : non disponible",
-    "verification": {
-     "verdict": "KEEP",
-     "reasons": [
-      "✔ Barnsley +1,5 dans 5/5 derniers",
-      "✔ Wycombe +1,5 dans 5/5 derniers",
-      "✔ Barnsley 2.9 buts/match (football-stats saison dom)",
-      "✔ Wycombe 3.6 buts/match (football-stats saison ext)",
-      "✔ H2H +1,5 4/5"
-     ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-    }
-   },
-   {
-    "matchId": "chesterfield-exeter-city-2026-12-01",
-    "time": "20:45",
-    "home": "Chesterfield FC",
-    "away": "Exeter City",
-    "country": "Angleterre",
-    "countryCode": "EN",
-    "league": "League Two",
-    "pick": "Double chance 1X",
-    "market": "1X",
-    "odds": 1.14,
-    "impliedProb": 0.8772,
-    "confidence": "Élevée",
-    "consensusScore": null,
-    "consensusNote": "Sources externes : non disponible",
-    "explanation": "Validé : Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites ; Exeter City 1V-2N-5D ≤ 40 % victoires ; Chesterfield 1 défaite(s) sur 5 toutes comp. ; H2H Exeter City 2 victoire(s). Cote betPawa. Probabilité implicite de la cote : 88 %. Consensus sources : Sources externes : non disponible",
-    "verification": {
-     "verdict": "KEEP",
-     "reasons": [
-      "✔ Chesterfield 4V-3N-1D (football-stats saison dom) ≤ 20 % défaites",
-      "✔ Exeter City 1V-2N-5D ≤ 40 % victoires",
-      "✔ Chesterfield 1 défaite(s) sur 5 toutes comp.",
-      "✔ H2H Exeter City 2 victoire(s)"
-     ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-    }
-   },
-   {
-    "matchId": "grimsby-colchester-2026-12-01",
-    "time": "20:45",
-    "home": "Grimsby Town",
-    "away": "Colchester United",
-    "country": "Angleterre",
-    "countryCode": "EN",
-    "league": "League Two",
-    "pick": "Plus de 1,5 buts",
-    "market": "O1.5",
-    "odds": 1.15,
-    "impliedProb": 0.8696,
-    "confidence": "Élevée",
-    "consensusScore": null,
-    "consensusNote": "Sources externes : non disponible",
-    "explanation": "Validé : Grimsby +1,5 dans 4/5 derniers ; Colchester +1,5 dans 5/5 derniers ; Grimsby 2.6 buts/match (football-stats saison dom) ; Colchester 2.8 buts/match (football-stats saison ext) ; H2H +1,5 3/5. Cote betPawa. Probabilité implicite de la cote : 87 %. Consensus sources : Sources externes : non disponible",
-    "verification": {
-     "verdict": "KEEP",
-     "reasons": [
-      "✔ Grimsby +1,5 dans 4/5 derniers",
-      "✔ Colchester +1,5 dans 5/5 derniers",
-      "✔ Grimsby 2.6 buts/match (football-stats saison dom)",
-      "✔ Colchester 2.8 buts/match (football-stats saison ext)",
-      "✔ H2H +1,5 3/5"
-     ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-    }
-   },
-   {
-    "matchId": "inter-genoa-2026-12-01",
-    "time": "21:00",
-    "home": "Inter Milano",
-    "away": "Genoa CFC",
-    "country": "Italie",
-    "countryCode": "IT",
-    "league": "Coupe d'Italie",
-    "pick": "Plus de 1,5 buts",
-    "market": "O1.5",
-    "odds": 1.15,
-    "impliedProb": 0.8696,
-    "confidence": "Élevée",
-    "consensusScore": null,
-    "consensusNote": "Sources externes : non disponible",
-    "explanation": "Validé : Inter +1,5 dans 5/5 derniers ; Genoa +1,5 dans 5/5 derniers ; Inter 4.0 buts/match (SportMonks 5 derniers dom) ; Genoa 2.8 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 4/5. Cote betPawa. Probabilité implicite de la cote : 87 %. Consensus sources : Sources externes : non disponible",
-    "verification": {
-     "verdict": "KEEP",
-     "reasons": [
-      "✔ Inter +1,5 dans 5/5 derniers",
-      "✔ Genoa +1,5 dans 5/5 derniers",
-      "✔ Inter 4.0 buts/match (SportMonks 5 derniers dom)",
-      "✔ Genoa 2.8 buts/match (SportMonks 5 derniers ext)",
-      "✔ H2H +1,5 4/5"
-     ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-    }
-   },
-   {
-    "matchId": "leyton-orient-peterborough-2026-12-01",
-    "time": "20:00",
-    "home": "Leyton Orient London",
-    "away": "Peterborough United",
-    "country": "Angleterre",
-    "countryCode": "EN",
-    "league": "League One",
-    "pick": "Plus de 1,5 buts",
-    "market": "O1.5",
-    "odds": 1.16,
-    "impliedProb": 0.8621,
-    "confidence": "Élevée",
-    "consensusScore": null,
-    "consensusNote": "Sources externes : non disponible",
-    "explanation": "Validé : Leyton Orient +1,5 dans 4/5 derniers ; Peterborough +1,5 dans 5/5 derniers ; Leyton Orient 3.1 buts/match (football-stats saison dom) ; Peterborough 2.8 buts/match (football-stats saison ext) ; H2H +1,5 3/5. Cote betPawa. Probabilité implicite de la cote : 86 %. Consensus sources : Sources externes : non disponible",
-    "verification": {
-     "verdict": "KEEP",
-     "reasons": [
-      "✔ Leyton Orient +1,5 dans 4/5 derniers",
-      "✔ Peterborough +1,5 dans 5/5 derniers",
-      "✔ Leyton Orient 3.1 buts/match (football-stats saison dom)",
-      "✔ Peterborough 2.8 buts/match (football-stats saison ext)",
-      "✔ H2H +1,5 3/5"
-     ],
-     "source": "football-stats / SportMonks + cotes betPawa Cameroun"
-    }
-   }
-  ]
  },
  "verificationNote": "Chaque sélection vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/."
 }

@@ -237,6 +237,21 @@
    "minutes": 103,
    "key": false,
    "keyReason": ""
+  },
+  {
+   "playerId": 100556,
+   "name": "Ibrahima Konaté",
+   "teamId": 3468,
+   "category": "injury",
+   "reason": "Injury",
+   "since": "2026-12-01",
+   "until": null,
+   "lineups": 13,
+   "goals": null,
+   "assists": null,
+   "minutes": 1170,
+   "key": true,
+   "keyReason": "titulaire régulier (13 titularisations / 14 matchs)"
   }
  ],
  "congestion": {
@@ -253,199 +268,8 @@
  },
  "sources": [
   "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
-  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
   "footystats.org (forme 5 derniers dom/ext, PPG)"
  ],
- "fs": {
-  "homeAtHome": {
-   "team": "Real Sociedad",
-   "P": 7,
-   "W": 4,
-   "D": 1,
-   "L": 2,
-   "GF": 10,
-   "GA": 11
-  },
-  "awayAway": {
-   "team": "Real Madrid",
-   "P": 7,
-   "W": 5,
-   "D": 0,
-   "L": 2,
-   "GF": 14,
-   "GA": 7
-  },
-  "table": {
-   "home": {
-    "pos": 6,
-    "pts": 22
-   },
-   "away": {
-    "pos": 3,
-    "pts": 33
-   }
-  },
-  "h2hAll": {
-   "n": 36,
-   "team": "Real Sociedad",
-   "W": 5,
-   "D": 5,
-   "L": 26,
-   "GF": 42,
-   "GA": 90
-  },
-  "h2hList": [
-   {
-    "date": "26/8/26",
-    "match": "Real Madrid 4–1 Real Sociedad"
-   },
-   {
-    "date": "14/2/26",
-    "match": "Real Madrid 4–1 Real Sociedad"
-   },
-   {
-    "date": "13/9/25",
-    "match": "Real Sociedad 1–2 Real Madrid"
-   },
-   {
-    "date": "24/5/25",
-    "match": "Real Madrid 2–0 Real Sociedad"
-   },
-   {
-    "date": "1/4/25",
-    "match": "Real Madrid 4–4 Real Sociedad"
-   },
-   {
-    "date": "26/2/25",
-    "match": "Real Sociedad 0–1 Real Madrid"
-   }
-  ],
-  "recent": {
-   "Real Sociedad": [
-    {
-     "res": "L",
-     "date": "29/11/26",
-     "match": "Real Sociedad 2–4 Sevilla"
-    },
-    {
-     "res": "L",
-     "date": "26/11/26",
-     "match": "Crystal Palace 2–1 Real Sociedad"
-    },
-    {
-     "res": "L",
-     "date": "22/11/26",
-     "match": "Racing Santander 3–2 Real Sociedad"
-    },
-    {
-     "res": "W",
-     "date": "8/11/26",
-     "match": "Real Sociedad 1–0 Rayo Vallecano"
-    },
-    {
-     "res": "D",
-     "date": "5/11/26",
-     "match": "Real Sociedad 1–1 Lyon"
-    }
-   ]
-  },
-  "absences": {
-   "Real Sociedad": [
-    {
-     "player": "J. Aramburu",
-     "status": "absence · will miss the match"
-    },
-    {
-     "player": "A. Barrenetxea",
-     "status": "hamstring injury · will miss the match"
-    },
-    {
-     "player": "Y. Herrera",
-     "status": "foot injury · will miss the match"
-    },
-    {
-     "player": "A. Odriozola",
-     "status": "knee injury · will miss the match"
-    }
-   ],
-   "Real Madrid": [
-    {
-     "player": "T. Alexander-Arnold",
-     "status": "illness · will miss the match"
-    },
-    {
-     "player": "R. Asencio",
-     "status": "broken leg · will miss the match"
-    },
-    {
-     "player": "J. Bellingham",
-     "status": "red card · will miss the match"
-    },
-    {
-     "player": "Endrick",
-     "status": "groin injury · will miss the match"
-    },
-    {
-     "player": "I. Konate",
-     "status": "absence · will miss the match"
-    },
-    {
-     "player": "Rodrygo",
-     "status": "knee injury · will miss the match"
-    }
-   ]
-  },
-  "likely": "Real Sociedad 1–2 Real Madrid, roughly 3 goals in total."
- },
- "restDays": {
-  "Real Sociedad": 3
- },
- "fsAbsences": {
-  "Real Sociedad": [
-   {
-    "player": "J. Aramburu",
-    "status": "absence · will miss the match"
-   },
-   {
-    "player": "A. Barrenetxea",
-    "status": "hamstring injury · will miss the match"
-   },
-   {
-    "player": "Y. Herrera",
-    "status": "foot injury · will miss the match"
-   },
-   {
-    "player": "A. Odriozola",
-    "status": "knee injury · will miss the match"
-   }
-  ],
-  "Real Madrid": [
-   {
-    "player": "T. Alexander-Arnold",
-    "status": "illness · will miss the match"
-   },
-   {
-    "player": "R. Asencio",
-    "status": "broken leg · will miss the match"
-   },
-   {
-    "player": "J. Bellingham",
-    "status": "red card · will miss the match"
-   },
-   {
-    "player": "Endrick",
-    "status": "groin injury · will miss the match"
-   },
-   {
-    "player": "I. Konate",
-    "status": "absence · will miss the match"
-   },
-   {
-    "player": "Rodrygo",
-    "status": "knee injury · will miss the match"
-   }
-  ]
- },
  "footystats": {
   "home": {
    "team": "Real Sociedad de Fútbol",
@@ -460,16 +284,16 @@
    "pos": "6 /20"
   },
   "away": {
-   "team": "Real Sociedad de Fútbol",
+   "team": "Real Madrid CF",
    "home": {
-    "seq": "LWWWL",
-    "ppg": 1.86
+    "seq": "WWWWL",
+    "ppg": 2.57
    },
    "away": {
-    "seq": "WWWLL",
-    "ppg": 1.29
+    "seq": "WLWWW",
+    "ppg": 2.14
    },
-   "pos": "6 /20"
+   "pos": "3 /20"
   }
  },
  "markets": {
@@ -479,7 +303,6 @@
     "✘ Real Sociedad seulement 3/5 victoires à domicile (DVVVD)",
     "✘ Real Madrid a gagné 4/5 à l'extérieur",
     "✘ H2H négatif pour Real Sociedad (0V-0N-5D)",
-    "✔ saison à domicile (football-stats) 4V-1N-2D",
     "✘ Real Sociedad 6e, moins bien classé que Real Madrid (3e)",
     "✘ absent(s) clé(s) chez Real Sociedad : Ander Barrenetxea (titulaire régulier (8 titularisations / 14 matchs) ; 2 buts + 2 passes déc.)"
    ]
@@ -490,9 +313,8 @@
     "✔ Real Madrid 4/5 victoires à l'extérieur (VVVDV)",
     "✘ Real Sociedad a gagné 3/5 à domicile",
     "✔ H2H 5V-0N-0D pour Real Madrid",
-    "✔ saison à l'extérieur (football-stats) 5V-0N-2D",
     "✔ Real Madrid 3e contre 6e",
-    "✔ aucun absent clé chez Real Madrid"
+    "✘ absent(s) clé(s) chez Real Madrid : Ibrahima Konaté (titulaire régulier (13 titularisations / 14 matchs))"
    ]
   },
   "1X": {
@@ -500,8 +322,7 @@
    "reasons": [
     "✘ Real Sociedad 2 défaites sur 5 à domicile (DVVVD)",
     "✘ Real Madrid 4/5 victoires à l'extérieur",
-    "✘ H2H Real Madrid 5 victoires sur 5",
-    "✔ saison à domicile (football-stats) 2 défaite(s)/7"
+    "✘ H2H Real Madrid 5 victoires sur 5"
    ]
   },
   "X2": {
@@ -509,8 +330,7 @@
    "reasons": [
     "✔ Real Madrid 1 défaite(s) sur 5 à l'extérieur (VVVDV)",
     "✘ Real Sociedad 3/5 victoires à domicile",
-    "✔ H2H Real Sociedad 0 victoire(s) sur 5",
-    "✔ saison à l'extérieur (football-stats) 2 défaite(s)/7"
+    "✔ H2H Real Sociedad 0 victoire(s) sur 5"
    ]
   },
   "12": {
@@ -525,8 +345,7 @@
    "reasons": [
     "✔ +1,5 buts : 4/5 matchs de Real Sociedad à domicile",
     "✔ +1,5 buts : 5/5 matchs de Real Madrid à l'extérieur",
-    "✔ H2H 5/5",
-    "✔ moyenne saison dom/ext (football-stats) 3.00 buts"
+    "✔ H2H 5/5"
    ]
   },
   "O2.5": {
@@ -534,8 +353,7 @@
    "reasons": [
     "✔ +2,5 buts : 4/5 matchs de Real Sociedad à domicile",
     "✔ +2,5 buts : 5/5 matchs de Real Madrid à l'extérieur",
-    "✔ H2H 3/5",
-    "✔ moyenne saison dom/ext (football-stats) 3.00 buts"
+    "✔ H2H 3/5"
    ]
   },
   "O3.5": {
@@ -543,8 +361,7 @@
    "reasons": [
     "✘ +3,5 buts : seulement 2/5 matchs de Real Sociedad à domicile",
     "✘ +3,5 buts : seulement 1/5 matchs de Real Madrid à l'extérieur",
-    "✘ H2H seulement 2/5",
-    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+    "✘ H2H seulement 2/5"
    ]
   },
   "U2.5": {
@@ -552,8 +369,7 @@
    "reasons": [
     "✘ -2,5 buts : seulement 1/5 matchs de Real Sociedad à domicile",
     "✘ -2,5 buts : seulement 0/5 matchs de Real Madrid à l'extérieur",
-    "✘ H2H seulement 2/5",
-    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+    "✘ H2H seulement 2/5"
    ]
   },
   "U3.5": {
@@ -561,8 +377,7 @@
    "reasons": [
     "✘ -3,5 buts : seulement 3/5 matchs de Real Sociedad à domicile",
     "✔ -3,5 buts : 4/5 matchs de Real Madrid à l'extérieur",
-    "✔ H2H 3/5",
-    "✘ moyenne saison dom/ext (football-stats) 3.00 buts"
+    "✔ H2H 3/5"
    ]
   },
   "BTTS": {
@@ -588,6 +403,5 @@
    ]
   }
  },
- "fsSlug": "real-sociedad-real-madrid-2026-12-02",
- "summary": "2026-12-02 19:00 · La Liga · Real Sociedad – Real Madrid (fixture SportMonks 19732514)\n  Real Sociedad à domicile (5 derniers) : 3V-0N-2D, buts 8-10 (DVVVD)\n  Real Madrid à l'extérieur (5 derniers) : 4V-0N-1D, buts 12-5 (VVVDV)\n  10 derniers toutes venues : Real Sociedad 6V-0N-4D, buts 22-21 (DDVDVVVVDV) | Real Madrid 8V-0N-2D, buts 24-10 (DVVVVVVDVV)\n  H2H 5 derniers (SportMonks head-to-head) : 0V Real Sociedad / 0N / 5V Real Madrid — 2026-08-26 Real Madrid vs Real Sociedad 1-4 (score ext de l'équipe qui reçoit) | 2026-02-14 Real Madrid vs Real Sociedad 1-4 (score ext de l'équipe qui reçoit) | 2025-09-13 Real Sociedad vs Real Madrid 1-2 (score dom de l'équipe qui reçoit) | 2025-05-24 Real Madrid vs Real Sociedad 0-2 (score ext de l'équipe qui reçoit) | 2024-09-14 Real Sociedad vs Real Madrid 0-2 (score dom de l'équipe qui reçoit)\n  H2H toutes époques (football-stats) : 36 matchs, Real Sociedad 5V-5N-26D\n  Saison (football-stats) : Real Sociedad dom 4V-1N-2D 10-11 | Real Madrid ext 5V-0N-2D 14-7\n  Classement SportMonks : Real Sociedad 6e (22 pts) | Real Madrid 3e (33 pts)\n  Classement football-stats : 6e / 3e\n  Absents clés (SportMonks) : Ander Barrenetxea (dom)\n  Absents annoncés (football-stats) : Real Sociedad : J. Aramburu (absent), A. Barrenetxea (absent), Y. Herrera (absent), A. Odriozola (absent) | Real Madrid : T. Alexander-Arnold (absent), R. Asencio (absent), J. Bellingham (absent), Endrick (absent), I. Konate (absent), Rodrygo (absent)\n  Repos (jours depuis le dernier match, football-stats) : Real Sociedad 3\n  footystats : Real Sociedad de Fútbol dom LWWWL (PPG 1.86) | Real Sociedad de Fútbol ext WWWLL (PPG 1.29)"
+ "summary": "2026-12-02 19:00 · La Liga · Real Sociedad – Real Madrid (fixture SportMonks 19732514)\n  Real Sociedad à domicile (5 derniers) : 3V-0N-2D, buts 8-10 (DVVVD)\n  Real Madrid à l'extérieur (5 derniers) : 4V-0N-1D, buts 12-5 (VVVDV)\n  10 derniers toutes venues : Real Sociedad 6V-0N-4D, buts 22-21 (DDVDVVVVDV) | Real Madrid 8V-0N-2D, buts 24-10 (DVVVVVVDVV)\n  H2H 5 derniers (SportMonks head-to-head) : 0V Real Sociedad / 0N / 5V Real Madrid — 2026-08-26 Real Madrid vs Real Sociedad 1-4 (score ext de l'équipe qui reçoit) | 2026-02-14 Real Madrid vs Real Sociedad 1-4 (score ext de l'équipe qui reçoit) | 2025-09-13 Real Sociedad vs Real Madrid 1-2 (score dom de l'équipe qui reçoit) | 2025-05-24 Real Madrid vs Real Sociedad 0-2 (score ext de l'équipe qui reçoit) | 2024-09-14 Real Sociedad vs Real Madrid 0-2 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Real Sociedad 6e (22 pts) | Real Madrid 3e (33 pts)\n  Absents clés (SportMonks) : Ander Barrenetxea (dom), Ibrahima Konaté (ext)\n  footystats : Real Sociedad de Fútbol dom LWWWL (PPG 1.86) | Real Madrid CF ext WLWWW (PPG 2.14)"
 }

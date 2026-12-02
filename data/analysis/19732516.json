@@ -283,199 +283,8 @@
  },
  "sources": [
   "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
-  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
   "footystats.org (forme 5 derniers dom/ext, PPG)"
  ],
- "fs": {
-  "homeAtHome": {
-   "team": "Barcelona",
-   "P": 7,
-   "W": 6,
-   "D": 0,
-   "L": 1,
-   "GF": 27,
-   "GA": 9
-  },
-  "awayAway": {
-   "team": "Atlético Madrid",
-   "P": 8,
-   "W": 7,
-   "D": 0,
-   "L": 1,
-   "GF": 17,
-   "GA": 7
-  },
-  "table": {
-   "home": {
-    "pos": 1,
-    "pts": 39
-   },
-   "away": {
-    "pos": 2,
-    "pts": 34
-   }
-  },
-  "h2hAll": {
-   "n": 44,
-   "team": "Barcelona",
-   "W": 27,
-   "D": 9,
-   "L": 8,
-   "GF": 75,
-   "GA": 45
-  },
-  "h2hList": [
-   {
-    "date": "8/11/26",
-    "match": "Atlético Madrid 1–2 Barcelona"
-   },
-   {
-    "date": "14/4/26",
-    "match": "Atlético Madrid 1–2 Barcelona"
-   },
-   {
-    "date": "8/4/26",
-    "match": "Barcelona 0–2 Atlético Madrid"
-   },
-   {
-    "date": "4/4/26",
-    "match": "Atlético Madrid 1–2 Barcelona"
-   },
-   {
-    "date": "3/3/26",
-    "match": "Barcelona 3–0 Atlético Madrid"
-   },
-   {
-    "date": "12/2/26",
-    "match": "Atlético Madrid 4–0 Barcelona"
-   }
-  ],
-  "recent": {
-   "Barcelona": [
-    {
-     "res": "W",
-     "date": "29/11/26",
-     "match": "Deportivo La Coruña 1–5 Barcelona"
-    },
-    {
-     "res": "W",
-     "date": "25/11/26",
-     "match": "Sabah FA 1–4 Barcelona"
-    },
-    {
-     "res": "W",
-     "date": "22/11/26",
-     "match": "Barcelona 3–2 Villarreal"
-    },
-    {
-     "res": "W",
-     "date": "8/11/26",
-     "match": "Atlético Madrid 1–2 Barcelona"
-    },
-    {
-     "res": "W",
-     "date": "3/11/26",
-     "match": "Barcelona 3–0 Aston Villa"
-    }
-   ]
-  },
-  "absences": {
-   "Barcelona": [
-    {
-     "player": "A. Balde",
-     "status": "ankle injury · will miss the match"
-    },
-    {
-     "player": "R. Bardghji",
-     "status": "knee injury · will miss the match"
-    },
-    {
-     "player": "M. Bernal",
-     "status": "injury · will miss the match"
-    },
-    {
-     "player": "X. Espart",
-     "status": "ankle injury · will miss the match"
-    },
-    {
-     "player": "F. Lopez",
-     "status": "red card · will miss the match"
-    },
-    {
-     "player": "F. de Jong",
-     "status": "injury · doubtful"
-    }
-   ],
-   "Atlético Madrid": [
-    {
-     "player": "A. Lookman",
-     "status": "knee injury · will miss the match"
-    },
-    {
-     "player": "M. Pubill",
-     "status": "absence · will miss the match"
-    },
-    {
-     "player": "C. Romero",
-     "status": "muscle injury · will miss the match"
-    },
-    {
-     "player": "A. Sorloth",
-     "status": "calf injury · will miss the match"
-    }
-   ]
-  },
-  "likely": "Barcelona 2–1 Atlético Madrid, roughly 4 goals in total."
- },
- "restDays": {
-  "Barcelona": 3
- },
- "fsAbsences": {
-  "Barcelona": [
-   {
-    "player": "A. Balde",
-    "status": "ankle injury · will miss the match"
-   },
-   {
-    "player": "R. Bardghji",
-    "status": "knee injury · will miss the match"
-   },
-   {
-    "player": "M. Bernal",
-    "status": "injury · will miss the match"
-   },
-   {
-    "player": "X. Espart",
-    "status": "ankle injury · will miss the match"
-   },
-   {
-    "player": "F. Lopez",
-    "status": "red card · will miss the match"
-   },
-   {
-    "player": "F. de Jong",
-    "status": "injury · doubtful"
-   }
-  ],
-  "Atlético Madrid": [
-   {
-    "player": "A. Lookman",
-    "status": "knee injury · will miss the match"
-   },
-   {
-    "player": "M. Pubill",
-    "status": "absence · will miss the match"
-   },
-   {
-    "player": "C. Romero",
-    "status": "muscle injury · will miss the match"
-   },
-   {
-    "player": "A. Sorloth",
-    "status": "calf injury · will miss the match"
-   }
-  ]
- },
  "footystats": {
   "home": {
    "team": "FC Barcelona",
@@ -490,16 +299,16 @@
    "pos": "1 /20"
   },
   "away": {
-   "team": "Club Atlético de Madrid",
+   "team": "Real Madrid CF",
    "home": {
-    "seq": "DWWWL",
-    "ppg": 2.17
+    "seq": "WWWWL",
+    "ppg": 2.57
    },
    "away": {
-    "seq": "WWWWW",
-    "ppg": 2.63
+    "seq": "WLWWW",
+    "ppg": 2.14
    },
-   "pos": "2 /20"
+   "pos": "3 /20"
   }
  },
  "markets": {
@@ -509,7 +318,6 @@
     "✔ FC Barcelona 4/5 victoires à domicile (VVDVV)",
     "✘ Atlético de Madrid a gagné 5/5 à l'extérieur",
     "✔ H2H 4V-0N-1D pour FC Barcelona",
-    "✔ saison à domicile (football-stats) 6V-0N-1D",
     "✔ FC Barcelona 1e contre 2e",
     "✘ absent(s) clé(s) chez FC Barcelona : Xavi Espart (titulaire régulier (8 titularisations / 14 matchs)), Fermín López (titulaire régulier (10 titularisations / 14 matchs) ; 8 buts + 5 passes déc.)"
    ]
@@ -520,7 +328,6 @@
     "✔ Atlético de Madrid 5/5 victoires à l'extérieur (VVVVV)",
     "✘ FC Barcelona a gagné 4/5 à domicile",
     "✘ H2H négatif pour Atlético de Madrid (1V-0N-4D)",
-    "✔ saison à l'extérieur (football-stats) 7V-0N-1D",
     "✘ Atlético de Madrid 2e, moins bien classé que FC Barcelona (1e)",
     "✘ absent(s) clé(s) chez Atlético de Madrid : Ademola Lookman (titulaire régulier (9 titularisations / 14 matchs))"
    ]
@@ -530,8 +337,7 @@
    "reasons": [
     "✔ FC Barcelona 1 défaite(s) sur 5 à domicile (VVDVV)",
     "✘ Atlético de Madrid 5/5 victoires à l'extérieur",
-    "✔ H2H Atlético de Madrid 1 victoire(s) sur 5",
-    "✔ saison à domicile (football-stats) 1 défaite(s)/7"
+    "✔ H2H Atlético de Madrid 1 victoire(s) sur 5"
    ]
   },
   "X2": {
@@ -539,8 +345,7 @@
    "reasons": [
     "✔ Atlético de Madrid 0 défaite(s) sur 5 à l'extérieur (VVVVV)",
     "✘ FC Barcelona 4/5 victoires à domicile",
-    "✘ H2H FC Barcelona 4 victoires sur 5",
-    "✔ saison à l'extérieur (football-stats) 1 défaite(s)/8"
+    "✘ H2H FC Barcelona 4 victoires sur 5"
    ]
   },
   "12": {
@@ -555,8 +360,7 @@
    "reasons": [
     "✔ +1,5 buts : 5/5 matchs de FC Barcelona à domicile",
     "✔ +1,5 buts : 4/5 matchs de Atlético de Madrid à l'extérieur",
-    "✔ H2H 5/5",
-    "✔ moyenne saison dom/ext (football-stats) 4.07 buts"
+    "✔ H2H 5/5"
    ]
   },
   "O2.5": {
@@ -564,8 +368,7 @@
    "reasons": [
     "✔ +2,5 buts : 5/5 matchs de FC Barcelona à domicile",
     "✘ +2,5 buts : seulement 3/5 matchs de Atlético de Madrid à l'extérieur",
-    "✔ H2H 5/5",
-    "✔ moyenne saison dom/ext (football-stats) 4.07 buts"
+    "✔ H2H 5/5"
    ]
   },
   "O3.5": {
@@ -573,8 +376,7 @@
    "reasons": [
     "✘ +3,5 buts : seulement 3/5 matchs de FC Barcelona à domicile",
     "✘ +3,5 buts : seulement 1/5 matchs de Atlético de Madrid à l'extérieur",
-    "✘ H2H seulement 2/5",
-    "✔ moyenne saison dom/ext (football-stats) 4.07 buts"
+    "✘ H2H seulement 2/5"
    ]
   },
   "U2.5": {
@@ -582,8 +384,7 @@
    "reasons": [
     "✘ -2,5 buts : seulement 0/5 matchs de FC Barcelona à domicile",
     "✘ -2,5 buts : seulement 2/5 matchs de Atlético de Madrid à l'extérieur",
-    "✘ H2H seulement 0/5",
-    "✘ moyenne saison dom/ext (football-stats) 4.07 buts"
+    "✘ H2H seulement 0/5"
    ]
   },
   "U3.5": {
@@ -591,8 +392,7 @@
    "reasons": [
     "✘ -3,5 buts : seulement 2/5 matchs de FC Barcelona à domicile",
     "✔ -3,5 buts : 4/5 matchs de Atlético de Madrid à l'extérieur",
-    "✔ H2H 3/5",
-    "✘ moyenne saison dom/ext (football-stats) 4.07 buts"
+    "✔ H2H 3/5"
    ]
   },
   "BTTS": {
@@ -618,6 +418,5 @@
    ]
   }
  },
- "fsSlug": "barcelona-atletico-madrid-2026-12-02",
- "summary": "2026-12-02 21:30 · La Liga · FC Barcelona – Atlético de Madrid (fixture SportMonks 19732516)\n  FC Barcelona à domicile (5 derniers) : 4V-0N-1D, buts 20-7 (VVDVV)\n  Atlético de Madrid à l'extérieur (5 derniers) : 5V-0N-0D, buts 11-3 (VVVVV)\n  10 derniers toutes venues : FC Barcelona 9V-0N-1D, buts 39-14 (VVVVDVVVVV) | Atlético de Madrid 9V-0N-1D, buts 22-6 (VVDVVVVVVV)\n  H2H 5 derniers (SportMonks head-to-head) : 4V FC Barcelona / 0N / 1V Atlético de Madrid — 2026-11-08 Atlético de Madrid vs FC Barcelona 2-1 (score ext de l'équipe qui reçoit) | 2026-04-04 Atlético Madrid vs FC Barcelona 2-1 (score ext de l'équipe qui reçoit) | 2025-12-02 FC Barcelona vs Atlético Madrid 3-1 (score dom de l'équipe qui reçoit) | 2025-03-16 Atlético Madrid vs FC Barcelona 4-2 (score ext de l'équipe qui reçoit) | 2024-12-21 FC Barcelona vs Atlético Madrid 1-2 (score dom de l'équipe qui reçoit)\n  H2H toutes époques (football-stats) : 44 matchs, Barcelona 27V-9N-8D\n  Saison (football-stats) : FC Barcelona dom 6V-0N-1D 27-9 | Atlético de Madrid ext 7V-0N-1D 17-7\n  Classement SportMonks : FC Barcelona 1e (39 pts) | Atlético de Madrid 2e (34 pts)\n  Classement football-stats : 1e / 2e\n  Absents clés (SportMonks) : Xavi Espart (dom), Ademola Lookman (ext), Fermín López (dom)\n  Absents annoncés (football-stats) : Barcelona : A. Balde (absent), R. Bardghji (absent), M. Bernal (absent), X. Espart (absent), F. Lopez (absent), F. de Jong (incertain) | Atlético Madrid : A. Lookman (absent), M. Pubill (absent), C. Romero (absent), A. Sorloth (absent)\n  Repos (jours depuis le dernier match, football-stats) : Barcelona 3\n  footystats : FC Barcelona dom WWLWW (PPG 2.57) | Club Atlético de Madrid ext WWWWW (PPG 2.63)"
+ "summary": "2026-12-02 21:30 · La Liga · FC Barcelona – Atlético de Madrid (fixture SportMonks 19732516)\n  FC Barcelona à domicile (5 derniers) : 4V-0N-1D, buts 20-7 (VVDVV)\n  Atlético de Madrid à l'extérieur (5 derniers) : 5V-0N-0D, buts 11-3 (VVVVV)\n  10 derniers toutes venues : FC Barcelona 9V-0N-1D, buts 39-14 (VVVVDVVVVV) | Atlético de Madrid 9V-0N-1D, buts 22-6 (VVDVVVVVVV)\n  H2H 5 derniers (SportMonks head-to-head) : 4V FC Barcelona / 0N / 1V Atlético de Madrid — 2026-11-08 Atlético de Madrid vs FC Barcelona 2-1 (score ext de l'équipe qui reçoit) | 2026-04-04 Atlético Madrid vs FC Barcelona 2-1 (score ext de l'équipe qui reçoit) | 2025-12-02 FC Barcelona vs Atlético Madrid 3-1 (score dom de l'équipe qui reçoit) | 2025-03-16 Atlético Madrid vs FC Barcelona 4-2 (score ext de l'équipe qui reçoit) | 2024-12-21 FC Barcelona vs Atlético Madrid 1-2 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : FC Barcelona 1e (39 pts) | Atlético de Madrid 2e (34 pts)\n  Absents clés (SportMonks) : Xavi Espart (dom), Ademola Lookman (ext), Fermín López (dom)\n  footystats : FC Barcelona dom WWLWW (PPG 2.57) | Real Madrid CF ext WLWWW (PPG 2.14)"
 }

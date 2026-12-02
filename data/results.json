@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:47:44+01:00",
+  "updatedAt": "2026-12-02T10:19:23+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -16750,15 +16750,862 @@
           ]
         }
       ]
+    },
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "dateLabel": "Mercredi 2 décembre 2026",
+      "matches": {
+        "1-fc-kaiserslautern-sc-freiburg-2026-12-02": {
+          "home": "1 FC Kaiserslautern",
+          "away": "SC Freiburg",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "bayer-leverkusen-rb-leipzig-2026-12-02": {
+          "home": "Bayer Leverkusen",
+          "away": "RB Leipzig",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "real-sociedad-san-sebastian-real-madrid-2026-12-02": {
+          "home": "Real Sociedad San Sebastian",
+          "away": "Real Madrid",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "club-deportivo-eldense-tenerife-cd-2026-12-02": {
+          "home": "Club Deportivo Eldense",
+          "away": "Tenerife CD",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "ce-sabadell-fc-sporting-gijon-2026-12-02": {
+          "home": "CE Sabadell FC",
+          "away": "Sporting Gijon",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "manchester-city-leeds-united-2026-12-02": {
+          "home": "Manchester City",
+          "away": "Leeds United",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "chelsea-fc-crystal-palace-2026-12-02": {
+          "home": "Chelsea FC",
+          "away": "Crystal Palace",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "glasgow-rangers-dundee-united-2026-12-02": {
+          "home": "Glasgow Rangers",
+          "away": "Dundee United",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "kilmarnock-fc-hibernian-fc-2026-12-02": {
+          "home": "Kilmarnock FC",
+          "away": "Hibernian FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "falkirk-fc-motherwell-fc-2026-12-02": {
+          "home": "Falkirk FC",
+          "away": "Motherwell FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "vfl-bochum-fc-augsburg-2026-12-02": {
+          "home": "VfL Bochum",
+          "away": "FC Augsburg",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "fortuna-sittard-fc-twente-enschede-2026-12-02": {
+          "home": "Fortuna Sittard",
+          "away": "FC Twente Enschede",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.cup/scoreboard?dates=20261202",
+          "note": null
+        },
+        "afc-bournemouth-brighton-hove-albion-2026-12-02": {
+          "home": "AFC Bournemouth",
+          "away": "Brighton & Hove Albion",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "fc-barcelona-atletico-madrid-2026-12-02": {
+          "home": "FC Barcelona",
+          "away": "Atletico Madrid",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-02",
+          "note": null
+        },
+        "new-england-revolution-philadelphia-union-2026-12-02": {
+          "home": "New England Revolution",
+          "away": "Philadelphia Union",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261202",
+          "note": null
+        },
+        "clube-do-remo-pa-sc-corinthians-sp-2026-12-02": {
+          "home": "Clube do Remo PA",
+          "away": "SC Corinthians SP",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
+          "note": null
+        },
+        "gremio-fb-porto-alegrense-rs-mirassol-fc-sp-2026-12-02": {
+          "home": "Gremio FB Porto Alegrense RS",
+          "away": "Mirassol FC SP",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
+          "note": null
+        },
+        "cruzeiro-ec-mg-sc-internacional-rs-2026-12-02": {
+          "home": "Cruzeiro EC MG",
+          "away": "SC Internacional RS",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
+          "note": null
+        },
+        "red-bull-bragantino-sp-fluminense-fc-rj-2026-12-02": {
+          "home": "Red Bull Bragantino SP",
+          "away": "Fluminense FC RJ",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
+          "note": null
+        },
+        "ca-paranaense-pr-sao-paulo-fc-sp-2026-12-02": {
+          "home": "CA Paranaense PR",
+          "away": "Sao Paulo FC SP",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        },
+        "santos-fc-sp-botafogo-fr-rj-2026-12-02": {
+          "home": "Santos FC SP",
+          "away": "Botafogo FR RJ",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
+          "note": null
+        },
+        "cr-vasco-da-gama-rj-ec-vitoria-ba-2026-12-02": {
+          "home": "CR Vasco da Gama RJ",
+          "away": "EC Vitoria BA",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
+          "note": null
+        },
+        "cr-flamengo-rj-chapecoense-sc-2026-12-02": {
+          "home": "CR Flamengo RJ",
+          "away": "Chapecoense SC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
+          "note": null
+        },
+        "deportivo-toluca-fc-cf-cruz-azul-2026-12-02": {
+          "home": "Deportivo Toluca FC",
+          "away": "CF Cruz Azul",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-03",
+          "note": null
+        },
+        "san-jose-earthquakes-houston-dynamo-2026-12-02": {
+          "home": "San Jose Earthquakes",
+          "away": "Houston Dynamo",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261202",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": 4.58,
+        "confidence": "Élevée",
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 7,
+        "unverified": 0,
+        "legs": [
+          {
+            "matchId": "fortuna-sittard-fc-twente-enschede-2026-12-02",
+            "home": "Fortuna Sittard",
+            "away": "FC Twente Enschede",
+            "pick": "Double chance X2",
+            "market": "X2",
+            "odds": 1.11,
+            "status": "pending",
+            "note": "Score en cours 0–0.",
+            "score": {
+              "home": 0,
+              "away": 0
+            },
+            "scoreText": "0–0",
+            "matchStatus": "NS",
+            "source": "ESPN"
+          },
+          {
+            "matchId": "chelsea-fc-crystal-palace-2026-12-02",
+            "home": "Chelsea FC",
+            "away": "Crystal Palace",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.15,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
+            "home": "Kilmarnock FC",
+            "away": "Hibernian FC",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.17,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "manchester-city-leeds-united-2026-12-02",
+            "home": "Manchester City",
+            "away": "Leeds United",
+            "pick": "Double chance 1X",
+            "market": "1X",
+            "odds": 1.21,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
+            "home": "CE Sabadell FC",
+            "away": "Sporting Gijon",
+            "pick": "Moins de 3,5 buts",
+            "market": "U3.5",
+            "odds": 1.23,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
+            "home": "1 FC Kaiserslautern",
+            "away": "SC Freiburg",
+            "pick": "Moins de 3,5 buts",
+            "market": "U3.5",
+            "odds": 1.42,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
+            "home": "AFC Bournemouth",
+            "away": "Brighton & Hove Albion",
+            "pick": "Moins de 3,5 buts",
+            "market": "U3.5",
+            "odds": 1.45,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          }
+        ]
+      },
+      "tickets": [
+        {
+          "id": "us-a",
+          "title": "Ultra-safe A — Europe + Mexique (6 matchs)",
+          "subtitle": "6 sélections",
+          "totalOdds": 2.11,
+          "confidence": "Élevée",
+          "kind": "ultra-safe",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 6,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "glasgow-rangers-dundee-united-2026-12-02",
+              "home": "Glasgow Rangers",
+              "away": "Dundee United",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.07,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "bayer-leverkusen-rb-leipzig-2026-12-02",
+              "home": "Bayer Leverkusen",
+              "away": "RB Leipzig",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.06,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "real-sociedad-san-sebastian-real-madrid-2026-12-02",
+              "home": "Real Sociedad San Sebastian",
+              "away": "Real Madrid",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.07,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "fc-barcelona-atletico-madrid-2026-12-02",
+              "home": "FC Barcelona",
+              "away": "Atletico Madrid",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.08,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "club-deportivo-eldense-tenerife-cd-2026-12-02",
+              "home": "Club Deportivo Eldense",
+              "away": "Tenerife CD",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.4,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "deportivo-toluca-fc-cf-cruz-azul-2026-12-02",
+              "home": "Deportivo Toluca FC",
+              "away": "CF Cruz Azul",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.15,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        },
+        {
+          "id": "us-b",
+          "title": "Ultra-safe B — Brésil (6 matchs)",
+          "subtitle": "6 sélections",
+          "totalOdds": 2.59,
+          "confidence": "Élevée",
+          "kind": "ultra-safe",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 6,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "cr-flamengo-rj-chapecoense-sc-2026-12-02",
+              "home": "CR Flamengo RJ",
+              "away": "Chapecoense SC",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.04,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "cruzeiro-ec-mg-sc-internacional-rs-2026-12-02",
+              "home": "Cruzeiro EC MG",
+              "away": "SC Internacional RS",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.14,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "santos-fc-sp-botafogo-fr-rj-2026-12-02",
+              "home": "Santos FC SP",
+              "away": "Botafogo FR RJ",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.14,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "cr-vasco-da-gama-rj-ec-vitoria-ba-2026-12-02",
+              "home": "CR Vasco da Gama RJ",
+              "away": "EC Vitoria BA",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.19,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "gremio-fb-porto-alegrense-rs-mirassol-fc-sp-2026-12-02",
+              "home": "Gremio FB Porto Alegrense RS",
+              "away": "Mirassol FC SP",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.27,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "ca-paranaense-pr-sao-paulo-fc-sp-2026-12-02",
+              "home": "CA Paranaense PR",
+              "away": "Sao Paulo FC SP",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.27,
+              "status": "pending",
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            }
+          ]
+        },
+        {
+          "id": "us-c",
+          "title": "Ultra-safe C — Amériques mix (4 matchs)",
+          "subtitle": "4 sélections",
+          "totalOdds": 2.85,
+          "confidence": "Élevée",
+          "kind": "ultra-safe",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 4,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "san-jose-earthquakes-houston-dynamo-2026-12-02",
+              "home": "San Jose Earthquakes",
+              "away": "Houston Dynamo",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.31,
+              "status": "pending",
+              "note": "Score en cours 0–0.",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "new-england-revolution-philadelphia-union-2026-12-02",
+              "home": "New England Revolution",
+              "away": "Philadelphia Union",
+              "pick": "Double chance 12",
+              "market": "12",
+              "odds": 1.32,
+              "status": "pending",
+              "note": "Score en cours 0–0.",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
+              "home": "Clube do Remo PA",
+              "away": "SC Corinthians SP",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.33,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "red-bull-bragantino-sp-fluminense-fc-rj-2026-12-02",
+              "home": "Red Bull Bragantino SP",
+              "away": "Fluminense FC RJ",
+              "pick": "Double chance 12",
+              "market": "12",
+              "odds": 1.24,
+              "status": "pending",
+              "note": "Score en cours 0–0.",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            }
+          ]
+        },
+        {
+          "id": "gc",
+          "title": "Grosse cote — RISQUÉ (petite mise)",
+          "subtitle": "8 sélections",
+          "totalOdds": 22.43,
+          "confidence": "Faible",
+          "kind": "grosse-cote",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 8,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "falkirk-fc-motherwell-fc-2026-12-02",
+              "home": "Falkirk FC",
+              "away": "Motherwell FC",
+              "pick": "Victoire domicile (1)",
+              "market": "1",
+              "odds": 2.35,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "vfl-bochum-fc-augsburg-2026-12-02",
+              "home": "VfL Bochum",
+              "away": "FC Augsburg",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.73,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "1-fc-kaiserslautern-sc-freiburg-2026-12-02",
+              "home": "1 FC Kaiserslautern",
+              "away": "SC Freiburg",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.42,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "afc-bournemouth-brighton-hove-albion-2026-12-02",
+              "home": "AFC Bournemouth",
+              "away": "Brighton & Hove Albion",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.45,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "club-deportivo-eldense-tenerife-cd-2026-12-02",
+              "home": "Club Deportivo Eldense",
+              "away": "Tenerife CD",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.4,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
+              "home": "Clube do Remo PA",
+              "away": "SC Corinthians SP",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.33,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
+              "home": "CE Sabadell FC",
+              "away": "Sporting Gijon",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.23,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "kilmarnock-fc-hibernian-fc-2026-12-02",
+              "home": "Kilmarnock FC",
+              "away": "Hibernian FC",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.17,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-01",
+    "to": "2026-12-02",
     "topTipTickets": {
       "won": 5,
       "lost": 4,
-      "pending": 0,
+      "pending": 1,
       "unverified": 0,
       "settled": 9,
       "winRate": 55.6
@@ -16766,7 +17613,7 @@
     "topTipLegs": {
       "won": 57,
       "lost": 5,
-      "pending": 0,
+      "pending": 7,
       "unverified": 0,
       "settled": 62,
       "winRate": 91.9
@@ -16774,7 +17621,7 @@
     "tickets": {
       "won": 5,
       "lost": 26,
-      "pending": 0,
+      "pending": 4,
       "unverified": 0,
       "settled": 31,
       "winRate": 16.1
@@ -16782,7 +17629,7 @@
     "ultraSafeTickets": {
       "won": 5,
       "lost": 19,
-      "pending": 0,
+      "pending": 3,
       "unverified": 0,
       "settled": 24,
       "winRate": 20.8
@@ -16790,7 +17637,7 @@
     "grosseCoteTickets": {
       "won": 0,
       "lost": 7,
-      "pending": 0,
+      "pending": 1,
       "unverified": 0,
       "settled": 7,
       "winRate": 0.0
@@ -16798,7 +17645,7 @@
     "ticketLegs": {
       "won": 178,
       "lost": 45,
-      "pending": 0,
+      "pending": 24,
       "unverified": 0,
       "settled": 223,
       "winRate": 79.8
@@ -17126,6 +17973,46 @@
             "kind": "ultra-safe",
             "status": "lost",
             "totalOdds": 2.1
+          }
+        ]
+      },
+      {
+        "date": "2026-12-02",
+        "dateLabel": "Mercredi 2 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": 4.58,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 7,
+        "topTipUnverifiedLegs": 0,
+        "tickets": [
+          {
+            "id": "us-a",
+            "title": "Ultra-safe A — Europe + Mexique (6 matchs)",
+            "kind": "ultra-safe",
+            "status": "pending",
+            "totalOdds": 2.11
+          },
+          {
+            "id": "us-b",
+            "title": "Ultra-safe B — Brésil (6 matchs)",
+            "kind": "ultra-safe",
+            "status": "pending",
+            "totalOdds": 2.59
+          },
+          {
+            "id": "us-c",
+            "title": "Ultra-safe C — Amériques mix (4 matchs)",
+            "kind": "ultra-safe",
+            "status": "pending",
+            "totalOdds": 2.85
+          },
+          {
+            "id": "gc",
+            "title": "Grosse cote — RISQUÉ (petite mise)",
+            "kind": "grosse-cote",
+            "status": "pending",
+            "totalOdds": 22.43
           }
         ]
       }
