@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:59:49+01:00",
+  "generatedAt": "2026-12-02T19:14:06+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-02",
   "source": "SportMonks",
@@ -40,8 +40,7 @@
     ],
     "addOns": []
   },
-  "matches": [],
-  "upcoming": [
+  "matches": [
     {
       "id": "19732514",
       "matchId": "real-sociedad-san-sebastian-real-madrid-2026-12-02",
@@ -54,8 +53,9 @@
       "countryCode": "",
       "league": "La Liga",
       "venue": "Anoeta Stadium",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "12ʹ",
+      "minute": 12,
       "score": {
         "home": 0,
         "away": 0
@@ -65,25 +65,71 @@
         "away": 0
       },
       "stats": {
+        "corners": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsOffTarget": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsTotal": {
+          "away": 0,
+          "home": 1
+        },
+        "attacks": {
+          "away": 19,
+          "home": 13
+        },
+        "dangerousAttacks": {
+          "away": 8,
+          "home": 1
+        },
         "possession": {
-          "away": 50,
-          "home": 50
+          "away": 65,
+          "home": 35
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 1
+        },
+        "offsides": {
+          "away": 1,
+          "home": 0
+        },
+        "fouls": {
+          "away": 2,
+          "home": 2
         }
       },
       "suggestions": [
         {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Real Madrid",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 35–65, tirs 1–0, attaques dangereuses 1–8, corners 0–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 12 minutes, projection d'environ 0,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Real Sociedad et Real Madrid n'a pas encore marqué à la 12e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 12e minute (33 min. réglementaires avant la pause)."
         }
       ],
       "picks": [
@@ -97,7 +143,9 @@
           "status": "pending"
         }
       ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "19722076",
       "matchId": "manchester-city-leeds-united-2026-12-02",
@@ -548,8 +596,8 @@
             "home": 0,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 12,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
