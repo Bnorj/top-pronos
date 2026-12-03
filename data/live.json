@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T01:22:55+01:00",
+  "generatedAt": "2026-12-03T01:35:14+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -42,6 +42,478 @@
   },
   "matches": [
     {
+      "id": "19621700",
+      "sportmonksId": 19621700,
+      "home": "Remo",
+      "away": "Corinthians",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Estadual Jornalista Edgar Augusto Proença",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "attacks": {
+          "away": 0,
+          "home": 1
+        },
+        "possession": {
+          "away": 100,
+          "home": 0
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Corinthians",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 0–100). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Remo et Corinthians n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
+      "id": "19621707",
+      "sportmonksId": 19621707,
+      "home": "Santos",
+      "away": "Botafogo",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Urbano Caldeira",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "attacks": {
+          "away": 0,
+          "home": 1
+        },
+        "possession": {
+          "away": 0,
+          "home": 100
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Santos",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 100–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Santos et Botafogo n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
+      "id": "19621703",
+      "sportmonksId": 19621703,
+      "home": "Grêmio",
+      "away": "Mirassol",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Arena do Grêmio",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "attacks": {
+          "away": 0,
+          "home": 1
+        },
+        "possession": {
+          "away": 0,
+          "home": 100
+        },
+        "fouls": {
+          "away": 1,
+          "home": 0
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Grêmio",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 100–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Grêmio et Mirassol n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
+      "id": "19621706",
+      "sportmonksId": 19621706,
+      "home": "Palmeiras",
+      "away": "Coritiba",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Allianz Parque",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "attacks": {
+          "away": 1,
+          "home": 0
+        },
+        "possession": {
+          "away": 92,
+          "home": 8
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Coritiba",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 8–92). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Palmeiras et Coritiba n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
+      "id": "19621705",
+      "sportmonksId": 19621705,
+      "home": "Bragantino",
+      "away": "Fluminense",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Cicero de Souza Marques",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "attacks": {
+          "away": 0,
+          "home": 3
+        },
+        "dangerousAttacks": {
+          "away": 0,
+          "home": 3
+        },
+        "possession": {
+          "away": 11,
+          "home": 89
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Bragantino",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 89–11, attaques dangereuses 3–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Bragantino et Fluminense n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
+      "id": "19621702",
+      "sportmonksId": 19621702,
+      "home": "Athletico PR",
+      "away": "São Paulo",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Arena de Baixada",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "attacks": {
+          "away": 0,
+          "home": 1
+        },
+        "dangerousAttacks": {
+          "away": 1,
+          "home": 0
+        },
+        "possession": {
+          "away": 0,
+          "home": 100
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Athletico PR",
+          "pick": "home",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 100–0, attaques dangereuses 0–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Athletico PR et São Paulo n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
+      "id": "19621704",
+      "sportmonksId": 19621704,
+      "home": "Cruzeiro",
+      "away": "Internacional",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Governador Magalhães Pinto",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsTotal": {
+          "away": 1,
+          "home": 0
+        },
+        "attacks": {
+          "away": 1,
+          "home": 0
+        },
+        "dangerousAttacks": {
+          "away": 1,
+          "home": 0
+        },
+        "possession": {
+          "away": 100,
+          "home": 0
+        },
+        "shotsBlocked": {
+          "away": 1,
+          "home": 0
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Internacional",
+          "pick": "away",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 0–100, tirs 0–1, attaques dangereuses 0–1, corners 0–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Cruzeiro et Internacional n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
+      "id": "19621709",
+      "sportmonksId": 19621709,
+      "home": "Flamengo",
+      "away": "Chapecoense",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estadio Jornalista Mário Filho",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "possession": {
+          "away": 40,
+          "home": 60
+        }
+      },
+      "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Flamengo",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 60–40). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Flamengo et Chapecoense n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
+        }
+      ]
+    },
+    {
       "id": "19908343",
       "sportmonksId": 19908343,
       "home": "New England",
@@ -53,14 +525,14 @@
       "league": "Major League Soccer",
       "venue": "Boston Stadium",
       "status": "LIVE",
-      "stateLabel": "12ʹ",
-      "minute": 12,
+      "stateLabel": "24ʹ",
+      "minute": 24,
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "htScore": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "stats": {
@@ -73,35 +545,55 @@
           "home": 0
         },
         "shotsTotal": {
-          "away": 1,
-          "home": 1
+          "away": 2,
+          "home": 2
         },
         "attacks": {
-          "away": 10,
-          "home": 6
+          "away": 27,
+          "home": 16
         },
         "dangerousAttacks": {
-          "away": 5,
-          "home": 3
+          "away": 11,
+          "home": 4
         },
         "possession": {
-          "away": 35,
-          "home": 65
+          "away": 38,
+          "home": 62
         },
         "shotsInsideBox": {
-          "away": 1,
+          "away": 2,
+          "home": 1
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 1
+        },
+        "goals": {
+          "away": 0,
           "home": 1
         },
         "fouls": {
-          "away": 3,
-          "home": 3
+          "away": 5,
+          "home": 4
+        },
+        "saves": {
+          "away": 0,
+          "home": 1
         },
         "shotsBlocked": {
           "away": 0,
           "home": 1
         },
+        "assists": {
+          "away": 0,
+          "home": 1
+        },
         "yellowCards": {
           "away": 0,
+          "home": 2
+        },
+        "shotsOnTarget": {
+          "away": 1,
           "home": 1
         }
       },
@@ -119,146 +611,190 @@
           "result": null,
           "info": "Foul",
           "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158862742,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Matt Polster",
+          "relatedPlayer": null,
+          "minute": 14,
+          "extraMinute": null,
+          "minuteLabel": "14",
+          "result": null,
+          "info": "Foul",
+          "addition": "2nd Yellowcard"
+        },
+        {
+          "id": 158862765,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Jack Harrison",
+          "relatedPlayer": "Carles Gil",
+          "minute": 22,
+          "extraMinute": null,
+          "minuteLabel": "22",
+          "result": "1-0",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
         }
       ],
       "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Jack Harrison (New England)",
+          "pick": "Jack Harrison",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 22e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
         {
           "market": "NEXT_GOAL",
           "label": "Prochain but le plus probable : New England",
           "pick": "home",
           "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 65–35, attaques dangereuses 3–5, corners 2–1). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 62–38, attaques dangereuses 4–11, corners 2–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Philadelphia Union (mené) marque encore",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "Philadelphia Union est mené 1–0 à la 24e minute (66 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (Philadelphia Union revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. Philadelphia Union est mené 1–0 à la 24e minute (66 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de Philadelphia Union",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Philadelphia Union est mené 1–0 à la 24e minute (66 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–0 (1 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 2,5 buts",
+          "pick": "O2.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 12 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 24 minutes, projection d'environ 3,8 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 4,5 buts",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 1 but(s) en 24 minutes, projection d'environ 3,8 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "New England et Philadelphia Union n'a pas encore marqué à la 12e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Philadelphia Union n'a pas encore marqué à la 24e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
+          "label": "Résultat MT : New England",
+          "pick": "1",
           "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 12e minute (33 min. réglementaires avant la pause)."
+          "reason": "Score actuel 1–0 à la 24e minute (21 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) avant la pause."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "New England : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour New England."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "New England : plus de 1,5 buts",
+          "pick": "home:O1.5",
+          "confidence": "Moyenne",
+          "reason": "New England a 1 but(s) à la 24e, projection d'environ 3,8."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "New England : plus de 2,5 buts",
+          "pick": "home:O2.5",
+          "confidence": "Moyenne",
+          "reason": "New England a 1 but(s) à la 24e, projection d'environ 3,8."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 8,5 corners",
           "pick": "O8.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 12e, projection d'environ 22,5."
+          "reason": "Corners actuels 2–1 (total 3) à la 24e, projection d'environ 11,2."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners",
           "pick": "O9.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 12e, projection d'environ 22,5."
+          "reason": "Corners actuels 2–1 (total 3) à la 24e, projection d'environ 11,2."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners",
           "pick": "O10",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 12e, projection d'environ 22,5."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 12e, projection d'environ 22,5."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 2–1 (total 3) à la 12e, projection d'environ 22,5."
+          "reason": "Corners actuels 2–1 (total 3) à la 24e, projection d'environ 11,2."
         },
         {
           "market": "CARDS",
           "label": "Plus de 2,5 cartons",
           "pick": "O2.5",
           "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 12e, projection d'environ 7,5."
+          "reason": "2 carton(s) à la 24e, projection d'environ 7,5."
         },
         {
           "market": "CARDS",
           "label": "Plus de 3,5 cartons",
           "pick": "O3.5",
           "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 12e, projection d'environ 7,5."
+          "reason": "2 carton(s) à la 24e, projection d'environ 7,5."
         },
         {
           "market": "CARDS",
           "label": "Plus de 4,5 cartons",
           "pick": "O4.5",
           "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 12e, projection d'environ 7,5."
+          "reason": "2 carton(s) à la 24e, projection d'environ 7,5."
         },
         {
           "market": "CARDS",
           "label": "Plus de 5,5 cartons",
           "pick": "O5.5",
           "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 12e, projection d'environ 7,5."
+          "reason": "2 carton(s) à la 24e, projection d'environ 7,5."
         },
         {
           "market": "CARDS",
           "label": "Plus de 6,5 cartons",
           "pick": "O6.5",
           "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 12e, projection d'environ 7,5."
-        }
-      ]
-    }
-  ],
-  "upcoming": [
-    {
-      "id": "19621700",
-      "sportmonksId": 19621700,
-      "home": "Remo",
-      "away": "Corinthians",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Estádio Estadual Jornalista Edgar Augusto Proença",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "reason": "2 carton(s) à la 24e, projection d'environ 7,5."
         }
       ]
     },
@@ -273,8 +809,9 @@
       "countryCode": "",
       "league": "Serie A",
       "venue": "Arena Fonte Nova",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
       "score": {
         "home": 0,
         "away": 0
@@ -283,248 +820,37 @@
         "home": 0,
         "away": 0
       },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
+      "stats": {
+        "attacks": {
+          "away": 1,
+          "home": 1
         },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        "possession": {
+          "away": 0,
+          "home": 100
         }
-      ]
-    },
-    {
-      "id": "19621702",
-      "sportmonksId": 19621702,
-      "home": "Athletico PR",
-      "away": "São Paulo",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Arena de Baixada",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
       },
       "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Bahia",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 100–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Bahia et Atlético Mineiro n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
-    {
-      "id": "19621703",
-      "sportmonksId": 19621703,
-      "home": "Grêmio",
-      "away": "Mirassol",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Arena do Grêmio",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
-    {
-      "id": "19621704",
-      "sportmonksId": 19621704,
-      "home": "Cruzeiro",
-      "away": "Internacional",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Estádio Governador Magalhães Pinto",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
-    {
-      "id": "19621705",
-      "sportmonksId": 19621705,
-      "home": "Bragantino",
-      "away": "Fluminense",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Estádio Cicero de Souza Marques",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
-    {
-      "id": "19621706",
-      "sportmonksId": 19621706,
-      "home": "Palmeiras",
-      "away": "Coritiba",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Allianz Parque",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
-    {
-      "id": "19621707",
-      "sportmonksId": 19621707,
-      "home": "Santos",
-      "away": "Botafogo",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Estádio Urbano Caldeira",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
         }
       ]
     },
@@ -539,8 +865,9 @@
       "countryCode": "",
       "league": "Serie A",
       "venue": "Estádio Club de Regatas Vasco da Gama",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
       "score": {
         "home": 0,
         "away": 0
@@ -549,61 +876,42 @@
         "home": 0,
         "away": 0
       },
+      "stats": {
+        "attacks": {
+          "away": 1,
+          "home": 0
+        },
+        "possession": {
+          "away": 100,
+          "home": 0
+        }
+      },
       "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Vitória",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 0–100). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Vasco da Gama et Vitória n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
         }
       ]
-    },
-    {
-      "id": "19621709",
-      "sportmonksId": 19621709,
-      "home": "Flamengo",
-      "away": "Chapecoense",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Estadio Jornalista Mário Filho",
-      "status": "NS",
-      "stateLabel": "À venir",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        }
-      ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "19908345",
       "sportmonksId": 19908345,
