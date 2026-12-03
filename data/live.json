@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:13:00+01:00",
+  "generatedAt": "2026-12-03T05:25:15+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -52,9 +52,9 @@
       "countryCode": "",
       "league": "Major League Soccer",
       "venue": "PayPal Park",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
+      "status": "LIVE",
+      "stateLabel": "49ʹ",
+      "minute": 49,
       "score": {
         "home": 1,
         "away": 1
@@ -77,16 +77,16 @@
           "home": 2
         },
         "attacks": {
-          "away": 37,
-          "home": 48
+          "away": 41,
+          "home": 52
         },
         "dangerousAttacks": {
-          "away": 23,
-          "home": 16
+          "away": 26,
+          "home": 18
         },
         "possession": {
-          "away": 42,
-          "home": 58
+          "away": 44,
+          "home": 56
         },
         "shotsInsideBox": {
           "away": 6,
@@ -109,7 +109,7 @@
           "home": 1
         },
         "fouls": {
-          "away": 6,
+          "away": 8,
           "home": 7
         },
         "saves": {
@@ -186,7 +186,7 @@
           "label": "Prochain but le plus probable : Houston Dynamo",
           "pick": "away",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 56–44, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 18–26, corners 0–3). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
@@ -206,8 +206,15 @@
           "market": "OU",
           "label": "Plus de 2,5 buts",
           "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 2 but(s) en 45 minutes, projection d'environ 4,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 2 but(s) en 49 minutes, projection d'environ 3,7 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 4,5 buts",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 2 but(s) en 49 minutes, projection d'environ 3,7 buts à 90 minutes."
         },
         {
           "market": "BTTS",
@@ -238,15 +245,15 @@
           "label": "Houston Dynamo va marquer",
           "short": "Houst. but",
           "confidence": "Élevée",
-          "reason": "score 1–1 à la 45e, possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3.",
+          "reason": "score 1–1 à la 49e, possession 56–44, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 18–26, corners 0–3.",
           "side": "away",
           "line": null,
           "matchId": "19908349",
           "home": "SJ Earthquakes",
           "away": "Houston Dynamo",
           "league": "Major League Soccer",
-          "minute": 45,
-          "status": "HT",
+          "minute": 49,
+          "status": "LIVE",
           "score": {
             "home": 1,
             "away": 1
@@ -258,20 +265,45 @@
           "key": "19908349:sig:TEAM_SCORE:away"
         },
         {
-          "market": "DOUBLE_CHANCE",
-          "pick": "X2",
-          "label": "Double chance X2 (Houston Dynamo)",
-          "short": "DC X2",
+          "market": "NEXT_GOAL",
+          "pick": "away",
+          "label": "Prochain but : Houston Dynamo",
+          "short": "Hou. p.but",
           "confidence": "Élevée",
-          "reason": "score 1–1 à la 45e, possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3.",
+          "reason": "Prochain but le plus probable pour Houston Dynamo (possession 56–44, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 18–26, corners 0–3).",
           "side": "away",
           "line": null,
           "matchId": "19908349",
           "home": "SJ Earthquakes",
           "away": "Houston Dynamo",
           "league": "Major League Soccer",
-          "minute": 45,
-          "status": "HT",
+          "minute": 49,
+          "status": "LIVE",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19908349:sig:NEXT_GOAL:away"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "X2",
+          "label": "Double chance X2 (Houston Dynamo)",
+          "short": "DC X2",
+          "confidence": "Élevée",
+          "reason": "score 1–1 à la 49e, possession 56–44, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 18–26, corners 0–3.",
+          "side": "away",
+          "line": null,
+          "matchId": "19908349",
+          "home": "SJ Earthquakes",
+          "away": "Houston Dynamo",
+          "league": "Major League Soccer",
+          "minute": 49,
+          "status": "LIVE",
           "score": {
             "home": 1,
             "away": 1
@@ -288,15 +320,15 @@
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
           "confidence": "Moyenne",
-          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 6 tirs cadrés.",
+          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 49e, 6 tirs cadrés.",
           "side": null,
           "line": 0.5,
           "matchId": "19908349",
           "home": "SJ Earthquakes",
           "away": "Houston Dynamo",
           "league": "Major League Soccer",
-          "minute": 45,
-          "status": "HT",
+          "minute": 49,
+          "status": "LIVE",
           "score": {
             "home": 1,
             "away": 1
@@ -333,8 +365,8 @@
       "home": "SJ Earthquakes",
       "away": "Houston Dynamo",
       "league": "Major League Soccer",
-      "minute": 45,
-      "status": "HT",
+      "minute": 49,
+      "status": "LIVE",
       "score": {
         "home": 1,
         "away": 1
@@ -344,7 +376,26 @@
       "label": "Houston Dynamo va marquer",
       "short": "Houst. but",
       "confidence": "Élevée",
-      "reason": "score 1–1 à la 45e, possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3."
+      "reason": "score 1–1 à la 49e, possession 56–44, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 18–26, corners 0–3."
+    },
+    {
+      "key": "19908349:sig:NEXT_GOAL:away",
+      "matchId": "19908349",
+      "home": "SJ Earthquakes",
+      "away": "Houston Dynamo",
+      "league": "Major League Soccer",
+      "minute": 49,
+      "status": "LIVE",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "NEXT_GOAL",
+      "pick": "away",
+      "label": "Prochain but : Houston Dynamo",
+      "short": "Hou. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Houston Dynamo (possession 56–44, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 18–26, corners 0–3)."
     },
     {
       "key": "19908349:sig:DOUBLE_CHANCE:X2",
@@ -352,8 +403,8 @@
       "home": "SJ Earthquakes",
       "away": "Houston Dynamo",
       "league": "Major League Soccer",
-      "minute": 45,
-      "status": "HT",
+      "minute": 49,
+      "status": "LIVE",
       "score": {
         "home": 1,
         "away": 1
@@ -363,7 +414,7 @@
       "label": "Double chance X2 (Houston Dynamo)",
       "short": "DC X2",
       "confidence": "Élevée",
-      "reason": "score 1–1 à la 45e, possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3."
+      "reason": "score 1–1 à la 49e, possession 56–44, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 18–26, corners 0–3."
     },
     {
       "key": "19908349:sig:SECOND_OU:O0.5",
@@ -371,8 +422,8 @@
       "home": "SJ Earthquakes",
       "away": "Houston Dynamo",
       "league": "Major League Soccer",
-      "minute": 45,
-      "status": "HT",
+      "minute": 49,
+      "status": "LIVE",
       "score": {
         "home": 1,
         "away": 1
@@ -382,7 +433,7 @@
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 6 tirs cadrés."
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 49e, 6 tirs cadrés."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
