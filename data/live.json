@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T00:56:58+01:00",
+  "generatedAt": "2026-12-03T01:11:50+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -40,8 +40,7 @@
     ],
     "addOns": []
   },
-  "matches": [],
-  "upcoming": [
+  "matches": [
     {
       "id": "19908343",
       "sportmonksId": 19908343,
@@ -53,8 +52,9 @@
       "countryCode": "",
       "league": "Major League Soccer",
       "venue": "Boston Stadium",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "1ʹ",
+      "minute": 1,
       "score": {
         "home": 0,
         "away": 0
@@ -64,28 +64,45 @@
         "away": 0
       },
       "stats": {
+        "attacks": {
+          "away": 3,
+          "home": 0
+        },
+        "dangerousAttacks": {
+          "away": 2,
+          "home": 0
+        },
         "possession": {
-          "away": 50,
-          "home": 50
+          "away": 100,
+          "home": 0
         }
       },
       "suggestions": [
         {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Philadelphia Union",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 0–100, attaques dangereuses 0–2). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "New England et Philadelphia Union n'a pas encore marqué à la 1e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 1e minute (44 min. réglementaires avant la pause)."
         }
       ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "19621700",
       "sportmonksId": 19621700,
