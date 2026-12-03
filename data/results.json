@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:38:21+01:00",
+  "updatedAt": "2026-12-03T23:41:26+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -18637,14 +18637,49 @@
         "lyngby-bk-fc-nordsjaelland-2026-12-03": {
           "home": "Lyngby BK",
           "away": "FC Nordsjaelland",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": null,
-          "sourceUrl": null,
-          "note": null
+          "status": "FT",
+          "score": {
+            "home": 4,
+            "away": 0
+          },
+          "htScore": {
+            "home": 3,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Oskar Buur",
+              "team": "home",
+              "minute": 7,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Simon Colyn",
+              "team": "home",
+              "minute": 37,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Oliver Højer",
+              "team": "home",
+              "minute": 40,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Renzo Tytens",
+              "team": "home",
+              "minute": 71,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Oskar Buur 7', Simon Colyn 37', Oliver Højer 40', Renzo Tytens 71'",
+          "source": "TV 2 Sport + Berlingske + bold.dk",
+          "sourceUrl": "https://sport.tv2.dk/live/fodbold/2026-12-03-lyngby-ydmyger-fcn-bizar-situation-tager-fokus",
+          "note": "Coupe du Danemark, quart de finale. Score public confirmé (BBC/ESPN ne couvrent pas cette rencontre)."
         },
         "juventus-turin-sassuolo-calcio-2026-12-03": {
           "home": "Juventus Turin",
@@ -18718,9 +18753,9 @@
         "totalOdds": 1.85,
         "confidence": "Élevée",
         "status": "pending",
-        "won": 1,
+        "won": 2,
         "lost": 0,
-        "pending": 2,
+        "pending": 1,
         "unverified": 0,
         "legs": [
           {
@@ -18747,12 +18782,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.14,
-            "status": "pending",
-            "note": "Match pas encore terminé.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": null
+            "status": "won",
+            "note": "Score 4–0 (total 4 > 1.5).",
+            "score": {
+              "home": 4,
+              "away": 0
+            },
+            "scoreText": "4–0",
+            "matchStatus": "FT",
+            "source": "TV 2 Sport + Berlingske + bold.dk"
           },
           {
             "matchId": "cf-monterrey-cd-guadalajara-2026-12-03",
@@ -18779,9 +18817,9 @@
           "confidence": "Élevée",
           "kind": "ultra-safe",
           "status": "pending",
-          "won": 1,
+          "won": 2,
           "lost": 0,
-          "pending": 2,
+          "pending": 1,
           "unverified": 0,
           "legs": [
             {
@@ -18791,12 +18829,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.14,
-              "status": "pending",
-              "note": "Match pas encore terminé.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": null
+              "status": "won",
+              "note": "Score 4–0 (total 4 > 1.5).",
+              "score": {
+                "home": 4,
+                "away": 0
+              },
+              "scoreText": "4–0",
+              "matchStatus": "FT",
+              "source": "TV 2 Sport + Berlingske + bold.dk"
             },
             {
               "matchId": "juventus-turin-sassuolo-calcio-2026-12-03",
@@ -18846,12 +18887,12 @@
       "winRate": 50.0
     },
     "topTipLegs": {
-      "won": 64,
+      "won": 65,
       "lost": 6,
-      "pending": 2,
+      "pending": 1,
       "unverified": 0,
-      "settled": 70,
-      "winRate": 91.4
+      "settled": 71,
+      "winRate": 91.5
     },
     "tickets": {
       "won": 7,
@@ -18878,11 +18919,11 @@
       "winRate": 0.0
     },
     "ticketLegs": {
-      "won": 199,
+      "won": 200,
       "lost": 48,
-      "pending": 3,
+      "pending": 2,
       "unverified": 0,
-      "settled": 247,
+      "settled": 248,
       "winRate": 80.6
     },
     "byDay": [
@@ -19256,9 +19297,9 @@
         "dateLabel": "Jeudi 3 décembre 2026",
         "topTip": "pending",
         "topTipOdds": 1.85,
-        "topTipWonLegs": 1,
+        "topTipWonLegs": 2,
         "topTipLostLegs": 0,
-        "topTipPendingLegs": 2,
+        "topTipPendingLegs": 1,
         "topTipUnverifiedLegs": 0,
         "tickets": [
           {
