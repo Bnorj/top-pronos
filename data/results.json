@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T23:45:00+01:00",
+  "updatedAt": "2026-12-03T10:09:36+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -17545,60 +17545,249 @@
         "new-england-revolution-philadelphia-union-2026-12-02": {
           "home": "New England Revolution",
           "away": "Philadelphia Union",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "ESPN",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "Jack Harrison",
+              "team": "home",
+              "minute": 22,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Danley Jean Jacques",
+              "team": "away",
+              "minute": 33,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Carles Gil",
+              "team": "home",
+              "minute": 89,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. Harrison",
+              "team": "home",
+              "minute": 22,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "D. Jean Jacques",
+              "team": "away",
+              "minute": 33,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Jack Harrison 22', Danley Jean Jacques 33', Carles Gil 89', J. Harrison 22', D. Jean Jacques 33'",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261202",
           "note": null
         },
         "clube-do-remo-pa-sc-corinthians-sp-2026-12-02": {
           "home": "Clube do Remo PA",
           "away": "SC Corinthians SP",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "ESPN",
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Matheus Bidu",
+              "team": "away",
+              "minute": 68,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Yuri Alberto",
+              "team": "away",
+              "minute": 73,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kaio",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kaio César",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Matheus Bidu 68', Yuri Alberto 73', Kaio 90', Kaio César 90'",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
           "note": null
         },
         "gremio-fb-porto-alegrense-rs-mirassol-fc-sp-2026-12-02": {
           "home": "Gremio FB Porto Alegrense RS",
           "away": "Mirassol FC SP",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "ESPN",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Gustavo Martins",
+              "team": "home",
+              "minute": 68,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Gustavo Martins 68'",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
           "note": null
         },
         "cruzeiro-ec-mg-sc-internacional-rs-2026-12-02": {
           "home": "Cruzeiro EC MG",
           "away": "SC Internacional RS",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "ESPN",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "Alerrando",
+              "team": "away",
+              "minute": 24,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Gabriel Rojas",
+              "team": "home",
+              "minute": 60,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kaio Jorge",
+              "team": "home",
+              "minute": 68,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Johan Carbonero",
+              "team": "away",
+              "minute": 77,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Wesley Ribeiro",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "G. Rojas",
+              "team": "home",
+              "minute": 60,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Wesley",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Alerrandro",
+              "team": "away",
+              "minute": 24,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. Carbonero",
+              "team": "away",
+              "minute": 77,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Alerrando 24', Gabriel Rojas 60', Kaio Jorge 68', Johan Carbonero 77', Wesley Ribeiro 90', G. Rojas 60', Wesley 90', Alerrandro 24', J. Carbonero 77'",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
           "note": null
         },
         "red-bull-bragantino-sp-fluminense-fc-rj-2026-12-02": {
           "home": "Red Bull Bragantino SP",
           "away": "Fluminense FC RJ",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "ESPN",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Juninho Capixaba",
+              "team": "home",
+              "minute": 56,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Lucas Barbosa",
+              "team": "home",
+              "minute": 67,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Hércules",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Juninho Capixaba 56', Lucas Barbosa 67', Hércules 90'",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
           "note": null
         },
@@ -17617,47 +17806,165 @@
         "santos-fc-sp-botafogo-fr-rj-2026-12-02": {
           "home": "Santos FC SP",
           "away": "Botafogo FR RJ",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "ESPN",
+          "status": "FT",
+          "score": {
+            "home": 4,
+            "away": 0
+          },
+          "htScore": {
+            "home": 3,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Everton",
+              "team": "home",
+              "minute": 4,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Everton",
+              "team": "home",
+              "minute": 17,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Everton",
+              "team": "home",
+              "minute": 27,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Benjamín Rollheiser",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "B. Rollheiser",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Everton 4', Everton 17', Everton 27', Benjamín Rollheiser 90', B. Rollheiser 90'",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
           "note": null
         },
         "cr-vasco-da-gama-rj-ec-vitoria-ba-2026-12-02": {
           "home": "CR Vasco da Gama RJ",
           "away": "EC Vitoria BA",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "ESPN",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Alan Lescano",
+              "team": "home",
+              "minute": 9,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Thiago Mendes",
+              "team": "home",
+              "minute": 43,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Santiago Sosa",
+              "team": "home",
+              "minute": 53,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "A. Lescano",
+              "team": "home",
+              "minute": 9,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "S. Sosa",
+              "team": "home",
+              "minute": 53,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Alan Lescano 9', Thiago Mendes 43', Santiago Sosa 53', A. Lescano 9', S. Sosa 53'",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
           "note": null
         },
         "cr-flamengo-rj-chapecoense-sc-2026-12-02": {
           "home": "CR Flamengo RJ",
           "away": "Chapecoense SC",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
           "scorers": [],
           "scorerNote": null,
-          "source": "ESPN",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/bra.1/scoreboard?dates=20261202",
           "note": null
         },
         "deportivo-toluca-fc-cf-cruz-azul-2026-12-02": {
           "home": "Deportivo Toluca FC",
           "away": "CF Cruz Azul",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Paulinho",
+              "team": "home",
+              "minute": 9,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "N. Castro",
+              "team": "home",
+              "minute": 45,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "N. Ibáñez",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Paulinho 9', N. Castro 45', N. Ibáñez 90'",
           "source": "BBC Sport",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-03",
           "note": null
@@ -17665,12 +17972,61 @@
         "san-jose-earthquakes-houston-dynamo-2026-12-02": {
           "home": "San Jose Earthquakes",
           "away": "Houston Dynamo",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "ESPN",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "Preston Judd",
+              "team": "home",
+              "minute": 3,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Lucas Halter",
+              "team": "away",
+              "minute": 25,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ousseni Bouda",
+              "team": "home",
+              "minute": 51,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Preston Judd",
+              "team": "home",
+              "minute": 82,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "P. Judd",
+              "team": "home",
+              "minute": 3,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "O. Bouda",
+              "team": "home",
+              "minute": 51,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Preston Judd 3', Lucas Halter 25', Ousseni Bouda 51', Preston Judd 82', P. Judd 3', O. Bouda 51'",
+          "source": "ESPN + BBC Sport",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/scoreboard?dates=20261202",
           "note": null
         }
@@ -17814,10 +18170,10 @@
           "totalOdds": 2.11,
           "confidence": "Élevée",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 5,
+          "status": "won",
+          "won": 6,
           "lost": 0,
-          "pending": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -17912,11 +18268,14 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.15,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
+              "status": "won",
+              "note": "Score 2–1 (total 3 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
               "source": "BBC Sport"
             }
           ]
@@ -17928,10 +18287,10 @@
           "totalOdds": 2.59,
           "confidence": "Élevée",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 6,
+          "status": "lost",
+          "won": 4,
+          "lost": 1,
+          "pending": 1,
           "unverified": 0,
           "legs": [
             {
@@ -17941,15 +18300,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.04,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "status": "lost",
+              "note": "Score 0–0 (total 0 ≤ 1.5).",
               "score": {
                 "home": 0,
                 "away": 0
               },
               "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "cruzeiro-ec-mg-sc-internacional-rs-2026-12-02",
@@ -17958,15 +18317,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.14,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "status": "won",
+              "note": "Score 3–2 (total 5 > 1.5).",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 3,
+                "away": 2
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "3–2",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "santos-fc-sp-botafogo-fr-rj-2026-12-02",
@@ -17975,15 +18334,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.14,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "status": "won",
+              "note": "Score 4–0 (total 4 > 1.5).",
               "score": {
-                "home": 0,
+                "home": 4,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "4–0",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "cr-vasco-da-gama-rj-ec-vitoria-ba-2026-12-02",
@@ -17992,15 +18351,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.19,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "status": "won",
+              "note": "Score 3–0 (total 3 > 1.5).",
               "score": {
-                "home": 0,
+                "home": 3,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "3–0",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "gremio-fb-porto-alegrense-rs-mirassol-fc-sp-2026-12-02",
@@ -18009,15 +18368,15 @@
               "pick": "Moins de 3,5 buts",
               "market": "U3.5",
               "odds": 1.27,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
+              "status": "won",
+              "note": "Score 1–0 (total 1 ≤ 3.5).",
               "score": {
-                "home": 0,
+                "home": 1,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "1–0",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "ca-paranaense-pr-sao-paulo-fc-sp-2026-12-02",
@@ -18042,10 +18401,10 @@
           "totalOdds": 2.85,
           "confidence": "Élevée",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 0,
+          "status": "won",
+          "won": 4,
           "lost": 0,
-          "pending": 4,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -18055,15 +18414,15 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.31,
-              "status": "pending",
-              "note": "Score en cours 0–0.",
+              "status": "won",
+              "note": "Score 3–1.",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 3,
+                "away": 1
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "3–1",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "new-england-revolution-philadelphia-union-2026-12-02",
@@ -18072,15 +18431,15 @@
               "pick": "Double chance 12",
               "market": "12",
               "odds": 1.32,
-              "status": "pending",
-              "note": "Score en cours 0–0.",
+              "status": "won",
+              "note": "Score 2–1.",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 2,
+                "away": 1
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "clube-do-remo-pa-sc-corinthians-sp-2026-12-02",
@@ -18089,15 +18448,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.33,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "status": "won",
+              "note": "Score 0–3 (total 3 > 1.5).",
               "score": {
                 "home": 0,
-                "away": 0
+                "away": 3
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "0–3",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "red-bull-bragantino-sp-fluminense-fc-rj-2026-12-02",
@@ -18106,15 +18465,15 @@
               "pick": "Double chance 12",
               "market": "12",
               "odds": 1.24,
-              "status": "pending",
-              "note": "Score en cours 0–0.",
+              "status": "won",
+              "note": "Score 2–1.",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 2,
+                "away": 1
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             }
           ]
         },
@@ -18126,9 +18485,9 @@
           "confidence": "Faible",
           "kind": "grosse-cote",
           "status": "lost",
-          "won": 5,
+          "won": 6,
           "lost": 2,
-          "pending": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -18223,15 +18582,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.33,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 1.5).",
+              "status": "won",
+              "note": "Score 0–3 (total 3 > 1.5).",
               "score": {
                 "home": 0,
-                "away": 0
+                "away": 3
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
-              "source": "ESPN"
+              "scoreText": "0–3",
+              "matchStatus": "FT",
+              "source": "ESPN + BBC Sport"
             },
             {
               "matchId": "ce-sabadell-fc-sporting-gijon-2026-12-02",
@@ -18270,15 +18629,170 @@
           ]
         }
       ]
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "dateLabel": "Jeudi 3 décembre 2026",
+      "matches": {
+        "lyngby-bk-fc-nordsjaelland-2026-12-03": {
+          "home": "Lyngby BK",
+          "away": "FC Nordsjaelland",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        },
+        "juventus-turin-sassuolo-calcio-2026-12-03": {
+          "home": "Juventus Turin",
+          "away": "Sassuolo Calcio",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-03",
+          "note": null
+        },
+        "cf-monterrey-cd-guadalajara-2026-12-03": {
+          "home": "CF Monterrey",
+          "away": "CD Guadalajara",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-04",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": 1.85,
+        "confidence": "Élevée",
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 3,
+        "unverified": 0,
+        "legs": [
+          {
+            "matchId": "juventus-turin-sassuolo-calcio-2026-12-03",
+            "home": "Juventus Turin",
+            "away": "Sassuolo Calcio",
+            "pick": "Double chance 1X",
+            "market": "1X",
+            "odds": 1.09,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "lyngby-bk-fc-nordsjaelland-2026-12-03",
+            "home": "Lyngby BK",
+            "away": "FC Nordsjaelland",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.14,
+            "status": "pending",
+            "note": "Match pas encore terminé.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": null
+          },
+          {
+            "matchId": "cf-monterrey-cd-guadalajara-2026-12-03",
+            "home": "CF Monterrey",
+            "away": "CD Guadalajara",
+            "pick": "Double chance X2",
+            "market": "X2",
+            "odds": 1.49,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          }
+        ]
+      },
+      "tickets": [
+        {
+          "id": "us-a",
+          "title": "Ultra-safe A — 3 matchs validés",
+          "subtitle": "3 sélections",
+          "totalOdds": 1.95,
+          "confidence": "Élevée",
+          "kind": "ultra-safe",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 3,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "lyngby-bk-fc-nordsjaelland-2026-12-03",
+              "home": "Lyngby BK",
+              "away": "FC Nordsjaelland",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.14,
+              "status": "pending",
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": "juventus-turin-sassuolo-calcio-2026-12-03",
+              "home": "Juventus Turin",
+              "away": "Sassuolo Calcio",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.15,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "cf-monterrey-cd-guadalajara-2026-12-03",
+              "home": "CF Monterrey",
+              "away": "CD Guadalajara",
+              "pick": "Double chance X2",
+              "market": "X2",
+              "odds": 1.49,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-02",
+    "to": "2026-12-03",
     "topTipTickets": {
       "won": 5,
       "lost": 5,
-      "pending": 0,
+      "pending": 1,
       "unverified": 0,
       "settled": 10,
       "winRate": 50.0
@@ -18286,26 +18800,26 @@
     "topTipLegs": {
       "won": 63,
       "lost": 6,
-      "pending": 0,
+      "pending": 3,
       "unverified": 0,
       "settled": 69,
       "winRate": 91.3
     },
     "tickets": {
-      "won": 5,
-      "lost": 27,
-      "pending": 3,
+      "won": 7,
+      "lost": 28,
+      "pending": 1,
       "unverified": 0,
-      "settled": 32,
-      "winRate": 15.6
+      "settled": 35,
+      "winRate": 20.0
     },
     "ultraSafeTickets": {
-      "won": 5,
-      "lost": 19,
-      "pending": 3,
+      "won": 7,
+      "lost": 20,
+      "pending": 1,
       "unverified": 0,
-      "settled": 24,
-      "winRate": 20.8
+      "settled": 27,
+      "winRate": 25.9
     },
     "grosseCoteTickets": {
       "won": 0,
@@ -18316,12 +18830,12 @@
       "winRate": 0.0
     },
     "ticketLegs": {
-      "won": 188,
-      "lost": 47,
-      "pending": 12,
+      "won": 198,
+      "lost": 48,
+      "pending": 4,
       "unverified": 0,
-      "settled": 235,
-      "winRate": 80.0
+      "settled": 246,
+      "winRate": 80.5
     },
     "byDay": [
       {
@@ -18663,21 +19177,21 @@
             "id": "us-a",
             "title": "Ultra-safe A — Europe + Mexique (6 matchs)",
             "kind": "ultra-safe",
-            "status": "pending",
+            "status": "won",
             "totalOdds": 2.11
           },
           {
             "id": "us-b",
             "title": "Ultra-safe B — Brésil (6 matchs)",
             "kind": "ultra-safe",
-            "status": "pending",
+            "status": "lost",
             "totalOdds": 2.59
           },
           {
             "id": "us-c",
             "title": "Ultra-safe C — Amériques mix (4 matchs)",
             "kind": "ultra-safe",
-            "status": "pending",
+            "status": "won",
             "totalOdds": 2.85
           },
           {
@@ -18686,6 +19200,25 @@
             "kind": "grosse-cote",
             "status": "lost",
             "totalOdds": 22.43
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "dateLabel": "Jeudi 3 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": 1.85,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 3,
+        "topTipUnverifiedLegs": 0,
+        "tickets": [
+          {
+            "id": "us-a",
+            "title": "Ultra-safe A — 3 matchs validés",
+            "kind": "ultra-safe",
+            "status": "pending",
+            "totalOdds": 1.95
           }
         ]
       }

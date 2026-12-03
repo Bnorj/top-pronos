@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-03",
+ "dateLabel": "Jeudi 3 décembre 2026",
+ "generatedAt": "2026-12-03T10:08+01:00",
+ "timezone": "Europe/Paris",
+ "timezoneNote": "Heures affichées : heure de Paris (UTC+1).",
+ "oddsSource": "betPawa Cameroun (https://www.betpawa.cm)",
+ "context": "Relevé betPawa Cameroun du 03/12 (≈10h10 Paris) : 111 matchs entre maintenant et le 04/12 06h00 (coupes d'Europe nationales, Premier League, Asie, Afrique, Amériques). Vérifiés avec statistiques réelles : 13 fiches football-stats.co.uk et 2 matchs SportMonks du jour (Tottenham – Fulham, Monterrey – Guadalajara). 3 matchs retenus avec un marché validé. Aucune victoire sèche (1 ou 2) validée : pas de ticket « Victoires sèches ». Tottenham – Fulham écarté (SportMonks et football-stats en désaccord sur -3,5 ; 1 et 2 non validés). Pas de ticket court championnat (cote 5-6) ni de Grosse cote 20+ : impossible sans sélection non validée. Autres matchs (Moyen-Orient, Europe de l'Est, Amérique du Sud, CONCACAF) : pas de statistiques vérifiables dans nos sources, non retenus.",
+ "sourcesNote": "Cotes : betPawa Cameroun (API publique, 2026-12-03T09:06+00:00 UTC). Vérification : SportMonks API v3 + football-stats.co.uk. Pronostics publics : voir consensus par match (collect_sources).",
+ "responsibleGambling": {
+  "title": "Jeu responsable — 18 ans et plus",
+  "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
+  "help": "Besoin d’aide ? Joueurs Info Service : 09 74 75 13 13 (appel non surtaxé, 7j/7, 8h–2h)."
+ },
+ "matches": [
+  {
+   "id": "lyngby-bk-fc-nordsjaelland-2026-12-03",
+   "kickoffParis": "20:00",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T19:00:00+00:00",
+   "country": "Danemark",
+   "countryCode": "DK",
+   "league": "Coupe du Danemark",
+   "round": null,
+   "home": "Lyngby BK",
+   "away": "FC Nordsjaelland",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "O1.5",
+    "label": "Plus de 1,5 buts",
+    "odds": 1.14,
+    "confidence": "Élevée",
+    "explanation": "Validé : Lyngby +1,5 dans 4/5 derniers ; FC Nordsjælland +1,5 dans 5/5 derniers ; Lyngby 4.2 buts/match (SportMonks 5 derniers dom) ; FC Nordsjælland 4.6 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 2/3. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Lyngby +1,5 dans 4/5 derniers",
+      "✔ FC Nordsjælland +1,5 dans 5/5 derniers",
+      "✔ Lyngby 4.2 buts/match (SportMonks 5 derniers dom)",
+      "✔ FC Nordsjælland 4.6 buts/match (SportMonks 5 derniers ext)",
+      "✔ H2H +1,5 2/3"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": true,
+   "form": "Lyngby BK : L Lyngby 2–4 Viborg ; L Aarhus 2–1 Lyngby ; L Silkeborg 1–0 Lyngby ; W Lyngby 2–1 Randers FC ; L FC Midtjylland 3–2 Lyngby | FC Nordsjaelland : L Odense 2–1 FC Nordsjælland ; W FC Nordsjælland 3–2 Panathinaikos ; W FC Nordsjælland 5–0 FC Copenhagen ; W Randers FC 1–6 FC Nordsjælland ; L Monaco 2–0 FC Nordsjælland",
+   "homeAwayForm": "Lyngby BK DVNDN (SportMonks 5 derniers dom) · FC Nordsjaelland DVNND (SportMonks 5 derniers ext)",
+   "h2h": "3 derniers (SportMonks) : 1 V Lyngby BK, 2 N, 0 V FC Nordsjaelland",
+   "standings": "non disponible (coupe)",
+   "absences": "aucun absent signalé (football-stats)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-03T09:06+00:00 UTC). Vérification : football-stats.co.uk.",
+   "verificationSummary": "✔ Lyngby +1,5 dans 4/5 derniers ; ✔ FC Nordsjælland +1,5 dans 5/5 derniers ; ✔ Lyngby 4.2 buts/match (SportMonks 5 derniers dom) ; ✔ FC Nordsjælland 4.6 buts/match (SportMonks 5 derniers ext) ; ✔ H2H +1,5 2/3",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39522026",
+   "odds1x2": {
+    "home": 4.9,
+    "draw": 4.41,
+    "away": 1.59
+   },
+   "markets": {
+    "1X": 2.12,
+    "X2": 1.18,
+    "12": 1.21,
+    "bttsYes": 1.56,
+    "bttsNo": 2.28,
+    "over15": 1.14,
+    "under15": 5.12,
+    "over25": 1.5,
+    "under25": 2.48,
+    "over35": 2.24,
+    "under35": 1.6
+   },
+   "validatedMarkets": [
+    "O1.5"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "juventus-turin-sassuolo-calcio-2026-12-03",
+   "kickoffParis": "21:00",
+   "kickoffDate": "2026-12-03",
+   "kickoffIso": "2026-12-03T20:00:00+00:00",
+   "country": "Italie",
+   "countryCode": "IT",
+   "league": "Coupe d'Italie",
+   "round": null,
+   "home": "Juventus Turin",
+   "away": "Sassuolo Calcio",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "1X",
+    "label": "Double chance 1X",
+    "odds": 1.09,
+    "confidence": "Élevée",
+    "explanation": "Validé : Juventus VVDVN (SportMonks 5 derniers dom) ≤ 20 % défaites ; Sassuolo DDDDN ≤ 40 % victoires ; Juventus 1 défaite(s) sur 5 toutes comp. ; H2H Sassuolo 1 victoire(s). Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Juventus VVDVN (SportMonks 5 derniers dom) ≤ 20 % défaites",
+      "✔ Sassuolo DDDDN ≤ 40 % victoires",
+      "✔ Juventus 1 défaite(s) sur 5 toutes comp.",
+      "✔ H2H Sassuolo 1 victoire(s)"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [
+    {
+     "market": "O1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.15,
+     "confidence": "Élevée",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ Juventus +1,5 dans 5/5 derniers",
+       "✔ Sassuolo +1,5 dans 4/5 derniers",
+       "✔ Juventus 2.6 buts/match (SportMonks 5 derniers dom)",
+       "✔ Sassuolo 3.6 buts/match (SportMonks 5 derniers ext)",
+       "✔ H2H +1,5 3/3"
+      ],
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
+     }
+    }
+   ],
+   "isTop": true,
+   "form": "Juventus Turin : L Como 3–0 Juventus ; W Juventus 4–1 Omonia Nicosia ; W Juventus 4–0 Venezia ; D Fiorentina 2–2 Juventus ; W AZ Alkmaar 1–2 Juventus | Sassuolo Calcio : D Sassuolo 0–0 Napoli ; L Sassuolo 0–2 Genoa ; L AS Roma 3–0 Sassuolo ; L Sassuolo 2–4 Fiorentina ; L Sassuolo 2–6 Lazio",
+   "homeAwayForm": "Juventus Turin VVDVN (SportMonks 5 derniers dom) · Sassuolo Calcio DDDDN (SportMonks 5 derniers ext)",
+   "h2h": "3 derniers (SportMonks) : 1 V Juventus Turin, 1 N, 1 V Sassuolo Calcio",
+   "standings": "non disponible (coupe)",
+   "absences": "aucun absent signalé (football-stats)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-03T09:06+00:00 UTC). Vérification : football-stats.co.uk.",
+   "verificationSummary": "✔ Juventus VVDVN (SportMonks 5 derniers dom) ≤ 20 % défaites ; ✔ Sassuolo DDDDN ≤ 40 % victoires ; ✔ Juventus 1 défaite(s) sur 5 toutes comp. ; ✔ H2H Sassuolo 1 victoire(s)",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/38764654",
+   "odds1x2": {
+    "home": 1.31,
+    "draw": 5.53,
+    "away": 8.49
+   },
+   "markets": {
+    "1X": 1.09,
+    "X2": 3.0,
+    "12": 1.14,
+    "bttsYes": 1.85,
+    "bttsNo": 1.85,
+    "over15": 1.15,
+    "under15": 4.93,
+    "over25": 1.52,
+    "under25": 2.43,
+    "over35": 2.31,
+    "under35": 1.57
+   },
+   "validatedMarkets": [
+    "1X"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  },
+  {
+   "id": "cf-monterrey-cd-guadalajara-2026-12-03",
+   "kickoffParis": "04:00",
+   "kickoffDate": "2026-12-04",
+   "kickoffIso": "2026-12-04T03:00:00+00:00",
+   "country": "Mexique",
+   "countryCode": "MX",
+   "league": "Liga MX, Apertura",
+   "round": null,
+   "home": "CF Monterrey",
+   "away": "CD Guadalajara",
+   "venue": null,
+   "referee": null,
+   "status": "NS",
+   "minute": null,
+   "score": null,
+   "htScore": null,
+   "prediction": {
+    "market": "X2",
+    "label": "Double chance X2",
+    "odds": 1.49,
+    "confidence": "Élevée",
+    "explanation": "Validé : SportMonks : ✔ Guadalajara 1 défaite(s) sur 5 à l'extérieur (DNVNN) ; SportMonks : ✔ Monterrey 2/5 victoires à domicile ; SportMonks : ✔ H2H Monterrey 1 victoire(s) sur 5. Cote betPawa.",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ Guadalajara 1 défaite(s) sur 5 à l'extérieur (DNVNN)",
+      "SportMonks : ✔ Monterrey 2/5 victoires à domicile",
+      "SportMonks : ✔ H2H Monterrey 1 victoire(s) sur 5"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   },
+   "otherPicks": [],
+   "isTop": true,
+   "form": "CF Monterrey 10 derniers : VNVVDNDVVN | CD Guadalajara 10 derniers : VDVNVVVNND",
+   "homeAwayForm": "CF Monterrey dom NNDVV (2V-2N-1D, 6-5) · CD Guadalajara ext DNVNN (1V-3N-1D, 6-6) (SportMonks 5 derniers)",
+   "h2h": "5 derniers (SportMonks) : 1 V CF Monterrey, 1 N, 3 V CD Guadalajara",
+   "standings": "6e vs 1e",
+   "absences": "aucun absent signalé (SportMonks)",
+   "sources": "Cotes : betPawa Cameroun (API publique, relevé 2026-12-03T09:06+00:00 UTC). Vérification : SportMonks.",
+   "verificationSummary": "SportMonks : ✔ Guadalajara 1 défaite(s) sur 5 à l'extérieur (DNVNN) ; SportMonks : ✔ Monterrey 2/5 victoires à domicile ; SportMonks : ✔ H2H Monterrey 1 victoire(s) sur 5",
+   "oddsSource": "betPawa Cameroun",
+   "bpUrl": "https://www.betpawa.cm/event/39766079",
+   "odds1x2": {
+    "home": 2.58,
+    "draw": 3.28,
+    "away": 2.72
+   },
+   "markets": {
+    "1X": 1.45,
+    "X2": 1.49,
+    "12": 1.35,
+    "bttsYes": 1.79,
+    "bttsNo": 1.92,
+    "over15": 1.32,
+    "under15": 3.18,
+    "over25": 2.05,
+    "under25": 1.72,
+    "over35": 3.65,
+    "under35": 1.26
+   },
+   "validatedMarkets": [
+    "X2"
+   ],
+   "externalSources": [
+    {
+     "id": "predictz",
+     "name": "PredictZ",
+     "status": "unavailable",
+     "reason": "Défi Cloudflare (HTTP 403). Aucune tentative de contournement."
+    },
+    {
+     "id": "opta",
+     "name": "Opta Supercomputer",
+     "status": "unavailable",
+     "reason": "Pas de prédiction de match du jour en accès public."
+    }
+   ],
+   "consensus": {
+    "score": null,
+    "label": "non disponible",
+    "agreement": null,
+    "alignedWithOdds": null,
+    "summary": "Aucune source externe récupérable pour ce match. Aucun chiffre inventé."
+   }
+  }
+ ],
+ "tickets": [
+  {
+   "id": "us-a",
+   "title": "Ultra-safe A — 3 matchs validés",
+   "subtitle": "3 sélections",
+   "totalOdds": 1.95,
+   "confidence": "Élevée",
+   "note": "Seules 3 rencontres ont un marché validé aujourd'hui (forme, dom/ext, H2H, classement, absents) ; cote ≈ 6 inatteignable sans sélection fragile. Cotes betPawa Cameroun. Aucun pari n'est garanti.",
+   "legs": [
+    {
+     "matchId": "lyngby-bk-fc-nordsjaelland-2026-12-03",
+     "home": "Lyngby BK",
+     "away": "FC Nordsjaelland",
+     "label": "Lyngby BK – FC Nordsjaelland",
+     "country": "Danemark",
+     "league": "Coupe du Danemark",
+     "leagueLabel": "Coupe du Danemark – Danemark",
+     "kickoffIso": "2026-12-03T19:00:00+00:00",
+     "date": "2026-12-03",
+     "time": "20h00",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.14,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ Lyngby +1,5 dans 4/5 derniers",
+       "✔ FC Nordsjælland +1,5 dans 5/5 derniers",
+       "✔ Lyngby 4.2 buts/match (SportMonks 5 derniers dom)",
+       "✔ FC Nordsjælland 4.6 buts/match (SportMonks 5 derniers ext)",
+       "✔ H2H +1,5 2/3"
+      ],
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "juventus-turin-sassuolo-calcio-2026-12-03",
+     "home": "Juventus Turin",
+     "away": "Sassuolo Calcio",
+     "label": "Juventus Turin – Sassuolo Calcio",
+     "country": "Italie",
+     "league": "Coupe d'Italie",
+     "leagueLabel": "Coupe d'Italie – Italie",
+     "kickoffIso": "2026-12-03T20:00:00+00:00",
+     "date": "2026-12-03",
+     "time": "21h00",
+     "pick": "Plus de 1,5 buts",
+     "market": "O1.5",
+     "odds": 1.15,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "✔ Juventus +1,5 dans 5/5 derniers",
+       "✔ Sassuolo +1,5 dans 4/5 derniers",
+       "✔ Juventus 2.6 buts/match (SportMonks 5 derniers dom)",
+       "✔ Sassuolo 3.6 buts/match (SportMonks 5 derniers ext)",
+       "✔ H2H +1,5 3/3"
+      ],
+      "source": "football-stats.co.uk + cotes betPawa Cameroun"
+     }
+    },
+    {
+     "matchId": "cf-monterrey-cd-guadalajara-2026-12-03",
+     "home": "CF Monterrey",
+     "away": "CD Guadalajara",
+     "label": "CF Monterrey – CD Guadalajara",
+     "country": "Mexique",
+     "league": "Liga MX, Apertura",
+     "leagueLabel": "Liga MX, Apertura – Mexique",
+     "kickoffIso": "2026-12-04T03:00:00+00:00",
+     "date": "2026-12-04",
+     "time": "04h00",
+     "pick": "Double chance X2",
+     "market": "X2",
+     "odds": 1.49,
+     "source": "betPawa Cameroun",
+     "verification": {
+      "verdict": "KEEP",
+      "reasons": [
+       "SportMonks : ✔ Guadalajara 1 défaite(s) sur 5 à l'extérieur (DNVNN)",
+       "SportMonks : ✔ Monterrey 2/5 victoires à domicile",
+       "SportMonks : ✔ H2H Monterrey 1 victoire(s) sur 5"
+      ],
+      "source": "SportMonks + cotes betPawa Cameroun"
+     }
+    }
+   ]
+  }
+ ],
+ "topTip": {
+  "title": "Top Tip IA du jour",
+  "subtitle": "3 sélections · une par match · les plus sûres",
+  "maxLegs": 7,
+  "totalOdds": 1.85,
+  "confidence": "Élevée",
+  "method": "Combiné de 3 matchs (maximum 7), une seule sélection par rencontre : le marché le plus probable et le plus sûr parmi les marchés déjà cotés, en privilégiant une victoire 1 ou 2 quand le favori est net. Le choix combine la probabilité implicite de la cote (1 ÷ cote) et l'analyse IA (forme, statistiques, absents, niveau de confiance). Les matchs où les sources publiques concordent avec les cotes sont privilégiés, puis triés par confiance décroissante. Aucune cote ni statistique n'a été inventée. Cote totale = produit des 3 cotes du matin.",
+  "legs": [
+   {
+    "matchId": "juventus-turin-sassuolo-calcio-2026-12-03",
+    "time": "21:00",
+    "home": "Juventus Turin",
+    "away": "Sassuolo Calcio",
+    "country": "Italie",
+    "countryCode": "IT",
+    "league": "Coupe d'Italie",
+    "pick": "Double chance 1X",
+    "market": "1X",
+    "odds": 1.09,
+    "impliedProb": 0.9174,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : Juventus VVDVN (SportMonks 5 derniers dom) ≤ 20 % défaites ; Sassuolo DDDDN ≤ 40 % victoires ; Juventus 1 défaite(s) sur 5 toutes comp. ; H2H Sassuolo 1 victoire(s). Cote betPawa. Probabilité implicite de la cote : 92 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Juventus VVDVN (SportMonks 5 derniers dom) ≤ 20 % défaites",
+      "✔ Sassuolo DDDDN ≤ 40 % victoires",
+      "✔ Juventus 1 défaite(s) sur 5 toutes comp.",
+      "✔ H2H Sassuolo 1 victoire(s)"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   {
+    "matchId": "lyngby-bk-fc-nordsjaelland-2026-12-03",
+    "time": "20:00",
+    "home": "Lyngby BK",
+    "away": "FC Nordsjaelland",
+    "country": "Danemark",
+    "countryCode": "DK",
+    "league": "Coupe du Danemark",
+    "pick": "Plus de 1,5 buts",
+    "market": "O1.5",
+    "odds": 1.14,
+    "impliedProb": 0.8772,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : Lyngby +1,5 dans 4/5 derniers ; FC Nordsjælland +1,5 dans 5/5 derniers ; Lyngby 4.2 buts/match (SportMonks 5 derniers dom) ; FC Nordsjælland 4.6 buts/match (SportMonks 5 derniers ext) ; H2H +1,5 2/3. Cote betPawa. Probabilité implicite de la cote : 88 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "✔ Lyngby +1,5 dans 4/5 derniers",
+      "✔ FC Nordsjælland +1,5 dans 5/5 derniers",
+      "✔ Lyngby 4.2 buts/match (SportMonks 5 derniers dom)",
+      "✔ FC Nordsjælland 4.6 buts/match (SportMonks 5 derniers ext)",
+      "✔ H2H +1,5 2/3"
+     ],
+     "source": "football-stats.co.uk + cotes betPawa Cameroun"
+    }
+   },
+   {
+    "matchId": "cf-monterrey-cd-guadalajara-2026-12-03",
+    "time": "04:00",
+    "home": "CF Monterrey",
+    "away": "CD Guadalajara",
+    "country": "Mexique",
+    "countryCode": "MX",
+    "league": "Liga MX, Apertura",
+    "pick": "Double chance X2",
+    "market": "X2",
+    "odds": 1.49,
+    "impliedProb": 0.6711,
+    "confidence": "Élevée",
+    "consensusScore": null,
+    "consensusNote": "Sources externes : non disponible",
+    "explanation": "Validé : SportMonks : ✔ Guadalajara 1 défaite(s) sur 5 à l'extérieur (DNVNN) ; SportMonks : ✔ Monterrey 2/5 victoires à domicile ; SportMonks : ✔ H2H Monterrey 1 victoire(s) sur 5. Cote betPawa. Probabilité implicite de la cote : 67 %. Consensus sources : Sources externes : non disponible",
+    "verification": {
+     "verdict": "KEEP",
+     "reasons": [
+      "SportMonks : ✔ Guadalajara 1 défaite(s) sur 5 à l'extérieur (DNVNN)",
+      "SportMonks : ✔ Monterrey 2/5 victoires à domicile",
+      "SportMonks : ✔ H2H Monterrey 1 victoire(s) sur 5"
+     ],
+     "source": "SportMonks + cotes betPawa Cameroun"
+    }
+   }
+  ]
+ },
+ "victoiresSeches": {
+  "status": "non publié",
+  "note": "Aucune victoire sèche (1 ou 2) validée aujourd'hui : ticket de 3 à 5 matchs impossible sans sélection non validée."
+ },
+ "grosseCote": {
+  "status": "non publié",
+  "note": "Cote 20+ impossible avec les seules sélections validées (3 matchs) : pas de ticket Grosse cote aujourd'hui."
+ },
+ "externalModels": {
+  "retrievedAt": "2026-12-03T09:09:00Z",
+  "sourcesTried": [
+   {
+    "id": "forebet",
+    "name": "Forebet",
+    "status": "pending",
+    "note": "À collecter : pages publiques Forebet du jour (pas de contournement si 403)."
+   },
+   {
+    "id": "vitibet",
+    "name": "Vitibet",
+    "status": "pending",
+    "note": "À collecter : page quicktips publique."
+   }
+  ],
+  "note": "Pronostics d'IA / modèles spécialisés, uniquement en accès public. Les sources bloquées ou illisibles sont indiquées, sans chiffre inventé."
+ },
+ "verificationNote": "Chaque sélection vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/."
+}
