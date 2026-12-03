@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T05:53:00+01:00",
+  "generatedAt": "2026-12-03T13:07:06+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -40,473 +40,7 @@
     ],
     "addOns": []
   },
-  "matches": [
-    {
-      "id": "19908349",
-      "sportmonksId": 19908349,
-      "home": "SJ Earthquakes",
-      "away": "Houston Dynamo",
-      "kickoffParis": "04:00",
-      "kickoffIso": "2026-12-03T04:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Major League Soccer",
-      "venue": "PayPal Park",
-      "status": "LIVE",
-      "stateLabel": "77ʹ",
-      "minute": 77,
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "htScore": {
-        "home": 1,
-        "away": 1
-      },
-      "stats": {
-        "corners": {
-          "away": 4,
-          "home": 0
-        },
-        "shotsOffTarget": {
-          "away": 5,
-          "home": 0
-        },
-        "shotsTotal": {
-          "away": 10,
-          "home": 4
-        },
-        "attacks": {
-          "away": 63,
-          "home": 69
-        },
-        "dangerousAttacks": {
-          "away": 36,
-          "home": 23
-        },
-        "possession": {
-          "away": 47,
-          "home": 53
-        },
-        "shotsInsideBox": {
-          "away": 7,
-          "home": 3
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 1
-        },
-        "offsides": {
-          "away": 2,
-          "home": 1
-        },
-        "goals": {
-          "away": 1,
-          "home": 2
-        },
-        "goalAttempts": {
-          "away": 1,
-          "home": 1
-        },
-        "fouls": {
-          "away": 9,
-          "home": 10
-        },
-        "saves": {
-          "away": 2,
-          "home": 3
-        },
-        "shotsBlocked": {
-          "away": 1,
-          "home": 0
-        },
-        "assists": {
-          "away": 1,
-          "home": 2
-        },
-        "redCards": {
-          "away": 1,
-          "home": 0
-        },
-        "yellowCards": {
-          "away": 1,
-          "home": 0
-        },
-        "shotsOnTarget": {
-          "away": 4,
-          "home": 4
-        }
-      },
-      "events": [
-        {
-          "id": 158863837,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Preston Judd",
-          "relatedPlayer": "Ousseni Bouda",
-          "minute": 3,
-          "extraMinute": null,
-          "minuteLabel": "3",
-          "result": "1-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158863890,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Lucas Halter",
-          "relatedPlayer": "Guilherme",
-          "minute": 25,
-          "extraMinute": null,
-          "minuteLabel": "25",
-          "result": "1-1",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158863951,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Ousseni Bouda",
-          "relatedPlayer": "Ronaldo Vieira",
-          "minute": 51,
-          "extraMinute": null,
-          "minuteLabel": "51",
-          "result": "2-1",
-          "info": "Right foot shot",
-          "addition": "3rd Goal"
-        },
-        {
-          "id": 158863959,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Lucas Halter",
-          "relatedPlayer": null,
-          "minute": 62,
-          "extraMinute": null,
-          "minuteLabel": "62",
-          "result": null,
-          "info": "Argument",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158863962,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Nick Markanich",
-          "relatedPlayer": "Duncan McGuire",
-          "minute": 65,
-          "extraMinute": null,
-          "minuteLabel": "65",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158863961,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Duane Holmes",
-          "relatedPlayer": "Felipe Andrade",
-          "minute": 66,
-          "extraMinute": null,
-          "minuteLabel": "66",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158863965,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Eduard Löwen",
-          "relatedPlayer": "Timo Werner",
-          "minute": 74,
-          "extraMinute": null,
-          "minuteLabel": "74",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158863966,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Vítor Costa",
-          "relatedPlayer": "Jamar Ricketts",
-          "minute": 74,
-          "extraMinute": null,
-          "minuteLabel": "74",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158863968,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Marcelo Saracchi",
-          "relatedPlayer": "Franco Negri",
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Preston Judd (SJ Earthquakes)",
-          "pick": "Preston Judd",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 3e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 1–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 1",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Houston Dynamo",
-          "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Houston Dynamo (mené) marque encore",
-          "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "Houston Dynamo est mené 2–1 à la 77e minute et les statistiques disponibles lui sont favorables (possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Houston Dynamo revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Houston Dynamo est mené 2–1 à la 77e minute et les statistiques disponibles lui sont favorables (possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4)."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 4,5 buts",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 3 but(s) en 77 minutes, projection d'environ 3,5 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 2–1."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "SJ Earthquakes : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) pour SJ Earthquakes."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "SJ Earthquakes : plus de 1,5 buts (déjà atteint)",
-          "pick": "home:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) pour SJ Earthquakes."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Houston Dynamo : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Houston Dynamo."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Houston Dynamo : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Houston Dynamo a 1 but(s) à la 77e, projection d'environ 1,2."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 8,5 corners",
-          "pick": "U8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 0–4 (total 4) à la 77e, projection d'environ 4,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 9,5 corners",
-          "pick": "U9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 0–4 (total 4) à la 77e, projection d'environ 4,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10 corners",
-          "pick": "U10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 0–4 (total 4) à la 77e, projection d'environ 4,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 0–4 (total 4) à la 77e, projection d'environ 4,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 0–4 (total 4) à la 77e, projection d'environ 4,7."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 4,5 cartons",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 77e, projection d'environ 2,3."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 5,5 cartons",
-          "pick": "U5.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 77e, projection d'environ 2,3."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 77e, projection d'environ 2,3."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "away",
-          "label": "Houston Dynamo va marquer",
-          "short": "Houst. but",
-          "confidence": "Moyenne",
-          "reason": "mené 2–1 à la 77e, possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4.",
-          "side": "away",
-          "line": null,
-          "matchId": "19908349",
-          "home": "SJ Earthquakes",
-          "away": "Houston Dynamo",
-          "league": "Major League Soccer",
-          "minute": 77,
-          "status": "LIVE",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "htScore": {
-            "home": 1,
-            "away": 1
-          },
-          "key": "19908349:sig:TEAM_SCORE:away"
-        },
-        {
-          "market": "NEXT_GOAL",
-          "pick": "away",
-          "label": "Prochain but : Houston Dynamo",
-          "short": "Hou. p.but",
-          "confidence": "Moyenne",
-          "reason": "Prochain but le plus probable pour Houston Dynamo (possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4).",
-          "side": "away",
-          "line": null,
-          "matchId": "19908349",
-          "home": "SJ Earthquakes",
-          "away": "Houston Dynamo",
-          "league": "Major League Soccer",
-          "minute": 77,
-          "status": "LIVE",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "htScore": {
-            "home": 1,
-            "away": 1
-          },
-          "key": "19908349:sig:NEXT_GOAL:away"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "X2",
-          "label": "Double chance X2 (Houston Dynamo)",
-          "short": "DC X2",
-          "confidence": "Moyenne",
-          "reason": "mené 2–1 à la 77e, possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4.",
-          "side": "away",
-          "line": null,
-          "matchId": "19908349",
-          "home": "SJ Earthquakes",
-          "away": "Houston Dynamo",
-          "league": "Major League Soccer",
-          "minute": 77,
-          "status": "LIVE",
-          "score": {
-            "home": 2,
-            "away": 1
-          },
-          "htScore": {
-            "home": 1,
-            "away": 1
-          },
-          "key": "19908349:sig:DOUBLE_CHANCE:X2"
-        }
-      ]
-    }
-  ],
+  "matches": [],
   "upcoming": [
     {
       "id": "19722074",
@@ -523,69 +57,100 @@
       "stateLabel": "À venir"
     }
   ],
-  "signals": [
+  "signals": [],
+  "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
+  "tipStatus": [
     {
-      "key": "19908349:sig:TEAM_SCORE:away",
-      "matchId": "19908349",
-      "home": "SJ Earthquakes",
-      "away": "Houston Dynamo",
-      "league": "Major League Soccer",
-      "minute": 77,
-      "status": "LIVE",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "market": "TEAM_SCORE",
-      "pick": "away",
-      "label": "Houston Dynamo va marquer",
-      "short": "Houst. but",
-      "confidence": "Moyenne",
-      "reason": "mené 2–1 à la 77e, possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4."
-    },
-    {
-      "key": "19908349:sig:NEXT_GOAL:away",
-      "matchId": "19908349",
-      "home": "SJ Earthquakes",
-      "away": "Houston Dynamo",
-      "league": "Major League Soccer",
-      "minute": 77,
-      "status": "LIVE",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "market": "NEXT_GOAL",
-      "pick": "away",
-      "label": "Prochain but : Houston Dynamo",
-      "short": "Hou. p.but",
-      "confidence": "Moyenne",
-      "reason": "Prochain but le plus probable pour Houston Dynamo (possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4)."
-    },
-    {
-      "key": "19908349:sig:DOUBLE_CHANCE:X2",
-      "matchId": "19908349",
-      "home": "SJ Earthquakes",
-      "away": "Houston Dynamo",
-      "league": "Major League Soccer",
-      "minute": 77,
-      "status": "LIVE",
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "market": "DOUBLE_CHANCE",
-      "pick": "X2",
-      "label": "Double chance X2 (Houston Dynamo)",
-      "short": "DC X2",
-      "confidence": "Moyenne",
-      "reason": "mené 2–1 à la 77e, possession 53–47, tirs 4–10, attaques dangereuses 23–36, corners 0–4."
+      "title": "Top Tip IA du jour",
+      "totalOdds": 1.85,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "juventus-turin-sassuolo-calcio-2026-12-03",
+          "label": "Juventus Turin – Sassuolo Calcio",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.09,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "lyngby-bk-fc-nordsjaelland-2026-12-03",
+          "label": "Lyngby BK – FC Nordsjaelland",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.14,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "cf-monterrey-cd-guadalajara-2026-12-03",
+          "label": "CF Monterrey – CD Guadalajara",
+          "pick": "Double chance X2",
+          "market": "X2",
+          "odds": 1.49,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        }
+      ]
     }
   ],
-  "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
-  "tipStatus": [],
-  "ticketStatus": [],
-  "emptyReason": null,
+  "ticketStatus": [
+    {
+      "id": "us-a",
+      "title": "Ultra-safe A — 3 matchs validés",
+      "totalOdds": 1.95,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "lyngby-bk-fc-nordsjaelland-2026-12-03",
+          "label": "Lyngby BK – FC Nordsjaelland",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.14,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "juventus-turin-sassuolo-calcio-2026-12-03",
+          "label": "Juventus Turin – Sassuolo Calcio",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.15,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "cf-monterrey-cd-guadalajara-2026-12-03",
+          "label": "CF Monterrey – CD Guadalajara",
+          "pick": "Double chance X2",
+          "market": "X2",
+          "odds": 1.49,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        }
+      ]
+    }
+  ],
+  "emptyReason": "Aucun match en direct parmi les championnats couverts par votre abonnement SportMonks (Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs). Les autres championnats apparaîtront après un passage à un plan payant.",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
     "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
