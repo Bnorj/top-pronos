@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:09:36+01:00",
+  "updatedAt": "2026-12-03T23:38:21+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -18649,12 +18649,54 @@
         "juventus-turin-sassuolo-calcio-2026-12-03": {
           "home": "Juventus Turin",
           "away": "Sassuolo Calcio",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 1
+          },
+          "htScore": {
+            "home": 2,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "Douglas Luiz",
+              "team": "home",
+              "minute": 11,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "R. Kolo Muani",
+              "team": "home",
+              "minute": 43,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "J. Cabal",
+              "team": "away",
+              "minute": 21,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "Juan Cabal",
+              "team": "away",
+              "minute": 21,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "Randal Kolo Muani",
+              "team": "home",
+              "minute": 43,
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "scorerNote": "Douglas Luiz 11', R. Kolo Muani 43' (sp), J. Cabal 21' (CSC), Juan Cabal 21' (CSC), Randal Kolo Muani 43' (sp)",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-03",
           "note": null
         },
@@ -18676,9 +18718,9 @@
         "totalOdds": 1.85,
         "confidence": "Élevée",
         "status": "pending",
-        "won": 0,
+        "won": 1,
         "lost": 0,
-        "pending": 3,
+        "pending": 2,
         "unverified": 0,
         "legs": [
           {
@@ -18688,12 +18730,15 @@
             "pick": "Double chance 1X",
             "market": "1X",
             "odds": 1.09,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 2–1.",
+            "score": {
+              "home": 2,
+              "away": 1
+            },
+            "scoreText": "2–1",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "lyngby-bk-fc-nordsjaelland-2026-12-03",
@@ -18734,9 +18779,9 @@
           "confidence": "Élevée",
           "kind": "ultra-safe",
           "status": "pending",
-          "won": 0,
+          "won": 1,
           "lost": 0,
-          "pending": 3,
+          "pending": 2,
           "unverified": 0,
           "legs": [
             {
@@ -18760,12 +18805,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.15,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 2–1 (total 3 > 1.5).",
+              "score": {
+                "home": 2,
+                "away": 1
+              },
+              "scoreText": "2–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "cf-monterrey-cd-guadalajara-2026-12-03",
@@ -18798,12 +18846,12 @@
       "winRate": 50.0
     },
     "topTipLegs": {
-      "won": 63,
+      "won": 64,
       "lost": 6,
-      "pending": 3,
+      "pending": 2,
       "unverified": 0,
-      "settled": 69,
-      "winRate": 91.3
+      "settled": 70,
+      "winRate": 91.4
     },
     "tickets": {
       "won": 7,
@@ -18830,12 +18878,12 @@
       "winRate": 0.0
     },
     "ticketLegs": {
-      "won": 198,
+      "won": 199,
       "lost": 48,
-      "pending": 4,
+      "pending": 3,
       "unverified": 0,
-      "settled": 246,
-      "winRate": 80.5
+      "settled": 247,
+      "winRate": 80.6
     },
     "byDay": [
       {
@@ -19208,9 +19256,9 @@
         "dateLabel": "Jeudi 3 décembre 2026",
         "topTip": "pending",
         "topTipOdds": 1.85,
-        "topTipWonLegs": 0,
+        "topTipWonLegs": 1,
         "topTipLostLegs": 0,
-        "topTipPendingLegs": 3,
+        "topTipPendingLegs": 2,
         "topTipUnverifiedLegs": 0,
         "tickets": [
           {
