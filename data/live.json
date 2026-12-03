@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T02:24:48+01:00",
+  "generatedAt": "2026-12-03T02:39:11+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -104,17 +104,21 @@
           "away": 1,
           "home": 1
         },
+        "goalAttempts": {
+          "away": 1,
+          "home": 6
+        },
         "fouls": {
           "away": 8,
           "home": 8
         },
         "saves": {
-          "away": 2,
+          "away": 3,
           "home": 1
         },
         "shotsBlocked": {
           "away": 3,
-          "home": 2
+          "home": 1
         },
         "assists": {
           "away": 0,
@@ -126,7 +130,7 @@
         },
         "shotsOnTarget": {
           "away": 1,
-          "home": 3
+          "home": 4
         }
       },
       "events": [
@@ -228,7 +232,7 @@
           "label": "Prochain but le plus probable : Athletico PR",
           "pick": "home",
           "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 38–62, tirs cadrés 3–1, tirs 8–4, attaques dangereuses 14–16). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 38–62, tirs cadrés 4–1, tirs 8–4, attaques dangereuses 14–16). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
@@ -301,7 +305,7 @@
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
           "confidence": "Moyenne",
-          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 4 tirs cadrés.",
+          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 5 tirs cadrés.",
           "side": null,
           "line": 0.5,
           "matchId": "19621702",
@@ -348,1305 +352,6 @@
       ]
     },
     {
-      "id": "19621704",
-      "sportmonksId": 19621704,
-      "home": "Cruzeiro",
-      "away": "Internacional",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Estádio Governador Magalhães Pinto",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "htScore": {
-        "home": 0,
-        "away": 1
-      },
-      "stats": {
-        "corners": {
-          "away": 8,
-          "home": 2
-        },
-        "shotsOffTarget": {
-          "away": 3,
-          "home": 4
-        },
-        "shotsTotal": {
-          "away": 12,
-          "home": 9
-        },
-        "attacks": {
-          "away": 56,
-          "home": 42
-        },
-        "dangerousAttacks": {
-          "away": 28,
-          "home": 24
-        },
-        "possession": {
-          "away": 35,
-          "home": 65
-        },
-        "shotsInsideBox": {
-          "away": 9,
-          "home": 6
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 3
-        },
-        "offsides": {
-          "away": 1,
-          "home": 0
-        },
-        "goals": {
-          "away": 1,
-          "home": 0
-        },
-        "fouls": {
-          "away": 10,
-          "home": 6
-        },
-        "saves": {
-          "away": 1,
-          "home": 1
-        },
-        "shotsBlocked": {
-          "away": 7,
-          "home": 4
-        },
-        "assists": {
-          "away": 1,
-          "home": 0
-        },
-        "yellowCards": {
-          "away": 1,
-          "home": 1
-        },
-        "shotsOnTarget": {
-          "away": 2,
-          "home": 1
-        }
-      },
-      "events": [
-        {
-          "id": 158863037,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Felipe Morais",
-          "relatedPlayer": null,
-          "minute": 21,
-          "extraMinute": null,
-          "minuteLabel": "21",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158863066,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Alerrandro",
-          "relatedPlayer": "Ronaldo",
-          "minute": 24,
-          "extraMinute": null,
-          "minuteLabel": "24",
-          "result": "0-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158863217,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Vitinho",
-          "relatedPlayer": null,
-          "minute": 42,
-          "extraMinute": null,
-          "minuteLabel": "42",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Alerrandro (Internacional)",
-          "pick": "Alerrandro",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 24e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Internacional",
-          "pick": "2",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Internacional",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 65–35, tirs cadrés 1–2, tirs 9–12, attaques dangereuses 24–28, corners 2–8). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Cruzeiro (mené) marque encore",
-          "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "Cruzeiro est mené 0–1 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Cruzeiro revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Cruzeiro est mené 0–1 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de Cruzeiro",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Cruzeiro est mené 0–1 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 45 minutes, projection d'environ 2,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Cruzeiro n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Internacional : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Internacional."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 2–8 (total 10)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners (déjà atteint)",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 2–8 (total 10)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 2–8 (total 10) à la 45e, projection d'environ 20,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 2–8 (total 10) à la 45e, projection d'environ 20,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 2–8 (total 10) à la 45e, projection d'environ 20,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons",
-          "pick": "O2.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
-        }
-      ],
-      "signals": [
-        {
-          "market": "CORNERS",
-          "pick": "O12.5",
-          "label": "Plus de 12,5 corners",
-          "short": "+12,5 cor",
-          "confidence": "Élevée",
-          "reason": "Corners 2–8 (total 10) à la 45e, projection d'environ 20,0.",
-          "side": null,
-          "line": 12.5,
-          "matchId": "19621704",
-          "home": "Cruzeiro",
-          "away": "Internacional",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19621704:sig:CORNERS:O12.5"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 3 tirs cadrés.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19621704",
-          "home": "Cruzeiro",
-          "away": "Internacional",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19621704:sig:SECOND_OU:O0.5"
-        }
-      ]
-    },
-    {
-      "id": "19621706",
-      "sportmonksId": 19621706,
-      "home": "Palmeiras",
-      "away": "Coritiba",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Allianz Parque",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 1,
-          "home": 5
-        },
-        "shotsOffTarget": {
-          "away": 1,
-          "home": 6
-        },
-        "shotsTotal": {
-          "away": 4,
-          "home": 12
-        },
-        "attacks": {
-          "away": 35,
-          "home": 59
-        },
-        "dangerousAttacks": {
-          "away": 8,
-          "home": 40
-        },
-        "possession": {
-          "away": 45,
-          "home": 55
-        },
-        "shotsInsideBox": {
-          "away": 2,
-          "home": 8
-        },
-        "shotsOutsideBox": {
-          "away": 2,
-          "home": 4
-        },
-        "fouls": {
-          "away": 6,
-          "home": 4
-        },
-        "saves": {
-          "away": 0,
-          "home": 1
-        },
-        "shotsBlocked": {
-          "away": 2,
-          "home": 6
-        },
-        "yellowCards": {
-          "away": 1,
-          "home": 0
-        },
-        "shotsOnTarget": {
-          "away": 1,
-          "home": 0
-        }
-      },
-      "events": [
-        {
-          "id": 158863151,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Nicolás Fonseca",
-          "relatedPlayer": null,
-          "minute": 34,
-          "extraMinute": null,
-          "minuteLabel": "34",
-          "result": null,
-          "info": "Argument",
-          "addition": "1st Yellowcard"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Palmeiras",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 55–45, tirs cadrés 0–1, tirs 12–4, attaques dangereuses 40–8, corners 5–1). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 1,5 buts",
-          "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Palmeiras et Coritiba n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "home",
-          "label": "Palmeiras va marquer",
-          "short": "Palme. but",
-          "confidence": "Élevée",
-          "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 0–1, tirs 12–4, attaques dangereuses 40–8, corners 5–1.",
-          "side": "home",
-          "line": null,
-          "matchId": "19621706",
-          "home": "Palmeiras",
-          "away": "Coritiba",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621706:sig:TEAM_SCORE:home"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "1X",
-          "label": "Double chance 1X (Palmeiras)",
-          "short": "DC 1X",
-          "confidence": "Élevée",
-          "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 0–1, tirs 12–4, attaques dangereuses 40–8, corners 5–1.",
-          "side": "home",
-          "line": null,
-          "matchId": "19621706",
-          "home": "Palmeiras",
-          "away": "Coritiba",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621706:sig:DOUBLE_CHANCE:1X"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 1 tirs cadrés.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19621706",
-          "home": "Palmeiras",
-          "away": "Coritiba",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621706:sig:SECOND_OU:O0.5"
-        },
-        {
-          "market": "CORNERS",
-          "pick": "O10.5",
-          "label": "Plus de 10,5 corners",
-          "short": "+10,5 cor",
-          "confidence": "Moyenne",
-          "reason": "Corners 5–1 (total 6) à la 45e, projection d'environ 12,0.",
-          "side": null,
-          "line": 10.5,
-          "matchId": "19621706",
-          "home": "Palmeiras",
-          "away": "Coritiba",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621706:sig:CORNERS:O10.5"
-        }
-      ]
-    },
-    {
-      "id": "19621709",
-      "sportmonksId": 19621709,
-      "home": "Flamengo",
-      "away": "Chapecoense",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Estadio Jornalista Mário Filho",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 0,
-          "home": 8
-        },
-        "shotsOffTarget": {
-          "away": 2,
-          "home": 6
-        },
-        "shotsTotal": {
-          "away": 4,
-          "home": 16
-        },
-        "attacks": {
-          "away": 37,
-          "home": 73
-        },
-        "dangerousAttacks": {
-          "away": 5,
-          "home": 58
-        },
-        "possession": {
-          "away": 36,
-          "home": 64
-        },
-        "shotsInsideBox": {
-          "away": 1,
-          "home": 10
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 6
-        },
-        "fouls": {
-          "away": 2,
-          "home": 3
-        },
-        "saves": {
-          "away": 5,
-          "home": 1
-        },
-        "shotsBlocked": {
-          "away": 1,
-          "home": 5
-        },
-        "shotsOnTarget": {
-          "away": 1,
-          "home": 5
-        }
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Flamengo",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 58–5, corners 8–0). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 1,5 buts",
-          "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Flamengo et Chapecoense n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 8–0 (total 8) à la 45e, projection d'environ 16,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 8–0 (total 8) à la 45e, projection d'environ 16,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 8–0 (total 8) à la 45e, projection d'environ 16,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 8–0 (total 8) à la 45e, projection d'environ 16,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 8–0 (total 8) à la 45e, projection d'environ 16,0."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "home",
-          "label": "Flamengo va marquer",
-          "short": "Flame. but",
-          "confidence": "Élevée",
-          "reason": "score 0–0 à la 45e, possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 58–5, corners 8–0.",
-          "side": "home",
-          "line": null,
-          "matchId": "19621709",
-          "home": "Flamengo",
-          "away": "Chapecoense",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621709:sig:TEAM_SCORE:home"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "1X",
-          "label": "Double chance 1X (Flamengo)",
-          "short": "DC 1X",
-          "confidence": "Élevée",
-          "reason": "score 0–0 à la 45e, possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 58–5, corners 8–0.",
-          "side": "home",
-          "line": null,
-          "matchId": "19621709",
-          "home": "Flamengo",
-          "away": "Chapecoense",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621709:sig:DOUBLE_CHANCE:1X"
-        },
-        {
-          "market": "CORNERS",
-          "pick": "O12.5",
-          "label": "Plus de 12,5 corners",
-          "short": "+12,5 cor",
-          "confidence": "Élevée",
-          "reason": "Corners 8–0 (total 8) à la 45e, projection d'environ 16,0.",
-          "side": null,
-          "line": 12.5,
-          "matchId": "19621709",
-          "home": "Flamengo",
-          "away": "Chapecoense",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621709:sig:CORNERS:O12.5"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 6 tirs cadrés.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19621709",
-          "home": "Flamengo",
-          "away": "Chapecoense",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621709:sig:SECOND_OU:O0.5"
-        }
-      ]
-    },
-    {
-      "id": "19621705",
-      "sportmonksId": 19621705,
-      "home": "Bragantino",
-      "away": "Fluminense",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Estádio Cicero de Souza Marques",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 1,
-          "home": 5
-        },
-        "shotsOffTarget": {
-          "away": 1,
-          "home": 9
-        },
-        "shotsTotal": {
-          "away": 7,
-          "home": 17
-        },
-        "attacks": {
-          "away": 42,
-          "home": 70
-        },
-        "dangerousAttacks": {
-          "away": 23,
-          "home": 63
-        },
-        "possession": {
-          "away": 49,
-          "home": 51
-        },
-        "shotsInsideBox": {
-          "away": 3,
-          "home": 10
-        },
-        "shotsOutsideBox": {
-          "away": 4,
-          "home": 7
-        },
-        "fouls": {
-          "away": 4,
-          "home": 5
-        },
-        "saves": {
-          "away": 6,
-          "home": 3
-        },
-        "shotsBlocked": {
-          "away": 3,
-          "home": 2
-        },
-        "shotsOnTarget": {
-          "away": 3,
-          "home": 6
-        }
-      },
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Bragantino",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 51–49, tirs cadrés 6–3, tirs 17–7, attaques dangereuses 63–23, corners 5–1). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 1,5 buts",
-          "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Bragantino et Fluminense n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "home",
-          "label": "Bragantino va marquer",
-          "short": "Braga. but",
-          "confidence": "Élevée",
-          "reason": "score 0–0 à la 45e, possession 51–49, tirs cadrés 6–3, tirs 17–7, attaques dangereuses 63–23, corners 5–1.",
-          "side": "home",
-          "line": null,
-          "matchId": "19621705",
-          "home": "Bragantino",
-          "away": "Fluminense",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621705:sig:TEAM_SCORE:home"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "1X",
-          "label": "Double chance 1X (Bragantino)",
-          "short": "DC 1X",
-          "confidence": "Élevée",
-          "reason": "score 0–0 à la 45e, possession 51–49, tirs cadrés 6–3, tirs 17–7, attaques dangereuses 63–23, corners 5–1.",
-          "side": "home",
-          "line": null,
-          "matchId": "19621705",
-          "home": "Bragantino",
-          "away": "Fluminense",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621705:sig:DOUBLE_CHANCE:1X"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Élevée",
-          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 9 tirs cadrés.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19621705",
-          "home": "Bragantino",
-          "away": "Fluminense",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621705:sig:SECOND_OU:O0.5"
-        },
-        {
-          "market": "CORNERS",
-          "pick": "O10.5",
-          "label": "Plus de 10,5 corners",
-          "short": "+10,5 cor",
-          "confidence": "Moyenne",
-          "reason": "Corners 5–1 (total 6) à la 45e, projection d'environ 12,0.",
-          "side": null,
-          "line": 10.5,
-          "matchId": "19621705",
-          "home": "Bragantino",
-          "away": "Fluminense",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621705:sig:CORNERS:O10.5"
-        }
-      ]
-    },
-    {
-      "id": "19621703",
-      "sportmonksId": 19621703,
-      "home": "Grêmio",
-      "away": "Mirassol",
-      "kickoffParis": "01:30",
-      "kickoffIso": "2026-12-03T01:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Serie A",
-      "venue": "Arena do Grêmio",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 0,
-          "home": 1
-        },
-        "shotsOffTarget": {
-          "away": 4,
-          "home": 4
-        },
-        "shotsTotal": {
-          "away": 4,
-          "home": 7
-        },
-        "attacks": {
-          "away": 43,
-          "home": 70
-        },
-        "dangerousAttacks": {
-          "away": 19,
-          "home": 23
-        },
-        "possession": {
-          "away": 45,
-          "home": 55
-        },
-        "shotsInsideBox": {
-          "away": 1,
-          "home": 3
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 4
-        },
-        "offsides": {
-          "away": 1,
-          "home": 1
-        },
-        "fouls": {
-          "away": 6,
-          "home": 4
-        },
-        "saves": {
-          "away": 2,
-          "home": 1
-        },
-        "shotsBlocked": {
-          "away": 0,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 1,
-          "home": 1
-        },
-        "shotsOnTarget": {
-          "away": 0,
-          "home": 2
-        }
-      },
-      "events": [
-        {
-          "id": 158863131,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Eduardo",
-          "relatedPlayer": null,
-          "minute": 32,
-          "extraMinute": null,
-          "minuteLabel": "32",
-          "result": null,
-          "info": "Persistent fouling",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158863191,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "José Aldo",
-          "relatedPlayer": "Neto Moura",
-          "minute": 39,
-          "extraMinute": null,
-          "minuteLabel": "39",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158863238,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Erick Noriega",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": null,
-          "minuteLabel": "45",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Grêmio",
-          "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 55–45, tirs cadrés 2–0, tirs 7–4, attaques dangereuses 23–19, corners 1–0). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 1,5 buts",
-          "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Grêmio et Mirassol n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons",
-          "pick": "O2.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "home",
-          "label": "Grêmio va marquer",
-          "short": "Grêmio but",
-          "confidence": "Élevée",
-          "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 2–0, tirs 7–4, attaques dangereuses 23–19, corners 1–0.",
-          "side": "home",
-          "line": null,
-          "matchId": "19621703",
-          "home": "Grêmio",
-          "away": "Mirassol",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621703:sig:TEAM_SCORE:home"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "1X",
-          "label": "Double chance 1X (Grêmio)",
-          "short": "DC 1X",
-          "confidence": "Élevée",
-          "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 2–0, tirs 7–4, attaques dangereuses 23–19, corners 1–0.",
-          "side": "home",
-          "line": null,
-          "matchId": "19621703",
-          "home": "Grêmio",
-          "away": "Mirassol",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621703:sig:DOUBLE_CHANCE:1X"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 2 tirs cadrés.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19621703",
-          "home": "Grêmio",
-          "away": "Mirassol",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19621703:sig:SECOND_OU:O0.5"
-        }
-      ]
-    },
-    {
       "id": "19908343",
       "sportmonksId": 19908343,
       "home": "New England",
@@ -1658,8 +363,8 @@
       "league": "Major League Soccer",
       "venue": "Boston Stadium",
       "status": "LIVE",
-      "stateLabel": "54ʹ",
-      "minute": 54,
+      "stateLabel": "69ʹ",
+      "minute": 69,
       "score": {
         "home": 1,
         "away": 1
@@ -1670,56 +375,60 @@
       },
       "stats": {
         "corners": {
-          "away": 3,
+          "away": 4,
           "home": 2
         },
         "shotsOffTarget": {
-          "away": 3,
+          "away": 4,
           "home": 2
         },
         "shotsTotal": {
-          "away": 7,
-          "home": 5
+          "away": 9,
+          "home": 6
         },
         "attacks": {
-          "away": 58,
-          "home": 55
+          "away": 79,
+          "home": 67
         },
         "dangerousAttacks": {
-          "away": 24,
-          "home": 16
+          "away": 30,
+          "home": 22
         },
         "possession": {
-          "away": 39,
-          "home": 61
+          "away": 40,
+          "home": 60
         },
         "shotsInsideBox": {
           "away": 6,
-          "home": 4
+          "home": 5
         },
         "shotsOutsideBox": {
-          "away": 1,
+          "away": 3,
           "home": 1
         },
         "offsides": {
           "away": 0,
-          "home": 1
+          "home": 2
         },
         "goals": {
           "away": 1,
           "home": 1
         },
+        "goalAttempts": {
+          "away": 4,
+          "home": 3
+        },
         "fouls": {
-          "away": 10,
-          "home": 10
+          "away": 12,
+          "home": 13
         },
         "saves": {
           "away": 1,
           "home": 1
         },
         "shotsBlocked": {
-          "away": 2,
-          "home": 1
+          "away": 3,
+          "home": 2
         },
         "assists": {
           "away": 1,
@@ -1790,6 +499,48 @@
           "result": "1-1",
           "info": "Right foot shot",
           "addition": "2nd Goal"
+        },
+        {
+          "id": 158863287,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Alhassan Yusuf",
+          "relatedPlayer": "Matt Polster",
+          "minute": 64,
+          "extraMinute": null,
+          "minuteLabel": "64",
+          "result": null,
+          "info": null,
+          "addition": "2nd Substitution"
+        },
+        {
+          "id": 158863288,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Quinn Sullivan",
+          "relatedPlayer": "Indiana Vassilev",
+          "minute": 64,
+          "extraMinute": null,
+          "minuteLabel": "64",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
+        },
+        {
+          "id": 158863291,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Danley Jean Jacques",
+          "relatedPlayer": null,
+          "minute": 68,
+          "extraMinute": null,
+          "minuteLabel": "68",
+          "result": null,
+          "info": null,
+          "addition": "3rd Yellowcard"
         }
       ],
       "suggestions": [
@@ -1819,7 +570,7 @@
           "label": "Prochain but le plus probable : Philadelphia Union",
           "pick": "away",
           "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 61–39, tirs 5–7, attaques dangereuses 16–24, corners 2–3). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 60–40, tirs 6–9, attaques dangereuses 22–30, corners 2–4). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
@@ -1837,17 +588,10 @@
         },
         {
           "market": "OU",
-          "label": "Plus de 2,5 buts",
-          "pick": "O2.5",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 2 but(s) en 54 minutes, projection d'environ 3,3 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 4,5 buts",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 2 but(s) en 54 minutes, projection d'environ 3,3 buts à 90 minutes."
+          "reason": "Rythme observé : 2 but(s) en 69 minutes, projection d'environ 2,6 buts à 90 minutes."
         },
         {
           "market": "BTTS",
@@ -1865,31 +609,73 @@
         },
         {
           "market": "TEAM_OU",
+          "label": "New England : moins de 2,5 buts",
+          "pick": "home:U2.5",
+          "confidence": "Moyenne",
+          "reason": "New England a 1 but(s) à la 69e, projection d'environ 1,3."
+        },
+        {
+          "market": "TEAM_OU",
           "label": "Philadelphia Union : plus de 0,5 buts (déjà atteint)",
           "pick": "away:O0.5",
           "confidence": "Élevée",
           "reason": "Déjà 1 but(s) pour Philadelphia Union."
         },
         {
+          "market": "TEAM_OU",
+          "label": "Philadelphia Union : moins de 2,5 buts",
+          "pick": "away:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Philadelphia Union a 1 but(s) à la 69e, projection d'environ 1,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Moins de 9,5 corners",
+          "pick": "U9.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 2–4 (total 6) à la 69e, projection d'environ 7,8."
+        },
+        {
           "market": "CORNERS",
           "label": "Moins de 10 corners",
           "pick": "U10",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 2–3 (total 5) à la 54e, projection d'environ 8,3."
+          "reason": "Corners actuels 2–4 (total 6) à la 69e, projection d'environ 7,8."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 10,5 corners",
           "pick": "U10.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 2–3 (total 5) à la 54e, projection d'environ 8,3."
+          "reason": "Corners actuels 2–4 (total 6) à la 69e, projection d'environ 7,8."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 11,5 corners",
           "pick": "U11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 2–3 (total 5) à la 54e, projection d'environ 8,3."
+          "reason": "Corners actuels 2–4 (total 6) à la 69e, projection d'environ 7,8."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 4,5 cartons",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 69e, projection d'environ 2,6."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 5,5 cartons",
+          "pick": "U5.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 69e, projection d'environ 2,6."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 6,5 cartons",
+          "pick": "U6.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 69e, projection d'environ 2,6."
         }
       ],
       "signals": [
@@ -1899,14 +685,14 @@
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
           "confidence": "Moyenne",
-          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 54e, 4 tirs cadrés.",
+          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 69e, 4 tirs cadrés.",
           "side": null,
           "line": 0.5,
           "matchId": "19908343",
           "home": "New England",
           "away": "Philadelphia Union",
           "league": "Major League Soccer",
-          "minute": 54,
+          "minute": 69,
           "status": "LIVE",
           "score": {
             "home": 1,
@@ -1978,6 +764,10 @@
         "offsides": {
           "away": 2,
           "home": 0
+        },
+        "goalAttempts": {
+          "away": 7,
+          "home": 1
         },
         "fouls": {
           "away": 8,
@@ -2087,6 +877,257 @@
       ]
     },
     {
+      "id": "19621709",
+      "sportmonksId": 19621709,
+      "home": "Flamengo",
+      "away": "Chapecoense",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estadio Jornalista Mário Filho",
+      "status": "LIVE",
+      "stateLabel": "47ʹ",
+      "minute": 47,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 0,
+          "home": 8
+        },
+        "shotsOffTarget": {
+          "away": 2,
+          "home": 6
+        },
+        "shotsTotal": {
+          "away": 4,
+          "home": 16
+        },
+        "attacks": {
+          "away": 37,
+          "home": 79
+        },
+        "dangerousAttacks": {
+          "away": 5,
+          "home": 59
+        },
+        "possession": {
+          "away": 36,
+          "home": 64
+        },
+        "shotsInsideBox": {
+          "away": 1,
+          "home": 10
+        },
+        "shotsOutsideBox": {
+          "away": 3,
+          "home": 6
+        },
+        "goalAttempts": {
+          "away": 3,
+          "home": 11
+        },
+        "fouls": {
+          "away": 2,
+          "home": 3
+        },
+        "saves": {
+          "away": 5,
+          "home": 1
+        },
+        "shotsBlocked": {
+          "away": 1,
+          "home": 5
+        },
+        "shotsOnTarget": {
+          "away": 1,
+          "home": 5
+        }
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Flamengo",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 59–5, corners 8–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 1,5 buts",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 47 minutes, projection d'environ 0,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Flamengo et Chapecoense n'a pas encore marqué à la 47e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 8–0 (total 8) à la 47e, projection d'environ 15,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 8–0 (total 8) à la 47e, projection d'environ 15,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 8–0 (total 8) à la 47e, projection d'environ 15,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 8–0 (total 8) à la 47e, projection d'environ 15,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 8–0 (total 8) à la 47e, projection d'environ 15,3."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Flamengo va marquer",
+          "short": "Flame. but",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 47e, possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 59–5, corners 8–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19621709",
+          "home": "Flamengo",
+          "away": "Chapecoense",
+          "league": "Serie A",
+          "minute": 47,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621709:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Flamengo",
+          "short": "Fla. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Flamengo (possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 59–5, corners 8–0).",
+          "side": "home",
+          "line": null,
+          "matchId": "19621709",
+          "home": "Flamengo",
+          "away": "Chapecoense",
+          "league": "Serie A",
+          "minute": 47,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621709:sig:NEXT_GOAL:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Flamengo)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 47e, possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 59–5, corners 8–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19621709",
+          "home": "Flamengo",
+          "away": "Chapecoense",
+          "league": "Serie A",
+          "minute": 47,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621709:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "CORNERS",
+          "pick": "O12.5",
+          "label": "Plus de 12,5 corners",
+          "short": "+12,5 cor",
+          "confidence": "Élevée",
+          "reason": "Corners 8–0 (total 8) à la 47e, projection d'environ 15,3.",
+          "side": null,
+          "line": 12.5,
+          "matchId": "19621709",
+          "home": "Flamengo",
+          "away": "Chapecoense",
+          "league": "Serie A",
+          "minute": 47,
+          "status": "LIVE",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621709:sig:CORNERS:O12.5"
+        }
+      ]
+    },
+    {
       "id": "19621701",
       "sportmonksId": 19621701,
       "home": "Bahia",
@@ -2148,6 +1189,10 @@
         "goals": {
           "away": 1,
           "home": 1
+        },
+        "goalAttempts": {
+          "away": 5,
+          "home": 3
         },
         "fouls": {
           "away": 7,
@@ -2393,336 +1438,576 @@
       ]
     },
     {
-      "id": "19621707",
-      "sportmonksId": 19621707,
-      "home": "Santos",
-      "away": "Botafogo",
+      "id": "19621706",
+      "sportmonksId": 19621706,
+      "home": "Palmeiras",
+      "away": "Coritiba",
       "kickoffParis": "01:30",
       "kickoffIso": "2026-12-03T01:30:00+01:00",
       "country": "—",
       "countryCode": "",
       "league": "Serie A",
-      "venue": "Estádio Urbano Caldeira",
+      "venue": "Allianz Parque",
       "status": "HT",
       "stateLabel": "Mi-temps",
       "minute": 45,
       "score": {
-        "home": 3,
+        "home": 0,
         "away": 0
       },
       "htScore": {
-        "home": 3,
+        "home": 0,
         "away": 0
       },
       "stats": {
         "corners": {
-          "away": 6,
-          "home": 3
-        },
-        "shotsOffTarget": {
-          "away": 7,
-          "home": 2
-        },
-        "shotsTotal": {
-          "away": 12,
-          "home": 12
-        },
-        "attacks": {
-          "away": 54,
-          "home": 36
-        },
-        "dangerousAttacks": {
-          "away": 34,
-          "home": 13
-        },
-        "possession": {
-          "away": 49,
-          "home": 51
-        },
-        "shotsInsideBox": {
-          "away": 6,
-          "home": 10
-        },
-        "shotsOutsideBox": {
-          "away": 6,
-          "home": 2
-        },
-        "offsides": {
-          "away": 0,
-          "home": 2
-        },
-        "goals": {
-          "away": 0,
-          "home": 3
-        },
-        "fouls": {
-          "away": 4,
+          "away": 1,
           "home": 5
         },
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 7
+        },
+        "shotsTotal": {
+          "away": 4,
+          "home": 13
+        },
+        "attacks": {
+          "away": 35,
+          "home": 59
+        },
+        "dangerousAttacks": {
+          "away": 8,
+          "home": 40
+        },
+        "possession": {
+          "away": 45,
+          "home": 55
+        },
+        "shotsInsideBox": {
+          "away": 2,
+          "home": 9
+        },
+        "shotsOutsideBox": {
+          "away": 2,
+          "home": 4
+        },
+        "goalAttempts": {
+          "away": 4,
+          "home": 7
+        },
+        "fouls": {
+          "away": 6,
+          "home": 4
+        },
         "saves": {
-          "away": 5,
-          "home": 2
-        },
-        "shotsBlocked": {
-          "away": 3,
-          "home": 1
-        },
-        "assists": {
           "away": 0,
           "home": 1
+        },
+        "shotsBlocked": {
+          "away": 2,
+          "home": 6
         },
         "yellowCards": {
           "away": 1,
           "home": 0
         },
         "shotsOnTarget": {
-          "away": 2,
-          "home": 9
+          "away": 1,
+          "home": 0
         }
       },
       "events": [
         {
-          "id": 158862830,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Everton",
-          "relatedPlayer": "Gabriel Barbosa",
-          "minute": 4,
-          "extraMinute": null,
-          "minuteLabel": "4",
-          "result": "1-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158863011,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Everton",
-          "relatedPlayer": null,
-          "minute": 17,
-          "extraMinute": null,
-          "minuteLabel": "17",
-          "result": "2-0",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158863093,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Everton",
-          "relatedPlayer": null,
-          "minute": 27,
-          "extraMinute": null,
-          "minuteLabel": "27",
-          "result": "3-0",
-          "info": "Right foot shot",
-          "addition": "3rd Goal"
-        },
-        {
-          "id": 158863115,
+          "id": 158863151,
           "type": "yellow",
           "typeId": 19,
           "team": "away",
-          "player": "Tiquinho Soares",
+          "player": "Nicolás Fonseca",
           "relatedPlayer": null,
-          "minute": 30,
+          "minute": 34,
           "extraMinute": null,
-          "minuteLabel": "30",
+          "minuteLabel": "34",
           "result": null,
-          "info": "Foul",
+          "info": "Argument",
           "addition": "1st Yellowcard"
         }
       ],
       "suggestions": [
         {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Everton (Santos)",
-          "pick": "Everton",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 4e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
           "market": "HT_RESULT",
-          "label": "Résultat MT : Santos",
-          "pick": "1",
+          "label": "Résultat MT : nul",
+          "pick": "X",
           "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 3–0."
+          "reason": "Score à la mi-temps : 0–0."
         },
         {
           "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 3 · buts en 2e mi-temps pour l'instant : 0",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
           "pick": null,
           "confidence": "Élevée",
           "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Santos",
+          "label": "Prochain but le plus probable : Palmeiras",
           "pick": "home",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 51–49, tirs cadrés 9–2, attaques dangereuses 13–34, corners 3–6). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Botafogo (mené) marque encore",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Botafogo est mené 3–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_WIN",
-          "label": "Victoire de Botafogo (retour de 3 buts)",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Écart important (3–0) à la 45e."
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 55–45, tirs cadrés 0–1, tirs 13–4, attaques dangereuses 40–8, corners 5–1). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 3–0 (3 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 3–0 (3 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 3–0 (3 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 4,5 buts",
-          "pick": "O4.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 3 but(s) en 45 minutes, projection d'environ 6,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "label": "Moins de 1,5 buts",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Botafogo n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Santos : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Santos."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Santos : plus de 1,5 buts (déjà atteint)",
-          "pick": "home:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Santos."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Santos : plus de 2,5 buts (déjà atteint)",
-          "pick": "home:O2.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 3 but(s) pour Santos."
+          "reason": "Palmeiras et Coritiba n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
+          "label": "Plus de 8,5 corners",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 3–6 (total 9)."
+          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners",
           "pick": "O9.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 3–6 (total 9) à la 45e, projection d'environ 18,0."
+          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners",
           "pick": "O10",
           "confidence": "Élevée",
-          "reason": "Corners actuels 3–6 (total 9) à la 45e, projection d'environ 18,0."
+          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Palmeiras va marquer",
+          "short": "Palme. but",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 0–1, tirs 13–4, attaques dangereuses 40–8, corners 5–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19621706",
+          "home": "Palmeiras",
+          "away": "Coritiba",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621706:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Palmeiras)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 0–1, tirs 13–4, attaques dangereuses 40–8, corners 5–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19621706",
+          "home": "Palmeiras",
+          "away": "Coritiba",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621706:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 1 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19621706",
+          "home": "Palmeiras",
+          "away": "Coritiba",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621706:sig:SECOND_OU:O0.5"
+        },
+        {
+          "market": "CORNERS",
+          "pick": "O10.5",
+          "label": "Plus de 10,5 corners",
+          "short": "+10,5 cor",
+          "confidence": "Moyenne",
+          "reason": "Corners 5–1 (total 6) à la 45e, projection d'environ 12,0.",
+          "side": null,
+          "line": 10.5,
+          "matchId": "19621706",
+          "home": "Palmeiras",
+          "away": "Coritiba",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621706:sig:CORNERS:O10.5"
+        }
+      ]
+    },
+    {
+      "id": "19621704",
+      "sportmonksId": 19621704,
+      "home": "Cruzeiro",
+      "away": "Internacional",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Governador Magalhães Pinto",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "htScore": {
+        "home": 0,
+        "away": 1
+      },
+      "stats": {
+        "corners": {
+          "away": 8,
+          "home": 2
+        },
+        "shotsOffTarget": {
+          "away": 3,
+          "home": 4
+        },
+        "shotsTotal": {
+          "away": 12,
+          "home": 9
+        },
+        "attacks": {
+          "away": 56,
+          "home": 42
+        },
+        "dangerousAttacks": {
+          "away": 28,
+          "home": 24
+        },
+        "possession": {
+          "away": 35,
+          "home": 65
+        },
+        "shotsInsideBox": {
+          "away": 9,
+          "home": 6
+        },
+        "shotsOutsideBox": {
+          "away": 3,
+          "home": 3
+        },
+        "offsides": {
+          "away": 1,
+          "home": 0
+        },
+        "goals": {
+          "away": 1,
+          "home": 0
+        },
+        "goalAttempts": {
+          "away": 4,
+          "home": 4
+        },
+        "fouls": {
+          "away": 10,
+          "home": 6
+        },
+        "saves": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsBlocked": {
+          "away": 7,
+          "home": 4
+        },
+        "assists": {
+          "away": 1,
+          "home": 0
+        },
+        "yellowCards": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 2,
+          "home": 1
+        }
+      },
+      "events": [
+        {
+          "id": 158863037,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Felipe Morais",
+          "relatedPlayer": null,
+          "minute": 21,
+          "extraMinute": null,
+          "minuteLabel": "21",
+          "result": null,
+          "info": "Foul",
+          "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158863066,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Alerrandro",
+          "relatedPlayer": "Ronaldo",
+          "minute": 24,
+          "extraMinute": null,
+          "minuteLabel": "24",
+          "result": "0-1",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        },
+        {
+          "id": 158863217,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Vitinho",
+          "relatedPlayer": null,
+          "minute": 42,
+          "extraMinute": null,
+          "minuteLabel": "42",
+          "result": null,
+          "info": "Foul",
+          "addition": "2nd Yellowcard"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Alerrandro (Internacional)",
+          "pick": "Alerrandro",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 24e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Internacional",
+          "pick": "2",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–1."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Internacional",
+          "pick": "away",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 65–35, tirs cadrés 1–2, tirs 9–12, attaques dangereuses 24–28, corners 2–8). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Cruzeiro (mené) marque encore",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "Cruzeiro est mené 0–1 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (Cruzeiro revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. Cruzeiro est mené 0–1 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de Cruzeiro",
+          "pick": "home",
+          "confidence": "Faible",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Cruzeiro est mené 0–1 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 1 but(s) en 45 minutes, projection d'environ 2,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Cruzeiro n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Internacional : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Internacional."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners (déjà atteint)",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 2–8 (total 10)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners (déjà atteint)",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 2–8 (total 10)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 2–8 (total 10) à la 45e, projection d'environ 20,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners",
           "pick": "O10.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 3–6 (total 9) à la 45e, projection d'environ 18,0."
+          "reason": "Corners actuels 2–8 (total 10) à la 45e, projection d'environ 20,0."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 11,5 corners",
           "pick": "O11.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 3–6 (total 9) à la 45e, projection d'environ 18,0."
+          "reason": "Corners actuels 2–8 (total 10) à la 45e, projection d'environ 20,0."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 2,5 cartons",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
         }
       ],
       "signals": [
-        {
-          "market": "SECOND_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 2e MT",
-          "short": "+0,5 2MT",
-          "confidence": "Élevée",
-          "reason": "3 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 11 tirs cadrés.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19621707",
-          "home": "Santos",
-          "away": "Botafogo",
-          "league": "Serie A",
-          "minute": 45,
-          "status": "HT",
-          "score": {
-            "home": 3,
-            "away": 0
-          },
-          "htScore": {
-            "home": 3,
-            "away": 0
-          },
-          "key": "19621707:sig:SECOND_OU:O0.5"
-        },
         {
           "market": "CORNERS",
           "pick": "O12.5",
           "label": "Plus de 12,5 corners",
           "short": "+12,5 cor",
           "confidence": "Élevée",
-          "reason": "Corners 3–6 (total 9) à la 45e, projection d'environ 18,0.",
+          "reason": "Corners 2–8 (total 10) à la 45e, projection d'environ 20,0.",
           "side": null,
           "line": 12.5,
-          "matchId": "19621707",
-          "home": "Santos",
-          "away": "Botafogo",
+          "matchId": "19621704",
+          "home": "Cruzeiro",
+          "away": "Internacional",
           "league": "Serie A",
           "minute": 45,
           "status": "HT",
           "score": {
-            "home": 3,
-            "away": 0
+            "home": 0,
+            "away": 1
           },
           "htScore": {
-            "home": 3,
-            "away": 0
+            "home": 0,
+            "away": 1
           },
-          "key": "19621707:sig:CORNERS:O12.5"
+          "key": "19621704:sig:CORNERS:O12.5"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 3 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19621704",
+          "home": "Cruzeiro",
+          "away": "Internacional",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "key": "19621704:sig:SECOND_OU:O0.5"
         }
       ]
     },
@@ -2755,7 +2040,7 @@
         },
         "shotsOffTarget": {
           "away": 1,
-          "home": 4
+          "home": 3
         },
         "shotsTotal": {
           "away": 4,
@@ -2785,6 +2070,10 @@
           "away": 0,
           "home": 2
         },
+        "goalAttempts": {
+          "away": 2,
+          "home": 4
+        },
         "fouls": {
           "away": 2,
           "home": 8
@@ -2795,7 +2084,7 @@
         },
         "shotsBlocked": {
           "away": 1,
-          "home": 3
+          "home": 4
         },
         "assists": {
           "away": 0,
@@ -2866,6 +2155,20 @@
           "result": "2-0",
           "info": "Right foot shot",
           "addition": "2nd Goal"
+        },
+        {
+          "id": 158863290,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Luan Cândido",
+          "relatedPlayer": "Emanuel Brítez",
+          "minute": 46,
+          "extraMinute": null,
+          "minuteLabel": "46",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
         }
       ],
       "suggestions": [
@@ -3055,6 +2358,838 @@
           "key": "19621708:sig:SECOND_OU:O0.5"
         }
       ]
+    },
+    {
+      "id": "19621705",
+      "sportmonksId": 19621705,
+      "home": "Bragantino",
+      "away": "Fluminense",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Cicero de Souza Marques",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 1,
+          "home": 5
+        },
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 9
+        },
+        "shotsTotal": {
+          "away": 7,
+          "home": 17
+        },
+        "attacks": {
+          "away": 42,
+          "home": 70
+        },
+        "dangerousAttacks": {
+          "away": 23,
+          "home": 63
+        },
+        "possession": {
+          "away": 49,
+          "home": 51
+        },
+        "shotsInsideBox": {
+          "away": 3,
+          "home": 10
+        },
+        "shotsOutsideBox": {
+          "away": 4,
+          "home": 7
+        },
+        "goalAttempts": {
+          "away": 4,
+          "home": 13
+        },
+        "fouls": {
+          "away": 4,
+          "home": 5
+        },
+        "saves": {
+          "away": 6,
+          "home": 3
+        },
+        "shotsBlocked": {
+          "away": 3,
+          "home": 2
+        },
+        "shotsOnTarget": {
+          "away": 3,
+          "home": 6
+        }
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Bragantino",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 51–49, tirs cadrés 6–3, tirs 17–7, attaques dangereuses 63–23, corners 5–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 1,5 buts",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Bragantino et Fluminense n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 5–1 (total 6) à la 45e, projection d'environ 12,0."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Bragantino va marquer",
+          "short": "Braga. but",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 45e, possession 51–49, tirs cadrés 6–3, tirs 17–7, attaques dangereuses 63–23, corners 5–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19621705",
+          "home": "Bragantino",
+          "away": "Fluminense",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621705:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Bragantino)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 45e, possession 51–49, tirs cadrés 6–3, tirs 17–7, attaques dangereuses 63–23, corners 5–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19621705",
+          "home": "Bragantino",
+          "away": "Fluminense",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621705:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Élevée",
+          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 9 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19621705",
+          "home": "Bragantino",
+          "away": "Fluminense",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621705:sig:SECOND_OU:O0.5"
+        },
+        {
+          "market": "CORNERS",
+          "pick": "O10.5",
+          "label": "Plus de 10,5 corners",
+          "short": "+10,5 cor",
+          "confidence": "Moyenne",
+          "reason": "Corners 5–1 (total 6) à la 45e, projection d'environ 12,0.",
+          "side": null,
+          "line": 10.5,
+          "matchId": "19621705",
+          "home": "Bragantino",
+          "away": "Fluminense",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621705:sig:CORNERS:O10.5"
+        }
+      ]
+    },
+    {
+      "id": "19621703",
+      "sportmonksId": 19621703,
+      "home": "Grêmio",
+      "away": "Mirassol",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Arena do Grêmio",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOffTarget": {
+          "away": 4,
+          "home": 4
+        },
+        "shotsTotal": {
+          "away": 4,
+          "home": 7
+        },
+        "attacks": {
+          "away": 43,
+          "home": 70
+        },
+        "dangerousAttacks": {
+          "away": 19,
+          "home": 23
+        },
+        "possession": {
+          "away": 45,
+          "home": 55
+        },
+        "shotsInsideBox": {
+          "away": 1,
+          "home": 3
+        },
+        "shotsOutsideBox": {
+          "away": 3,
+          "home": 4
+        },
+        "offsides": {
+          "away": 1,
+          "home": 1
+        },
+        "goalAttempts": {
+          "away": 4,
+          "home": 5
+        },
+        "fouls": {
+          "away": 6,
+          "home": 4
+        },
+        "saves": {
+          "away": 2,
+          "home": 0
+        },
+        "shotsBlocked": {
+          "away": 0,
+          "home": 1
+        },
+        "yellowCards": {
+          "away": 1,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 0,
+          "home": 2
+        }
+      },
+      "events": [
+        {
+          "id": 158863131,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Eduardo",
+          "relatedPlayer": null,
+          "minute": 32,
+          "extraMinute": null,
+          "minuteLabel": "32",
+          "result": null,
+          "info": "Persistent fouling",
+          "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158863191,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "José Aldo",
+          "relatedPlayer": "Neto Moura",
+          "minute": 39,
+          "extraMinute": null,
+          "minuteLabel": "39",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
+        },
+        {
+          "id": 158863238,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Erick Noriega",
+          "relatedPlayer": null,
+          "minute": 45,
+          "extraMinute": null,
+          "minuteLabel": "45",
+          "result": null,
+          "info": "Foul",
+          "addition": "2nd Yellowcard"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Grêmio",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 55–45, tirs cadrés 2–0, tirs 7–4, attaques dangereuses 23–19, corners 1–0). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 1,5 buts",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Grêmio et Mirassol n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 2,5 cartons",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Grêmio va marquer",
+          "short": "Grêmio but",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 2–0, tirs 7–4, attaques dangereuses 23–19, corners 1–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19621703",
+          "home": "Grêmio",
+          "away": "Mirassol",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621703:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Grêmio)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 2–0, tirs 7–4, attaques dangereuses 23–19, corners 1–0.",
+          "side": "home",
+          "line": null,
+          "matchId": "19621703",
+          "home": "Grêmio",
+          "away": "Mirassol",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621703:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 2 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19621703",
+          "home": "Grêmio",
+          "away": "Mirassol",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19621703:sig:SECOND_OU:O0.5"
+        }
+      ]
+    },
+    {
+      "id": "19621707",
+      "sportmonksId": 19621707,
+      "home": "Santos",
+      "away": "Botafogo",
+      "kickoffParis": "01:30",
+      "kickoffIso": "2026-12-03T01:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "Serie A",
+      "venue": "Estádio Urbano Caldeira",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "htScore": {
+        "home": 3,
+        "away": 0
+      },
+      "stats": {
+        "corners": {
+          "away": 6,
+          "home": 3
+        },
+        "shotsOffTarget": {
+          "away": 6,
+          "home": 2
+        },
+        "shotsTotal": {
+          "away": 11,
+          "home": 12
+        },
+        "attacks": {
+          "away": 54,
+          "home": 36
+        },
+        "dangerousAttacks": {
+          "away": 34,
+          "home": 13
+        },
+        "possession": {
+          "away": 49,
+          "home": 51
+        },
+        "shotsInsideBox": {
+          "away": 5,
+          "home": 10
+        },
+        "shotsOutsideBox": {
+          "away": 6,
+          "home": 2
+        },
+        "offsides": {
+          "away": 0,
+          "home": 2
+        },
+        "goals": {
+          "away": 0,
+          "home": 3
+        },
+        "goalAttempts": {
+          "away": 8,
+          "home": 10
+        },
+        "fouls": {
+          "away": 4,
+          "home": 5
+        },
+        "saves": {
+          "away": 5,
+          "home": 2
+        },
+        "shotsBlocked": {
+          "away": 3,
+          "home": 1
+        },
+        "assists": {
+          "away": 0,
+          "home": 1
+        },
+        "yellowCards": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsOnTarget": {
+          "away": 2,
+          "home": 9
+        }
+      },
+      "events": [
+        {
+          "id": 158862830,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Everton",
+          "relatedPlayer": "Gabriel Barbosa",
+          "minute": 4,
+          "extraMinute": null,
+          "minuteLabel": "4",
+          "result": "1-0",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        },
+        {
+          "id": 158863011,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Everton",
+          "relatedPlayer": null,
+          "minute": 17,
+          "extraMinute": null,
+          "minuteLabel": "17",
+          "result": "2-0",
+          "info": "Right foot shot",
+          "addition": "2nd Goal"
+        },
+        {
+          "id": 158863093,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Everton",
+          "relatedPlayer": null,
+          "minute": 27,
+          "extraMinute": null,
+          "minuteLabel": "27",
+          "result": "3-0",
+          "info": "Right foot shot",
+          "addition": "3rd Goal"
+        },
+        {
+          "id": 158863115,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Tiquinho Soares",
+          "relatedPlayer": null,
+          "minute": 30,
+          "extraMinute": null,
+          "minuteLabel": "30",
+          "result": null,
+          "info": "Foul",
+          "addition": "1st Yellowcard"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Everton (Santos)",
+          "pick": "Everton",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 4e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Santos",
+          "pick": "1",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 3–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 3 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Santos",
+          "pick": "home",
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 51–49, tirs cadrés 9–2, tirs 12–11, attaques dangereuses 13–34, corners 3–6). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Botafogo (mené) marque encore",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Botafogo est mené 3–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Victoire de Botafogo (retour de 3 buts)",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Écart important (3–0) à la 45e."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 3–0 (3 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 3–0 (3 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 2,5 buts (déjà atteint)",
+          "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 3–0 (3 buts), ligne 2,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 4,5 buts",
+          "pick": "O4.5",
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 3 but(s) en 45 minutes, projection d'environ 6,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Botafogo n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Santos : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 3 but(s) pour Santos."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Santos : plus de 1,5 buts (déjà atteint)",
+          "pick": "home:O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 3 but(s) pour Santos."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Santos : plus de 2,5 buts (déjà atteint)",
+          "pick": "home:O2.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 3 but(s) pour Santos."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners (déjà atteint)",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 3–6 (total 9)."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–6 (total 9) à la 45e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–6 (total 9) à la 45e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–6 (total 9) à la 45e, projection d'environ 18,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 3–6 (total 9) à la 45e, projection d'environ 18,0."
+        }
+      ],
+      "signals": [
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Élevée",
+          "reason": "3 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 11 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19621707",
+          "home": "Santos",
+          "away": "Botafogo",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "htScore": {
+            "home": 3,
+            "away": 0
+          },
+          "key": "19621707:sig:SECOND_OU:O0.5"
+        },
+        {
+          "market": "CORNERS",
+          "pick": "O12.5",
+          "label": "Plus de 12,5 corners",
+          "short": "+12,5 cor",
+          "confidence": "Élevée",
+          "reason": "Corners 3–6 (total 9) à la 45e, projection d'environ 18,0.",
+          "side": null,
+          "line": 12.5,
+          "matchId": "19621707",
+          "home": "Santos",
+          "away": "Botafogo",
+          "league": "Serie A",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "htScore": {
+            "home": 3,
+            "away": 0
+          },
+          "key": "19621707:sig:CORNERS:O12.5"
+        }
+      ]
     }
   ],
   "upcoming": [
@@ -3078,6 +3213,12 @@
       "htScore": {
         "home": 0,
         "away": 0
+      },
+      "stats": {
+        "possession": {
+          "away": 50,
+          "home": 50
+        }
       },
       "suggestions": [
         {
@@ -3181,7 +3322,7 @@
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 4 tirs cadrés."
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 5 tirs cadrés."
     },
     {
       "key": "19621702:sig:CARDS:O4.5",
@@ -3203,34 +3344,15 @@
       "reason": "3 carton(s) à la 45e d'après les statistiques, 16 fautes, projection d'environ 6,0."
     },
     {
-      "key": "19621704:sig:CORNERS:O12.5",
-      "matchId": "19621704",
-      "home": "Cruzeiro",
-      "away": "Internacional",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
+      "key": "19908343:sig:SECOND_OU:O0.5",
+      "matchId": "19908343",
+      "home": "New England",
+      "away": "Philadelphia Union",
+      "league": "Major League Soccer",
+      "minute": 69,
+      "status": "LIVE",
       "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "CORNERS",
-      "pick": "O12.5",
-      "label": "Plus de 12,5 corners",
-      "short": "+12,5 cor",
-      "confidence": "Élevée",
-      "reason": "Corners 2–8 (total 10) à la 45e, projection d'environ 20,0."
-    },
-    {
-      "key": "19621704:sig:SECOND_OU:O0.5",
-      "matchId": "19621704",
-      "home": "Cruzeiro",
-      "away": "Internacional",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "market": "SECOND_OU",
@@ -3238,7 +3360,178 @@
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 3 tirs cadrés."
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 69e, 4 tirs cadrés."
+    },
+    {
+      "key": "19621700:sig:TEAM_SCORE:away",
+      "matchId": "19621700",
+      "home": "Remo",
+      "away": "Corinthians",
+      "league": "Serie A",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "TEAM_SCORE",
+      "pick": "away",
+      "label": "Corinthians va marquer",
+      "short": "Corin. but",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 45e, possession 40–60, tirs cadrés 0–3, tirs 3–10, attaques dangereuses 12–25."
+    },
+    {
+      "key": "19621700:sig:DOUBLE_CHANCE:X2",
+      "matchId": "19621700",
+      "home": "Remo",
+      "away": "Corinthians",
+      "league": "Serie A",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "X2",
+      "label": "Double chance X2 (Corinthians)",
+      "short": "DC X2",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 45e, possession 40–60, tirs cadrés 0–3, tirs 3–10, attaques dangereuses 12–25."
+    },
+    {
+      "key": "19621709:sig:TEAM_SCORE:home",
+      "matchId": "19621709",
+      "home": "Flamengo",
+      "away": "Chapecoense",
+      "league": "Serie A",
+      "minute": 47,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "TEAM_SCORE",
+      "pick": "home",
+      "label": "Flamengo va marquer",
+      "short": "Flame. but",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 47e, possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 59–5, corners 8–0."
+    },
+    {
+      "key": "19621709:sig:NEXT_GOAL:home",
+      "matchId": "19621709",
+      "home": "Flamengo",
+      "away": "Chapecoense",
+      "league": "Serie A",
+      "minute": 47,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Flamengo",
+      "short": "Fla. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Flamengo (possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 59–5, corners 8–0)."
+    },
+    {
+      "key": "19621709:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19621709",
+      "home": "Flamengo",
+      "away": "Chapecoense",
+      "league": "Serie A",
+      "minute": 47,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (Flamengo)",
+      "short": "DC 1X",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 47e, possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 59–5, corners 8–0."
+    },
+    {
+      "key": "19621709:sig:CORNERS:O12.5",
+      "matchId": "19621709",
+      "home": "Flamengo",
+      "away": "Chapecoense",
+      "league": "Serie A",
+      "minute": 47,
+      "status": "LIVE",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "CORNERS",
+      "pick": "O12.5",
+      "label": "Plus de 12,5 corners",
+      "short": "+12,5 cor",
+      "confidence": "Élevée",
+      "reason": "Corners 8–0 (total 8) à la 47e, projection d'environ 15,3."
+    },
+    {
+      "key": "19621701:sig:TEAM_SCORE:away",
+      "matchId": "19621701",
+      "home": "Bahia",
+      "away": "Atlético Mineiro",
+      "league": "Serie A",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "TEAM_SCORE",
+      "pick": "away",
+      "label": "Atlético Mineiro va marquer",
+      "short": "Minei. but",
+      "confidence": "Élevée",
+      "reason": "score 1–1 à la 45e, possession 49–51, tirs cadrés 1–3, tirs 3–8, corners 3–2."
+    },
+    {
+      "key": "19621701:sig:DOUBLE_CHANCE:X2",
+      "matchId": "19621701",
+      "home": "Bahia",
+      "away": "Atlético Mineiro",
+      "league": "Serie A",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "X2",
+      "label": "Double chance X2 (Atlético Mineiro)",
+      "short": "DC X2",
+      "confidence": "Élevée",
+      "reason": "score 1–1 à la 45e, possession 49–51, tirs cadrés 1–3, tirs 3–8, corners 3–2."
+    },
+    {
+      "key": "19621701:sig:SECOND_OU:O0.5",
+      "matchId": "19621701",
+      "home": "Bahia",
+      "away": "Atlético Mineiro",
+      "league": "Serie A",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Moyenne",
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 4 tirs cadrés."
     },
     {
       "key": "19621706:sig:TEAM_SCORE:home",
@@ -3257,7 +3550,7 @@
       "label": "Palmeiras va marquer",
       "short": "Palme. but",
       "confidence": "Élevée",
-      "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 0–1, tirs 12–4, attaques dangereuses 40–8, corners 5–1."
+      "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 0–1, tirs 13–4, attaques dangereuses 40–8, corners 5–1."
     },
     {
       "key": "19621706:sig:DOUBLE_CHANCE:1X",
@@ -3276,7 +3569,7 @@
       "label": "Double chance 1X (Palmeiras)",
       "short": "DC 1X",
       "confidence": "Élevée",
-      "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 0–1, tirs 12–4, attaques dangereuses 40–8, corners 5–1."
+      "reason": "score 0–0 à la 45e, possession 55–45, tirs cadrés 0–1, tirs 13–4, attaques dangereuses 40–8, corners 5–1."
     },
     {
       "key": "19621706:sig:SECOND_OU:O0.5",
@@ -3317,53 +3610,53 @@
       "reason": "Corners 5–1 (total 6) à la 45e, projection d'environ 12,0."
     },
     {
-      "key": "19621709:sig:TEAM_SCORE:home",
-      "matchId": "19621709",
-      "home": "Flamengo",
-      "away": "Chapecoense",
+      "key": "19621704:sig:CORNERS:O12.5",
+      "matchId": "19621704",
+      "home": "Cruzeiro",
+      "away": "Internacional",
       "league": "Serie A",
       "minute": 45,
       "status": "HT",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
-      "market": "TEAM_SCORE",
-      "pick": "home",
-      "label": "Flamengo va marquer",
-      "short": "Flame. but",
+      "market": "CORNERS",
+      "pick": "O12.5",
+      "label": "Plus de 12,5 corners",
+      "short": "+12,5 cor",
       "confidence": "Élevée",
-      "reason": "score 0–0 à la 45e, possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 58–5, corners 8–0."
+      "reason": "Corners 2–8 (total 10) à la 45e, projection d'environ 20,0."
     },
     {
-      "key": "19621709:sig:DOUBLE_CHANCE:1X",
-      "matchId": "19621709",
-      "home": "Flamengo",
-      "away": "Chapecoense",
+      "key": "19621704:sig:SECOND_OU:O0.5",
+      "matchId": "19621704",
+      "home": "Cruzeiro",
+      "away": "Internacional",
       "league": "Serie A",
       "minute": 45,
       "status": "HT",
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
-      "market": "DOUBLE_CHANCE",
-      "pick": "1X",
-      "label": "Double chance 1X (Flamengo)",
-      "short": "DC 1X",
-      "confidence": "Élevée",
-      "reason": "score 0–0 à la 45e, possession 64–36, tirs cadrés 5–1, tirs 16–4, attaques dangereuses 58–5, corners 8–0."
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Moyenne",
+      "reason": "1 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 3 tirs cadrés."
     },
     {
-      "key": "19621709:sig:CORNERS:O12.5",
-      "matchId": "19621709",
-      "home": "Flamengo",
-      "away": "Chapecoense",
+      "key": "19621708:sig:CORNERS:O12.5",
+      "matchId": "19621708",
+      "home": "Vasco da Gama",
+      "away": "Vitória",
       "league": "Serie A",
       "minute": 45,
       "status": "HT",
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "market": "CORNERS",
@@ -3371,18 +3664,18 @@
       "label": "Plus de 12,5 corners",
       "short": "+12,5 cor",
       "confidence": "Élevée",
-      "reason": "Corners 8–0 (total 8) à la 45e, projection d'environ 16,0."
+      "reason": "Corners 6–3 (total 9) à la 45e, projection d'environ 18,0."
     },
     {
-      "key": "19621709:sig:SECOND_OU:O0.5",
-      "matchId": "19621709",
-      "home": "Flamengo",
-      "away": "Chapecoense",
+      "key": "19621708:sig:SECOND_OU:O0.5",
+      "matchId": "19621708",
+      "home": "Vasco da Gama",
+      "away": "Vitória",
       "league": "Serie A",
       "minute": 45,
       "status": "HT",
       "score": {
-        "home": 0,
+        "home": 2,
         "away": 0
       },
       "market": "SECOND_OU",
@@ -3390,7 +3683,7 @@
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 6 tirs cadrés."
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 4 tirs cadrés."
     },
     {
       "key": "19621705:sig:TEAM_SCORE:home",
@@ -3526,120 +3819,6 @@
       "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 2 tirs cadrés."
     },
     {
-      "key": "19908343:sig:SECOND_OU:O0.5",
-      "matchId": "19908343",
-      "home": "New England",
-      "away": "Philadelphia Union",
-      "league": "Major League Soccer",
-      "minute": 54,
-      "status": "LIVE",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 54e, 4 tirs cadrés."
-    },
-    {
-      "key": "19621700:sig:TEAM_SCORE:away",
-      "matchId": "19621700",
-      "home": "Remo",
-      "away": "Corinthians",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "TEAM_SCORE",
-      "pick": "away",
-      "label": "Corinthians va marquer",
-      "short": "Corin. but",
-      "confidence": "Élevée",
-      "reason": "score 0–0 à la 45e, possession 40–60, tirs cadrés 0–3, tirs 3–10, attaques dangereuses 12–25."
-    },
-    {
-      "key": "19621700:sig:DOUBLE_CHANCE:X2",
-      "matchId": "19621700",
-      "home": "Remo",
-      "away": "Corinthians",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "DOUBLE_CHANCE",
-      "pick": "X2",
-      "label": "Double chance X2 (Corinthians)",
-      "short": "DC X2",
-      "confidence": "Élevée",
-      "reason": "score 0–0 à la 45e, possession 40–60, tirs cadrés 0–3, tirs 3–10, attaques dangereuses 12–25."
-    },
-    {
-      "key": "19621701:sig:TEAM_SCORE:away",
-      "matchId": "19621701",
-      "home": "Bahia",
-      "away": "Atlético Mineiro",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "market": "TEAM_SCORE",
-      "pick": "away",
-      "label": "Atlético Mineiro va marquer",
-      "short": "Minei. but",
-      "confidence": "Élevée",
-      "reason": "score 1–1 à la 45e, possession 49–51, tirs cadrés 1–3, tirs 3–8, corners 3–2."
-    },
-    {
-      "key": "19621701:sig:DOUBLE_CHANCE:X2",
-      "matchId": "19621701",
-      "home": "Bahia",
-      "away": "Atlético Mineiro",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "market": "DOUBLE_CHANCE",
-      "pick": "X2",
-      "label": "Double chance X2 (Atlético Mineiro)",
-      "short": "DC X2",
-      "confidence": "Élevée",
-      "reason": "score 1–1 à la 45e, possession 49–51, tirs cadrés 1–3, tirs 3–8, corners 3–2."
-    },
-    {
-      "key": "19621701:sig:SECOND_OU:O0.5",
-      "matchId": "19621701",
-      "home": "Bahia",
-      "away": "Atlético Mineiro",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 4 tirs cadrés."
-    },
-    {
       "key": "19621707:sig:SECOND_OU:O0.5",
       "matchId": "19621707",
       "home": "Santos",
@@ -3676,44 +3855,6 @@
       "short": "+12,5 cor",
       "confidence": "Élevée",
       "reason": "Corners 3–6 (total 9) à la 45e, projection d'environ 18,0."
-    },
-    {
-      "key": "19621708:sig:CORNERS:O12.5",
-      "matchId": "19621708",
-      "home": "Vasco da Gama",
-      "away": "Vitória",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "market": "CORNERS",
-      "pick": "O12.5",
-      "label": "Plus de 12,5 corners",
-      "short": "+12,5 cor",
-      "confidence": "Élevée",
-      "reason": "Corners 6–3 (total 9) à la 45e, projection d'environ 18,0."
-    },
-    {
-      "key": "19621708:sig:SECOND_OU:O0.5",
-      "matchId": "19621708",
-      "home": "Vasco da Gama",
-      "away": "Vitória",
-      "league": "Serie A",
-      "minute": 45,
-      "status": "HT",
-      "score": {
-        "home": 2,
-        "away": 0
-      },
-      "market": "SECOND_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 2e MT",
-      "short": "+0,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 4 tirs cadrés."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
