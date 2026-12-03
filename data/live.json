@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:41:37+01:00",
+  "generatedAt": "2026-12-03T21:50:45+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -52,9 +52,9 @@
       "countryCode": "EN",
       "league": "Premier League",
       "venue": "Tottenham Hotspur Stadium",
-      "status": "LIVE",
-      "stateLabel": "41ʹ",
-      "minute": 41,
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
       "score": {
         "home": 0,
         "away": 1
@@ -65,39 +65,39 @@
       },
       "stats": {
         "corners": {
-          "away": 0,
+          "away": 1,
           "home": 2
         },
         "shotsOffTarget": {
           "away": 2,
-          "home": 2
+          "home": 3
         },
         "shotsTotal": {
-          "away": 3,
-          "home": 6
+          "away": 4,
+          "home": 7
         },
         "attacks": {
-          "away": 42,
-          "home": 52
+          "away": 46,
+          "home": 65
         },
         "dangerousAttacks": {
-          "away": 8,
-          "home": 16
+          "away": 10,
+          "home": 21
         },
         "possession": {
-          "away": 40,
-          "home": 60
+          "away": 37,
+          "home": 63
         },
         "shotsInsideBox": {
-          "away": 2,
+          "away": 3,
           "home": 3
         },
         "shotsOutsideBox": {
           "away": 1,
-          "home": 3
+          "home": 4
         },
         "offsides": {
-          "away": 2,
+          "away": 3,
           "home": 2
         },
         "goals": {
@@ -112,6 +112,10 @@
           "away": 5,
           "home": 7
         },
+        "saves": {
+          "away": 0,
+          "home": 1
+        },
         "shotsBlocked": {
           "away": 0,
           "home": 4
@@ -125,7 +129,7 @@
           "home": 1
         },
         "shotsOnTarget": {
-          "away": 1,
+          "away": 2,
           "home": 0
         }
       },
@@ -171,6 +175,20 @@
           "result": null,
           "info": "Foul",
           "addition": "2nd Yellowcard"
+        },
+        {
+          "id": 158867369,
+          "type": "var",
+          "typeId": 10,
+          "team": "away",
+          "player": "Sander Berge",
+          "relatedPlayer": null,
+          "minute": 43,
+          "extraMinute": null,
+          "minuteLabel": "43",
+          "result": null,
+          "info": "Offside",
+          "addition": "Goal Disallowed"
         }
       ],
       "suggestions": [
@@ -182,32 +200,46 @@
           "reason": "But enregistré à la 21e minute (buteur). Donnée issue des événements du match, non inventée."
         },
         {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Fulham",
+          "pick": "2",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–1."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
           "market": "NEXT_GOAL",
           "label": "Prochain but le plus probable : Tottenham Hotspur",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Tottenham Hotspur (mené) marque encore",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "Tottenham Hotspur est mené 0–1 à la 41e minute et les statistiques disponibles lui sont favorables (possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0)."
+          "reason": "Tottenham Hotspur est mené 0–1 à la 45e minute et les statistiques disponibles lui sont favorables (possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Tottenham Hotspur revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Tottenham Hotspur est mené 0–1 à la 41e minute et les statistiques disponibles lui sont favorables (possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0)."
+          "reason": "Écart d'un but uniquement. Tottenham Hotspur est mené 0–1 à la 45e minute et les statistiques disponibles lui sont favorables (possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1)."
         },
         {
           "market": "TRAILING_WIN",
           "label": "Remontada : victoire de Tottenham Hotspur",
           "pick": "home",
           "confidence": "Moyenne",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Tottenham Hotspur est mené 0–1 à la 41e minute et les statistiques disponibles lui sont favorables (possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0)."
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Tottenham Hotspur est mené 0–1 à la 45e minute et les statistiques disponibles lui sont favorables (possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1)."
         },
         {
           "market": "OU",
@@ -221,35 +253,14 @@
           "label": "Moins de 3,5 buts",
           "pick": "U3.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 41 minutes, projection d'environ 2,2 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 45 minutes, projection d'environ 2,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Tottenham Hotspur n'a pas encore marqué à la 41e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Fulham",
-          "pick": "2",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–1 à la 41e minute (4 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 2,5 buts en 1re mi-temps",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 1,1 buts d'ici la pause."
+          "reason": "Tottenham Hotspur n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
@@ -259,18 +270,11 @@
           "reason": "Déjà 1 but(s) pour Fulham."
         },
         {
-          "market": "TEAM_OU",
-          "label": "Fulham : plus de 1,5 buts",
-          "pick": "away:O1.5",
-          "confidence": "Moyenne",
-          "reason": "Fulham a 1 but(s) à la 41e, projection d'environ 2,2."
-        },
-        {
           "market": "CARDS",
           "label": "Plus de 2,5 cartons",
           "pick": "O2.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 41e, projection d'environ 4,4."
+          "reason": "2 carton(s) à la 45e, projection d'environ 4,0."
         }
       ],
       "signals": [
@@ -280,15 +284,15 @@
           "label": "Tottenham Hotspur va marquer",
           "short": "Totte. but",
           "confidence": "Élevée",
-          "reason": "mené 0–1 à la 41e, possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0.",
+          "reason": "mené 0–1 à la 45e, possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1.",
           "side": "home",
           "line": null,
           "matchId": "19722074",
           "home": "Tottenham Hotspur",
           "away": "Fulham",
           "league": "Premier League",
-          "minute": 41,
-          "status": "LIVE",
+          "minute": 45,
+          "status": "HT",
           "score": {
             "home": 0,
             "away": 1
@@ -300,45 +304,20 @@
           "key": "19722074:sig:TEAM_SCORE:home"
         },
         {
-          "market": "NEXT_GOAL",
-          "pick": "home",
-          "label": "Prochain but : Tottenham Hotspur",
-          "short": "Tot. p.but",
-          "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour Tottenham Hotspur (possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0).",
-          "side": "home",
-          "line": null,
-          "matchId": "19722074",
-          "home": "Tottenham Hotspur",
-          "away": "Fulham",
-          "league": "Premier League",
-          "minute": 41,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19722074:sig:NEXT_GOAL:home"
-        },
-        {
           "market": "DOUBLE_CHANCE",
           "pick": "1X",
           "label": "Double chance 1X (Tottenham Hotspur)",
           "short": "DC 1X",
           "confidence": "Élevée",
-          "reason": "mené 0–1 à la 41e, possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0.",
+          "reason": "mené 0–1 à la 45e, possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1.",
           "side": "home",
           "line": null,
           "matchId": "19722074",
           "home": "Tottenham Hotspur",
           "away": "Fulham",
           "league": "Premier League",
-          "minute": 41,
-          "status": "LIVE",
+          "minute": 45,
+          "status": "HT",
           "score": {
             "home": 0,
             "away": 1
@@ -355,15 +334,15 @@
           "label": "Tottenham Hotspur va gagner",
           "short": "Tot. gagne",
           "confidence": "Moyenne",
-          "reason": "mené 0–1 à la 41e, possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0.",
+          "reason": "mené 0–1 à la 45e, possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1.",
           "side": "home",
           "line": null,
           "matchId": "19722074",
           "home": "Tottenham Hotspur",
           "away": "Fulham",
           "league": "Premier League",
-          "minute": 41,
-          "status": "LIVE",
+          "minute": 45,
+          "status": "HT",
           "score": {
             "home": 0,
             "away": 1
@@ -385,8 +364,8 @@
       "home": "Tottenham Hotspur",
       "away": "Fulham",
       "league": "Premier League",
-      "minute": 41,
-      "status": "LIVE",
+      "minute": 45,
+      "status": "HT",
       "score": {
         "home": 0,
         "away": 1
@@ -396,26 +375,7 @@
       "label": "Tottenham Hotspur va marquer",
       "short": "Totte. but",
       "confidence": "Élevée",
-      "reason": "mené 0–1 à la 41e, possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0."
-    },
-    {
-      "key": "19722074:sig:NEXT_GOAL:home",
-      "matchId": "19722074",
-      "home": "Tottenham Hotspur",
-      "away": "Fulham",
-      "league": "Premier League",
-      "minute": 41,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "NEXT_GOAL",
-      "pick": "home",
-      "label": "Prochain but : Tottenham Hotspur",
-      "short": "Tot. p.but",
-      "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour Tottenham Hotspur (possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0)."
+      "reason": "mené 0–1 à la 45e, possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1."
     },
     {
       "key": "19722074:sig:DOUBLE_CHANCE:1X",
@@ -423,8 +383,8 @@
       "home": "Tottenham Hotspur",
       "away": "Fulham",
       "league": "Premier League",
-      "minute": 41,
-      "status": "LIVE",
+      "minute": 45,
+      "status": "HT",
       "score": {
         "home": 0,
         "away": 1
@@ -434,7 +394,7 @@
       "label": "Double chance 1X (Tottenham Hotspur)",
       "short": "DC 1X",
       "confidence": "Élevée",
-      "reason": "mené 0–1 à la 41e, possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0."
+      "reason": "mené 0–1 à la 45e, possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1."
     },
     {
       "key": "19722074:sig:WINNER:home",
@@ -442,8 +402,8 @@
       "home": "Tottenham Hotspur",
       "away": "Fulham",
       "league": "Premier League",
-      "minute": 41,
-      "status": "LIVE",
+      "minute": 45,
+      "status": "HT",
       "score": {
         "home": 0,
         "away": 1
@@ -453,7 +413,7 @@
       "label": "Tottenham Hotspur va gagner",
       "short": "Tot. gagne",
       "confidence": "Moyenne",
-      "reason": "mené 0–1 à la 41e, possession 60–40, tirs cadrés 0–1, tirs 6–3, attaques dangereuses 16–8, corners 2–0."
+      "reason": "mené 0–1 à la 45e, possession 63–37, tirs cadrés 0–2, tirs 7–4, attaques dangereuses 21–10, corners 2–1."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
