@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T04:54:40+01:00",
+  "generatedAt": "2026-12-03T05:13:00+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -42,551 +42,6 @@
   },
   "matches": [
     {
-      "id": "19902653",
-      "sportmonksId": 19902653,
-      "home": "Toluca",
-      "away": "Cruz Azul",
-      "kickoffParis": "03:00",
-      "kickoffIso": "2026-12-03T03:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Liga MX",
-      "venue": "Estadio Nemesio Díez",
-      "status": "LIVE",
-      "stateLabel": "92ʹ",
-      "minute": 92,
-      "score": {
-        "home": 2,
-        "away": 1
-      },
-      "htScore": {
-        "home": 2,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 1,
-          "home": 3
-        },
-        "shotsOffTarget": {
-          "away": 13,
-          "home": 8
-        },
-        "shotsTotal": {
-          "away": 20,
-          "home": 16
-        },
-        "attacks": {
-          "away": 94,
-          "home": 73
-        },
-        "dangerousAttacks": {
-          "away": 36,
-          "home": 34
-        },
-        "possession": {
-          "away": 54,
-          "home": 46
-        },
-        "shotsInsideBox": {
-          "away": 13,
-          "home": 6
-        },
-        "shotsOutsideBox": {
-          "away": 7,
-          "home": 10
-        },
-        "offsides": {
-          "away": 1,
-          "home": 1
-        },
-        "goals": {
-          "away": 1,
-          "home": 2
-        },
-        "goalAttempts": {
-          "away": 7,
-          "home": 10
-        },
-        "fouls": {
-          "away": 11,
-          "home": 23
-        },
-        "saves": {
-          "away": 4,
-          "home": 1
-        },
-        "shotsBlocked": {
-          "away": 5,
-          "home": 2
-        },
-        "assists": {
-          "away": 0,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 3,
-          "home": 4
-        },
-        "shotsOnTarget": {
-          "away": 2,
-          "home": 6
-        }
-      },
-      "events": [
-        {
-          "id": 158863573,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Paulinho",
-          "relatedPlayer": null,
-          "minute": 9,
-          "extraMinute": null,
-          "minuteLabel": "9",
-          "result": "1-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158863722,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Agustín Palavecino",
-          "relatedPlayer": null,
-          "minute": 27,
-          "extraMinute": null,
-          "minuteLabel": "27",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158863765,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Santiago Simón",
-          "relatedPlayer": null,
-          "minute": 36,
-          "extraMinute": null,
-          "minuteLabel": "36",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158863774,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Jeremy Márquez",
-          "relatedPlayer": null,
-          "minute": 43,
-          "extraMinute": null,
-          "minuteLabel": "43",
-          "result": null,
-          "info": "Foul",
-          "addition": "3rd Yellowcard"
-        },
-        {
-          "id": 158863781,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Nicolás Castro",
-          "relatedPlayer": "Paulinho",
-          "minute": 45,
-          "extraMinute": null,
-          "minuteLabel": "45",
-          "result": "2-0",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158863843,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Nicolás Ibáñez",
-          "relatedPlayer": "Gonzalo Piovi",
-          "minute": 58,
-          "extraMinute": null,
-          "minuteLabel": "58",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158863844,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Andrés Montaño",
-          "relatedPlayer": "Omar Campos",
-          "minute": 58,
-          "extraMinute": null,
-          "minuteLabel": "58",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158863845,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Carlos Rotondi",
-          "relatedPlayer": "Agustín Palavecino",
-          "minute": 58,
-          "extraMinute": null,
-          "minuteLabel": "58",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158863859,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Brian García",
-          "relatedPlayer": "Alexis Vega",
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158863860,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Federico Viñas",
-          "relatedPlayer": "Helinho",
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158863861,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Willer Ditta",
-          "relatedPlayer": null,
-          "minute": 64,
-          "extraMinute": null,
-          "minuteLabel": "64",
-          "result": null,
-          "info": "Foul",
-          "addition": "4th Yellowcard"
-        },
-        {
-          "id": 158863882,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Osinachi Ebere",
-          "relatedPlayer": "José Paradela",
-          "minute": 72,
-          "extraMinute": null,
-          "minuteLabel": "72",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158863883,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Federico Viñas",
-          "relatedPlayer": null,
-          "minute": 73,
-          "extraMinute": null,
-          "minuteLabel": "73",
-          "result": null,
-          "info": "Argument",
-          "addition": "5th Yellowcard"
-        },
-        {
-          "id": 158863889,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Luka Romero",
-          "relatedPlayer": "Carlos Rodríguez",
-          "minute": 77,
-          "extraMinute": null,
-          "minuteLabel": "77",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158863894,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Brian García",
-          "relatedPlayer": null,
-          "minute": 79,
-          "extraMinute": null,
-          "minuteLabel": "79",
-          "result": null,
-          "info": "Foul",
-          "addition": "6th Yellowcard"
-        },
-        {
-          "id": 158863896,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Fernando Arce",
-          "relatedPlayer": "Érick Gabriel Gutiérrez Galaviz",
-          "minute": 83,
-          "extraMinute": null,
-          "minuteLabel": "83",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
-        },
-        {
-          "id": 158863897,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Pável Pérez",
-          "relatedPlayer": "Paulinho",
-          "minute": 83,
-          "extraMinute": null,
-          "minuteLabel": "83",
-          "result": null,
-          "info": null,
-          "addition": "9th Substitution"
-        },
-        {
-          "id": 158863910,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Franco Romero",
-          "relatedPlayer": null,
-          "minute": 90,
-          "extraMinute": null,
-          "minuteLabel": "90",
-          "result": null,
-          "info": "Foul",
-          "addition": "7th Yellowcard"
-        },
-        {
-          "id": 158863915,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Nicolás Ibáñez",
-          "relatedPlayer": "Andrés Montaño",
-          "minute": 90,
-          "extraMinute": 1,
-          "minuteLabel": "90+1",
-          "result": "2-1",
-          "info": "Right foot shot",
-          "addition": "3rd Goal"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Paulinho (Toluca)",
-          "pick": "Paulinho",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 9e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Toluca",
-          "pick": "1",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 2–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 1",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Cruz Azul",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 46–54, tirs cadrés 6–2, tirs 16–20, attaques dangereuses 34–36, corners 3–1). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Cruz Azul (mené) marque encore",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "Cruz Azul est mené 2–1 à la 92e minute et les statistiques disponibles lui sont favorables (possession 46–54, tirs cadrés 6–2, tirs 16–20, attaques dangereuses 34–36, corners 3–1)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Cruz Azul revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Cruz Azul est mené 2–1 à la 92e minute et les statistiques disponibles lui sont favorables (possession 46–54, tirs cadrés 6–2, tirs 16–20, attaques dangereuses 34–36, corners 3–1)."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 2–1 (3 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 4,5 buts",
-          "pick": "U4.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 3 but(s) en 92 minutes, projection d'environ 3,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 2–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 1re mi-temps",
-          "pick": "1H",
-          "confidence": "Moyenne",
-          "reason": "2 but(s) en 1re mi-temps, 1 en 2e à la 92e, projection d'environ 1,0 en 2e période."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Toluca : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) pour Toluca."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Toluca : plus de 1,5 buts (déjà atteint)",
-          "pick": "home:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) pour Toluca."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Cruz Azul : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Cruz Azul."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Cruz Azul : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Cruz Azul a 1 but(s) à la 92e, projection d'environ 1,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 8,5 corners",
-          "pick": "U8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 92e, projection d'environ 4,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 9,5 corners",
-          "pick": "U9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 92e, projection d'environ 4,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10 corners",
-          "pick": "U10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 92e, projection d'environ 4,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 92e, projection d'environ 4,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 3–1 (total 4) à la 92e, projection d'environ 4,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 4–3 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 3,5 cartons (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 4–3 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 4,5 cartons (déjà atteint)",
-          "pick": "O4.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 4–3 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 5,5 cartons (déjà atteint)",
-          "pick": "O5.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 4–3 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 6,5 cartons (déjà atteint)",
-          "pick": "O6.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 4–3 (jaunes/rouges disponibles)."
-        }
-      ]
-    },
-    {
       "id": "19908349",
       "sportmonksId": 19908349,
       "home": "SJ Earthquakes",
@@ -597,9 +52,9 @@
       "countryCode": "",
       "league": "Major League Soccer",
       "venue": "PayPal Park",
-      "status": "LIVE",
-      "stateLabel": "40ʹ",
-      "minute": 40,
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
       "score": {
         "home": 1,
         "away": 1
@@ -614,27 +69,27 @@
           "home": 0
         },
         "shotsOffTarget": {
-          "away": 2,
+          "away": 3,
           "home": 0
         },
         "shotsTotal": {
-          "away": 7,
+          "away": 8,
           "home": 2
         },
         "attacks": {
-          "away": 25,
-          "home": 33
+          "away": 37,
+          "home": 48
         },
         "dangerousAttacks": {
-          "away": 20,
-          "home": 9
+          "away": 23,
+          "home": 16
         },
         "possession": {
-          "away": 44,
-          "home": 56
+          "away": 42,
+          "home": 58
         },
         "shotsInsideBox": {
-          "away": 5,
+          "away": 6,
           "home": 2
         },
         "shotsOutsideBox": {
@@ -654,8 +109,8 @@
           "home": 1
         },
         "fouls": {
-          "away": 4,
-          "home": 5
+          "away": 6,
+          "home": 7
         },
         "saves": {
           "away": 1,
@@ -713,11 +168,25 @@
           "reason": "But enregistré à la 3e minute (buteur). Donnée issue des événements du match, non inventée."
         },
         {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 1–1."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
           "market": "NEXT_GOAL",
           "label": "Prochain but le plus probable : Houston Dynamo",
           "pick": "away",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 56–44, tirs cadrés 2–4, tirs 2–7, attaques dangereuses 9–20, corners 0–3). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
@@ -735,10 +204,10 @@
         },
         {
           "market": "OU",
-          "label": "Plus de 3,5 buts",
-          "pick": "O3.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 2 but(s) en 40 minutes, projection d'environ 4,5 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "label": "Plus de 2,5 buts",
+          "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 2 but(s) en 45 minutes, projection d'environ 4,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
         },
         {
           "market": "BTTS",
@@ -746,27 +215,6 @@
           "pick": "yes",
           "confidence": "Élevée",
           "reason": "Score 1–1."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–1 à la 40e minute (5 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) avant la pause."
         },
         {
           "market": "TEAM_OU",
@@ -777,24 +225,10 @@
         },
         {
           "market": "TEAM_OU",
-          "label": "SJ Earthquakes : plus de 1,5 buts",
-          "pick": "home:O1.5",
-          "confidence": "Moyenne",
-          "reason": "SJ Earthquakes a 1 but(s) à la 40e, projection d'environ 2,2."
-        },
-        {
-          "market": "TEAM_OU",
           "label": "Houston Dynamo : plus de 0,5 buts (déjà atteint)",
           "pick": "away:O0.5",
           "confidence": "Élevée",
           "reason": "Déjà 1 but(s) pour Houston Dynamo."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Houston Dynamo : plus de 1,5 buts",
-          "pick": "away:O1.5",
-          "confidence": "Moyenne",
-          "reason": "Houston Dynamo a 1 but(s) à la 40e, projection d'environ 2,2."
         }
       ],
       "signals": [
@@ -804,15 +238,15 @@
           "label": "Houston Dynamo va marquer",
           "short": "Houst. but",
           "confidence": "Élevée",
-          "reason": "score 1–1 à la 40e, possession 56–44, tirs cadrés 2–4, tirs 2–7, attaques dangereuses 9–20, corners 0–3.",
+          "reason": "score 1–1 à la 45e, possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3.",
           "side": "away",
           "line": null,
           "matchId": "19908349",
           "home": "SJ Earthquakes",
           "away": "Houston Dynamo",
           "league": "Major League Soccer",
-          "minute": 40,
-          "status": "LIVE",
+          "minute": 45,
+          "status": "HT",
           "score": {
             "home": 1,
             "away": 1
@@ -824,45 +258,20 @@
           "key": "19908349:sig:TEAM_SCORE:away"
         },
         {
-          "market": "NEXT_GOAL",
-          "pick": "away",
-          "label": "Prochain but : Houston Dynamo",
-          "short": "Hou. p.but",
-          "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour Houston Dynamo (possession 56–44, tirs cadrés 2–4, tirs 2–7, attaques dangereuses 9–20, corners 0–3).",
-          "side": "away",
-          "line": null,
-          "matchId": "19908349",
-          "home": "SJ Earthquakes",
-          "away": "Houston Dynamo",
-          "league": "Major League Soccer",
-          "minute": 40,
-          "status": "LIVE",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "htScore": {
-            "home": 1,
-            "away": 1
-          },
-          "key": "19908349:sig:NEXT_GOAL:away"
-        },
-        {
           "market": "DOUBLE_CHANCE",
           "pick": "X2",
           "label": "Double chance X2 (Houston Dynamo)",
           "short": "DC X2",
           "confidence": "Élevée",
-          "reason": "score 1–1 à la 40e, possession 56–44, tirs cadrés 2–4, tirs 2–7, attaques dangereuses 9–20, corners 0–3.",
+          "reason": "score 1–1 à la 45e, possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3.",
           "side": "away",
           "line": null,
           "matchId": "19908349",
           "home": "SJ Earthquakes",
           "away": "Houston Dynamo",
           "league": "Major League Soccer",
-          "minute": 40,
-          "status": "LIVE",
+          "minute": 45,
+          "status": "HT",
           "score": {
             "home": 1,
             "away": 1
@@ -872,6 +281,31 @@
             "away": 1
           },
           "key": "19908349:sig:DOUBLE_CHANCE:X2"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 6 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19908349",
+          "home": "SJ Earthquakes",
+          "away": "Houston Dynamo",
+          "league": "Major League Soccer",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19908349:sig:SECOND_OU:O0.5"
         }
       ]
     }
@@ -899,8 +333,8 @@
       "home": "SJ Earthquakes",
       "away": "Houston Dynamo",
       "league": "Major League Soccer",
-      "minute": 40,
-      "status": "LIVE",
+      "minute": 45,
+      "status": "HT",
       "score": {
         "home": 1,
         "away": 1
@@ -910,26 +344,7 @@
       "label": "Houston Dynamo va marquer",
       "short": "Houst. but",
       "confidence": "Élevée",
-      "reason": "score 1–1 à la 40e, possession 56–44, tirs cadrés 2–4, tirs 2–7, attaques dangereuses 9–20, corners 0–3."
-    },
-    {
-      "key": "19908349:sig:NEXT_GOAL:away",
-      "matchId": "19908349",
-      "home": "SJ Earthquakes",
-      "away": "Houston Dynamo",
-      "league": "Major League Soccer",
-      "minute": 40,
-      "status": "LIVE",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "market": "NEXT_GOAL",
-      "pick": "away",
-      "label": "Prochain but : Houston Dynamo",
-      "short": "Hou. p.but",
-      "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour Houston Dynamo (possession 56–44, tirs cadrés 2–4, tirs 2–7, attaques dangereuses 9–20, corners 0–3)."
+      "reason": "score 1–1 à la 45e, possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3."
     },
     {
       "key": "19908349:sig:DOUBLE_CHANCE:X2",
@@ -937,8 +352,8 @@
       "home": "SJ Earthquakes",
       "away": "Houston Dynamo",
       "league": "Major League Soccer",
-      "minute": 40,
-      "status": "LIVE",
+      "minute": 45,
+      "status": "HT",
       "score": {
         "home": 1,
         "away": 1
@@ -948,7 +363,26 @@
       "label": "Double chance X2 (Houston Dynamo)",
       "short": "DC X2",
       "confidence": "Élevée",
-      "reason": "score 1–1 à la 40e, possession 56–44, tirs cadrés 2–4, tirs 2–7, attaques dangereuses 9–20, corners 0–3."
+      "reason": "score 1–1 à la 45e, possession 58–42, tirs cadrés 2–4, tirs 2–8, attaques dangereuses 16–23, corners 0–3."
+    },
+    {
+      "key": "19908349:sig:SECOND_OU:O0.5",
+      "matchId": "19908349",
+      "home": "SJ Earthquakes",
+      "away": "Houston Dynamo",
+      "league": "Major League Soccer",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Moyenne",
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 6 tirs cadrés."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
