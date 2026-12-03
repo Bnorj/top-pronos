@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:55:19+01:00",
+  "generatedAt": "2026-12-03T04:13:50+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -52,9 +52,9 @@
       "countryCode": "",
       "league": "Liga MX",
       "venue": "Estadio Nemesio Díez",
-      "status": "HT",
-      "stateLabel": "Mi-temps",
-      "minute": 45,
+      "status": "LIVE",
+      "stateLabel": "51ʹ",
+      "minute": 51,
       "score": {
         "home": 2,
         "away": 0
@@ -65,31 +65,31 @@
       },
       "stats": {
         "shotsOffTarget": {
-          "away": 8,
+          "away": 9,
           "home": 3
         },
         "shotsTotal": {
-          "away": 13,
+          "away": 14,
           "home": 9
         },
         "attacks": {
-          "away": 46,
-          "home": 39
+          "away": 54,
+          "home": 42
         },
         "dangerousAttacks": {
-          "away": 10,
-          "home": 15
+          "away": 14,
+          "home": 17
         },
         "possession": {
-          "away": 58,
-          "home": 42
+          "away": 56,
+          "home": 44
         },
         "shotsInsideBox": {
           "away": 9,
           "home": 4
         },
         "shotsOutsideBox": {
-          "away": 4,
+          "away": 5,
           "home": 5
         },
         "offsides": {
@@ -102,7 +102,7 @@
         },
         "fouls": {
           "away": 6,
-          "home": 14
+          "home": 16
         },
         "saves": {
           "away": 3,
@@ -224,21 +224,21 @@
           "label": "Prochain but le plus probable : Toluca",
           "pick": "home",
           "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 42–58, tirs cadrés 5–0, tirs 9–13, attaques dangereuses 15–10). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 44–56, tirs cadrés 5–0, tirs 9–14, attaques dangereuses 17–14). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Cruz Azul (mené) marque encore",
           "pick": "away",
           "confidence": "Faible",
-          "reason": "Cruz Azul est mené 2–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Cruz Azul est mené 2–0 à la 51e minute (39 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_WIN",
           "label": "Victoire de Cruz Azul (retour de 2 buts)",
           "pick": "away",
           "confidence": "Faible",
-          "reason": "Écart important (2–0) à la 45e."
+          "reason": "Écart important (2–0) à la 51e."
         },
         {
           "market": "OU",
@@ -258,15 +258,22 @@
           "market": "OU",
           "label": "Plus de 2,5 buts",
           "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 2 but(s) en 45 minutes, projection d'environ 4,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 2 but(s) en 51 minutes, projection d'environ 3,5 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 4,5 buts",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 2 but(s) en 51 minutes, projection d'environ 3,5 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Cruz Azul n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Cruz Azul n'a pas encore marqué à la 51e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
@@ -287,7 +294,7 @@
           "label": "Toluca : plus de 2,5 buts",
           "pick": "home:O2.5",
           "confidence": "Moyenne",
-          "reason": "Toluca a 2 but(s) à la 45e, projection d'environ 4,0."
+          "reason": "Toluca a 2 but(s) à la 51e, projection d'environ 3,5."
         },
         {
           "market": "CARDS",
@@ -301,14 +308,7 @@
           "label": "Plus de 3,5 cartons",
           "pick": "O3.5",
           "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 45e, projection d'environ 6,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 4,5 cartons",
-          "pick": "O4.5",
-          "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 45e, projection d'environ 6,0."
+          "reason": "3 carton(s) à la 51e, projection d'environ 5,3."
         }
       ],
       "signals": [
@@ -318,15 +318,15 @@
           "label": "Plus de 0,5 but en 2e MT",
           "short": "+0,5 2MT",
           "confidence": "Moyenne",
-          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 5 tirs cadrés.",
+          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 51e, 5 tirs cadrés.",
           "side": null,
           "line": 0.5,
           "matchId": "19902653",
           "home": "Toluca",
           "away": "Cruz Azul",
           "league": "Liga MX",
-          "minute": 45,
-          "status": "HT",
+          "minute": 51,
+          "status": "LIVE",
           "score": {
             "home": 2,
             "away": 0
@@ -343,15 +343,15 @@
           "label": "Plus de 4,5 cartons",
           "short": "+4,5 ctn",
           "confidence": "Moyenne",
-          "reason": "3 carton(s) à la 45e d'après les statistiques, 20 fautes, projection d'environ 6,0.",
+          "reason": "3 carton(s) à la 51e d'après les statistiques, 22 fautes, projection d'environ 5,3.",
           "side": null,
           "line": 4.5,
           "matchId": "19902653",
           "home": "Toluca",
           "away": "Cruz Azul",
           "league": "Liga MX",
-          "minute": 45,
-          "status": "HT",
+          "minute": 51,
+          "status": "LIVE",
           "score": {
             "home": 2,
             "away": 0
@@ -376,8 +376,8 @@
       "league": "Major League Soccer",
       "venue": "Energizer Park",
       "status": "LIVE",
-      "stateLabel": "57ʹ",
-      "minute": 57,
+      "stateLabel": "75ʹ",
+      "minute": 75,
       "score": {
         "home": 1,
         "away": 0
@@ -388,56 +388,68 @@
       },
       "stats": {
         "corners": {
-          "away": 0,
-          "home": 3
+          "away": 1,
+          "home": 5
         },
         "shotsOffTarget": {
           "away": 0,
-          "home": 5
+          "home": 6
         },
         "shotsTotal": {
-          "away": 3,
-          "home": 7
+          "away": 5,
+          "home": 13
         },
         "attacks": {
-          "away": 39,
-          "home": 104
+          "away": 51,
+          "home": 122
         },
         "dangerousAttacks": {
-          "away": 11,
-          "home": 55
-        },
-        "possession": {
-          "away": 34,
+          "away": 24,
           "home": 66
         },
+        "possession": {
+          "away": 38,
+          "home": 62
+        },
         "shotsInsideBox": {
-          "away": 2,
-          "home": 5
+          "away": 4,
+          "home": 10
         },
         "shotsOutsideBox": {
           "away": 1,
-          "home": 2
+          "home": 3
+        },
+        "offsides": {
+          "away": 0,
+          "home": 1
         },
         "goals": {
           "away": 0,
           "home": 1
         },
         "fouls": {
-          "away": 6,
-          "home": 7
+          "away": 10,
+          "home": 11
         },
         "saves": {
-          "away": 2,
+          "away": 3,
           "home": 1
         },
         "shotsBlocked": {
-          "away": 2,
+          "away": 4,
+          "home": 3
+        },
+        "assists": {
+          "away": 0,
+          "home": 1
+        },
+        "yellowCards": {
+          "away": 1,
           "home": 0
         },
         "shotsOnTarget": {
           "away": 1,
-          "home": 2
+          "home": 4
         }
       },
       "events": [
@@ -447,13 +459,55 @@
           "typeId": 14,
           "team": "home",
           "player": "Alexandru Matan",
-          "relatedPlayer": null,
+          "relatedPlayer": "Chris Durkin",
           "minute": 57,
           "extraMinute": null,
           "minuteLabel": "57",
           "result": "1-0",
-          "info": "Field Goal",
+          "info": "Right foot shot",
           "addition": "1st Goal"
+        },
+        {
+          "id": 158863818,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Sergio Vásquez",
+          "relatedPlayer": null,
+          "minute": 64,
+          "extraMinute": null,
+          "minuteLabel": "64",
+          "result": null,
+          "info": "Foul",
+          "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158863820,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Jude Terry",
+          "relatedPlayer": "Leo Walta",
+          "minute": 65,
+          "extraMinute": null,
+          "minuteLabel": "65",
+          "result": null,
+          "info": null,
+          "addition": "1st Substitution"
+        },
+        {
+          "id": 158863821,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Armindo Sieb",
+          "relatedPlayer": "Sergio Vásquez",
+          "minute": 66,
+          "extraMinute": null,
+          "minuteLabel": "66",
+          "result": null,
+          "info": null,
+          "addition": "2nd Substitution"
         }
       ],
       "suggestions": [
@@ -483,21 +537,21 @@
           "label": "Prochain but le plus probable : St. Louis City",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 66–34, tirs cadrés 2–1, tirs 7–3, attaques dangereuses 55–11, corners 3–0). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 62–38, tirs cadrés 4–1, tirs 13–5, attaques dangereuses 66–24, corners 5–1). Los Angeles FC est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Los Angeles FC (mené) marque encore",
           "pick": "away",
           "confidence": "Moyenne",
-          "reason": "Los Angeles FC est mené 1–0 à la 57e minute (33 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Los Angeles FC est mené 1–0 à la 75e minute (15 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Los Angeles FC revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Los Angeles FC est mené 1–0 à la 57e minute (33 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Écart d'un but uniquement. Los Angeles FC est mené 1–0 à la 75e minute (15 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
@@ -510,22 +564,22 @@
           "market": "OU",
           "label": "Moins de 2,5 buts",
           "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 57 minutes, projection d'environ 1,6 buts à 90 minutes."
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 1 but(s) en 75 minutes, projection d'environ 1,2 buts à 90 minutes."
         },
         {
           "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "Los Angeles FC n'a pas encore marqué à la 57e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "label": "Les deux équipes marquent : de moins en moins probable",
+          "pick": "no",
+          "confidence": "Faible",
+          "reason": "Los Angeles FC n'a pas encore marqué à la 75e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "MORE_GOALS_HALF",
           "label": "Plus de buts en 2e mi-temps",
           "pick": "2H",
-          "confidence": "Faible",
-          "reason": "0 but(s) en 1re mi-temps, 1 déjà en 2e, projection d'environ 3,8 en 2e période."
+          "confidence": "Moyenne",
+          "reason": "0 but(s) en 1re mi-temps, 1 déjà en 2e, projection d'environ 1,5 en 2e période."
         },
         {
           "market": "TEAM_OU",
@@ -535,39 +589,88 @@
           "reason": "Déjà 1 but(s) pour St. Louis City."
         },
         {
-          "market": "CORNERS",
-          "label": "Moins de 8,5 corners",
-          "pick": "U8.5",
+          "market": "TEAM_OU",
+          "label": "St. Louis City : moins de 2,5 buts",
+          "pick": "home:U2.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "St. Louis City a 1 but(s) à la 75e, projection d'environ 1,2."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Los Angeles FC : moins de 1,5 buts",
+          "pick": "away:U1.5",
+          "confidence": "Moyenne",
+          "reason": "Los Angeles FC a 0 but(s) à la 75e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Los Angeles FC : moins de 2,5 buts",
+          "pick": "away:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Los Angeles FC a 0 but(s) à la 75e, projection d'environ 0,0."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 9,5 corners",
           "pick": "U9.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 5–1 (total 6) à la 75e, projection d'environ 7,2."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 10 corners",
           "pick": "U10",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 5–1 (total 6) à la 75e, projection d'environ 7,2."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 10,5 corners",
           "pick": "U10.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 5–1 (total 6) à la 75e, projection d'environ 7,2."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 11,5 corners",
           "pick": "U11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 3–0 (total 3) à la 57e, projection d'environ 4,7."
+          "reason": "Corners actuels 5–1 (total 6) à la 75e, projection d'environ 7,2."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 2,5 cartons",
+          "pick": "U2.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 75e, projection d'environ 1,2."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 3,5 cartons",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 75e, projection d'environ 1,2."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 4,5 cartons",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 75e, projection d'environ 1,2."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 5,5 cartons",
+          "pick": "U5.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 75e, projection d'environ 1,2."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 6,5 cartons",
+          "pick": "U6.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 75e, projection d'environ 1,2."
         }
       ],
       "signals": [
@@ -577,14 +680,14 @@
           "label": "Prochain but : St. Louis City",
           "short": "St.. p.but",
           "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour St. Louis City (possession 66–34, tirs cadrés 2–1, tirs 7–3, attaques dangereuses 55–11, corners 3–0).",
+          "reason": "Prochain but le plus probable pour St. Louis City (possession 62–38, tirs cadrés 4–1, tirs 13–5, attaques dangereuses 66–24, corners 5–1).",
           "side": "home",
           "line": null,
           "matchId": "19908345",
           "home": "St. Louis City",
           "away": "Los Angeles FC",
           "league": "Major League Soccer",
-          "minute": 57,
+          "minute": 75,
           "status": "LIVE",
           "score": {
             "home": 1,
@@ -598,18 +701,18 @@
         },
         {
           "market": "SECOND_OU",
-          "pick": "O1.5",
-          "label": "Plus de 1,5 buts en 2e MT",
-          "short": "+1,5 2MT",
+          "pick": "U1.5",
+          "label": "Moins de 1,5 buts en 2e MT",
+          "short": "-1,5 2MT",
           "confidence": "Moyenne",
-          "reason": "Déjà 1 but en 2e mi-temps à la 57e (score 1–0).",
+          "reason": "1 but(s) en 2e mi-temps à la 75e, rythme offensif limité.",
           "side": null,
           "line": 1.5,
           "matchId": "19908345",
           "home": "St. Louis City",
           "away": "Los Angeles FC",
           "league": "Major League Soccer",
-          "minute": 57,
+          "minute": 75,
           "status": "LIVE",
           "score": {
             "home": 1,
@@ -619,7 +722,7 @@
             "home": 0,
             "away": 0
           },
-          "key": "19908345:sig:SECOND_OU:O1.5"
+          "key": "19908345:sig:SECOND_OU:U1.5"
         }
       ]
     }
@@ -645,6 +748,12 @@
       "htScore": {
         "home": 0,
         "away": 0
+      },
+      "stats": {
+        "possession": {
+          "away": 50,
+          "home": 50
+        }
       },
       "suggestions": [
         {
@@ -685,8 +794,8 @@
       "home": "Toluca",
       "away": "Cruz Azul",
       "league": "Liga MX",
-      "minute": 45,
-      "status": "HT",
+      "minute": 51,
+      "status": "LIVE",
       "score": {
         "home": 2,
         "away": 0
@@ -696,7 +805,7 @@
       "label": "Plus de 0,5 but en 2e MT",
       "short": "+0,5 2MT",
       "confidence": "Moyenne",
-      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 5 tirs cadrés."
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 51e, 5 tirs cadrés."
     },
     {
       "key": "19902653:sig:CARDS:O4.5",
@@ -704,8 +813,8 @@
       "home": "Toluca",
       "away": "Cruz Azul",
       "league": "Liga MX",
-      "minute": 45,
-      "status": "HT",
+      "minute": 51,
+      "status": "LIVE",
       "score": {
         "home": 2,
         "away": 0
@@ -715,7 +824,7 @@
       "label": "Plus de 4,5 cartons",
       "short": "+4,5 ctn",
       "confidence": "Moyenne",
-      "reason": "3 carton(s) à la 45e d'après les statistiques, 20 fautes, projection d'environ 6,0."
+      "reason": "3 carton(s) à la 51e d'après les statistiques, 22 fautes, projection d'environ 5,3."
     },
     {
       "key": "19908345:sig:NEXT_GOAL:home",
@@ -723,7 +832,7 @@
       "home": "St. Louis City",
       "away": "Los Angeles FC",
       "league": "Major League Soccer",
-      "minute": 57,
+      "minute": 75,
       "status": "LIVE",
       "score": {
         "home": 1,
@@ -734,26 +843,26 @@
       "label": "Prochain but : St. Louis City",
       "short": "St.. p.but",
       "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour St. Louis City (possession 66–34, tirs cadrés 2–1, tirs 7–3, attaques dangereuses 55–11, corners 3–0)."
+      "reason": "Prochain but le plus probable pour St. Louis City (possession 62–38, tirs cadrés 4–1, tirs 13–5, attaques dangereuses 66–24, corners 5–1)."
     },
     {
-      "key": "19908345:sig:SECOND_OU:O1.5",
+      "key": "19908345:sig:SECOND_OU:U1.5",
       "matchId": "19908345",
       "home": "St. Louis City",
       "away": "Los Angeles FC",
       "league": "Major League Soccer",
-      "minute": 57,
+      "minute": 75,
       "status": "LIVE",
       "score": {
         "home": 1,
         "away": 0
       },
       "market": "SECOND_OU",
-      "pick": "O1.5",
-      "label": "Plus de 1,5 buts en 2e MT",
-      "short": "+1,5 2MT",
+      "pick": "U1.5",
+      "label": "Moins de 1,5 buts en 2e MT",
+      "short": "-1,5 2MT",
       "confidence": "Moyenne",
-      "reason": "Déjà 1 but en 2e mi-temps à la 57e (score 1–0)."
+      "reason": "1 but(s) en 2e mi-temps à la 75e, rythme offensif limité."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
