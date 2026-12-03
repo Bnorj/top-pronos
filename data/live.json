@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:14:09+01:00",
+  "generatedAt": "2026-12-03T21:29:04+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-03",
   "source": "SportMonks",
@@ -53,52 +53,72 @@
       "league": "Premier League",
       "venue": "Tottenham Hotspur Stadium",
       "status": "LIVE",
-      "stateLabel": "13ʹ",
-      "minute": 13,
+      "stateLabel": "28ʹ",
+      "minute": 28,
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "htScore": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "stats": {
         "shotsOffTarget": {
           "away": 1,
-          "home": 0
-        },
-        "shotsTotal": {
-          "away": 1,
-          "home": 0
-        },
-        "attacks": {
-          "away": 15,
-          "home": 23
-        },
-        "dangerousAttacks": {
-          "away": 1,
-          "home": 3
-        },
-        "possession": {
-          "away": 41,
-          "home": 59
-        },
-        "shotsInsideBox": {
-          "away": 1,
-          "home": 0
-        },
-        "offsides": {
-          "away": 1,
           "home": 1
         },
-        "fouls": {
+        "shotsTotal": {
+          "away": 2,
+          "home": 3
+        },
+        "attacks": {
+          "away": 31,
+          "home": 40
+        },
+        "dangerousAttacks": {
+          "away": 7,
+          "home": 6
+        },
+        "possession": {
+          "away": 39,
+          "home": 61
+        },
+        "shotsInsideBox": {
+          "away": 2,
+          "home": 1
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 2
+        },
+        "offsides": {
+          "away": 2,
+          "home": 2
+        },
+        "goals": {
           "away": 1,
-          "home": 4
+          "home": 0
+        },
+        "fouls": {
+          "away": 2,
+          "home": 5
+        },
+        "shotsBlocked": {
+          "away": 0,
+          "home": 2
+        },
+        "assists": {
+          "away": 1,
+          "home": 0
         },
         "yellowCards": {
           "away": 0,
           "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 1,
+          "home": 0
         }
       },
       "events": [
@@ -115,64 +135,127 @@
           "result": null,
           "info": "Foul",
           "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158867239,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Rodrigo Muniz",
+          "relatedPlayer": "Antonee Robinson",
+          "minute": 21,
+          "extraMinute": null,
+          "minuteLabel": "21",
+          "result": "0-1",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
         }
       ],
       "suggestions": [
         {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Rodrigo Muniz (Fulham)",
+          "pick": "Rodrigo Muniz",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 21e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
+        {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Tottenham Hotspur",
+          "label": "Prochain but le plus probable : Fulham",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 61–39, tirs cadrés 0–1, tirs 3–2, attaques dangereuses 6–7). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "TRAILING_SCORES",
+          "label": "Tottenham Hotspur (mené) marque encore",
           "pick": "home",
           "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 59–41, tirs 0–1, attaques dangereuses 3–1). Aucun chiffre n'a été inventé."
+          "reason": "Tottenham Hotspur est mené 0–1 à la 28e minute (62 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (Tottenham Hotspur revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. Tottenham Hotspur est mené 0–1 à la 28e minute (62 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de Tottenham Hotspur",
+          "pick": "home",
+          "confidence": "Faible",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Tottenham Hotspur est mené 0–1 à la 28e minute (62 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 0–1 (1 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 2,5 buts",
+          "pick": "O2.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 13 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 28 minutes, projection d'environ 3,2 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 4,5 buts",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 1 but(s) en 28 minutes, projection d'environ 3,2 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Tottenham Hotspur et Fulham n'a pas encore marqué à la 13e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Tottenham Hotspur n'a pas encore marqué à la 28e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 13e minute (32 min. réglementaires avant la pause)."
+          "label": "Résultat MT : Fulham",
+          "pick": "2",
+          "confidence": "Moyenne",
+          "reason": "Score actuel 0–1 à la 28e minute (17 min. réglementaires avant la pause)."
         },
         {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons",
-          "pick": "O2.5",
-          "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 13e, projection d'environ 6,9."
+          "market": "HT_OU",
+          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) avant la pause."
         },
         {
-          "market": "CARDS",
-          "label": "Plus de 3,5 cartons",
-          "pick": "O3.5",
+          "market": "HT_OU",
+          "label": "Moins de 2,5 buts en 1re mi-temps",
+          "pick": "U2.5",
           "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 13e, projection d'environ 6,9."
+          "reason": "Projection d'environ 1,6 buts d'ici la pause."
         },
         {
-          "market": "CARDS",
-          "label": "Plus de 4,5 cartons",
-          "pick": "O4.5",
-          "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 13e, projection d'environ 6,9."
+          "market": "TEAM_OU",
+          "label": "Fulham : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Fulham."
         },
         {
-          "market": "CARDS",
-          "label": "Plus de 5,5 cartons",
-          "pick": "O5.5",
+          "market": "TEAM_OU",
+          "label": "Fulham : plus de 1,5 buts",
+          "pick": "away:O1.5",
           "confidence": "Moyenne",
-          "reason": "1 carton(s) à la 13e, projection d'environ 6,9."
+          "reason": "Fulham a 1 but(s) à la 28e, projection d'environ 3,2."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Fulham : plus de 2,5 buts",
+          "pick": "away:O2.5",
+          "confidence": "Moyenne",
+          "reason": "Fulham a 1 but(s) à la 28e, projection d'environ 3,2."
         }
       ]
     }
