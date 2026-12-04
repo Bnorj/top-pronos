@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:10:16+01:00",
+  "generatedAt": "2026-12-04T04:24:14+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -53,8 +53,8 @@
       "league": "Liga MX",
       "venue": "Monterrey Stadium",
       "status": "LIVE",
-      "stateLabel": "5ʹ",
-      "minute": 5,
+      "stateLabel": "19ʹ",
+      "minute": 19,
       "score": {
         "home": 0,
         "away": 0
@@ -64,44 +64,109 @@
         "away": 0
       },
       "stats": {
-        "attacks": {
-          "away": 3,
-          "home": 7
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 2
         },
-        "dangerousAttacks": {
+        "shotsTotal": {
           "away": 1,
           "home": 3
         },
+        "attacks": {
+          "away": 16,
+          "home": 24
+        },
+        "dangerousAttacks": {
+          "away": 3,
+          "home": 11
+        },
         "possession": {
-          "away": 53,
-          "home": 47
+          "away": 49,
+          "home": 51
+        },
+        "shotsInsideBox": {
+          "away": 1,
+          "home": 2
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 1
         },
         "fouls": {
-          "away": 2,
+          "away": 5,
+          "home": 2
+        },
+        "saves": {
+          "away": 1,
           "home": 0
+        },
+        "yellowCards": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 0,
+          "home": 1
         }
       },
+      "events": [
+        {
+          "id": 158868039,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Lucas Ocampos",
+          "relatedPlayer": null,
+          "minute": 8,
+          "extraMinute": null,
+          "minuteLabel": "8",
+          "result": null,
+          "info": "Foul",
+          "addition": "1st Yellowcard"
+        }
+      ],
       "suggestions": [
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Guadalajara",
-          "pick": "away",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 47–53, attaques dangereuses 3–1). Aucun chiffre n'a été inventé."
+          "label": "Prochain but le plus probable : Monterrey",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 51–49, tirs cadrés 1–0, tirs 3–1, attaques dangereuses 11–3). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 3,5 buts",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 19 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Monterrey et Guadalajara n'a pas encore marqué à la 5e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Monterrey et Guadalajara n'a pas encore marqué à la 19e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
           "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 5e minute (40 min. réglementaires avant la pause)."
+          "reason": "Score actuel 0–0 à la 19e minute (26 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 2,5 cartons",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 19e, projection d'environ 4,7."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 3,5 cartons",
+          "pick": "O3.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 19e, projection d'environ 4,7."
         }
       ]
     }
