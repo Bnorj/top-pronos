@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:52:41+01:00",
+  "generatedAt": "2026-12-04T13:06:13+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -40,389 +40,11 @@
     ],
     "addOns": []
   },
-  "matches": [
-    {
-      "id": "19902654",
-      "sportmonksId": 19902654,
-      "home": "Monterrey",
-      "away": "Guadalajara",
-      "kickoffParis": "04:00",
-      "kickoffIso": "2026-12-04T04:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Liga MX",
-      "venue": "Monterrey Stadium",
-      "status": "LIVE",
-      "stateLabel": "83ʹ",
-      "minute": 83,
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "htScore": {
-        "home": 0,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 4,
-          "home": 4
-        },
-        "shotsOffTarget": {
-          "away": 6,
-          "home": 8
-        },
-        "shotsTotal": {
-          "away": 16,
-          "home": 15
-        },
-        "attacks": {
-          "away": 79,
-          "home": 87
-        },
-        "dangerousAttacks": {
-          "away": 28,
-          "home": 34
-        },
-        "possession": {
-          "away": 51,
-          "home": 49
-        },
-        "shotsInsideBox": {
-          "away": 11,
-          "home": 8
-        },
-        "shotsOutsideBox": {
-          "away": 5,
-          "home": 7
-        },
-        "goalAttempts": {
-          "away": 3,
-          "home": 5
-        },
-        "fouls": {
-          "away": 11,
-          "home": 12
-        },
-        "saves": {
-          "away": 4,
-          "home": 5
-        },
-        "shotsBlocked": {
-          "away": 5,
-          "home": 3
-        },
-        "yellowCards": {
-          "away": 2,
-          "home": 2
-        },
-        "shotsOnTarget": {
-          "away": 5,
-          "home": 4
-        }
-      },
-      "events": [
-        {
-          "id": 158868039,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Lucas Ocampos",
-          "relatedPlayer": null,
-          "minute": 8,
-          "extraMinute": null,
-          "minuteLabel": "8",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158868047,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Roberto Alvarado",
-          "relatedPlayer": null,
-          "minute": 32,
-          "extraMinute": null,
-          "minuteLabel": "32",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158868072,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Uros Djurdjevic",
-          "relatedPlayer": "Roberto Carlos de la Rosa González",
-          "minute": 61,
-          "extraMinute": null,
-          "minuteLabel": "61",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158868074,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Richard Ledezma",
-          "relatedPlayer": "Roberto Alvarado",
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158868075,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Brian Gutiérrez",
-          "relatedPlayer": "Santiago Sandoval",
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158868076,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Jesús Hernández",
-          "relatedPlayer": "Ángel Sepúlveda",
-          "minute": 63,
-          "extraMinute": null,
-          "minuteLabel": "63",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158868077,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "César Garza",
-          "relatedPlayer": null,
-          "minute": 67,
-          "extraMinute": null,
-          "minuteLabel": "67",
-          "result": null,
-          "info": "Foul",
-          "addition": "3rd Yellowcard"
-        },
-        {
-          "id": 158868081,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Iker Fimbres",
-          "relatedPlayer": "Jesús Corona",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158868082,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Ricardo Chávez",
-          "relatedPlayer": "Óliver Torres",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158868083,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Aldo de Nigris",
-          "relatedPlayer": "César Garza",
-          "minute": 71,
-          "extraMinute": null,
-          "minuteLabel": "71",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158868086,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Omar Govea",
-          "relatedPlayer": null,
-          "minute": 73,
-          "extraMinute": null,
-          "minuteLabel": "73",
-          "result": null,
-          "info": "Foul",
-          "addition": "4th Yellowcard"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Guadalajara",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 49–51, tirs cadrés 4–5, tirs 15–16, attaques dangereuses 34–28). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 1,5 buts",
-          "pick": "U1.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 0 but(s) en 83 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent : de moins en moins probable",
-          "pick": "no",
-          "confidence": "Faible",
-          "reason": "Monterrey et Guadalajara n'a pas encore marqué à la 83e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Monterrey : moins de 1,5 buts",
-          "pick": "home:U1.5",
-          "confidence": "Moyenne",
-          "reason": "Monterrey a 0 but(s) à la 83e, projection d'environ 0,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Monterrey : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Monterrey a 0 but(s) à la 83e, projection d'environ 0,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Guadalajara : moins de 1,5 buts",
-          "pick": "away:U1.5",
-          "confidence": "Moyenne",
-          "reason": "Guadalajara a 0 but(s) à la 83e, projection d'environ 0,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Guadalajara : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Guadalajara a 0 but(s) à la 83e, projection d'environ 0,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–4 (total 8) à la 83e, projection d'environ 8,7."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 4–4 (total 8) à la 83e, projection d'environ 8,7."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–2 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 3,5 cartons (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–2 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "4 carton(s) à la 83e, projection d'environ 4,3."
-        }
-      ],
-      "signals": [
-        {
-          "market": "SECOND_OU",
-          "pick": "U1.5",
-          "label": "Moins de 1,5 buts en 2e MT",
-          "short": "-1,5 2MT",
-          "confidence": "Élevée",
-          "reason": "0 but(s) en 2e mi-temps à la 83e, rythme offensif limité.",
-          "side": null,
-          "line": 1.5,
-          "matchId": "19902654",
-          "home": "Monterrey",
-          "away": "Guadalajara",
-          "league": "Liga MX",
-          "minute": 83,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19902654:sig:SECOND_OU:U1.5"
-        }
-      ]
-    }
-  ],
+  "matches": [],
   "upcoming": [
     {
-      "id": "19719181",
-      "sportmonksId": 19719181,
-      "home": "FC Tokyo",
-      "away": "Kawasaki Frontale",
-      "kickoffParis": "10:30",
-      "kickoffIso": "2026-12-04T10:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "J1 League",
-      "venue": "Kirani James Athletic Stadium",
-      "status": "NS",
-      "stateLabel": "À venir"
-    },
-    {
       "id": "19746531",
+      "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
       "sportmonksId": 19746531,
       "home": "Galatasaray",
       "away": "Rizespor",
@@ -433,7 +55,36 @@
       "league": "Super Lig",
       "venue": "Rams Park",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.11,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "us-a",
+          "bundleTitle": "Ultra-safe A — 4 matchs validés",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.11,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "us-b",
+          "bundleTitle": "Ultra-safe B — 4 matchs validés",
+          "label": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.14,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "19735378",
@@ -493,6 +144,7 @@
     },
     {
       "id": "19714567",
+      "matchId": "sc-telstar-fc-groningen-2026-12-04",
       "sportmonksId": 19714567,
       "home": "Telstar",
       "away": "FC Groningen",
@@ -503,10 +155,31 @@
       "league": "Eredivisie",
       "venue": "BUKO Stadion",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "us-a",
+          "bundleTitle": "Ultra-safe A — 4 matchs validés",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "19717533",
+      "matchId": "montpellier-hsc-fc-nantes-2026-12-04",
       "sportmonksId": 19717533,
       "home": "Montpellier",
       "away": "Nantes",
@@ -517,7 +190,27 @@
       "league": "Ligue 2",
       "venue": "Stade de la Mosson",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.28,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "us-a",
+          "bundleTitle": "Ultra-safe A — 4 matchs validés",
+          "label": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.28,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "19717534",
@@ -633,6 +326,7 @@
     },
     {
       "id": "19713487",
+      "matchId": "bologna-fc-as-roma-2026-12-04",
       "sportmonksId": 19713487,
       "home": "Bologna",
       "away": "Roma",
@@ -643,7 +337,36 @@
       "league": "Serie A",
       "venue": "Stadio Renato Dall'Ara",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Double chance X2",
+          "market": "X2",
+          "odds": 1.22,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "us-a",
+          "bundleTitle": "Ultra-safe A — 4 matchs validés",
+          "label": "Double chance X2",
+          "market": "X2",
+          "odds": 1.22,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "us-b",
+          "bundleTitle": "Ultra-safe B — 4 matchs validés",
+          "label": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.26,
+          "status": "pending"
+        }
+      ]
     },
     {
       "id": "19715522",
@@ -703,6 +426,7 @@
     },
     {
       "id": "19736741",
+      "matchId": "sporting-cp-maritimo-madeira-2026-12-04",
       "sportmonksId": 19736741,
       "home": "Sporting CP",
       "away": "Marítimo",
@@ -713,34 +437,227 @@
       "league": "Liga Portugal",
       "venue": "Estádio José Alvalade",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "picks": [
+        {
+          "source": "topTip",
+          "bundleId": null,
+          "bundleTitle": "Top Tip IA du jour",
+          "label": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.03,
+          "status": "pending"
+        },
+        {
+          "source": "ticket",
+          "bundleId": "us-b",
+          "bundleTitle": "Ultra-safe B — 4 matchs validés",
+          "label": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.03,
+          "status": "pending"
+        }
+      ]
     }
   ],
-  "signals": [
-    {
-      "key": "19902654:sig:SECOND_OU:U1.5",
-      "matchId": "19902654",
-      "home": "Monterrey",
-      "away": "Guadalajara",
-      "league": "Liga MX",
-      "minute": 83,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "SECOND_OU",
-      "pick": "U1.5",
-      "label": "Moins de 1,5 buts en 2e MT",
-      "short": "-1,5 2MT",
-      "confidence": "Élevée",
-      "reason": "0 but(s) en 2e mi-temps à la 83e, rythme offensif limité."
-    }
-  ],
+  "signals": [],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
-  "tipStatus": [],
-  "ticketStatus": [],
-  "emptyReason": null,
+  "tipStatus": [
+    {
+      "title": "Top Tip IA du jour",
+      "totalOdds": 2.15,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "sporting-cp-maritimo-madeira-2026-12-04",
+          "label": "Sporting CP – Maritimo Madeira",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.03,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "union-saint-gilloise-kvc-westerlo-2026-12-04",
+          "label": "Union Saint-Gilloise – KVC Westerlo",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.04,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
+          "label": "Galatasaray Istanbul – Caykur Rizespor",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.11,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "sc-telstar-fc-groningen-2026-12-04",
+          "label": "SC Telstar – FC Groningen",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "bologna-fc-as-roma-2026-12-04",
+          "label": "Bologna FC – AS Roma",
+          "pick": "Double chance X2",
+          "market": "X2",
+          "odds": 1.22,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "montpellier-hsc-fc-nantes-2026-12-04",
+          "label": "Montpellier HSC – FC Nantes",
+          "pick": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.28,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        }
+      ]
+    }
+  ],
+  "ticketStatus": [
+    {
+      "id": "us-a",
+      "title": "Ultra-safe A — 4 matchs validés",
+      "totalOdds": 2.01,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
+          "label": "Galatasaray Istanbul – Caykur Rizespor",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.11,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "sc-telstar-fc-groningen-2026-12-04",
+          "label": "SC Telstar – FC Groningen",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.16,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "montpellier-hsc-fc-nantes-2026-12-04",
+          "label": "Montpellier HSC – FC Nantes",
+          "pick": "Moins de 3,5 buts",
+          "market": "U3.5",
+          "odds": 1.28,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "bologna-fc-as-roma-2026-12-04",
+          "label": "Bologna FC – AS Roma",
+          "pick": "Double chance X2",
+          "market": "X2",
+          "odds": 1.22,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        }
+      ]
+    },
+    {
+      "id": "us-b",
+      "title": "Ultra-safe B — 4 matchs validés",
+      "totalOdds": 1.54,
+      "status": "pending",
+      "legs": [
+        {
+          "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
+          "label": "Galatasaray Istanbul – Caykur Rizespor",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.14,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "bologna-fc-as-roma-2026-12-04",
+          "label": "Bologna FC – AS Roma",
+          "pick": "Plus de 1,5 buts",
+          "market": "O1.5",
+          "odds": 1.26,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        },
+        {
+          "matchId": "union-saint-gilloise-kvc-westerlo-2026-12-04",
+          "label": "Union Saint-Gilloise – KVC Westerlo",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.04,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
+        },
+        {
+          "matchId": "sporting-cp-maritimo-madeira-2026-12-04",
+          "label": "Sporting CP – Maritimo Madeira",
+          "pick": "Double chance 1X",
+          "market": "1X",
+          "odds": 1.03,
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": "NS",
+          "covered": true
+        }
+      ]
+    }
+  ],
+  "emptyReason": "Aucun match en direct parmi les championnats couverts par votre abonnement SportMonks (Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs). Les autres championnats apparaîtront après un passage à un plan payant.",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
     "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
