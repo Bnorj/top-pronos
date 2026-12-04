@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:58:07+01:00",
+  "generatedAt": "2026-12-04T17:22:42+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -122,7 +122,31 @@
       "league": "2. Bundesliga",
       "venue": "Stadion der Freundschaft",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19735379",
@@ -136,7 +160,31 @@
       "league": "2. Bundesliga",
       "venue": "SchücoArena",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19629512",
