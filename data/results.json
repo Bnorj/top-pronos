@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T10:10:42+01:00",
+  "updatedAt": "2026-12-04T23:44:20+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -18893,35 +18893,151 @@
         "galatasaray-istanbul-caykur-rizespor-2026-12-04": {
           "home": "Galatasaray Istanbul",
           "away": "Caykur Rizespor",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "B. Yılmaz",
+              "team": "home",
+              "minute": 10,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "D. Gül",
+              "team": "home",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "E. Bulut",
+              "team": "away",
+              "minute": 63,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "G. Borrelli",
+              "team": "away",
+              "minute": 74,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Baris Alper Yilmaz",
+              "team": "home",
+              "minute": 10,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Baris Alper Yilmaz",
+              "team": "home",
+              "minute": 27,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Emrecan Bulut",
+              "team": "away",
+              "minute": 63,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Deniz Gül",
+              "team": "home",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Gennaro Borrelli",
+              "team": "away",
+              "minute": 74,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "B. Yılmaz 10' (sp), D. Gül 65', E. Bulut 63', G. Borrelli 74', Baris Alper Yilmaz 10', Baris Alper Yilmaz 27' (sp), Emrecan Bulut 63', Deniz Gül 65', Gennaro Borrelli 74'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-04",
           "note": null
         },
         "sc-telstar-fc-groningen-2026-12-04": {
           "home": "SC Telstar",
           "away": "FC Groningen",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "Rui Mendes",
+              "team": "home",
+              "minute": 76,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "B. Willumsson",
+              "team": "away",
+              "minute": 33,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Brynjólfur Willumsson",
+              "team": "away",
+              "minute": 33,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Rui Mendes 76', B. Willumsson 33', Brynjólfur Willumsson 33'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-04",
           "note": null
         },
         "montpellier-hsc-fc-nantes-2026-12-04": {
           "home": "Montpellier HSC",
           "away": "FC Nantes",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Kilian Corredor",
+              "team": "away",
+              "minute": 14,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Mamadou Camara",
+              "team": "home",
+              "minute": 51,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Kilian Corredor 14' (sp), Mamadou Camara 51'",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard?dates=20261204",
           "note": null
@@ -18929,12 +19045,33 @@
         "bologna-fc-as-roma-2026-12-04": {
           "home": "Bologna FC",
           "away": "AS Roma",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "T. Pobega",
+              "team": "home",
+              "minute": 44,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Tommaso Pobega",
+              "team": "home",
+              "minute": 44,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "T. Pobega 44', Tommaso Pobega 44'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-04",
           "note": null
         },
@@ -18967,10 +19104,10 @@
         "title": "Top Tip IA du jour",
         "totalOdds": 2.15,
         "confidence": "Élevée",
-        "status": "pending",
-        "won": 0,
-        "lost": 0,
-        "pending": 6,
+        "status": "lost",
+        "won": 3,
+        "lost": 1,
+        "pending": 2,
         "unverified": 0,
         "legs": [
           {
@@ -19008,12 +19145,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.11,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 3–2 (total 5 > 1.5).",
+            "score": {
+              "home": 3,
+              "away": 2
+            },
+            "scoreText": "3–2",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "sc-telstar-fc-groningen-2026-12-04",
@@ -19022,12 +19162,15 @@
             "pick": "Plus de 1,5 buts",
             "market": "O1.5",
             "odds": 1.16,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "won",
+            "note": "Score 1–1 (total 2 > 1.5).",
+            "score": {
+              "home": 1,
+              "away": 1
+            },
+            "scoreText": "1–1",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "bologna-fc-as-roma-2026-12-04",
@@ -19036,12 +19179,15 @@
             "pick": "Double chance X2",
             "market": "X2",
             "odds": 1.22,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
-            "source": "BBC Sport"
+            "status": "lost",
+            "note": "Score 1–0.",
+            "score": {
+              "home": 1,
+              "away": 0
+            },
+            "scoreText": "1–0",
+            "matchStatus": "FT",
+            "source": "BBC Sport + ESPN"
           },
           {
             "matchId": "montpellier-hsc-fc-nantes-2026-12-04",
@@ -19050,14 +19196,14 @@
             "pick": "Moins de 3,5 buts",
             "market": "U3.5",
             "odds": 1.28,
-            "status": "pending",
-            "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
+            "status": "won",
+            "note": "Score 1–1 (total 2 ≤ 3.5).",
             "score": {
-              "home": 0,
-              "away": 0
+              "home": 1,
+              "away": 1
             },
-            "scoreText": "0–0",
-            "matchStatus": "NS",
+            "scoreText": "1–1",
+            "matchStatus": "FT",
             "source": "ESPN"
           }
         ]
@@ -19070,10 +19216,10 @@
           "totalOdds": 2.01,
           "confidence": "Élevée",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 4,
+          "status": "lost",
+          "won": 3,
+          "lost": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -19083,12 +19229,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.11,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 3–2 (total 5 > 1.5).",
+              "score": {
+                "home": 3,
+                "away": 2
+              },
+              "scoreText": "3–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "sc-telstar-fc-groningen-2026-12-04",
@@ -19097,12 +19246,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.16,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 1–1 (total 2 > 1.5).",
+              "score": {
+                "home": 1,
+                "away": 1
+              },
+              "scoreText": "1–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "montpellier-hsc-fc-nantes-2026-12-04",
@@ -19111,14 +19263,14 @@
               "pick": "Moins de 3,5 buts",
               "market": "U3.5",
               "odds": 1.28,
-              "status": "pending",
-              "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
+              "status": "won",
+              "note": "Score 1–1 (total 2 ≤ 3.5).",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 1,
+                "away": 1
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "1–1",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -19128,12 +19280,15 @@
               "pick": "Double chance X2",
               "market": "X2",
               "odds": 1.22,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "lost",
+              "note": "Score 1–0.",
+              "score": {
+                "home": 1,
+                "away": 0
+              },
+              "scoreText": "1–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         },
@@ -19144,10 +19299,10 @@
           "totalOdds": 1.54,
           "confidence": "Élevée",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 4,
+          "status": "lost",
+          "won": 1,
+          "lost": 1,
+          "pending": 2,
           "unverified": 0,
           "legs": [
             {
@@ -19157,12 +19312,15 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.14,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "won",
+              "note": "Score 3–2.",
+              "score": {
+                "home": 3,
+                "away": 2
+              },
+              "scoreText": "3–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "bologna-fc-as-roma-2026-12-04",
@@ -19171,12 +19329,15 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.26,
-              "status": "pending",
-              "note": "Score non disponible.",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "status": "lost",
+              "note": "Score 1–0 (total 1 ≤ 1.5).",
+              "score": {
+                "home": 1,
+                "away": 0
+              },
+              "scoreText": "1–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": "union-saint-gilloise-kvc-westerlo-2026-12-04",
@@ -19216,35 +19377,35 @@
     "to": "2026-12-04",
     "topTipTickets": {
       "won": 6,
-      "lost": 5,
-      "pending": 1,
+      "lost": 6,
+      "pending": 0,
       "unverified": 0,
-      "settled": 11,
-      "winRate": 54.5
+      "settled": 12,
+      "winRate": 50.0
     },
     "topTipLegs": {
-      "won": 66,
-      "lost": 6,
-      "pending": 6,
+      "won": 69,
+      "lost": 7,
+      "pending": 2,
       "unverified": 0,
-      "settled": 72,
-      "winRate": 91.7
+      "settled": 76,
+      "winRate": 90.8
     },
     "tickets": {
       "won": 8,
-      "lost": 28,
-      "pending": 2,
+      "lost": 30,
+      "pending": 0,
       "unverified": 0,
-      "settled": 36,
-      "winRate": 22.2
+      "settled": 38,
+      "winRate": 21.1
     },
     "ultraSafeTickets": {
       "won": 8,
-      "lost": 20,
-      "pending": 2,
+      "lost": 22,
+      "pending": 0,
       "unverified": 0,
-      "settled": 28,
-      "winRate": 28.6
+      "settled": 30,
+      "winRate": 26.7
     },
     "grosseCoteTickets": {
       "won": 0,
@@ -19255,12 +19416,12 @@
       "winRate": 0.0
     },
     "ticketLegs": {
-      "won": 201,
-      "lost": 48,
-      "pending": 8,
+      "won": 205,
+      "lost": 50,
+      "pending": 2,
       "unverified": 1,
-      "settled": 249,
-      "winRate": 80.7
+      "settled": 255,
+      "winRate": 80.4
     },
     "byDay": [
       {
@@ -19650,25 +19811,25 @@
       {
         "date": "2026-12-04",
         "dateLabel": "Vendredi 4 décembre 2026",
-        "topTip": "pending",
+        "topTip": "lost",
         "topTipOdds": 2.15,
-        "topTipWonLegs": 0,
-        "topTipLostLegs": 0,
-        "topTipPendingLegs": 6,
+        "topTipWonLegs": 3,
+        "topTipLostLegs": 1,
+        "topTipPendingLegs": 2,
         "topTipUnverifiedLegs": 0,
         "tickets": [
           {
             "id": "us-a",
             "title": "Ultra-safe A — 4 matchs validés",
             "kind": "ultra-safe",
-            "status": "pending",
+            "status": "lost",
             "totalOdds": 2.01
           },
           {
             "id": "us-b",
             "title": "Ultra-safe B — 4 matchs validés",
             "kind": "ultra-safe",
-            "status": "pending",
+            "status": "lost",
             "totalOdds": 1.54
           }
         ]
