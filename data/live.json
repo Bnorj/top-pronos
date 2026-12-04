@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:29:11+01:00",
+  "generatedAt": "2026-12-04T23:44:14+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -56,14 +56,11 @@
           "pick": "Double chance 1X",
           "market": "1X",
           "odds": 1.03,
-          "status": "won",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "minute": 95,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "union-saint-gilloise-kvc-westerlo-2026-12-04",
@@ -233,19 +230,16 @@
           "pick": "Double chance 1X",
           "market": "1X",
           "odds": 1.03,
-          "status": "won",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "minute": 95,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
     }
   ],
-  "emptyReason": null,
+  "emptyReason": "Aucun match en direct parmi les championnats couverts par votre abonnement SportMonks (Premier League, Championship, FA Cup, Eredivisie, Bundesliga, 2. Bundesliga, Admiral Bundesliga, Pro League, Superliga, Ligue 1, Ligue 2, Super League, Serie A, Serie B, Eliteserien, Liga Portugal, Premiership, La Liga, La Liga 2, Super League, Super Lig, Liga Profesional de Fútbol, Serie A, Liga MX, Major League Soccer, J1 League, Copa Sudamericana, Copa Libertadores, Superliga Play-offs, Super League - Playoffs). Les autres championnats apparaîtront après un passage à un plan payant.",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
     "text": "Les paris sportifs comportent des risques : endettement, isolement, dépendance. Ne misez que ce que vous pouvez vous permettre de perdre. Ces pronostics sont informatifs et ne garantissent aucun gain.",
