@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:50:18+01:00",
+  "generatedAt": "2026-12-04T23:09:24+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -42,533 +42,6 @@
   },
   "matches": [
     {
-      "id": "19728942",
-      "sportmonksId": 19728942,
-      "home": "Sheffield United",
-      "away": "West Ham United",
-      "kickoffParis": "21:00",
-      "kickoffIso": "2026-12-04T21:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "Championship",
-      "venue": "Bramall Lane",
-      "status": "LIVE",
-      "stateLabel": "91ʹ",
-      "minute": 91,
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "htScore": {
-        "home": 1,
-        "away": 0
-      },
-      "stats": {
-        "corners": {
-          "away": 6,
-          "home": 1
-        },
-        "shotsOffTarget": {
-          "away": 8,
-          "home": 2
-        },
-        "shotsTotal": {
-          "away": 13,
-          "home": 5
-        },
-        "attacks": {
-          "away": 104,
-          "home": 85
-        },
-        "dangerousAttacks": {
-          "away": 55,
-          "home": 45
-        },
-        "possession": {
-          "away": 65,
-          "home": 35
-        },
-        "shotsInsideBox": {
-          "away": 10,
-          "home": 4
-        },
-        "shotsOutsideBox": {
-          "away": 3,
-          "home": 1
-        },
-        "offsides": {
-          "away": 4,
-          "home": 1
-        },
-        "goals": {
-          "away": 1,
-          "home": 1
-        },
-        "fouls": {
-          "away": 13,
-          "home": 10
-        },
-        "saves": {
-          "away": 1,
-          "home": 2
-        },
-        "shotsBlocked": {
-          "away": 2,
-          "home": 1
-        },
-        "assists": {
-          "away": 1,
-          "home": 1
-        },
-        "redCards": {
-          "away": 0,
-          "home": 1
-        },
-        "yellowCards": {
-          "away": 4,
-          "home": 2
-        },
-        "shotsOnTarget": {
-          "away": 3,
-          "home": 2
-        }
-      },
-      "events": [
-        {
-          "id": 158874048,
-          "type": "goal",
-          "typeId": 14,
-          "team": "home",
-          "player": "Patrick Bamford",
-          "relatedPlayer": "Ben Brereton Díaz",
-          "minute": 12,
-          "extraMinute": null,
-          "minuteLabel": "12",
-          "result": "1-0",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158874635,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Arne Engels",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": 2,
-          "minuteLabel": "45+2",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158875086,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Tomáš Souček",
-          "relatedPlayer": "Arne Engels",
-          "minute": 55,
-          "extraMinute": null,
-          "minuteLabel": "55",
-          "result": "1-1",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158875122,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Divine Mukasa",
-          "relatedPlayer": "Mohamadou Kanté",
-          "minute": 57,
-          "extraMinute": null,
-          "minuteLabel": "57",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158875123,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Manor Solomon",
-          "relatedPlayer": "Edvin Austbø",
-          "minute": 57,
-          "extraMinute": null,
-          "minuteLabel": "57",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158875163,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Konstantinos Mavropanos",
-          "relatedPlayer": null,
-          "minute": 59,
-          "extraMinute": null,
-          "minuteLabel": "59",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158875241,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Tom Cannon",
-          "relatedPlayer": "Sam McCallum",
-          "minute": 64,
-          "extraMinute": null,
-          "minuteLabel": "64",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158875248,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Taty Castellanos",
-          "relatedPlayer": "Joël Piroe",
-          "minute": 64,
-          "extraMinute": null,
-          "minuteLabel": "64",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158875303,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Kalvin Phillips",
-          "relatedPlayer": null,
-          "minute": 68,
-          "extraMinute": null,
-          "minuteLabel": "68",
-          "result": null,
-          "info": "Foul",
-          "addition": "3rd Yellowcard"
-        },
-        {
-          "id": 158875327,
-          "type": "red",
-          "typeId": 20,
-          "team": "home",
-          "player": "Japhet Tanganga",
-          "relatedPlayer": null,
-          "minute": 70,
-          "extraMinute": null,
-          "minuteLabel": "70",
-          "result": null,
-          "info": "Violent conduct",
-          "addition": "1st Redcard"
-        },
-        {
-          "id": 158875343,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Pablo",
-          "relatedPlayer": null,
-          "minute": 70,
-          "extraMinute": null,
-          "minuteLabel": "70",
-          "result": null,
-          "info": "Argument",
-          "addition": "4th Yellowcard"
-        },
-        {
-          "id": 158875430,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Mark McGuinness",
-          "relatedPlayer": "Patrick Bamford",
-          "minute": 78,
-          "extraMinute": null,
-          "minuteLabel": "78",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158875431,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Jaïro Riedewald",
-          "relatedPlayer": "Liam Kitching",
-          "minute": 78,
-          "extraMinute": null,
-          "minuteLabel": "78",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158875454,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Oliver Arblaster",
-          "relatedPlayer": null,
-          "minute": 81,
-          "extraMinute": null,
-          "minuteLabel": "81",
-          "result": null,
-          "info": "Argument",
-          "addition": "5th Yellowcard"
-        },
-        {
-          "id": 158875465,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "away",
-          "player": "Manor Solomon",
-          "relatedPlayer": null,
-          "minute": 82,
-          "extraMinute": null,
-          "minuteLabel": "82",
-          "result": null,
-          "info": "Time wasting",
-          "addition": "6th Yellowcard"
-        },
-        {
-          "id": 158875531,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Rhys Norrington-Davies",
-          "relatedPlayer": "Ben Brereton Díaz",
-          "minute": 88,
-          "extraMinute": null,
-          "minuteLabel": "88",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Patrick Bamford (Sheffield United)",
-          "pick": "Patrick Bamford",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 12e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Sheffield United",
-          "pick": "1",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 1–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 1 · buts en 2e mi-temps pour l'instant : 1",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : West Ham United",
-          "pick": "away",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 35–65, tirs cadrés 2–3, tirs 5–13, attaques dangereuses 45–55, corners 1–6). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–1 (2 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–1 (2 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 2 but(s) en 91 minutes, projection d'environ 2,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 1–1."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Sheffield United : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Sheffield United."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Sheffield United : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Sheffield United a 1 but(s) à la 91e, projection d'environ 1,0."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "West Ham United : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour West Ham United."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "West Ham United : moins de 2,5 buts",
-          "pick": "away:U2.5",
-          "confidence": "Moyenne",
-          "reason": "West Ham United a 1 but(s) à la 91e, projection d'environ 1,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 8,5 corners",
-          "pick": "U8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–6 (total 7) à la 91e, projection d'environ 7,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 9,5 corners",
-          "pick": "U9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–6 (total 7) à la 91e, projection d'environ 7,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10 corners",
-          "pick": "U10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–6 (total 7) à la 91e, projection d'environ 7,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10,5 corners",
-          "pick": "U10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–6 (total 7) à la 91e, projection d'environ 7,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 11,5 corners",
-          "pick": "U11.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 1–6 (total 7) à la 91e, projection d'environ 7,0."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 2,5 cartons (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–4 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 3,5 cartons (déjà atteint)",
-          "pick": "O3.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–4 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 4,5 cartons (déjà atteint)",
-          "pick": "O4.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–4 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 5,5 cartons (déjà atteint)",
-          "pick": "O5.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–4 (jaunes/rouges disponibles)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Plus de 6,5 cartons (déjà atteint)",
-          "pick": "O6.5",
-          "confidence": "Élevée",
-          "reason": "Cartons recensés : 3–4 (jaunes/rouges disponibles)."
-        }
-      ],
-      "signals": [
-        {
-          "market": "FT_OU",
-          "pick": "U3.5",
-          "label": "Moins de 3,5 buts",
-          "short": "-3,5",
-          "confidence": "Moyenne",
-          "reason": "Match calme en fin de rencontre : score 1–1 à la 91e, seulement 5 tirs cadrés.",
-          "side": null,
-          "line": 3.5,
-          "matchId": "19728942",
-          "home": "Sheffield United",
-          "away": "West Ham United",
-          "league": "Championship",
-          "minute": 91,
-          "status": "LIVE",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "htScore": {
-            "home": 1,
-            "away": 0
-          },
-          "key": "19728942:sig:FT_OU:U3.5"
-        },
-        {
-          "market": "SECOND_OU",
-          "pick": "U1.5",
-          "label": "Moins de 1,5 buts en 2e MT",
-          "short": "-1,5 2MT",
-          "confidence": "Moyenne",
-          "reason": "1 but(s) en 2e mi-temps à la 91e, rythme offensif limité.",
-          "side": null,
-          "line": 1.5,
-          "matchId": "19728942",
-          "home": "Sheffield United",
-          "away": "West Ham United",
-          "league": "Championship",
-          "minute": 91,
-          "status": "LIVE",
-          "score": {
-            "home": 1,
-            "away": 1
-          },
-          "htScore": {
-            "home": 1,
-            "away": 0
-          },
-          "key": "19728942:sig:SECOND_OU:U1.5"
-        }
-      ]
-    },
-    {
       "id": "19736741",
       "matchId": "sporting-cp-maritimo-madeira-2026-12-04",
       "sportmonksId": 19736741,
@@ -581,8 +54,8 @@
       "league": "Liga Portugal",
       "venue": "Estádio José Alvalade",
       "status": "LIVE",
-      "stateLabel": "68ʹ",
-      "minute": 68,
+      "stateLabel": "87ʹ",
+      "minute": 87,
       "score": {
         "home": 3,
         "away": 2
@@ -593,47 +66,47 @@
       },
       "stats": {
         "corners": {
-          "away": 3,
+          "away": 5,
           "home": 6
         },
         "shotsOffTarget": {
-          "away": 0,
-          "home": 5
+          "away": 2,
+          "home": 6
         },
         "shotsTotal": {
-          "away": 4,
-          "home": 19
+          "away": 8,
+          "home": 20
         },
         "attacks": {
-          "away": 52,
-          "home": 79
+          "away": 68,
+          "home": 89
         },
         "dangerousAttacks": {
-          "away": 13,
-          "home": 43
+          "away": 19,
+          "home": 54
         },
         "possession": {
-          "away": 22,
-          "home": 78
+          "away": 26,
+          "home": 74
         },
         "shotsInsideBox": {
-          "away": 1,
+          "away": 2,
           "home": 10
         },
         "shotsOutsideBox": {
-          "away": 3,
-          "home": 9
+          "away": 6,
+          "home": 10
         },
         "offsides": {
           "away": 1,
-          "home": 3
+          "home": 4
         },
         "goals": {
           "away": 2,
           "home": 3
         },
         "fouls": {
-          "away": 9,
+          "away": 13,
           "home": 8
         },
         "saves": {
@@ -641,7 +114,7 @@
           "home": 0
         },
         "shotsBlocked": {
-          "away": 3,
+          "away": 5,
           "home": 7
         },
         "assists": {
@@ -653,7 +126,7 @@
           "home": 1
         },
         "yellowCards": {
-          "away": 2,
+          "away": 6,
           "home": 1
         },
         "shotsOnTarget": {
@@ -829,6 +302,160 @@
           "result": null,
           "info": "Foul",
           "addition": "3rd Yellowcard"
+        },
+        {
+          "id": 158875571,
+          "type": "var",
+          "typeId": 10,
+          "team": "away",
+          "player": "Tomás Franco Tavares",
+          "relatedPlayer": null,
+          "minute": 70,
+          "extraMinute": null,
+          "minuteLabel": "70",
+          "result": null,
+          "info": null,
+          "addition": "Review"
+        },
+        {
+          "id": 158875572,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Gábor Szalai",
+          "relatedPlayer": null,
+          "minute": 70,
+          "extraMinute": null,
+          "minuteLabel": "70",
+          "result": null,
+          "info": "Foul",
+          "addition": "4th Yellowcard"
+        },
+        {
+          "id": 158875583,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Maxime Dominguez",
+          "relatedPlayer": "Tomás Franco Tavares",
+          "minute": 73,
+          "extraMinute": null,
+          "minuteLabel": "73",
+          "result": null,
+          "info": null,
+          "addition": "4th Substitution"
+        },
+        {
+          "id": 158875585,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Simo",
+          "relatedPlayer": "Rodrigo Andrade",
+          "minute": 73,
+          "extraMinute": null,
+          "minuteLabel": "73",
+          "result": null,
+          "info": null,
+          "addition": "3rd Substitution"
+        },
+        {
+          "id": 158875590,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Samuel Bamba",
+          "relatedPlayer": null,
+          "minute": 73,
+          "extraMinute": null,
+          "minuteLabel": "73",
+          "result": null,
+          "info": "Dangerous play",
+          "addition": "5th Yellowcard"
+        },
+        {
+          "id": 158875616,
+          "type": "var",
+          "typeId": 10,
+          "team": "away",
+          "player": "Vladan Danilović",
+          "relatedPlayer": null,
+          "minute": 77,
+          "extraMinute": null,
+          "minuteLabel": "77",
+          "result": null,
+          "info": null,
+          "addition": "Review"
+        },
+        {
+          "id": 158875615,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Vladan Danilović",
+          "relatedPlayer": null,
+          "minute": 78,
+          "extraMinute": null,
+          "minuteLabel": "78",
+          "result": null,
+          "info": "Foul",
+          "addition": "6th Yellowcard"
+        },
+        {
+          "id": 158875628,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Nestory Irankunda",
+          "relatedPlayer": "Flávio Gonçalves",
+          "minute": 79,
+          "extraMinute": null,
+          "minuteLabel": "79",
+          "result": null,
+          "info": null,
+          "addition": "5th Substitution"
+        },
+        {
+          "id": 158875643,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Igor Julião",
+          "relatedPlayer": null,
+          "minute": 81,
+          "extraMinute": null,
+          "minuteLabel": "81",
+          "result": null,
+          "info": "Foul",
+          "addition": "7th Yellowcard"
+        },
+        {
+          "id": 158875646,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Mons Bassouamina",
+          "relatedPlayer": "Vladan Danilović",
+          "minute": 82,
+          "extraMinute": null,
+          "minuteLabel": "82",
+          "result": null,
+          "info": null,
+          "addition": "7th Substitution"
+        },
+        {
+          "id": 158875647,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Israel Isaac Ayuma",
+          "relatedPlayer": "Samuel Bamba",
+          "minute": 82,
+          "extraMinute": null,
+          "minuteLabel": "82",
+          "result": null,
+          "info": null,
+          "addition": "6th Substitution"
         }
       ],
       "suggestions": [
@@ -858,21 +485,21 @@
           "label": "Prochain but le plus probable : Sporting CP",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 78–22, tirs cadrés 7–1, tirs 19–4, attaques dangereuses 43–13, corners 6–3). Marítimo est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 74–26, tirs cadrés 7–1, tirs 20–8, attaques dangereuses 54–19, corners 6–5). Marítimo est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Marítimo (mené) marque encore",
           "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "Marítimo est mené 3–2 à la 68e minute (22 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "confidence": "Faible",
+          "reason": "Marítimo est mené 3–2 à la 87e minute (3 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_DRAW",
           "label": "Match nul encore possible (Marítimo revient)",
           "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Marítimo est mené 3–2 à la 68e minute (22 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "confidence": "Faible",
+          "reason": "Écart d'un but uniquement. Marítimo est mené 3–2 à la 87e minute (3 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "OU",
@@ -918,10 +545,10 @@
         },
         {
           "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 2e mi-temps",
-          "pick": "2H",
+          "label": "Plus de buts en 1re mi-temps",
+          "pick": "1H",
           "confidence": "Moyenne",
-          "reason": "3 but(s) en 1re mi-temps, 2 déjà en 2e, projection d'environ 3,9 en 2e période."
+          "reason": "3 but(s) en 1re mi-temps, 2 en 2e à la 87e, projection d'environ 2,1 en 2e période."
         },
         {
           "market": "TEAM_OU",
@@ -963,101 +590,63 @@
           "label": "Plus de 8,5 corners (déjà atteint)",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels : 6–3 (total 9)."
+          "reason": "Corners actuels : 6–5 (total 11)."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
+          "label": "Plus de 9,5 corners (déjà atteint)",
           "pick": "O9.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 6–3 (total 9) à la 68e, projection d'environ 11,9."
+          "reason": "Corners actuels : 6–5 (total 11)."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 10 corners",
+          "label": "Plus de 10 corners (déjà atteint)",
           "pick": "O10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 6–3 (total 9) à la 68e, projection d'environ 11,9."
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 6–5 (total 11)."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
+          "label": "Plus de 10,5 corners (déjà atteint)",
           "pick": "O10.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 6–3 (total 9) à la 68e, projection d'environ 11,9."
+          "confidence": "Élevée",
+          "reason": "Corners actuels : 6–5 (total 11)."
         },
         {
           "market": "CARDS",
           "label": "Plus de 2,5 cartons (déjà atteint)",
           "pick": "O2.5",
           "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–2 (jaunes/rouges disponibles)."
+          "reason": "Cartons recensés : 2–6 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
           "label": "Plus de 3,5 cartons (déjà atteint)",
           "pick": "O3.5",
           "confidence": "Élevée",
-          "reason": "Cartons recensés : 2–2 (jaunes/rouges disponibles)."
+          "reason": "Cartons recensés : 2–6 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "4 carton(s) à la 68e, projection d'environ 5,3."
-        }
-      ],
-      "signals": [
-        {
-          "market": "NEXT_GOAL",
-          "pick": "home",
-          "label": "Prochain but : Sporting CP",
-          "short": "CP p.but",
+          "label": "Plus de 4,5 cartons (déjà atteint)",
+          "pick": "O4.5",
           "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour Sporting CP (possession 78–22, tirs cadrés 7–1, tirs 19–4, attaques dangereuses 43–13, corners 6–3).",
-          "side": "home",
-          "line": null,
-          "matchId": "19736741",
-          "home": "Sporting CP",
-          "away": "Marítimo",
-          "league": "Liga Portugal",
-          "minute": 68,
-          "status": "LIVE",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "htScore": {
-            "home": 1,
-            "away": 2
-          },
-          "key": "19736741:sig:NEXT_GOAL:home"
+          "reason": "Cartons recensés : 2–6 (jaunes/rouges disponibles)."
         },
         {
-          "market": "CORNERS",
-          "pick": "O9.5",
-          "label": "Plus de 9,5 corners",
-          "short": "+9,5 cor",
-          "confidence": "Moyenne",
-          "reason": "Corners 6–3 (total 9) à la 68e, projection d'environ 11,9.",
-          "side": null,
-          "line": 9.5,
-          "matchId": "19736741",
-          "home": "Sporting CP",
-          "away": "Marítimo",
-          "league": "Liga Portugal",
-          "minute": 68,
-          "status": "LIVE",
-          "score": {
-            "home": 3,
-            "away": 2
-          },
-          "htScore": {
-            "home": 1,
-            "away": 2
-          },
-          "key": "19736741:sig:CORNERS:O9.5"
+          "market": "CARDS",
+          "label": "Plus de 5,5 cartons (déjà atteint)",
+          "pick": "O5.5",
+          "confidence": "Élevée",
+          "reason": "Cartons recensés : 2–6 (jaunes/rouges disponibles)."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 6,5 cartons (déjà atteint)",
+          "pick": "O6.5",
+          "confidence": "Élevée",
+          "reason": "Cartons recensés : 2–6 (jaunes/rouges disponibles)."
         }
       ],
       "picks": [
@@ -1080,585 +669,16 @@
           "status": "pending"
         }
       ]
-    },
-    {
-      "id": "19732602",
-      "sportmonksId": 19732602,
-      "home": "Deportivo Alavés",
-      "away": "Espanyol",
-      "kickoffParis": "21:00",
-      "kickoffIso": "2026-12-04T21:00:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "La Liga",
-      "venue": "Estadio de Mendizorroza",
-      "status": "LIVE",
-      "stateLabel": "85ʹ",
-      "minute": 85,
-      "score": {
-        "home": 1,
-        "away": 2
-      },
-      "htScore": {
-        "home": 1,
-        "away": 1
-      },
-      "stats": {
-        "corners": {
-          "away": 7,
-          "home": 8
-        },
-        "shotsOffTarget": {
-          "away": 4,
-          "home": 4
-        },
-        "shotsTotal": {
-          "away": 14,
-          "home": 16
-        },
-        "attacks": {
-          "away": 88,
-          "home": 78
-        },
-        "dangerousAttacks": {
-          "away": 46,
-          "home": 50
-        },
-        "possession": {
-          "away": 58,
-          "home": 42
-        },
-        "shotsInsideBox": {
-          "away": 7,
-          "home": 12
-        },
-        "shotsOutsideBox": {
-          "away": 7,
-          "home": 4
-        },
-        "offsides": {
-          "away": 0,
-          "home": 3
-        },
-        "goals": {
-          "away": 2,
-          "home": 1
-        },
-        "fouls": {
-          "away": 8,
-          "home": 13
-        },
-        "saves": {
-          "away": 3,
-          "home": 2
-        },
-        "shotsBlocked": {
-          "away": 6,
-          "home": 8
-        },
-        "assists": {
-          "away": 2,
-          "home": 0
-        },
-        "yellowCards": {
-          "away": 0,
-          "home": 2
-        },
-        "shotsOnTarget": {
-          "away": 4,
-          "home": 4
-        }
-      },
-      "events": [
-        {
-          "id": 158874032,
-          "type": "var",
-          "typeId": 10,
-          "team": "home",
-          "player": "Roberto Fernández",
-          "relatedPlayer": null,
-          "minute": 9,
-          "extraMinute": null,
-          "minuteLabel": "9",
-          "result": null,
-          "info": null,
-          "addition": "Penalty awarded"
-        },
-        {
-          "id": 158874028,
-          "type": "penalty",
-          "typeId": 16,
-          "team": "home",
-          "player": "Lucas Boyé",
-          "relatedPlayer": null,
-          "minute": 11,
-          "extraMinute": null,
-          "minuteLabel": "11",
-          "result": "1-0",
-          "info": "Penalty",
-          "addition": "1st Penalty"
-        },
-        {
-          "id": 158874194,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Mariano Díaz",
-          "relatedPlayer": "Lucas Boyé",
-          "minute": 20,
-          "extraMinute": null,
-          "minuteLabel": "20",
-          "result": null,
-          "info": null,
-          "addition": "1st Substitution"
-        },
-        {
-          "id": 158874398,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Pol Lozano",
-          "relatedPlayer": "Gabriel Moscardo",
-          "minute": 33,
-          "extraMinute": null,
-          "minuteLabel": "33",
-          "result": null,
-          "info": null,
-          "addition": "2nd Substitution"
-        },
-        {
-          "id": 158874599,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Clemens Riedel",
-          "relatedPlayer": "Pere Milla",
-          "minute": 43,
-          "extraMinute": null,
-          "minuteLabel": "43",
-          "result": "1-1",
-          "info": "Right foot shot",
-          "addition": "1st Goal"
-        },
-        {
-          "id": 158874662,
-          "type": "var",
-          "typeId": 10,
-          "team": "away",
-          "player": "Roberto Fernández",
-          "relatedPlayer": null,
-          "minute": 45,
-          "extraMinute": 2,
-          "minuteLabel": "45+2",
-          "result": null,
-          "info": null,
-          "addition": "Goal disallowed"
-        },
-        {
-          "id": 158875359,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Ander Guevara",
-          "relatedPlayer": "Pablo Ibáñez",
-          "minute": 67,
-          "extraMinute": null,
-          "minuteLabel": "67",
-          "result": null,
-          "info": null,
-          "addition": "4th Substitution"
-        },
-        {
-          "id": 158875360,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Youssef Enríquez",
-          "relatedPlayer": "Abde Rebbach",
-          "minute": 67,
-          "extraMinute": null,
-          "minuteLabel": "67",
-          "result": null,
-          "info": null,
-          "addition": "3rd Substitution"
-        },
-        {
-          "id": 158875382,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Ángel Pérez",
-          "relatedPlayer": null,
-          "minute": 69,
-          "extraMinute": null,
-          "minuteLabel": "69",
-          "result": null,
-          "info": "Foul",
-          "addition": "1st Yellowcard"
-        },
-        {
-          "id": 158875396,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Jofre Carreras",
-          "relatedPlayer": "Pere Milla",
-          "minute": 70,
-          "extraMinute": null,
-          "minuteLabel": "70",
-          "result": null,
-          "info": null,
-          "addition": "5th Substitution"
-        },
-        {
-          "id": 158875397,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Marcos Fernández",
-          "relatedPlayer": "Tyrhys Dolan",
-          "minute": 70,
-          "extraMinute": null,
-          "minuteLabel": "70",
-          "result": null,
-          "info": null,
-          "addition": "6th Substitution"
-        },
-        {
-          "id": 158875468,
-          "type": "goal",
-          "typeId": 14,
-          "team": "away",
-          "player": "Roberto Fernández",
-          "relatedPlayer": "Javi Hernández",
-          "minute": 76,
-          "extraMinute": null,
-          "minuteLabel": "76",
-          "result": "1-2",
-          "info": "Right foot shot",
-          "addition": "2nd Goal"
-        },
-        {
-          "id": 158875511,
-          "type": "yellow",
-          "typeId": 19,
-          "team": "home",
-          "player": "Ander Guevara",
-          "relatedPlayer": null,
-          "minute": 81,
-          "extraMinute": null,
-          "minuteLabel": "81",
-          "result": null,
-          "info": "Foul",
-          "addition": "2nd Yellowcard"
-        },
-        {
-          "id": 158875532,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Quilindschy Hartman",
-          "relatedPlayer": "Roberto Fernández",
-          "minute": 83,
-          "extraMinute": null,
-          "minuteLabel": "83",
-          "result": null,
-          "info": null,
-          "addition": "8th Substitution"
-        },
-        {
-          "id": 158875533,
-          "type": "sub",
-          "typeId": 18,
-          "team": "away",
-          "player": "Rafel Bauzà",
-          "relatedPlayer": "Alejandro Santiago",
-          "minute": 83,
-          "extraMinute": null,
-          "minuteLabel": "83",
-          "result": null,
-          "info": null,
-          "addition": "7th Substitution"
-        },
-        {
-          "id": 158875546,
-          "type": "sub",
-          "typeId": 18,
-          "team": "home",
-          "player": "Miguel Rodríguez",
-          "relatedPlayer": "Antonio Blanco",
-          "minute": 86,
-          "extraMinute": null,
-          "minuteLabel": "86",
-          "result": null,
-          "info": null,
-          "addition": "9th Substitution"
-        }
-      ],
-      "suggestions": [
-        {
-          "market": "FIRST_SCORER",
-          "label": "Premier buteur : Lucas Boyé (Deportivo Alavés)",
-          "pick": "Lucas Boyé",
-          "confidence": "Élevée",
-          "reason": "But enregistré à la 11e minute (buteur). Donnée issue des événements du match, non inventée."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 1–1."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 1",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
-        },
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Deportivo Alavés",
-          "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 42–58, tirs 16–14, attaques dangereuses 50–46, corners 8–7). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "TRAILING_SCORES",
-          "label": "Deportivo Alavés (mené) marque encore",
-          "pick": "home",
-          "confidence": "Faible",
-          "reason": "Deportivo Alavés est mené 1–2 à la 85e minute et les statistiques disponibles lui sont favorables (possession 42–58, tirs 16–14, attaques dangereuses 50–46, corners 8–7)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Deportivo Alavés revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Deportivo Alavés est mené 1–2 à la 85e minute et les statistiques disponibles lui sont favorables (possession 42–58, tirs 16–14, attaques dangereuses 50–46, corners 8–7)."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 0,5 buts (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–2 (3 buts), ligne 0,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 1,5 buts (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–2 (3 buts), ligne 1,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Plus de 2,5 buts (déjà atteint)",
-          "pick": "O2.5",
-          "confidence": "Élevée",
-          "reason": "Score actuel 1–2 (3 buts), ligne 2,5 dépassée."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 4,5 buts",
-          "pick": "U4.5",
-          "confidence": "Élevée",
-          "reason": "Rythme observé : 3 but(s) en 85 minutes, projection d'environ 3,2 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes ont déjà marqué",
-          "pick": "yes",
-          "confidence": "Élevée",
-          "reason": "Score 1–2."
-        },
-        {
-          "market": "MORE_GOALS_HALF",
-          "label": "Plus de buts en 1re mi-temps",
-          "pick": "1H",
-          "confidence": "Moyenne",
-          "reason": "2 but(s) en 1re mi-temps, 1 en 2e à la 85e, projection d'environ 1,1 en 2e période."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Deportivo Alavés : plus de 0,5 buts (déjà atteint)",
-          "pick": "home:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Deportivo Alavés."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Deportivo Alavés : moins de 2,5 buts",
-          "pick": "home:U2.5",
-          "confidence": "Moyenne",
-          "reason": "Deportivo Alavés a 1 but(s) à la 85e, projection d'environ 1,1."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Espanyol : plus de 0,5 buts (déjà atteint)",
-          "pick": "away:O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) pour Espanyol."
-        },
-        {
-          "market": "TEAM_OU",
-          "label": "Espanyol : plus de 1,5 buts (déjà atteint)",
-          "pick": "away:O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) pour Espanyol."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners (déjà atteint)",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–7 (total 15)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners (déjà atteint)",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–7 (total 15)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners (déjà atteint)",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–7 (total 15)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners (déjà atteint)",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–7 (total 15)."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners (déjà atteint)",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels : 8–7 (total 15)."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 3,5 cartons",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 85e, projection d'environ 2,1."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 4,5 cartons",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 85e, projection d'environ 2,1."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 5,5 cartons",
-          "pick": "U5.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 85e, projection d'environ 2,1."
-        },
-        {
-          "market": "CARDS",
-          "label": "Moins de 6,5 cartons",
-          "pick": "U6.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 85e, projection d'environ 2,1."
-        }
-      ]
     }
   ],
   "upcoming": [],
-  "signals": [
-    {
-      "key": "19728942:sig:FT_OU:U3.5",
-      "matchId": "19728942",
-      "home": "Sheffield United",
-      "away": "West Ham United",
-      "league": "Championship",
-      "minute": 91,
-      "status": "LIVE",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "market": "FT_OU",
-      "pick": "U3.5",
-      "label": "Moins de 3,5 buts",
-      "short": "-3,5",
-      "confidence": "Moyenne",
-      "reason": "Match calme en fin de rencontre : score 1–1 à la 91e, seulement 5 tirs cadrés."
-    },
-    {
-      "key": "19728942:sig:SECOND_OU:U1.5",
-      "matchId": "19728942",
-      "home": "Sheffield United",
-      "away": "West Ham United",
-      "league": "Championship",
-      "minute": 91,
-      "status": "LIVE",
-      "score": {
-        "home": 1,
-        "away": 1
-      },
-      "market": "SECOND_OU",
-      "pick": "U1.5",
-      "label": "Moins de 1,5 buts en 2e MT",
-      "short": "-1,5 2MT",
-      "confidence": "Moyenne",
-      "reason": "1 but(s) en 2e mi-temps à la 91e, rythme offensif limité."
-    },
-    {
-      "key": "19736741:sig:NEXT_GOAL:home",
-      "matchId": "19736741",
-      "home": "Sporting CP",
-      "away": "Marítimo",
-      "league": "Liga Portugal",
-      "minute": 68,
-      "status": "LIVE",
-      "score": {
-        "home": 3,
-        "away": 2
-      },
-      "market": "NEXT_GOAL",
-      "pick": "home",
-      "label": "Prochain but : Sporting CP",
-      "short": "CP p.but",
-      "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour Sporting CP (possession 78–22, tirs cadrés 7–1, tirs 19–4, attaques dangereuses 43–13, corners 6–3)."
-    },
-    {
-      "key": "19736741:sig:CORNERS:O9.5",
-      "matchId": "19736741",
-      "home": "Sporting CP",
-      "away": "Marítimo",
-      "league": "Liga Portugal",
-      "minute": 68,
-      "status": "LIVE",
-      "score": {
-        "home": 3,
-        "away": 2
-      },
-      "market": "CORNERS",
-      "pick": "O9.5",
-      "label": "Plus de 9,5 corners",
-      "short": "+9,5 cor",
-      "confidence": "Moyenne",
-      "reason": "Corners 6–3 (total 9) à la 68e, projection d'environ 11,9."
-    }
-  ],
+  "signals": [],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
   "tipStatus": [
     {
       "title": "Top Tip IA du jour",
       "totalOdds": 2.15,
-      "status": "lost",
+      "status": "pending",
       "legs": [
         {
           "matchId": "sporting-cp-maritimo-madeira-2026-12-04",
@@ -1671,7 +691,7 @@
             "home": 3,
             "away": 2
           },
-          "minute": 68,
+          "minute": 87,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1717,14 +737,11 @@
           "pick": "Double chance X2",
           "market": "X2",
           "odds": 1.22,
-          "status": "lost",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "minute": 94,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "montpellier-hsc-fc-nantes-2026-12-04",
@@ -1746,7 +763,7 @@
       "id": "us-a",
       "title": "Ultra-safe A — 4 matchs validés",
       "totalOdds": 2.01,
-      "status": "lost",
+      "status": "pending",
       "legs": [
         {
           "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
@@ -1790,14 +807,11 @@
           "pick": "Double chance X2",
           "market": "X2",
           "odds": 1.22,
-          "status": "lost",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "minute": 94,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         }
       ]
     },
@@ -1805,7 +819,7 @@
       "id": "us-b",
       "title": "Ultra-safe B — 4 matchs validés",
       "totalOdds": 1.54,
-      "status": "lost",
+      "status": "pending",
       "legs": [
         {
           "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
@@ -1825,14 +839,11 @@
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.26,
-          "status": "lost",
-          "score": {
-            "home": 1,
-            "away": 0
-          },
-          "minute": 94,
-          "matchStatus": "FT",
-          "covered": true
+          "status": "pending",
+          "score": null,
+          "minute": null,
+          "matchStatus": null,
+          "covered": false
         },
         {
           "matchId": "union-saint-gilloise-kvc-westerlo-2026-12-04",
@@ -1857,7 +868,7 @@
             "home": 3,
             "away": 2
           },
-          "minute": 68,
+          "minute": 87,
           "matchStatus": "LIVE",
           "covered": true
         }
