@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:35:13+01:00",
+  "generatedAt": "2026-12-04T05:52:41+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -53,8 +53,8 @@
       "league": "Liga MX",
       "venue": "Monterrey Stadium",
       "status": "LIVE",
-      "stateLabel": "66ʹ",
-      "minute": 66,
+      "stateLabel": "83ʹ",
+      "minute": 83,
       "score": {
         "home": 0,
         "away": 0
@@ -65,35 +65,35 @@
       },
       "stats": {
         "corners": {
-          "away": 3,
-          "home": 0
+          "away": 4,
+          "home": 4
         },
         "shotsOffTarget": {
-          "away": 4,
-          "home": 7
+          "away": 6,
+          "home": 8
         },
         "shotsTotal": {
-          "away": 11,
-          "home": 13
+          "away": 16,
+          "home": 15
         },
         "attacks": {
-          "away": 73,
-          "home": 69
+          "away": 79,
+          "home": 87
         },
         "dangerousAttacks": {
-          "away": 25,
-          "home": 28
+          "away": 28,
+          "home": 34
         },
         "possession": {
-          "away": 54,
-          "home": 46
+          "away": 51,
+          "home": 49
         },
         "shotsInsideBox": {
-          "away": 8,
-          "home": 6
+          "away": 11,
+          "home": 8
         },
         "shotsOutsideBox": {
-          "away": 3,
+          "away": 5,
           "home": 7
         },
         "goalAttempts": {
@@ -101,23 +101,23 @@
           "home": 5
         },
         "fouls": {
-          "away": 9,
-          "home": 9
+          "away": 11,
+          "home": 12
         },
         "saves": {
           "away": 4,
-          "home": 2
+          "home": 5
         },
         "shotsBlocked": {
           "away": 5,
-          "home": 2
+          "home": 3
         },
         "yellowCards": {
-          "away": 1,
-          "home": 1
+          "away": 2,
+          "home": 2
         },
         "shotsOnTarget": {
-          "away": 2,
+          "away": 5,
           "home": 4
         }
       },
@@ -165,6 +165,20 @@
           "addition": "1st Substitution"
         },
         {
+          "id": 158868074,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Richard Ledezma",
+          "relatedPlayer": "Roberto Alvarado",
+          "minute": 63,
+          "extraMinute": null,
+          "minuteLabel": "63",
+          "result": null,
+          "info": null,
+          "addition": "4th Substitution"
+        },
+        {
           "id": 158868075,
           "type": "sub",
           "typeId": 18,
@@ -193,18 +207,74 @@
           "addition": "3rd Substitution"
         },
         {
-          "id": 158868074,
+          "id": 158868077,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "César Garza",
+          "relatedPlayer": null,
+          "minute": 67,
+          "extraMinute": null,
+          "minuteLabel": "67",
+          "result": null,
+          "info": "Foul",
+          "addition": "3rd Yellowcard"
+        },
+        {
+          "id": 158868081,
           "type": "sub",
           "typeId": 18,
-          "team": "away",
-          "player": "Richard Ledezma",
-          "relatedPlayer": "Roberto Alvarado",
-          "minute": 64,
+          "team": "home",
+          "player": "Iker Fimbres",
+          "relatedPlayer": "Jesús Corona",
+          "minute": 71,
           "extraMinute": null,
-          "minuteLabel": "64",
+          "minuteLabel": "71",
           "result": null,
           "info": null,
-          "addition": "4th Substitution"
+          "addition": "6th Substitution"
+        },
+        {
+          "id": 158868082,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Ricardo Chávez",
+          "relatedPlayer": "Óliver Torres",
+          "minute": 71,
+          "extraMinute": null,
+          "minuteLabel": "71",
+          "result": null,
+          "info": null,
+          "addition": "5th Substitution"
+        },
+        {
+          "id": 158868083,
+          "type": "sub",
+          "typeId": 18,
+          "team": "home",
+          "player": "Aldo de Nigris",
+          "relatedPlayer": "César Garza",
+          "minute": 71,
+          "extraMinute": null,
+          "minuteLabel": "71",
+          "result": null,
+          "info": null,
+          "addition": "7th Substitution"
+        },
+        {
+          "id": 158868086,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Omar Govea",
+          "relatedPlayer": null,
+          "minute": 73,
+          "extraMinute": null,
+          "minuteLabel": "73",
+          "result": null,
+          "info": "Foul",
+          "addition": "4th Yellowcard"
         }
       ],
       "suggestions": [
@@ -224,125 +294,104 @@
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Monterrey",
-          "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 46–54, tirs cadrés 4–2, tirs 13–11, attaques dangereuses 28–25, corners 0–3). Aucun chiffre n'a été inventé."
+          "label": "Prochain but le plus probable : Guadalajara",
+          "pick": "away",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 49–51, tirs cadrés 4–5, tirs 15–16, attaques dangereuses 34–28). Aucun chiffre n'a été inventé."
         },
         {
           "market": "OU",
           "label": "Moins de 1,5 buts",
           "pick": "U1.5",
           "confidence": "Élevée",
-          "reason": "Rythme observé : 0 but(s) en 66 minutes, projection d'environ 0,0 buts à 90 minutes."
+          "reason": "Rythme observé : 0 but(s) en 83 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent : de moins en moins probable",
           "pick": "no",
           "confidence": "Faible",
-          "reason": "Monterrey et Guadalajara n'a pas encore marqué à la 66e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Monterrey et Guadalajara n'a pas encore marqué à la 83e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
           "label": "Monterrey : moins de 1,5 buts",
           "pick": "home:U1.5",
           "confidence": "Moyenne",
-          "reason": "Monterrey a 0 but(s) à la 66e, projection d'environ 0,0."
+          "reason": "Monterrey a 0 but(s) à la 83e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
           "label": "Monterrey : moins de 2,5 buts",
           "pick": "home:U2.5",
           "confidence": "Moyenne",
-          "reason": "Monterrey a 0 but(s) à la 66e, projection d'environ 0,0."
+          "reason": "Monterrey a 0 but(s) à la 83e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
           "label": "Guadalajara : moins de 1,5 buts",
           "pick": "away:U1.5",
           "confidence": "Moyenne",
-          "reason": "Guadalajara a 0 but(s) à la 66e, projection d'environ 0,0."
+          "reason": "Guadalajara a 0 but(s) à la 83e, projection d'environ 0,0."
         },
         {
           "market": "TEAM_OU",
           "label": "Guadalajara : moins de 2,5 buts",
           "pick": "away:U2.5",
           "confidence": "Moyenne",
-          "reason": "Guadalajara a 0 but(s) à la 66e, projection d'environ 0,0."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 8,5 corners",
-          "pick": "U8.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 0–3 (total 3) à la 66e, projection d'environ 4,1."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 9,5 corners",
-          "pick": "U9.5",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 0–3 (total 3) à la 66e, projection d'environ 4,1."
-        },
-        {
-          "market": "CORNERS",
-          "label": "Moins de 10 corners",
-          "pick": "U10",
-          "confidence": "Moyenne",
-          "reason": "Corners actuels 0–3 (total 3) à la 66e, projection d'environ 4,1."
+          "reason": "Guadalajara a 0 but(s) à la 83e, projection d'environ 0,0."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 10,5 corners",
           "pick": "U10.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 0–3 (total 3) à la 66e, projection d'environ 4,1."
+          "reason": "Corners actuels 4–4 (total 8) à la 83e, projection d'environ 8,7."
         },
         {
           "market": "CORNERS",
           "label": "Moins de 11,5 corners",
           "pick": "U11.5",
           "confidence": "Moyenne",
-          "reason": "Corners actuels 0–3 (total 3) à la 66e, projection d'environ 4,1."
+          "reason": "Corners actuels 4–4 (total 8) à la 83e, projection d'environ 8,7."
         },
         {
           "market": "CARDS",
-          "label": "Moins de 4,5 cartons",
-          "pick": "U4.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 66e, projection d'environ 2,7."
+          "label": "Plus de 2,5 cartons (déjà atteint)",
+          "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Cartons recensés : 2–2 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
-          "label": "Moins de 5,5 cartons",
-          "pick": "U5.5",
-          "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 66e, projection d'environ 2,7."
+          "label": "Plus de 3,5 cartons (déjà atteint)",
+          "pick": "O3.5",
+          "confidence": "Élevée",
+          "reason": "Cartons recensés : 2–2 (jaunes/rouges disponibles)."
         },
         {
           "market": "CARDS",
           "label": "Moins de 6,5 cartons",
           "pick": "U6.5",
           "confidence": "Moyenne",
-          "reason": "2 carton(s) à la 66e, projection d'environ 2,7."
+          "reason": "4 carton(s) à la 83e, projection d'environ 4,3."
         }
       ],
       "signals": [
         {
-          "market": "FT_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 buts",
-          "short": "+0,5",
+          "market": "SECOND_OU",
+          "pick": "U1.5",
+          "label": "Moins de 1,5 buts en 2e MT",
+          "short": "-1,5 2MT",
           "confidence": "Élevée",
-          "reason": "But attendu : score 0–0 à la 66e, 6 tirs cadrés, 53 att. dangereuses, 24 tirs.",
+          "reason": "0 but(s) en 2e mi-temps à la 83e, rythme offensif limité.",
           "side": null,
-          "line": 0.5,
+          "line": 1.5,
           "matchId": "19902654",
           "home": "Monterrey",
           "away": "Guadalajara",
           "league": "Liga MX",
-          "minute": 66,
+          "minute": 83,
           "status": "LIVE",
           "score": {
             "home": 0,
@@ -352,82 +401,7 @@
             "home": 0,
             "away": 0
           },
-          "key": "19902654:sig:FT_OU:O0.5"
-        },
-        {
-          "market": "TEAM_SCORE",
-          "pick": "home",
-          "label": "Monterrey va marquer",
-          "short": "Monte. but",
-          "confidence": "Moyenne",
-          "reason": "score 0–0 à la 66e, possession 46–54, tirs cadrés 4–2, tirs 13–11, attaques dangereuses 28–25, corners 0–3.",
-          "side": "home",
-          "line": null,
-          "matchId": "19902654",
-          "home": "Monterrey",
-          "away": "Guadalajara",
-          "league": "Liga MX",
-          "minute": 66,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19902654:sig:TEAM_SCORE:home"
-        },
-        {
-          "market": "NEXT_GOAL",
-          "pick": "home",
-          "label": "Prochain but : Monterrey",
-          "short": "Mon. p.but",
-          "confidence": "Moyenne",
-          "reason": "Les indicateurs disponibles penchent pour Monterrey (possession 46–54, tirs cadrés 4–2, tirs 13–11, attaques dangereuses 28–25, corners 0–3).",
-          "side": "home",
-          "line": null,
-          "matchId": "19902654",
-          "home": "Monterrey",
-          "away": "Guadalajara",
-          "league": "Liga MX",
-          "minute": 66,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19902654:sig:NEXT_GOAL:home"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "1X",
-          "label": "Double chance 1X (Monterrey)",
-          "short": "DC 1X",
-          "confidence": "Moyenne",
-          "reason": "score 0–0 à la 66e, possession 46–54, tirs cadrés 4–2, tirs 13–11, attaques dangereuses 28–25, corners 0–3.",
-          "side": "home",
-          "line": null,
-          "matchId": "19902654",
-          "home": "Monterrey",
-          "away": "Guadalajara",
-          "league": "Liga MX",
-          "minute": 66,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19902654:sig:DOUBLE_CHANCE:1X"
+          "key": "19902654:sig:SECOND_OU:U1.5"
         }
       ]
     }
@@ -744,80 +718,23 @@
   ],
   "signals": [
     {
-      "key": "19902654:sig:FT_OU:O0.5",
+      "key": "19902654:sig:SECOND_OU:U1.5",
       "matchId": "19902654",
       "home": "Monterrey",
       "away": "Guadalajara",
       "league": "Liga MX",
-      "minute": 66,
+      "minute": 83,
       "status": "LIVE",
       "score": {
         "home": 0,
         "away": 0
       },
-      "market": "FT_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 buts",
-      "short": "+0,5",
+      "market": "SECOND_OU",
+      "pick": "U1.5",
+      "label": "Moins de 1,5 buts en 2e MT",
+      "short": "-1,5 2MT",
       "confidence": "Élevée",
-      "reason": "But attendu : score 0–0 à la 66e, 6 tirs cadrés, 53 att. dangereuses, 24 tirs."
-    },
-    {
-      "key": "19902654:sig:TEAM_SCORE:home",
-      "matchId": "19902654",
-      "home": "Monterrey",
-      "away": "Guadalajara",
-      "league": "Liga MX",
-      "minute": 66,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "TEAM_SCORE",
-      "pick": "home",
-      "label": "Monterrey va marquer",
-      "short": "Monte. but",
-      "confidence": "Moyenne",
-      "reason": "score 0–0 à la 66e, possession 46–54, tirs cadrés 4–2, tirs 13–11, attaques dangereuses 28–25, corners 0–3."
-    },
-    {
-      "key": "19902654:sig:NEXT_GOAL:home",
-      "matchId": "19902654",
-      "home": "Monterrey",
-      "away": "Guadalajara",
-      "league": "Liga MX",
-      "minute": 66,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "NEXT_GOAL",
-      "pick": "home",
-      "label": "Prochain but : Monterrey",
-      "short": "Mon. p.but",
-      "confidence": "Moyenne",
-      "reason": "Les indicateurs disponibles penchent pour Monterrey (possession 46–54, tirs cadrés 4–2, tirs 13–11, attaques dangereuses 28–25, corners 0–3)."
-    },
-    {
-      "key": "19902654:sig:DOUBLE_CHANCE:1X",
-      "matchId": "19902654",
-      "home": "Monterrey",
-      "away": "Guadalajara",
-      "league": "Liga MX",
-      "minute": 66,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "DOUBLE_CHANCE",
-      "pick": "1X",
-      "label": "Double chance 1X (Monterrey)",
-      "short": "DC 1X",
-      "confidence": "Moyenne",
-      "reason": "score 0–0 à la 66e, possession 46–54, tirs cadrés 4–2, tirs 13–11, attaques dangereuses 28–25, corners 0–3."
+      "reason": "0 but(s) en 2e mi-temps à la 83e, rythme offensif limité."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
