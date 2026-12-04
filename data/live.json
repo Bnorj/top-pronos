@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:10:03+01:00",
+  "generatedAt": "2026-12-04T18:28:11+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -54,92 +54,314 @@
       "league": "Super Lig",
       "venue": "Rams Park",
       "status": "LIVE",
-      "stateLabel": "9ʹ",
-      "minute": 9,
+      "stateLabel": "27ʹ",
+      "minute": 27,
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "htScore": {
-        "home": 1,
+        "home": 2,
         "away": 0
       },
       "stats": {
+        "corners": {
+          "away": 0,
+          "home": 4
+        },
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 1
+        },
         "shotsTotal": {
+          "away": 2,
+          "home": 4
+        },
+        "attacks": {
+          "away": 10,
+          "home": 34
+        },
+        "dangerousAttacks": {
+          "away": 4,
+          "home": 15
+        },
+        "possession": {
+          "away": 37,
+          "home": 63
+        },
+        "shotsInsideBox": {
+          "away": 2,
+          "home": 3
+        },
+        "shotsOutsideBox": {
           "away": 0,
           "home": 1
         },
-        "attacks": {
-          "away": 5,
-          "home": 14
-        },
-        "dangerousAttacks": {
+        "offsides": {
           "away": 1,
-          "home": 2
-        },
-        "possession": {
-          "away": 42,
-          "home": 58
+          "home": 0
         },
         "goals": {
           "away": 0,
-          "home": 1
+          "home": 2
         },
         "fouls": {
-          "away": 3,
+          "away": 4,
           "home": 3
         },
         "saves": {
           "away": 1,
           "home": 0
         },
-        "shotsOnTarget": {
+        "shotsBlocked": {
+          "away": 1,
+          "home": 0
+        },
+        "assists": {
           "away": 0,
           "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 0,
+          "home": 3
         }
       },
+      "events": [
+        {
+          "id": 158872225,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Barış Alper Yılmaz",
+          "relatedPlayer": "Yunus Akgün",
+          "minute": 10,
+          "extraMinute": null,
+          "minuteLabel": "10",
+          "result": "1-0",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        },
+        {
+          "id": 158872352,
+          "type": "var",
+          "typeId": 10,
+          "team": "home",
+          "player": "Abdülkerim Bardakcı",
+          "relatedPlayer": null,
+          "minute": 25,
+          "extraMinute": null,
+          "minuteLabel": "25",
+          "result": null,
+          "info": null,
+          "addition": "Penalty awarded"
+        },
+        {
+          "id": 158872357,
+          "type": "penalty",
+          "typeId": 16,
+          "team": "home",
+          "player": "Barış Alper Yılmaz",
+          "relatedPlayer": null,
+          "minute": 27,
+          "extraMinute": null,
+          "minuteLabel": "27",
+          "result": "2-0",
+          "info": "Penalty",
+          "addition": "1st Penalty"
+        }
+      ],
       "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Barış Alper Yılmaz (Galatasaray)",
+          "pick": "Barış Alper Yılmaz",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 10e minute (buteur). Donnée issue des événements du match, non inventée."
+        },
         {
           "market": "NEXT_GOAL",
           "label": "Prochain but le plus probable : Galatasaray",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 58–42, tirs cadrés 1–0, tirs 1–0, attaques dangereuses 2–1). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 63–37, tirs cadrés 3–0, tirs 4–2, attaques dangereuses 15–4, corners 4–0). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Rizespor (mené) marque encore",
           "pick": "away",
-          "confidence": "Moyenne",
-          "reason": "Rizespor est mené 1–0 à la 9e minute (81 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
-        },
-        {
-          "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Rizespor revient)",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Rizespor est mené 1–0 à la 9e minute (81 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "confidence": "Faible",
+          "reason": "Rizespor est mené 2–0 à la 27e minute (63 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de Rizespor",
+          "label": "Victoire de Rizespor (retour de 2 buts)",
           "pick": "away",
           "confidence": "Faible",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Rizespor est mené 1–0 à la 9e minute (81 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Écart important (2–0) à la 27e."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 2–0 (2 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 2–0 (2 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 4,5 buts",
+          "pick": "O4.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 2 but(s) en 27 minutes, projection d'environ 6,7 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Rizespor n'a pas encore marqué à la 9e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Rizespor n'a pas encore marqué à la 27e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : Galatasaray",
           "pick": "1",
-          "confidence": "Faible",
-          "reason": "Score actuel 1–0 à la 9e minute (36 min. réglementaires avant la pause)."
+          "confidence": "Moyenne",
+          "reason": "Score actuel 2–0 à la 27e minute (18 min. réglementaires avant la pause)."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) avant la pause."
+        },
+        {
+          "market": "HT_OU",
+          "label": "Plus de 2,5 buts en 1re mi-temps",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "Projection d'environ 3,3 buts d'ici la pause, d'après le rythme observé."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Galatasaray : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) pour Galatasaray."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Galatasaray : plus de 1,5 buts (déjà atteint)",
+          "pick": "home:O1.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 2 but(s) pour Galatasaray."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Galatasaray : plus de 2,5 buts",
+          "pick": "home:O2.5",
+          "confidence": "Moyenne",
+          "reason": "Galatasaray a 2 but(s) à la 27e, projection d'environ 6,7."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–0 (total 4) à la 27e, projection d'environ 13,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–0 (total 4) à la 27e, projection d'environ 13,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–0 (total 4) à la 27e, projection d'environ 13,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–0 (total 4) à la 27e, projection d'environ 13,3."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 11,5 corners",
+          "pick": "O11.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 4–0 (total 4) à la 27e, projection d'environ 13,3."
+        }
+      ],
+      "signals": [
+        {
+          "market": "NEXT_GOAL",
+          "pick": "home",
+          "label": "Prochain but : Galatasaray",
+          "short": "Gal. p.but",
+          "confidence": "Élevée",
+          "reason": "Prochain but le plus probable pour Galatasaray (possession 63–37, tirs cadrés 3–0, tirs 4–2, attaques dangereuses 15–4, corners 4–0).",
+          "side": "home",
+          "line": null,
+          "matchId": "19746531",
+          "home": "Galatasaray",
+          "away": "Rizespor",
+          "league": "Super Lig",
+          "minute": 27,
+          "status": "LIVE",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "key": "19746531:sig:NEXT_GOAL:home"
+        },
+        {
+          "market": "CORNERS",
+          "pick": "O11.5",
+          "label": "Plus de 11,5 corners",
+          "short": "+11,5 cor",
+          "confidence": "Moyenne",
+          "reason": "Corners 4–0 (total 4) à la 27e, projection d'environ 13,3.",
+          "side": null,
+          "line": 11.5,
+          "matchId": "19746531",
+          "home": "Galatasaray",
+          "away": "Rizespor",
+          "league": "Super Lig",
+          "minute": 27,
+          "status": "LIVE",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "key": "19746531:sig:CORNERS:O11.5"
         }
       ],
       "picks": [
@@ -150,7 +372,7 @@
           "label": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.11,
-          "status": "pending"
+          "status": "won"
         },
         {
           "source": "ticket",
@@ -159,7 +381,7 @@
           "label": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.11,
-          "status": "pending"
+          "status": "won"
         },
         {
           "source": "ticket",
@@ -194,6 +416,12 @@
       "htScore": {
         "home": 0,
         "away": 0
+      },
+      "stats": {
+        "possession": {
+          "away": 50,
+          "home": 50
+        }
       },
       "suggestions": [
         {
@@ -232,6 +460,12 @@
       "htScore": {
         "home": 0,
         "away": 0
+      },
+      "stats": {
+        "possession": {
+          "away": 50,
+          "home": 50
+        }
       },
       "suggestions": [
         {
@@ -300,7 +534,31 @@
       "league": "Admiral Bundesliga",
       "venue": "CASHPOINT Arena",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19714567",
@@ -620,7 +878,46 @@
       ]
     }
   ],
-  "signals": [],
+  "signals": [
+    {
+      "key": "19746531:sig:NEXT_GOAL:home",
+      "matchId": "19746531",
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "Super Lig",
+      "minute": 27,
+      "status": "LIVE",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "market": "NEXT_GOAL",
+      "pick": "home",
+      "label": "Prochain but : Galatasaray",
+      "short": "Gal. p.but",
+      "confidence": "Élevée",
+      "reason": "Prochain but le plus probable pour Galatasaray (possession 63–37, tirs cadrés 3–0, tirs 4–2, attaques dangereuses 15–4, corners 4–0)."
+    },
+    {
+      "key": "19746531:sig:CORNERS:O11.5",
+      "matchId": "19746531",
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "Super Lig",
+      "minute": 27,
+      "status": "LIVE",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "market": "CORNERS",
+      "pick": "O11.5",
+      "label": "Plus de 11,5 corners",
+      "short": "+11,5 cor",
+      "confidence": "Moyenne",
+      "reason": "Corners 4–0 (total 4) à la 27e, projection d'environ 13,3."
+    }
+  ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
   "tipStatus": [
     {
@@ -658,12 +955,12 @@
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.11,
-          "status": "pending",
+          "status": "won",
           "score": {
-            "home": 1,
+            "home": 2,
             "away": 0
           },
-          "minute": 9,
+          "minute": 27,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -719,12 +1016,12 @@
           "pick": "Plus de 1,5 buts",
           "market": "O1.5",
           "odds": 1.11,
-          "status": "pending",
+          "status": "won",
           "score": {
-            "home": 1,
+            "home": 2,
             "away": 0
           },
-          "minute": 9,
+          "minute": 27,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -780,10 +1077,10 @@
           "odds": 1.14,
           "status": "pending",
           "score": {
-            "home": 1,
+            "home": 2,
             "away": 0
           },
-          "minute": 9,
+          "minute": 27,
           "matchStatus": "LIVE",
           "covered": true
         },
