@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:58:00+01:00",
+  "generatedAt": "2026-12-04T18:10:03+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -40,8 +40,7 @@
     ],
     "addOns": []
   },
-  "matches": [],
-  "upcoming": [
+  "matches": [
     {
       "id": "19746531",
       "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
@@ -54,36 +53,93 @@
       "countryCode": "",
       "league": "Super Lig",
       "venue": "Rams Park",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "9ʹ",
+      "minute": 9,
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "htScore": {
-        "home": 0,
+        "home": 1,
         "away": 0
       },
       "stats": {
+        "shotsTotal": {
+          "away": 0,
+          "home": 1
+        },
+        "attacks": {
+          "away": 5,
+          "home": 14
+        },
+        "dangerousAttacks": {
+          "away": 1,
+          "home": 2
+        },
         "possession": {
-          "away": 50,
-          "home": 50
+          "away": 42,
+          "home": 58
+        },
+        "goals": {
+          "away": 0,
+          "home": 1
+        },
+        "fouls": {
+          "away": 3,
+          "home": 3
+        },
+        "saves": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsOnTarget": {
+          "away": 0,
+          "home": 1
         }
       },
       "suggestions": [
         {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Galatasaray",
+          "pick": "home",
           "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
+          "reason": "D'après les statistiques disponibles (possession 58–42, tirs cadrés 1–0, tirs 1–0, attaques dangereuses 2–1). Aucun chiffre n'a été inventé."
         },
         {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "market": "TRAILING_SCORES",
+          "label": "Rizespor (mené) marque encore",
+          "pick": "away",
+          "confidence": "Moyenne",
+          "reason": "Rizespor est mené 1–0 à la 9e minute (81 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_DRAW",
+          "label": "Match nul encore possible (Rizespor revient)",
+          "pick": "X",
+          "confidence": "Moyenne",
+          "reason": "Écart d'un but uniquement. Rizespor est mené 1–0 à la 9e minute (81 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "TRAILING_WIN",
+          "label": "Remontada : victoire de Rizespor",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Rizespor est mené 1–0 à la 9e minute (81 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Rizespor n'a pas encore marqué à la 9e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Galatasaray",
+          "pick": "1",
+          "confidence": "Faible",
+          "reason": "Score actuel 1–0 à la 9e minute (36 min. réglementaires avant la pause)."
         }
       ],
       "picks": [
@@ -115,7 +171,9 @@
           "status": "pending"
         }
       ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "19735378",
       "sportmonksId": 19735378,
@@ -602,11 +660,11 @@
           "odds": 1.11,
           "status": "pending",
           "score": {
-            "home": 0,
+            "home": 1,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 9,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -663,11 +721,11 @@
           "odds": 1.11,
           "status": "pending",
           "score": {
-            "home": 0,
+            "home": 1,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 9,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
@@ -722,11 +780,11 @@
           "odds": 1.14,
           "status": "pending",
           "score": {
-            "home": 0,
+            "home": 1,
             "away": 0
           },
-          "minute": null,
-          "matchStatus": "NS",
+          "minute": 9,
+          "matchStatus": "LIVE",
           "covered": true
         },
         {
