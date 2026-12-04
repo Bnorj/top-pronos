@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:06:03+01:00",
+  "generatedAt": "2026-12-04T19:21:41+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -42,19 +42,19 @@
   },
   "matches": [
     {
-      "id": "19629512",
-      "sportmonksId": 19629512,
-      "home": "Molde",
-      "away": "Viking",
-      "kickoffParis": "19:00",
-      "kickoffIso": "2026-12-04T19:00:00+01:00",
+      "id": "19735379",
+      "sportmonksId": 19735379,
+      "home": "DSC Arminia Bielefeld",
+      "away": "Dynamo Dresden",
+      "kickoffParis": "18:30",
+      "kickoffIso": "2026-12-04T18:30:00+01:00",
       "country": "—",
       "countryCode": "",
-      "league": "Eliteserien",
-      "venue": "Aker Stadion",
-      "status": "LIVE",
-      "stateLabel": "5ʹ",
-      "minute": 5,
+      "league": "2. Bundesliga",
+      "venue": "SchücoArena",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
       "score": {
         "home": 0,
         "away": 0
@@ -64,68 +64,508 @@
         "away": 0
       },
       "stats": {
-        "attacks": {
-          "away": 5,
+        "corners": {
+          "away": 1,
+          "home": 3
+        },
+        "shotsOffTarget": {
+          "away": 1,
+          "home": 2
+        },
+        "shotsTotal": {
+          "away": 1,
           "home": 6
         },
+        "attacks": {
+          "away": 50,
+          "home": 71
+        },
         "dangerousAttacks": {
-          "away": 2,
-          "home": 1
+          "away": 15,
+          "home": 34
         },
         "possession": {
-          "away": 37,
-          "home": 63
+          "away": 63,
+          "home": 37
         },
-        "offsides": {
+        "shotsInsideBox": {
+          "away": 1,
+          "home": 4
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 2
+        },
+        "goalAttempts": {
+          "away": 1,
+          "home": 3
+        },
+        "fouls": {
+          "away": 4,
+          "home": 5
+        },
+        "saves": {
           "away": 1,
           "home": 0
         },
-        "fouls": {
+        "shotsBlocked": {
           "away": 0,
-          "home": 1
+          "home": 3
         },
         "yellowCards": {
+          "away": 1,
+          "home": 0
+        },
+        "shotsOnTarget": {
           "away": 0,
           "home": 1
         }
       },
       "events": [
         {
-          "id": 158872590,
+          "id": 158872596,
           "type": "yellow",
           "typeId": 19,
-          "team": "home",
-          "player": "Sivert Sira Hansen",
+          "team": "away",
+          "player": "Jakob Lemmer",
           "relatedPlayer": null,
-          "minute": 5,
+          "minute": 37,
           "extraMinute": null,
-          "minuteLabel": "5",
+          "minuteLabel": "37",
           "result": null,
-          "info": null,
+          "info": "Foul",
           "addition": "1st Yellowcard"
         }
       ],
       "suggestions": [
         {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Molde",
+          "label": "Prochain but le plus probable : DSC Arminia Bielefeld",
           "pick": "home",
-          "confidence": "Faible",
-          "reason": "D'après les statistiques disponibles (possession 63–37, attaques dangereuses 1–2). Aucun chiffre n'a été inventé."
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 37–63, tirs cadrés 1–0, tirs 6–1, attaques dangereuses 34–15, corners 3–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Moins de 1,5 buts",
+          "pick": "U1.5",
+          "confidence": "Moyenne",
+          "reason": "Rythme observé : 0 but(s) en 45 minutes, projection d'environ 0,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Molde et Viking n'a pas encore marqué à la 5e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "DSC Arminia Bielefeld et Dynamo Dresden n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "DSC Arminia Bielefeld va marquer",
+          "short": "DSC A. but",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 45e, possession 37–63, tirs cadrés 1–0, tirs 6–1, attaques dangereuses 34–15, corners 3–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19735379",
+          "home": "DSC Arminia Bielefeld",
+          "away": "Dynamo Dresden",
+          "league": "2. Bundesliga",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19735379:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (DSC Arminia Bielefeld)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "score 0–0 à la 45e, possession 37–63, tirs cadrés 1–0, tirs 6–1, attaques dangereuses 34–15, corners 3–1.",
+          "side": "home",
+          "line": null,
+          "matchId": "19735379",
+          "home": "DSC Arminia Bielefeld",
+          "away": "Dynamo Dresden",
+          "league": "2. Bundesliga",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19735379:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 1 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19735379",
+          "home": "DSC Arminia Bielefeld",
+          "away": "Dynamo Dresden",
+          "league": "2. Bundesliga",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "key": "19735379:sig:SECOND_OU:O0.5"
+        }
+      ]
+    },
+    {
+      "id": "19735378",
+      "sportmonksId": 19735378,
+      "home": "Energie Cottbus",
+      "away": "Osnabrück",
+      "kickoffParis": "18:30",
+      "kickoffIso": "2026-12-04T18:30:00+01:00",
+      "country": "—",
+      "countryCode": "",
+      "league": "2. Bundesliga",
+      "venue": "Stadion der Freundschaft",
+      "status": "HT",
+      "stateLabel": "Mi-temps",
+      "minute": 45,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "htScore": {
+        "home": 1,
+        "away": 1
+      },
+      "stats": {
+        "corners": {
+          "away": 2,
+          "home": 4
+        },
+        "shotsOffTarget": {
+          "away": 2,
+          "home": 3
+        },
+        "shotsTotal": {
+          "away": 5,
+          "home": 10
+        },
+        "attacks": {
+          "away": 37,
+          "home": 62
+        },
+        "dangerousAttacks": {
+          "away": 13,
+          "home": 23
+        },
+        "possession": {
+          "away": 34,
+          "home": 66
+        },
+        "shotsInsideBox": {
+          "away": 5,
+          "home": 6
+        },
+        "shotsOutsideBox": {
+          "away": 0,
+          "home": 4
+        },
+        "goals": {
+          "away": 1,
+          "home": 1
+        },
+        "goalAttempts": {
+          "away": 3,
+          "home": 7
+        },
+        "fouls": {
+          "away": 4,
+          "home": 3
+        },
+        "saves": {
+          "away": 5,
+          "home": 2
+        },
+        "shotsBlocked": {
+          "away": 0,
+          "home": 1
+        },
+        "assists": {
+          "away": 0,
+          "home": 1
+        },
+        "shotsOnTarget": {
+          "away": 3,
+          "home": 6
+        }
+      },
+      "events": [
+        {
+          "id": 158872459,
+          "type": "penalty",
+          "typeId": 16,
+          "team": "away",
+          "player": "Daniel-Kofi Kyereh",
+          "relatedPlayer": null,
+          "minute": 10,
+          "extraMinute": null,
+          "minuteLabel": "10",
+          "result": "0-1",
+          "info": "Penalty",
+          "addition": "1st Penalty"
+        },
+        {
+          "id": 158872597,
+          "type": "goal",
+          "typeId": 14,
+          "team": "home",
+          "player": "Justin Butler",
+          "relatedPlayer": "Dmytro Bogdanov",
+          "minute": 37,
+          "extraMinute": null,
+          "minuteLabel": "37",
+          "result": "1-1",
+          "info": "Right foot shot",
+          "addition": "1st Goal"
+        }
+      ],
+      "suggestions": [
+        {
+          "market": "FIRST_SCORER",
+          "label": "Premier buteur : Daniel-Kofi Kyereh (Osnabrück)",
+          "pick": "Daniel-Kofi Kyereh",
+          "confidence": "Élevée",
+          "reason": "But enregistré à la 10e minute (buteur). Donnée issue des événements du match, non inventée."
         },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Faible",
-          "reason": "Score actuel 0–0 à la 5e minute (40 min. réglementaires avant la pause)."
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 1–1."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Energie Cottbus",
+          "pick": "home",
+          "confidence": "Élevée",
+          "reason": "D'après les statistiques disponibles (possession 66–34, tirs cadrés 6–3, tirs 10–5, attaques dangereuses 23–13, corners 4–2). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 0,5 buts (déjà atteint)",
+          "pick": "O0.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–1 (2 buts), ligne 0,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 1,5 buts (déjà atteint)",
+          "pick": "O1.5",
+          "confidence": "Élevée",
+          "reason": "Score actuel 1–1 (2 buts), ligne 1,5 dépassée."
+        },
+        {
+          "market": "OU",
+          "label": "Plus de 2,5 buts",
+          "pick": "O2.5",
+          "confidence": "Élevée",
+          "reason": "Rythme observé : 2 but(s) en 45 minutes, projection d'environ 4,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes ont déjà marqué",
+          "pick": "yes",
+          "confidence": "Élevée",
+          "reason": "Score 1–1."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Energie Cottbus : plus de 0,5 buts (déjà atteint)",
+          "pick": "home:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Energie Cottbus."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Osnabrück : plus de 0,5 buts (déjà atteint)",
+          "pick": "away:O0.5",
+          "confidence": "Élevée",
+          "reason": "Déjà 1 but(s) pour Osnabrück."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 8,5 corners",
+          "pick": "O8.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–2 (total 6) à la 45e, projection d'environ 12,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 9,5 corners",
+          "pick": "O9.5",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–2 (total 6) à la 45e, projection d'environ 12,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10 corners",
+          "pick": "O10",
+          "confidence": "Élevée",
+          "reason": "Corners actuels 4–2 (total 6) à la 45e, projection d'environ 12,0."
+        },
+        {
+          "market": "CORNERS",
+          "label": "Plus de 10,5 corners",
+          "pick": "O10.5",
+          "confidence": "Moyenne",
+          "reason": "Corners actuels 4–2 (total 6) à la 45e, projection d'environ 12,0."
+        }
+      ],
+      "signals": [
+        {
+          "market": "TEAM_SCORE",
+          "pick": "home",
+          "label": "Energie Cottbus va marquer",
+          "short": "Energ. but",
+          "confidence": "Élevée",
+          "reason": "score 1–1 à la 45e, possession 66–34, tirs cadrés 6–3, tirs 10–5, attaques dangereuses 23–13, corners 4–2.",
+          "side": "home",
+          "line": null,
+          "matchId": "19735378",
+          "home": "Energie Cottbus",
+          "away": "Osnabrück",
+          "league": "2. Bundesliga",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19735378:sig:TEAM_SCORE:home"
+        },
+        {
+          "market": "DOUBLE_CHANCE",
+          "pick": "1X",
+          "label": "Double chance 1X (Energie Cottbus)",
+          "short": "DC 1X",
+          "confidence": "Élevée",
+          "reason": "score 1–1 à la 45e, possession 66–34, tirs cadrés 6–3, tirs 10–5, attaques dangereuses 23–13, corners 4–2.",
+          "side": "home",
+          "line": null,
+          "matchId": "19735378",
+          "home": "Energie Cottbus",
+          "away": "Osnabrück",
+          "league": "2. Bundesliga",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19735378:sig:DOUBLE_CHANCE:1X"
+        },
+        {
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Élevée",
+          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 9 tirs cadrés.",
+          "side": null,
+          "line": 0.5,
+          "matchId": "19735378",
+          "home": "Energie Cottbus",
+          "away": "Osnabrück",
+          "league": "2. Bundesliga",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19735378:sig:SECOND_OU:O0.5"
+        },
+        {
+          "market": "CORNERS",
+          "pick": "O10.5",
+          "label": "Plus de 10,5 corners",
+          "short": "+10,5 cor",
+          "confidence": "Moyenne",
+          "reason": "Corners 4–2 (total 6) à la 45e, projection d'environ 12,0.",
+          "side": null,
+          "line": 10.5,
+          "matchId": "19735378",
+          "home": "Energie Cottbus",
+          "away": "Osnabrück",
+          "league": "2. Bundesliga",
+          "minute": 45,
+          "status": "HT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "key": "19735378:sig:CORNERS:O10.5"
         }
       ]
     },
@@ -142,8 +582,8 @@
       "league": "Super Lig",
       "venue": "Rams Park",
       "status": "LIVE",
-      "stateLabel": "45ʹ",
-      "minute": 45,
+      "stateLabel": "60ʹ",
+      "minute": 60,
       "score": {
         "home": 2,
         "away": 0
@@ -155,31 +595,31 @@
       "stats": {
         "corners": {
           "away": 3,
-          "home": 5
+          "home": 6
         },
         "shotsOffTarget": {
           "away": 3,
-          "home": 2
+          "home": 5
         },
         "shotsTotal": {
           "away": 6,
-          "home": 5
+          "home": 8
         },
         "attacks": {
-          "away": 31,
-          "home": 51
+          "away": 44,
+          "home": 68
         },
         "dangerousAttacks": {
-          "away": 18,
-          "home": 25
+          "away": 25,
+          "home": 36
         },
         "possession": {
-          "away": 49,
-          "home": 51
+          "away": 47,
+          "home": 53
         },
         "shotsInsideBox": {
           "away": 4,
-          "home": 3
+          "home": 6
         },
         "shotsOutsideBox": {
           "away": 2,
@@ -193,9 +633,13 @@
           "away": 0,
           "home": 2
         },
+        "goalAttempts": {
+          "away": 5,
+          "home": 6
+        },
         "fouls": {
-          "away": 4,
-          "home": 7
+          "away": 8,
+          "home": 12
         },
         "saves": {
           "away": 1,
@@ -208,6 +652,10 @@
         "assists": {
           "away": 0,
           "home": 1
+        },
+        "yellowCards": {
+          "away": 1,
+          "home": 0
         },
         "shotsOnTarget": {
           "away": 2,
@@ -284,6 +732,48 @@
           "result": null,
           "info": null,
           "addition": "2nd Substitution"
+        },
+        {
+          "id": 158872667,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Qazim Laci",
+          "relatedPlayer": null,
+          "minute": 58,
+          "extraMinute": null,
+          "minuteLabel": "58",
+          "result": null,
+          "info": "Foul",
+          "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158872685,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Gennaro Borrelli",
+          "relatedPlayer": "Ali Sowe",
+          "minute": 60,
+          "extraMinute": null,
+          "minuteLabel": "60",
+          "result": null,
+          "info": null,
+          "addition": "3rd Substitution"
+        },
+        {
+          "id": 158872686,
+          "type": "sub",
+          "typeId": 18,
+          "team": "away",
+          "player": "Emrecan Bulut",
+          "relatedPlayer": "Adedire Mebude",
+          "minute": 60,
+          "extraMinute": null,
+          "minuteLabel": "60",
+          "result": null,
+          "info": null,
+          "addition": "4th Substitution"
         }
       ],
       "suggestions": [
@@ -295,25 +785,39 @@
           "reason": "But enregistré à la 10e minute (buteur). Donnée issue des événements du match, non inventée."
         },
         {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : Galatasaray",
+          "pick": "1",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 2–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 2 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        },
+        {
           "market": "NEXT_GOAL",
           "label": "Prochain but le plus probable : Galatasaray",
           "pick": "home",
           "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 51–49, tirs cadrés 3–2, tirs 5–6, attaques dangereuses 25–18, corners 5–3). Aucun chiffre n'a été inventé."
+          "reason": "D'après les statistiques disponibles (possession 53–47, tirs cadrés 3–2, tirs 8–6, attaques dangereuses 36–25, corners 6–3). Rizespor est mené et peut pousser, mais les indicateurs disponibles penchent encore de l'autre côté. Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
           "label": "Rizespor (mené) marque encore",
           "pick": "away",
           "confidence": "Faible",
-          "reason": "Rizespor est mené 2–0 à la 45e minute (45 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
+          "reason": "Rizespor est mené 2–0 à la 60e minute (30 minutes réglementaires restantes, hors arrêts de jeu non garantis)."
         },
         {
           "market": "TRAILING_WIN",
           "label": "Victoire de Rizespor (retour de 2 buts)",
           "pick": "away",
           "confidence": "Faible",
-          "reason": "Écart important (2–0) à la 45e."
+          "reason": "Écart important (2–0) à la 60e."
         },
         {
           "market": "OU",
@@ -331,45 +835,17 @@
         },
         {
           "market": "OU",
-          "label": "Plus de 2,5 buts",
-          "pick": "O2.5",
+          "label": "Moins de 4,5 buts",
+          "pick": "U4.5",
           "confidence": "Élevée",
-          "reason": "Rythme observé : 2 but(s) en 45 minutes, projection d'environ 4,0 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
+          "reason": "Rythme observé : 2 but(s) en 60 minutes, projection d'environ 3,0 buts à 90 minutes."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Rizespor n'a pas encore marqué à la 45e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : Galatasaray",
-          "pick": "1",
-          "confidence": "Élevée",
-          "reason": "Score actuel 2–0 à la 45e minute (0 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 0,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O0.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Plus de 1,5 buts en 1re mi-temps (déjà atteint)",
-          "pick": "O1.5",
-          "confidence": "Élevée",
-          "reason": "Déjà 2 but(s) avant la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 2,5 buts en 1re mi-temps",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 2,0 buts d'ici la pause."
+          "reason": "Rizespor n'a pas encore marqué à la 60e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "TEAM_OU",
@@ -387,45 +863,80 @@
         },
         {
           "market": "TEAM_OU",
-          "label": "Galatasaray : plus de 2,5 buts",
-          "pick": "home:O2.5",
+          "label": "Rizespor : moins de 1,5 buts",
+          "pick": "away:U1.5",
           "confidence": "Moyenne",
-          "reason": "Galatasaray a 2 but(s) à la 45e, projection d'environ 4,0."
+          "reason": "Rizespor a 0 but(s) à la 60e, projection d'environ 0,0."
+        },
+        {
+          "market": "TEAM_OU",
+          "label": "Rizespor : moins de 2,5 buts",
+          "pick": "away:U2.5",
+          "confidence": "Moyenne",
+          "reason": "Rizespor a 0 but(s) à la 60e, projection d'environ 0,0."
         },
         {
           "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
+          "label": "Plus de 8,5 corners (déjà atteint)",
           "pick": "O8.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 5–3 (total 8) à la 45e, projection d'environ 16,0."
+          "reason": "Corners actuels : 6–3 (total 9)."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 9,5 corners",
           "pick": "O9.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 5–3 (total 8) à la 45e, projection d'environ 16,0."
+          "reason": "Corners actuels 6–3 (total 9) à la 60e, projection d'environ 13,5."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10 corners",
           "pick": "O10",
           "confidence": "Élevée",
-          "reason": "Corners actuels 5–3 (total 8) à la 45e, projection d'environ 16,0."
+          "reason": "Corners actuels 6–3 (total 9) à la 60e, projection d'environ 13,5."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 10,5 corners",
           "pick": "O10.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 5–3 (total 8) à la 45e, projection d'environ 16,0."
+          "reason": "Corners actuels 6–3 (total 9) à la 60e, projection d'environ 13,5."
         },
         {
           "market": "CORNERS",
           "label": "Plus de 11,5 corners",
           "pick": "O11.5",
           "confidence": "Élevée",
-          "reason": "Corners actuels 5–3 (total 8) à la 45e, projection d'environ 16,0."
+          "reason": "Corners actuels 6–3 (total 9) à la 60e, projection d'environ 13,5."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 3,5 cartons",
+          "pick": "U3.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 60e, projection d'environ 1,5."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 4,5 cartons",
+          "pick": "U4.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 60e, projection d'environ 1,5."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 5,5 cartons",
+          "pick": "U5.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 60e, projection d'environ 1,5."
+        },
+        {
+          "market": "CARDS",
+          "label": "Moins de 6,5 cartons",
+          "pick": "U6.5",
+          "confidence": "Moyenne",
+          "reason": "1 carton(s) à la 60e, projection d'environ 1,5."
         }
       ],
       "signals": [
@@ -435,14 +946,14 @@
           "label": "Prochain but : Galatasaray",
           "short": "Gal. p.but",
           "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour Galatasaray (possession 51–49, tirs cadrés 3–2, tirs 5–6, attaques dangereuses 25–18, corners 5–3).",
+          "reason": "Prochain but le plus probable pour Galatasaray (possession 53–47, tirs cadrés 3–2, tirs 8–6, attaques dangereuses 36–25, corners 6–3).",
           "side": "home",
           "line": null,
           "matchId": "19746531",
           "home": "Galatasaray",
           "away": "Rizespor",
           "league": "Super Lig",
-          "minute": 45,
+          "minute": 60,
           "status": "LIVE",
           "score": {
             "home": 2,
@@ -455,19 +966,19 @@
           "key": "19746531:sig:NEXT_GOAL:home"
         },
         {
-          "market": "CORNERS",
-          "pick": "O12.5",
-          "label": "Plus de 12,5 corners",
-          "short": "+12,5 cor",
-          "confidence": "Élevée",
-          "reason": "Corners 5–3 (total 8) à la 45e, projection d'environ 16,0.",
+          "market": "SECOND_OU",
+          "pick": "O0.5",
+          "label": "Plus de 0,5 but en 2e MT",
+          "short": "+0,5 2MT",
+          "confidence": "Moyenne",
+          "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 60e, 5 tirs cadrés.",
           "side": null,
-          "line": 12.5,
+          "line": 0.5,
           "matchId": "19746531",
           "home": "Galatasaray",
           "away": "Rizespor",
           "league": "Super Lig",
-          "minute": 45,
+          "minute": 60,
           "status": "LIVE",
           "score": {
             "home": 2,
@@ -477,7 +988,32 @@
             "home": 2,
             "away": 0
           },
-          "key": "19746531:sig:CORNERS:O12.5"
+          "key": "19746531:sig:SECOND_OU:O0.5"
+        },
+        {
+          "market": "CORNERS",
+          "pick": "O11.5",
+          "label": "Plus de 11,5 corners",
+          "short": "+11,5 cor",
+          "confidence": "Moyenne",
+          "reason": "Corners 6–3 (total 9) à la 60e, projection d'environ 13,5.",
+          "side": null,
+          "line": 11.5,
+          "matchId": "19746531",
+          "home": "Galatasaray",
+          "away": "Rizespor",
+          "league": "Super Lig",
+          "minute": 60,
+          "status": "LIVE",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "key": "19746531:sig:CORNERS:O11.5"
         }
       ],
       "picks": [
@@ -511,350 +1047,172 @@
       ]
     },
     {
-      "id": "19735379",
-      "sportmonksId": 19735379,
-      "home": "DSC Arminia Bielefeld",
-      "away": "Dynamo Dresden",
-      "kickoffParis": "18:30",
-      "kickoffIso": "2026-12-04T18:30:00+01:00",
+      "id": "19629512",
+      "sportmonksId": 19629512,
+      "home": "Molde",
+      "away": "Viking",
+      "kickoffParis": "19:00",
+      "kickoffIso": "2026-12-04T19:00:00+01:00",
       "country": "—",
       "countryCode": "",
-      "league": "2. Bundesliga",
-      "venue": "SchücoArena",
+      "league": "Eliteserien",
+      "venue": "Aker Stadion",
       "status": "LIVE",
-      "stateLabel": "35ʹ",
-      "minute": 35,
+      "stateLabel": "21ʹ",
+      "minute": 21,
       "score": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "htScore": {
         "home": 0,
-        "away": 0
+        "away": 1
       },
       "stats": {
         "corners": {
-          "away": 1,
+          "away": 0,
           "home": 2
         },
         "shotsOffTarget": {
           "away": 1,
-          "home": 2
+          "home": 0
         },
         "shotsTotal": {
-          "away": 1,
-          "home": 4
+          "away": 2,
+          "home": 1
         },
         "attacks": {
-          "away": 32,
-          "home": 56
+          "away": 19,
+          "home": 19
         },
         "dangerousAttacks": {
-          "away": 11,
-          "home": 24
-        },
-        "possession": {
-          "away": 65,
-          "home": 35
-        },
-        "shotsInsideBox": {
-          "away": 1,
-          "home": 3
-        },
-        "shotsOutsideBox": {
-          "away": 0,
-          "home": 1
-        },
-        "fouls": {
-          "away": 2,
-          "home": 4
-        },
-        "shotsBlocked": {
-          "away": 0,
-          "home": 2
-        }
-      },
-      "suggestions": [
-        {
-          "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : DSC Arminia Bielefeld",
-          "pick": "home",
-          "confidence": "Moyenne",
-          "reason": "D'après les statistiques disponibles (possession 35–65, tirs 4–1, attaques dangereuses 24–11, corners 2–1). Aucun chiffre n'a été inventé."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 2,5 buts",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 0 but(s) en 35 minutes, projection d'environ 0,0 buts à 90 minutes."
-        },
-        {
-          "market": "BTTS",
-          "label": "Les deux équipes marquent encore possible",
-          "pick": "yes",
-          "confidence": "Moyenne",
-          "reason": "DSC Arminia Bielefeld et Dynamo Dresden n'a pas encore marqué à la 35e minute. Jugement fondé uniquement sur le score et le temps écoulé."
-        },
-        {
-          "market": "HT_RESULT",
-          "label": "Résultat MT : nul",
-          "pick": "X",
-          "confidence": "Moyenne",
-          "reason": "Score actuel 0–0 à la 35e minute (10 min. réglementaires avant la pause)."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 0,5 buts en 1re mi-temps",
-          "pick": "U0.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 0,0 buts d'ici la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 1,5 buts en 1re mi-temps",
-          "pick": "U1.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 0,0 buts d'ici la pause."
-        },
-        {
-          "market": "HT_OU",
-          "label": "Moins de 2,5 buts en 1re mi-temps",
-          "pick": "U2.5",
-          "confidence": "Moyenne",
-          "reason": "Projection d'environ 0,0 buts d'ici la pause."
-        }
-      ],
-      "signals": [
-        {
-          "market": "TEAM_SCORE",
-          "pick": "home",
-          "label": "DSC Arminia Bielefeld va marquer",
-          "short": "DSC A. but",
-          "confidence": "Moyenne",
-          "reason": "score 0–0 à la 35e, possession 35–65, tirs 4–1, attaques dangereuses 24–11, corners 2–1.",
-          "side": "home",
-          "line": null,
-          "matchId": "19735379",
-          "home": "DSC Arminia Bielefeld",
-          "away": "Dynamo Dresden",
-          "league": "2. Bundesliga",
-          "minute": 35,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19735379:sig:TEAM_SCORE:home"
-        },
-        {
-          "market": "NEXT_GOAL",
-          "pick": "home",
-          "label": "Prochain but : DSC Arminia Bielefeld",
-          "short": "DSC. p.but",
-          "confidence": "Moyenne",
-          "reason": "Prochain but le plus probable pour DSC Arminia Bielefeld (possession 35–65, tirs 4–1, attaques dangereuses 24–11, corners 2–1).",
-          "side": "home",
-          "line": null,
-          "matchId": "19735379",
-          "home": "DSC Arminia Bielefeld",
-          "away": "Dynamo Dresden",
-          "league": "2. Bundesliga",
-          "minute": 35,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19735379:sig:NEXT_GOAL:home"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "1X",
-          "label": "Double chance 1X (DSC Arminia Bielefeld)",
-          "short": "DC 1X",
-          "confidence": "Moyenne",
-          "reason": "score 0–0 à la 35e, possession 35–65, tirs 4–1, attaques dangereuses 24–11, corners 2–1.",
-          "side": "home",
-          "line": null,
-          "matchId": "19735379",
-          "home": "DSC Arminia Bielefeld",
-          "away": "Dynamo Dresden",
-          "league": "2. Bundesliga",
-          "minute": 35,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19735379:sig:DOUBLE_CHANCE:1X"
-        },
-        {
-          "market": "HT_OU",
-          "pick": "O0.5",
-          "label": "Plus de 0,5 but en 1re MT",
-          "short": "+0,5 MT",
-          "confidence": "Moyenne",
-          "reason": "1re mi-temps : 0-0 à la 35e, 35 att. dangereuses.",
-          "side": null,
-          "line": 0.5,
-          "matchId": "19735379",
-          "home": "DSC Arminia Bielefeld",
-          "away": "Dynamo Dresden",
-          "league": "2. Bundesliga",
-          "minute": 35,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 0
-          },
-          "htScore": {
-            "home": 0,
-            "away": 0
-          },
-          "key": "19735379:sig:HT_OU:O0.5"
-        }
-      ]
-    },
-    {
-      "id": "19735378",
-      "sportmonksId": 19735378,
-      "home": "Energie Cottbus",
-      "away": "Osnabrück",
-      "kickoffParis": "18:30",
-      "kickoffIso": "2026-12-04T18:30:00+01:00",
-      "country": "—",
-      "countryCode": "",
-      "league": "2. Bundesliga",
-      "venue": "Stadion der Freundschaft",
-      "status": "LIVE",
-      "stateLabel": "35ʹ",
-      "minute": 35,
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "htScore": {
-        "home": 0,
-        "away": 1
-      },
-      "stats": {
-        "corners": {
-          "away": 2,
-          "home": 4
-        },
-        "shotsOffTarget": {
-          "away": 1,
-          "home": 1
-        },
-        "shotsTotal": {
           "away": 4,
           "home": 7
         },
-        "attacks": {
-          "away": 24,
-          "home": 44
-        },
-        "dangerousAttacks": {
-          "away": 6,
-          "home": 16
-        },
         "possession": {
-          "away": 33,
-          "home": 67
+          "away": 39,
+          "home": 61
         },
         "shotsInsideBox": {
-          "away": 4,
-          "home": 4
+          "away": 1,
+          "home": 1
         },
         "shotsOutsideBox": {
-          "away": 0,
-          "home": 3
+          "away": 1,
+          "home": 0
+        },
+        "offsides": {
+          "away": 1,
+          "home": 1
         },
         "goals": {
           "away": 1,
           "home": 0
         },
-        "fouls": {
-          "away": 3,
+        "goalAttempts": {
+          "away": 1,
           "home": 1
         },
-        "saves": {
-          "away": 5,
-          "home": 2
+        "fouls": {
+          "away": 2,
+          "home": 6
         },
-        "shotsBlocked": {
-          "away": 0,
+        "saves": {
+          "away": 1,
+          "home": 0
+        },
+        "assists": {
+          "away": 1,
+          "home": 0
+        },
+        "yellowCards": {
+          "away": 1,
           "home": 1
         },
         "shotsOnTarget": {
-          "away": 3,
-          "home": 5
+          "away": 1,
+          "home": 1
         }
       },
       "events": [
         {
-          "id": 158872459,
-          "type": "penalty",
-          "typeId": 16,
-          "team": "away",
-          "player": "Daniel-Kofi Kyereh",
+          "id": 158872590,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "home",
+          "player": "Sivert Sira Hansen",
           "relatedPlayer": null,
-          "minute": 10,
+          "minute": 5,
           "extraMinute": null,
-          "minuteLabel": "10",
+          "minuteLabel": "5",
+          "result": null,
+          "info": "Foul",
+          "addition": "1st Yellowcard"
+        },
+        {
+          "id": 158872627,
+          "type": "yellow",
+          "typeId": 19,
+          "team": "away",
+          "player": "Erik Botheim",
+          "relatedPlayer": null,
+          "minute": 14,
+          "extraMinute": null,
+          "minuteLabel": "14",
+          "result": null,
+          "info": "Argument",
+          "addition": "2nd Yellowcard"
+        },
+        {
+          "id": 158872639,
+          "type": "goal",
+          "typeId": 14,
+          "team": "away",
+          "player": "Peter Christiansen",
+          "relatedPlayer": "Kristoffer Haugen",
+          "minute": 14,
+          "extraMinute": null,
+          "minuteLabel": "14",
           "result": "0-1",
-          "info": "Penalty",
-          "addition": "1st Penalty"
+          "info": "Right foot shot",
+          "addition": "1st Goal"
         }
       ],
       "suggestions": [
         {
           "market": "FIRST_SCORER",
-          "label": "Premier buteur : Daniel-Kofi Kyereh (Osnabrück)",
-          "pick": "Daniel-Kofi Kyereh",
+          "label": "Premier buteur : Peter Christiansen (Viking)",
+          "pick": "Peter Christiansen",
           "confidence": "Élevée",
-          "reason": "But enregistré à la 10e minute (buteur). Donnée issue des événements du match, non inventée."
+          "reason": "But enregistré à la 14e minute (buteur). Donnée issue des événements du match, non inventée."
         },
         {
           "market": "NEXT_GOAL",
-          "label": "Prochain but le plus probable : Energie Cottbus",
+          "label": "Prochain but le plus probable : Molde",
           "pick": "home",
-          "confidence": "Élevée",
-          "reason": "D'après les statistiques disponibles (possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2). Aucun chiffre n'a été inventé."
+          "confidence": "Moyenne",
+          "reason": "D'après les statistiques disponibles (possession 61–39, tirs 1–2, attaques dangereuses 7–4, corners 2–0). Aucun chiffre n'a été inventé."
         },
         {
           "market": "TRAILING_SCORES",
-          "label": "Energie Cottbus (mené) marque encore",
+          "label": "Molde (mené) marque encore",
           "pick": "home",
-          "confidence": "Élevée",
-          "reason": "Energie Cottbus est mené 0–1 à la 35e minute et les statistiques disponibles lui sont favorables (possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2)."
+          "confidence": "Moyenne",
+          "reason": "Molde est mené 0–1 à la 21e minute et les statistiques disponibles lui sont favorables (possession 61–39, tirs 1–2, attaques dangereuses 7–4, corners 2–0)."
         },
         {
           "market": "TRAILING_DRAW",
-          "label": "Match nul encore possible (Energie Cottbus revient)",
+          "label": "Match nul encore possible (Molde revient)",
           "pick": "X",
           "confidence": "Moyenne",
-          "reason": "Écart d'un but uniquement. Energie Cottbus est mené 0–1 à la 35e minute et les statistiques disponibles lui sont favorables (possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2)."
+          "reason": "Écart d'un but uniquement. Molde est mené 0–1 à la 21e minute et les statistiques disponibles lui sont favorables (possession 61–39, tirs 1–2, attaques dangereuses 7–4, corners 2–0)."
         },
         {
           "market": "TRAILING_WIN",
-          "label": "Remontada : victoire de Energie Cottbus",
+          "label": "Remontada : victoire de Molde",
           "pick": "home",
           "confidence": "Moyenne",
-          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Energie Cottbus est mené 0–1 à la 35e minute et les statistiques disponibles lui sont favorables (possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2)."
+          "reason": "Possible mais plus exigeant (il faut deux buts d'écart inversé). Molde est mené 0–1 à la 21e minute et les statistiques disponibles lui sont favorables (possession 61–39, tirs 1–2, attaques dangereuses 7–4, corners 2–0)."
         },
         {
           "market": "OU",
@@ -865,31 +1223,24 @@
         },
         {
           "market": "OU",
-          "label": "Plus de 1,5 buts",
-          "pick": "O1.5",
+          "label": "Plus de 3,5 buts",
+          "pick": "O3.5",
           "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 35 minutes, projection d'environ 2,6 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
-        },
-        {
-          "market": "OU",
-          "label": "Moins de 3,5 buts",
-          "pick": "U3.5",
-          "confidence": "Moyenne",
-          "reason": "Rythme observé : 1 but(s) en 35 minutes, projection d'environ 2,6 buts à 90 minutes."
+          "reason": "Rythme observé : 1 but(s) en 21 minutes, projection d'environ 4,3 buts à 90 minutes. Ce n'est pas une cote, seulement une extrapolation du score réel."
         },
         {
           "market": "BTTS",
           "label": "Les deux équipes marquent encore possible",
           "pick": "yes",
           "confidence": "Moyenne",
-          "reason": "Energie Cottbus n'a pas encore marqué à la 35e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+          "reason": "Molde n'a pas encore marqué à la 21e minute. Jugement fondé uniquement sur le score et le temps écoulé."
         },
         {
           "market": "HT_RESULT",
-          "label": "Résultat MT : Osnabrück",
+          "label": "Résultat MT : Viking",
           "pick": "2",
-          "confidence": "Élevée",
-          "reason": "Score actuel 0–1 à la 35e minute (10 min. réglementaires avant la pause)."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–1 à la 21e minute (24 min. réglementaires avant la pause)."
         },
         {
           "market": "HT_OU",
@@ -900,76 +1251,83 @@
         },
         {
           "market": "HT_OU",
-          "label": "Moins de 2,5 buts en 1re mi-temps",
-          "pick": "U2.5",
+          "label": "Plus de 1,5 buts en 1re mi-temps",
+          "pick": "O1.5",
           "confidence": "Moyenne",
-          "reason": "Projection d'environ 1,3 buts d'ici la pause."
+          "reason": "Projection d'environ 2,1 buts d'ici la pause, d'après le rythme observé."
         },
         {
           "market": "TEAM_OU",
-          "label": "Osnabrück : plus de 0,5 buts (déjà atteint)",
+          "label": "Viking : plus de 0,5 buts (déjà atteint)",
           "pick": "away:O0.5",
           "confidence": "Élevée",
-          "reason": "Déjà 1 but(s) pour Osnabrück."
+          "reason": "Déjà 1 but(s) pour Viking."
         },
         {
           "market": "TEAM_OU",
-          "label": "Osnabrück : plus de 1,5 buts",
+          "label": "Viking : plus de 1,5 buts",
           "pick": "away:O1.5",
           "confidence": "Moyenne",
-          "reason": "Osnabrück a 1 but(s) à la 35e, projection d'environ 2,6."
+          "reason": "Viking a 1 but(s) à la 21e, projection d'environ 4,3."
         },
         {
-          "market": "CORNERS",
-          "label": "Plus de 8,5 corners",
-          "pick": "O8.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–2 (total 6) à la 35e, projection d'environ 15,4."
+          "market": "TEAM_OU",
+          "label": "Viking : plus de 2,5 buts",
+          "pick": "away:O2.5",
+          "confidence": "Moyenne",
+          "reason": "Viking a 1 but(s) à la 21e, projection d'environ 4,3."
         },
         {
-          "market": "CORNERS",
-          "label": "Plus de 9,5 corners",
-          "pick": "O9.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–2 (total 6) à la 35e, projection d'environ 15,4."
+          "market": "CARDS",
+          "label": "Plus de 2,5 cartons",
+          "pick": "O2.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 21e, projection d'environ 8,6."
         },
         {
-          "market": "CORNERS",
-          "label": "Plus de 10 corners",
-          "pick": "O10",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–2 (total 6) à la 35e, projection d'environ 15,4."
+          "market": "CARDS",
+          "label": "Plus de 3,5 cartons",
+          "pick": "O3.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 21e, projection d'environ 8,6."
         },
         {
-          "market": "CORNERS",
-          "label": "Plus de 10,5 corners",
-          "pick": "O10.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–2 (total 6) à la 35e, projection d'environ 15,4."
+          "market": "CARDS",
+          "label": "Plus de 4,5 cartons",
+          "pick": "O4.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 21e, projection d'environ 8,6."
         },
         {
-          "market": "CORNERS",
-          "label": "Plus de 11,5 corners",
-          "pick": "O11.5",
-          "confidence": "Élevée",
-          "reason": "Corners actuels 4–2 (total 6) à la 35e, projection d'environ 15,4."
+          "market": "CARDS",
+          "label": "Plus de 5,5 cartons",
+          "pick": "O5.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 21e, projection d'environ 8,6."
+        },
+        {
+          "market": "CARDS",
+          "label": "Plus de 6,5 cartons",
+          "pick": "O6.5",
+          "confidence": "Moyenne",
+          "reason": "2 carton(s) à la 21e, projection d'environ 8,6."
         }
       ],
       "signals": [
         {
           "market": "TEAM_SCORE",
           "pick": "home",
-          "label": "Energie Cottbus va marquer",
-          "short": "Energ. but",
-          "confidence": "Élevée",
-          "reason": "mené 0–1 à la 35e, possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2.",
+          "label": "Molde va marquer",
+          "short": "Molde but",
+          "confidence": "Moyenne",
+          "reason": "mené 0–1 à la 21e, possession 61–39, tirs 1–2, attaques dangereuses 7–4, corners 2–0.",
           "side": "home",
           "line": null,
-          "matchId": "19735378",
-          "home": "Energie Cottbus",
-          "away": "Osnabrück",
-          "league": "2. Bundesliga",
-          "minute": 35,
+          "matchId": "19629512",
+          "home": "Molde",
+          "away": "Viking",
+          "league": "Eliteserien",
+          "minute": 21,
           "status": "LIVE",
           "score": {
             "home": 0,
@@ -979,82 +1337,7 @@
             "home": 0,
             "away": 1
           },
-          "key": "19735378:sig:TEAM_SCORE:home"
-        },
-        {
-          "market": "NEXT_GOAL",
-          "pick": "home",
-          "label": "Prochain but : Energie Cottbus",
-          "short": "Ene. p.but",
-          "confidence": "Élevée",
-          "reason": "Prochain but le plus probable pour Energie Cottbus (possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2).",
-          "side": "home",
-          "line": null,
-          "matchId": "19735378",
-          "home": "Energie Cottbus",
-          "away": "Osnabrück",
-          "league": "2. Bundesliga",
-          "minute": 35,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19735378:sig:NEXT_GOAL:home"
-        },
-        {
-          "market": "DOUBLE_CHANCE",
-          "pick": "1X",
-          "label": "Double chance 1X (Energie Cottbus)",
-          "short": "DC 1X",
-          "confidence": "Élevée",
-          "reason": "mené 0–1 à la 35e, possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2.",
-          "side": "home",
-          "line": null,
-          "matchId": "19735378",
-          "home": "Energie Cottbus",
-          "away": "Osnabrück",
-          "league": "2. Bundesliga",
-          "minute": 35,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19735378:sig:DOUBLE_CHANCE:1X"
-        },
-        {
-          "market": "CORNERS",
-          "pick": "O12.5",
-          "label": "Plus de 12,5 corners",
-          "short": "+12,5 cor",
-          "confidence": "Élevée",
-          "reason": "Corners 4–2 (total 6) à la 35e, projection d'environ 15,4.",
-          "side": null,
-          "line": 12.5,
-          "matchId": "19735378",
-          "home": "Energie Cottbus",
-          "away": "Osnabrück",
-          "league": "2. Bundesliga",
-          "minute": 35,
-          "status": "LIVE",
-          "score": {
-            "home": 0,
-            "away": 1
-          },
-          "htScore": {
-            "home": 0,
-            "away": 1
-          },
-          "key": "19735378:sig:CORNERS:O12.5"
+          "key": "19629512:sig:TEAM_SCORE:home"
         }
       ]
     }
@@ -1418,7 +1701,31 @@
       "league": "Bundesliga",
       "venue": "Allianz Arena",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19768770",
@@ -1432,7 +1739,31 @@
       "league": "Serie B",
       "venue": "Arena Garibaldi - Stadio Romeo Anconetani",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19905207",
@@ -1446,7 +1777,31 @@
       "league": "FA Cup",
       "venue": "The Cuthbury Stadium (Wimborne Minster, Dorset)",
       "status": "NS",
-      "stateLabel": "À venir"
+      "stateLabel": "À venir",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "htScore": {
+        "home": 0,
+        "away": 0
+      },
+      "suggestions": [
+        {
+          "market": "HT_RESULT",
+          "label": "Résultat MT : nul",
+          "pick": "X",
+          "confidence": "Élevée",
+          "reason": "Score à la mi-temps : 0–0."
+        },
+        {
+          "market": "MORE_GOALS_HALF_SO_FAR",
+          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
+          "pick": null,
+          "confidence": "Élevée",
+          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+        }
+      ]
     },
     {
       "id": "19713487",
@@ -1586,12 +1941,145 @@
   ],
   "signals": [
     {
+      "key": "19735379:sig:TEAM_SCORE:home",
+      "matchId": "19735379",
+      "home": "DSC Arminia Bielefeld",
+      "away": "Dynamo Dresden",
+      "league": "2. Bundesliga",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "TEAM_SCORE",
+      "pick": "home",
+      "label": "DSC Arminia Bielefeld va marquer",
+      "short": "DSC A. but",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 45e, possession 37–63, tirs cadrés 1–0, tirs 6–1, attaques dangereuses 34–15, corners 3–1."
+    },
+    {
+      "key": "19735379:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19735379",
+      "home": "DSC Arminia Bielefeld",
+      "away": "Dynamo Dresden",
+      "league": "2. Bundesliga",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (DSC Arminia Bielefeld)",
+      "short": "DC 1X",
+      "confidence": "Élevée",
+      "reason": "score 0–0 à la 45e, possession 37–63, tirs cadrés 1–0, tirs 6–1, attaques dangereuses 34–15, corners 3–1."
+    },
+    {
+      "key": "19735379:sig:SECOND_OU:O0.5",
+      "matchId": "19735379",
+      "home": "DSC Arminia Bielefeld",
+      "away": "Dynamo Dresden",
+      "league": "2. Bundesliga",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Moyenne",
+      "reason": "0 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 1 tirs cadrés."
+    },
+    {
+      "key": "19735378:sig:TEAM_SCORE:home",
+      "matchId": "19735378",
+      "home": "Energie Cottbus",
+      "away": "Osnabrück",
+      "league": "2. Bundesliga",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "TEAM_SCORE",
+      "pick": "home",
+      "label": "Energie Cottbus va marquer",
+      "short": "Energ. but",
+      "confidence": "Élevée",
+      "reason": "score 1–1 à la 45e, possession 66–34, tirs cadrés 6–3, tirs 10–5, attaques dangereuses 23–13, corners 4–2."
+    },
+    {
+      "key": "19735378:sig:DOUBLE_CHANCE:1X",
+      "matchId": "19735378",
+      "home": "Energie Cottbus",
+      "away": "Osnabrück",
+      "league": "2. Bundesliga",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "DOUBLE_CHANCE",
+      "pick": "1X",
+      "label": "Double chance 1X (Energie Cottbus)",
+      "short": "DC 1X",
+      "confidence": "Élevée",
+      "reason": "score 1–1 à la 45e, possession 66–34, tirs cadrés 6–3, tirs 10–5, attaques dangereuses 23–13, corners 4–2."
+    },
+    {
+      "key": "19735378:sig:SECOND_OU:O0.5",
+      "matchId": "19735378",
+      "home": "Energie Cottbus",
+      "away": "Osnabrück",
+      "league": "2. Bundesliga",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Élevée",
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e (mi-temps), 9 tirs cadrés."
+    },
+    {
+      "key": "19735378:sig:CORNERS:O10.5",
+      "matchId": "19735378",
+      "home": "Energie Cottbus",
+      "away": "Osnabrück",
+      "league": "2. Bundesliga",
+      "minute": 45,
+      "status": "HT",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "market": "CORNERS",
+      "pick": "O10.5",
+      "label": "Plus de 10,5 corners",
+      "short": "+10,5 cor",
+      "confidence": "Moyenne",
+      "reason": "Corners 4–2 (total 6) à la 45e, projection d'environ 12,0."
+    },
+    {
       "key": "19746531:sig:NEXT_GOAL:home",
       "matchId": "19746531",
       "home": "Galatasaray",
       "away": "Rizespor",
       "league": "Super Lig",
-      "minute": 45,
+      "minute": 60,
       "status": "LIVE",
       "score": {
         "home": 2,
@@ -1602,110 +2090,53 @@
       "label": "Prochain but : Galatasaray",
       "short": "Gal. p.but",
       "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour Galatasaray (possession 51–49, tirs cadrés 3–2, tirs 5–6, attaques dangereuses 25–18, corners 5–3)."
+      "reason": "Prochain but le plus probable pour Galatasaray (possession 53–47, tirs cadrés 3–2, tirs 8–6, attaques dangereuses 36–25, corners 6–3)."
     },
     {
-      "key": "19746531:sig:CORNERS:O12.5",
+      "key": "19746531:sig:SECOND_OU:O0.5",
       "matchId": "19746531",
       "home": "Galatasaray",
       "away": "Rizespor",
       "league": "Super Lig",
-      "minute": 45,
+      "minute": 60,
+      "status": "LIVE",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "market": "SECOND_OU",
+      "pick": "O0.5",
+      "label": "Plus de 0,5 but en 2e MT",
+      "short": "+0,5 2MT",
+      "confidence": "Moyenne",
+      "reason": "2 but(s) en 1re mi-temps, encore 0 en 2e à la 60e, 5 tirs cadrés."
+    },
+    {
+      "key": "19746531:sig:CORNERS:O11.5",
+      "matchId": "19746531",
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "Super Lig",
+      "minute": 60,
       "status": "LIVE",
       "score": {
         "home": 2,
         "away": 0
       },
       "market": "CORNERS",
-      "pick": "O12.5",
-      "label": "Plus de 12,5 corners",
-      "short": "+12,5 cor",
-      "confidence": "Élevée",
-      "reason": "Corners 5–3 (total 8) à la 45e, projection d'environ 16,0."
-    },
-    {
-      "key": "19735379:sig:TEAM_SCORE:home",
-      "matchId": "19735379",
-      "home": "DSC Arminia Bielefeld",
-      "away": "Dynamo Dresden",
-      "league": "2. Bundesliga",
-      "minute": 35,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "TEAM_SCORE",
-      "pick": "home",
-      "label": "DSC Arminia Bielefeld va marquer",
-      "short": "DSC A. but",
+      "pick": "O11.5",
+      "label": "Plus de 11,5 corners",
+      "short": "+11,5 cor",
       "confidence": "Moyenne",
-      "reason": "score 0–0 à la 35e, possession 35–65, tirs 4–1, attaques dangereuses 24–11, corners 2–1."
+      "reason": "Corners 6–3 (total 9) à la 60e, projection d'environ 13,5."
     },
     {
-      "key": "19735379:sig:NEXT_GOAL:home",
-      "matchId": "19735379",
-      "home": "DSC Arminia Bielefeld",
-      "away": "Dynamo Dresden",
-      "league": "2. Bundesliga",
-      "minute": 35,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "NEXT_GOAL",
-      "pick": "home",
-      "label": "Prochain but : DSC Arminia Bielefeld",
-      "short": "DSC. p.but",
-      "confidence": "Moyenne",
-      "reason": "Prochain but le plus probable pour DSC Arminia Bielefeld (possession 35–65, tirs 4–1, attaques dangereuses 24–11, corners 2–1)."
-    },
-    {
-      "key": "19735379:sig:DOUBLE_CHANCE:1X",
-      "matchId": "19735379",
-      "home": "DSC Arminia Bielefeld",
-      "away": "Dynamo Dresden",
-      "league": "2. Bundesliga",
-      "minute": 35,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "DOUBLE_CHANCE",
-      "pick": "1X",
-      "label": "Double chance 1X (DSC Arminia Bielefeld)",
-      "short": "DC 1X",
-      "confidence": "Moyenne",
-      "reason": "score 0–0 à la 35e, possession 35–65, tirs 4–1, attaques dangereuses 24–11, corners 2–1."
-    },
-    {
-      "key": "19735379:sig:HT_OU:O0.5",
-      "matchId": "19735379",
-      "home": "DSC Arminia Bielefeld",
-      "away": "Dynamo Dresden",
-      "league": "2. Bundesliga",
-      "minute": 35,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 0
-      },
-      "market": "HT_OU",
-      "pick": "O0.5",
-      "label": "Plus de 0,5 but en 1re MT",
-      "short": "+0,5 MT",
-      "confidence": "Moyenne",
-      "reason": "1re mi-temps : 0-0 à la 35e, 35 att. dangereuses."
-    },
-    {
-      "key": "19735378:sig:TEAM_SCORE:home",
-      "matchId": "19735378",
-      "home": "Energie Cottbus",
-      "away": "Osnabrück",
-      "league": "2. Bundesliga",
-      "minute": 35,
+      "key": "19629512:sig:TEAM_SCORE:home",
+      "matchId": "19629512",
+      "home": "Molde",
+      "away": "Viking",
+      "league": "Eliteserien",
+      "minute": 21,
       "status": "LIVE",
       "score": {
         "home": 0,
@@ -1713,67 +2144,10 @@
       },
       "market": "TEAM_SCORE",
       "pick": "home",
-      "label": "Energie Cottbus va marquer",
-      "short": "Energ. but",
-      "confidence": "Élevée",
-      "reason": "mené 0–1 à la 35e, possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2."
-    },
-    {
-      "key": "19735378:sig:NEXT_GOAL:home",
-      "matchId": "19735378",
-      "home": "Energie Cottbus",
-      "away": "Osnabrück",
-      "league": "2. Bundesliga",
-      "minute": 35,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "NEXT_GOAL",
-      "pick": "home",
-      "label": "Prochain but : Energie Cottbus",
-      "short": "Ene. p.but",
-      "confidence": "Élevée",
-      "reason": "Prochain but le plus probable pour Energie Cottbus (possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2)."
-    },
-    {
-      "key": "19735378:sig:DOUBLE_CHANCE:1X",
-      "matchId": "19735378",
-      "home": "Energie Cottbus",
-      "away": "Osnabrück",
-      "league": "2. Bundesliga",
-      "minute": 35,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "DOUBLE_CHANCE",
-      "pick": "1X",
-      "label": "Double chance 1X (Energie Cottbus)",
-      "short": "DC 1X",
-      "confidence": "Élevée",
-      "reason": "mené 0–1 à la 35e, possession 67–33, tirs cadrés 5–3, tirs 7–4, attaques dangereuses 16–6, corners 4–2."
-    },
-    {
-      "key": "19735378:sig:CORNERS:O12.5",
-      "matchId": "19735378",
-      "home": "Energie Cottbus",
-      "away": "Osnabrück",
-      "league": "2. Bundesliga",
-      "minute": 35,
-      "status": "LIVE",
-      "score": {
-        "home": 0,
-        "away": 1
-      },
-      "market": "CORNERS",
-      "pick": "O12.5",
-      "label": "Plus de 12,5 corners",
-      "short": "+12,5 cor",
-      "confidence": "Élevée",
-      "reason": "Corners 4–2 (total 6) à la 35e, projection d'environ 15,4."
+      "label": "Molde va marquer",
+      "short": "Molde but",
+      "confidence": "Moyenne",
+      "reason": "mené 0–1 à la 21e, possession 61–39, tirs 1–2, attaques dangereuses 7–4, corners 2–0."
     }
   ],
   "signalsNote": "Signaux calculés uniquement à partir des statistiques live SportMonks (tirs, attaques dangereuses, corners, fautes, cartons, score, minute). Pas de cotes in-play sur cet abonnement. Ce ne sont pas des gains assurés.",
@@ -1818,7 +2192,7 @@
             "home": 2,
             "away": 0
           },
-          "minute": 45,
+          "minute": 60,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1885,7 +2259,7 @@
             "home": 2,
             "away": 0
           },
-          "minute": 45,
+          "minute": 60,
           "matchStatus": "LIVE",
           "covered": true
         },
@@ -1950,7 +2324,7 @@
             "home": 2,
             "away": 0
           },
-          "minute": 45,
+          "minute": 60,
           "matchStatus": "LIVE",
           "covered": true
         },
