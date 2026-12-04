@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T23:41:26+01:00",
+  "updatedAt": "2026-12-04T10:10:42+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -17794,14 +17794,14 @@
         "ca-paranaense-pr-sao-paulo-fc-sp-2026-12-02": {
           "home": "CA Paranaense PR",
           "away": "Sao Paulo FC SP",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         },
         "santos-fc-sp-botafogo-fr-rj-2026-12-02": {
           "home": "Santos FC SP",
@@ -18290,8 +18290,8 @@
           "status": "lost",
           "won": 4,
           "lost": 1,
-          "pending": 1,
-          "unverified": 0,
+          "pending": 0,
+          "unverified": 1,
           "legs": [
             {
               "matchId": "cr-flamengo-rj-chapecoense-sc-2026-12-02",
@@ -18385,8 +18385,8 @@
               "pick": "Plus de 1,5 buts",
               "market": "O1.5",
               "odds": 1.27,
-              "status": "pending",
-              "note": "Match pas encore terminé.",
+              "status": "unverified",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -18738,9 +18738,15 @@
         "cf-monterrey-cd-guadalajara-2026-12-03": {
           "home": "CF Monterrey",
           "away": "CD Guadalajara",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
           "scorers": [],
           "scorerNote": null,
           "source": "BBC Sport",
@@ -18752,10 +18758,10 @@
         "title": "Top Tip IA du jour",
         "totalOdds": 1.85,
         "confidence": "Élevée",
-        "status": "pending",
-        "won": 2,
+        "status": "won",
+        "won": 3,
         "lost": 0,
-        "pending": 1,
+        "pending": 0,
         "unverified": 0,
         "legs": [
           {
@@ -18799,11 +18805,14 @@
             "pick": "Double chance X2",
             "market": "X2",
             "odds": 1.49,
-            "status": "pending",
-            "note": "Score non disponible.",
-            "score": null,
-            "scoreText": null,
-            "matchStatus": "NS",
+            "status": "won",
+            "note": "Score 0–0.",
+            "score": {
+              "home": 0,
+              "away": 0
+            },
+            "scoreText": "0–0",
+            "matchStatus": "FT",
             "source": "BBC Sport"
           }
         ]
@@ -18816,10 +18825,10 @@
           "totalOdds": 1.95,
           "confidence": "Élevée",
           "kind": "ultra-safe",
-          "status": "pending",
-          "won": 2,
+          "status": "won",
+          "won": 3,
           "lost": 0,
-          "pending": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -18863,6 +18872,262 @@
               "pick": "Double chance X2",
               "market": "X2",
               "odds": 1.49,
+              "status": "won",
+              "note": "Score 0–0.",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "dateLabel": "Vendredi 4 décembre 2026",
+      "matches": {
+        "galatasaray-istanbul-caykur-rizespor-2026-12-04": {
+          "home": "Galatasaray Istanbul",
+          "away": "Caykur Rizespor",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-04",
+          "note": null
+        },
+        "sc-telstar-fc-groningen-2026-12-04": {
+          "home": "SC Telstar",
+          "away": "FC Groningen",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-04",
+          "note": null
+        },
+        "montpellier-hsc-fc-nantes-2026-12-04": {
+          "home": "Montpellier HSC",
+          "away": "FC Nantes",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard?dates=20261204",
+          "note": null
+        },
+        "bologna-fc-as-roma-2026-12-04": {
+          "home": "Bologna FC",
+          "away": "AS Roma",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-04",
+          "note": null
+        },
+        "union-saint-gilloise-kvc-westerlo-2026-12-04": {
+          "home": "Union Saint-Gilloise",
+          "away": "KVC Westerlo",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        },
+        "sporting-cp-maritimo-madeira-2026-12-04": {
+          "home": "Sporting CP",
+          "away": "Maritimo Madeira",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": 2.15,
+        "confidence": "Élevée",
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 6,
+        "unverified": 0,
+        "legs": [
+          {
+            "matchId": "sporting-cp-maritimo-madeira-2026-12-04",
+            "home": "Sporting CP",
+            "away": "Maritimo Madeira",
+            "pick": "Double chance 1X",
+            "market": "1X",
+            "odds": 1.03,
+            "status": "pending",
+            "note": "Match pas encore terminé.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": null
+          },
+          {
+            "matchId": "union-saint-gilloise-kvc-westerlo-2026-12-04",
+            "home": "Union Saint-Gilloise",
+            "away": "KVC Westerlo",
+            "pick": "Double chance 1X",
+            "market": "1X",
+            "odds": 1.04,
+            "status": "pending",
+            "note": "Match pas encore terminé.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": null
+          },
+          {
+            "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
+            "home": "Galatasaray Istanbul",
+            "away": "Caykur Rizespor",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.11,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "sc-telstar-fc-groningen-2026-12-04",
+            "home": "SC Telstar",
+            "away": "FC Groningen",
+            "pick": "Plus de 1,5 buts",
+            "market": "O1.5",
+            "odds": 1.16,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "bologna-fc-as-roma-2026-12-04",
+            "home": "Bologna FC",
+            "away": "AS Roma",
+            "pick": "Double chance X2",
+            "market": "X2",
+            "odds": 1.22,
+            "status": "pending",
+            "note": "Score non disponible.",
+            "score": null,
+            "scoreText": null,
+            "matchStatus": "NS",
+            "source": "BBC Sport"
+          },
+          {
+            "matchId": "montpellier-hsc-fc-nantes-2026-12-04",
+            "home": "Montpellier HSC",
+            "away": "FC Nantes",
+            "pick": "Moins de 3,5 buts",
+            "market": "U3.5",
+            "odds": 1.28,
+            "status": "pending",
+            "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
+            "score": {
+              "home": 0,
+              "away": 0
+            },
+            "scoreText": "0–0",
+            "matchStatus": "NS",
+            "source": "ESPN"
+          }
+        ]
+      },
+      "tickets": [
+        {
+          "id": "us-a",
+          "title": "Ultra-safe A — 4 matchs validés",
+          "subtitle": "4 sélections",
+          "totalOdds": 2.01,
+          "confidence": "Élevée",
+          "kind": "ultra-safe",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 4,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
+              "home": "Galatasaray Istanbul",
+              "away": "Caykur Rizespor",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.11,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "sc-telstar-fc-groningen-2026-12-04",
+              "home": "SC Telstar",
+              "away": "FC Groningen",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.16,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "montpellier-hsc-fc-nantes-2026-12-04",
+              "home": "Montpellier HSC",
+              "away": "FC Nantes",
+              "pick": "Moins de 3,5 buts",
+              "market": "U3.5",
+              "odds": 1.28,
+              "status": "pending",
+              "note": "Score en cours 0–0 (total 0 ≤ 3.5).",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": "bologna-fc-as-roma-2026-12-04",
+              "home": "Bologna FC",
+              "away": "AS Roma",
+              "pick": "Double chance X2",
+              "market": "X2",
+              "odds": 1.22,
               "status": "pending",
               "note": "Score non disponible.",
               "score": null,
@@ -18871,44 +19136,115 @@
               "source": "BBC Sport"
             }
           ]
+        },
+        {
+          "id": "us-b",
+          "title": "Ultra-safe B — 4 matchs validés",
+          "subtitle": "4 sélections",
+          "totalOdds": 1.54,
+          "confidence": "Élevée",
+          "kind": "ultra-safe",
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 4,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
+              "home": "Galatasaray Istanbul",
+              "away": "Caykur Rizespor",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.14,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "bologna-fc-as-roma-2026-12-04",
+              "home": "Bologna FC",
+              "away": "AS Roma",
+              "pick": "Plus de 1,5 buts",
+              "market": "O1.5",
+              "odds": 1.26,
+              "status": "pending",
+              "note": "Score non disponible.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": "union-saint-gilloise-kvc-westerlo-2026-12-04",
+              "home": "Union Saint-Gilloise",
+              "away": "KVC Westerlo",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.04,
+              "status": "pending",
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": "sporting-cp-maritimo-madeira-2026-12-04",
+              "home": "Sporting CP",
+              "away": "Maritimo Madeira",
+              "pick": "Double chance 1X",
+              "market": "1X",
+              "odds": 1.03,
+              "status": "pending",
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            }
+          ]
         }
       ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-03",
+    "to": "2026-12-04",
     "topTipTickets": {
-      "won": 5,
+      "won": 6,
       "lost": 5,
       "pending": 1,
       "unverified": 0,
-      "settled": 10,
-      "winRate": 50.0
+      "settled": 11,
+      "winRate": 54.5
     },
     "topTipLegs": {
-      "won": 65,
+      "won": 66,
       "lost": 6,
-      "pending": 1,
+      "pending": 6,
       "unverified": 0,
-      "settled": 71,
-      "winRate": 91.5
+      "settled": 72,
+      "winRate": 91.7
     },
     "tickets": {
-      "won": 7,
+      "won": 8,
       "lost": 28,
-      "pending": 1,
+      "pending": 2,
       "unverified": 0,
-      "settled": 35,
-      "winRate": 20.0
+      "settled": 36,
+      "winRate": 22.2
     },
     "ultraSafeTickets": {
-      "won": 7,
+      "won": 8,
       "lost": 20,
-      "pending": 1,
+      "pending": 2,
       "unverified": 0,
-      "settled": 27,
-      "winRate": 25.9
+      "settled": 28,
+      "winRate": 28.6
     },
     "grosseCoteTickets": {
       "won": 0,
@@ -18919,12 +19255,12 @@
       "winRate": 0.0
     },
     "ticketLegs": {
-      "won": 200,
+      "won": 201,
       "lost": 48,
-      "pending": 2,
-      "unverified": 0,
-      "settled": 248,
-      "winRate": 80.6
+      "pending": 8,
+      "unverified": 1,
+      "settled": 249,
+      "winRate": 80.7
     },
     "byDay": [
       {
@@ -19295,19 +19631,45 @@
       {
         "date": "2026-12-03",
         "dateLabel": "Jeudi 3 décembre 2026",
-        "topTip": "pending",
+        "topTip": "won",
         "topTipOdds": 1.85,
-        "topTipWonLegs": 2,
+        "topTipWonLegs": 3,
         "topTipLostLegs": 0,
-        "topTipPendingLegs": 1,
+        "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": [
           {
             "id": "us-a",
             "title": "Ultra-safe A — 3 matchs validés",
             "kind": "ultra-safe",
-            "status": "pending",
+            "status": "won",
             "totalOdds": 1.95
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "dateLabel": "Vendredi 4 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": 2.15,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 6,
+        "topTipUnverifiedLegs": 0,
+        "tickets": [
+          {
+            "id": "us-a",
+            "title": "Ultra-safe A — 4 matchs validés",
+            "kind": "ultra-safe",
+            "status": "pending",
+            "totalOdds": 2.01
+          },
+          {
+            "id": "us-b",
+            "title": "Ultra-safe B — 4 matchs validés",
+            "kind": "ultra-safe",
+            "status": "pending",
+            "totalOdds": 1.54
           }
         ]
       }

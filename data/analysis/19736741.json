@@ -111,25 +111,8 @@
   ]
  },
  "h2h": {
-  "n": 5,
-  "homeW": 3,
-  "D": 1,
-  "awayW": 1,
-  "o15": 4,
-  "o25": 3,
-  "o35": 1,
-  "u25": 2,
-  "u35": 4,
-  "btts": 3,
-  "bttsNo": 2,
-  "matches": [
-   "2026-10-27 Sporting CP 2–1 Marítimo",
-   "2023-05-13 Sporting CP 2–1 Marítimo",
-   "2023-01-08 Marítimo 1–0 Sporting CP",
-   "2022-12-13 Sporting CP 5–0 Marítimo",
-   "2022-02-26 Marítimo 1–1 Sporting CP"
-  ],
-  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+  "n": 0,
+  "source": "SportMonks head-to-head"
  },
  "standings": {
   "58": {
@@ -155,7 +138,7 @@
    "nTeams": 18
   },
   "5931": {
-   "position": 15,
+   "position": 16,
    "points": 8,
    "played": 11,
    "home": {
@@ -178,21 +161,6 @@
   }
  },
  "absentees": [
-  {
-   "playerId": 37459060,
-   "name": "Zeno Debast",
-   "teamId": 58,
-   "category": "suspended",
-   "reason": "Red Card Suspension",
-   "since": "2026-09-20",
-   "until": null,
-   "lineups": 5,
-   "goals": null,
-   "assists": null,
-   "minutes": 399,
-   "key": false,
-   "keyReason": ""
-  },
   {
    "playerId": 160241,
    "name": "Nuno Santos",
@@ -223,101 +191,20 @@
  },
  "sources": [
   "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
-  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
   "footystats.org (forme 5 derniers dom/ext, PPG)"
  ],
- "fs": {
-  "homeAtHome": {
-   "team": "Sporting CP",
-   "P": 6,
-   "W": 4,
-   "D": 1,
-   "L": 1,
-   "GF": 12,
-   "GA": 7
-  },
-  "awayAway": {
-   "team": "Marítimo",
-   "P": 5,
-   "W": 1,
-   "D": 1,
-   "L": 3,
-   "GF": 5,
-   "GA": 12
-  },
-  "h2hList": [
-   {
-    "date": "27/10/26",
-    "match": "Sporting CP 2–1 Marítimo"
-   },
-   {
-    "date": "13/5/23",
-    "match": "Sporting CP 2–1 Marítimo"
-   },
-   {
-    "date": "8/1/23",
-    "match": "Marítimo 1–0 Sporting CP"
-   },
-   {
-    "date": "13/12/22",
-    "match": "Sporting CP 5–0 Marítimo"
-   },
-   {
-    "date": "26/2/22",
-    "match": "Marítimo 1–1 Sporting CP"
-   },
-   {
-    "date": "24/9/21",
-    "match": "Sporting CP 1–0 Marítimo"
-   }
-  ],
-  "recent": {
-   "Sporting CP": [
-    {
-     "res": "L",
-     "date": "29/11/26",
-     "match": "FC Porto 2–0 Sporting CP"
-    },
-    {
-     "res": "D",
-     "date": "25/11/26",
-     "match": "Sporting CP 2–2 Manchester United"
-    },
-    {
-     "res": "W",
-     "date": "7/11/26",
-     "match": "Sporting CP 1–0 Moreirense"
-    },
-    {
-     "res": "W",
-     "date": "3/11/26",
-     "match": "Shakhtar Donetsk 0–1 Sporting CP"
-    },
-    {
-     "res": "W",
-     "date": "30/10/26",
-     "match": "Casa Pia 0–2 Sporting CP"
-    }
-   ]
-  },
-  "absences": {}
- },
- "restDays": {
-  "Sporting CP": 5
- },
- "fsAbsences": {},
  "footystats": {
   "home": {
-   "team": "Sporting Braga",
+   "team": "Sporting Clube de Portugal",
    "home": {
-    "seq": "WWLLW",
-    "ppg": 1.8
+    "seq": "WWDLW",
+    "ppg": 2.17
    },
    "away": {
-    "seq": "WLDLW",
-    "ppg": 1.33
+    "seq": "WDWWL",
+    "ppg": 1.83
    },
-   "pos": "8 /18"
+   "pos": "3 /18"
   },
   "away": {
    "team": "CS Marítimo Funchal",
@@ -329,7 +216,7 @@
     "seq": "WLLDL",
     "ppg": 0.8
    },
-   "pos": "15 /18"
+   "pos": "16 /18"
   }
  },
  "markets": {
@@ -338,9 +225,8 @@
    "reasons": [
     "✘ Sporting CP seulement 3/5 victoires à domicile (VDNVV)",
     "✔ Marítimo 1/5 victoires à l'extérieur",
-    "✔ H2H 3V-1N-1D pour Sporting CP",
-    "✔ saison à domicile (football-stats) 4V-1N-1D",
-    "✔ Sporting CP 3e contre 15e",
+    "· H2H : aucun match dans SportMonks",
+    "✔ Sporting CP 3e contre 16e",
     "✔ aucun absent clé chez Sporting CP"
    ]
   },
@@ -349,9 +235,8 @@
    "reasons": [
     "✘ Marítimo seulement 1/5 victoires à l'extérieur (DNDDV)",
     "✘ Sporting CP a gagné 3/5 à domicile",
-    "✘ H2H négatif pour Marítimo (1V-1N-3D)",
-    "✘ saison à l'extérieur (football-stats) seulement 1V-1N-3D",
-    "✘ Marítimo 15e, moins bien classé que Sporting CP (3e)",
+    "· H2H : aucun match dans SportMonks",
+    "✘ Marítimo 16e, moins bien classé que Sporting CP (3e)",
     "✔ aucun absent clé chez Marítimo"
    ]
   },
@@ -359,25 +244,20 @@
    "ok": true,
    "reasons": [
     "✔ Sporting CP 1 défaite(s) sur 5 à domicile (VDNVV)",
-    "✔ Marítimo 1/5 victoires à l'extérieur",
-    "✔ H2H Marítimo 1 victoire(s) sur 5",
-    "✔ saison à domicile (football-stats) 1 défaite(s)/6"
+    "✔ Marítimo 1/5 victoires à l'extérieur"
    ]
   },
   "X2": {
    "ok": false,
    "reasons": [
     "✘ Marítimo 3 défaites sur 5 à l'extérieur (DNDDV)",
-    "✘ Sporting CP 3/5 victoires à domicile",
-    "✘ H2H Sporting CP 3 victoires sur 5",
-    "✘ saison à l'extérieur (football-stats) 3 défaites/5"
+    "✘ Sporting CP 3/5 victoires à domicile"
    ]
   },
   "12": {
    "ok": true,
    "reasons": [
-    "✔ peu de nuls (Sporting CP 1/5 dom, Marítimo 1/5 ext)",
-    "✔ H2H 1 nul(s)"
+    "✔ peu de nuls (Sporting CP 1/5 dom, Marítimo 1/5 ext)"
    ]
   },
   "O1.5": {
@@ -385,8 +265,7 @@
    "reasons": [
     "✔ +1,5 buts : 4/5 matchs de Sporting CP à domicile",
     "✔ +1,5 buts : 5/5 matchs de Marítimo à l'extérieur",
-    "✔ H2H 4/5",
-    "✔ moyenne saison dom/ext (football-stats) 3.28 buts"
+    "· H2H : 0 match(s) seulement, non décisif"
    ]
   },
   "O2.5": {
@@ -394,8 +273,7 @@
    "reasons": [
     "✘ +2,5 buts : seulement 3/5 matchs de Sporting CP à domicile",
     "✔ +2,5 buts : 4/5 matchs de Marítimo à l'extérieur",
-    "✔ H2H 3/5",
-    "✔ moyenne saison dom/ext (football-stats) 3.28 buts"
+    "· H2H : 0 match(s) seulement, non décisif"
    ]
   },
   "O3.5": {
@@ -403,8 +281,7 @@
    "reasons": [
     "✘ +3,5 buts : seulement 2/5 matchs de Sporting CP à domicile",
     "✘ +3,5 buts : seulement 2/5 matchs de Marítimo à l'extérieur",
-    "✘ H2H seulement 1/5",
-    "✘ moyenne saison dom/ext (football-stats) 3.28 buts"
+    "· H2H : 0 match(s) seulement, non décisif"
    ]
   },
   "U2.5": {
@@ -412,8 +289,7 @@
    "reasons": [
     "✘ -2,5 buts : seulement 2/5 matchs de Sporting CP à domicile",
     "✘ -2,5 buts : seulement 1/5 matchs de Marítimo à l'extérieur",
-    "✘ H2H seulement 2/5",
-    "✘ moyenne saison dom/ext (football-stats) 3.28 buts"
+    "· H2H : 0 match(s) seulement, non décisif"
    ]
   },
   "U3.5": {
@@ -421,8 +297,7 @@
    "reasons": [
     "✘ -3,5 buts : seulement 3/5 matchs de Sporting CP à domicile",
     "✘ -3,5 buts : seulement 3/5 matchs de Marítimo à l'extérieur",
-    "✔ H2H 4/5",
-    "✘ moyenne saison dom/ext (football-stats) 3.28 buts"
+    "· H2H : 0 match(s) seulement, non décisif"
    ]
   },
   "BTTS": {
@@ -430,7 +305,7 @@
    "reasons": [
     "✘ les 2 marquent : seulement 3/5 matchs de Sporting CP à domicile",
     "✔ les 2 marquent : 4/5 matchs de Marítimo à l'extérieur",
-    "✔ H2H 3/5"
+    "· H2H : 0 match(s) seulement, non décisif"
    ]
   },
   "BTTSN": {
@@ -438,7 +313,7 @@
    "reasons": [
     "✘ les 2 ne marquent pas : seulement 2/5 matchs de Sporting CP à domicile",
     "✘ les 2 ne marquent pas : seulement 1/5 matchs de Marítimo à l'extérieur",
-    "✘ H2H seulement 2/5"
+    "· H2H : 0 match(s) seulement, non décisif"
    ]
   },
   "X": {
@@ -448,6 +323,5 @@
    ]
   }
  },
- "fsSlug": "sporting-cp-maritimo-2026-12-04",
- "summary": "2026-12-04 21:15 · Liga Portugal · Sporting CP – Marítimo (fixture SportMonks 19736741)\n  Sporting CP à domicile (5 derniers) : 3V-1N-1D, buts 9-5 (VDNVV)\n  Marítimo à l'extérieur (5 derniers) : 1V-1N-3D, buts 5-12 (DNDDV)\n  10 derniers toutes venues : Sporting CP 6V-2N-2D, buts 19-9 (DVVDVNNVVV) | Marítimo 1V-2N-7D, buts 9-23 (DDDDNDDDNV)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 3V Sporting CP / 1N / 1V Marítimo — 2026-10-27 Sporting CP 2–1 Marítimo | 2023-05-13 Sporting CP 2–1 Marítimo | 2023-01-08 Marítimo 1–0 Sporting CP | 2022-12-13 Sporting CP 5–0 Marítimo | 2022-02-26 Marítimo 1–1 Sporting CP\n  Saison (football-stats) : Sporting CP dom 4V-1N-1D 12-7 | Marítimo ext 1V-1N-3D 5-12\n  Classement SportMonks : Sporting CP 3e (24 pts) | Marítimo 15e (8 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Sporting CP 5\n  footystats : Sporting Braga dom WWLLW (PPG 1.8) | CS Marítimo Funchal ext WLLDL (PPG 0.8)"
+ "summary": "2026-12-04 21:15 · Liga Portugal · Sporting CP – Marítimo (fixture SportMonks 19736741)\n  Sporting CP à domicile (5 derniers) : 3V-1N-1D, buts 9-5 (VDNVV)\n  Marítimo à l'extérieur (5 derniers) : 1V-1N-3D, buts 5-12 (DNDDV)\n  10 derniers toutes venues : Sporting CP 6V-2N-2D, buts 19-9 (DVVDVNNVVV) | Marítimo 1V-2N-7D, buts 9-23 (DDDDNDDDNV)\n  H2H : aucun\n  Classement SportMonks : Sporting CP 3e (24 pts) | Marítimo 16e (8 pts)\n  Absents clés (SportMonks) : aucun\n  footystats : Sporting Clube de Portugal dom WWDLW (PPG 2.17) | CS Marítimo Funchal ext WLLDL (PPG 0.8)"
 }

@@ -266,21 +266,6 @@
    "minutes": null,
    "key": false,
    "keyReason": ""
-  },
-  {
-   "playerId": 127629,
-   "name": "Lorenzo De Silvestri",
-   "teamId": 8513,
-   "category": "injury",
-   "reason": "Calf Problems",
-   "since": "2026-11-26",
-   "until": null,
-   "lineups": null,
-   "goals": null,
-   "assists": null,
-   "minutes": 32,
-   "key": false,
-   "keyReason": ""
   }
  ],
  "congestion": {
@@ -297,91 +282,21 @@
  },
  "sources": [
   "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
-  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
   "footystats.org (forme 5 derniers dom/ext, PPG)"
  ],
- "fs": {
-  "homeAtHome": {
-   "team": "Bologna",
-   "P": 6,
-   "W": 1,
-   "D": 3,
-   "L": 2,
-   "GF": 7,
-   "GA": 9
-  },
-  "awayAway": {
-   "team": "AS Roma",
-   "P": 6,
-   "W": 4,
-   "D": 2,
-   "L": 0,
-   "GF": 19,
-   "GA": 6
-  },
-  "h2hList": [
-   {
-    "date": "25/4/26",
-    "match": "Bologna 0–2 AS Roma"
-   },
-   {
-    "date": "19/3/26",
-    "match": "AS Roma 3–4 Bologna"
-   },
-   {
-    "date": "12/3/26",
-    "match": "Bologna 1–1 AS Roma"
-   },
-   {
-    "date": "23/8/25",
-    "match": "AS Roma 1–0 Bologna"
-   },
-   {
-    "date": "12/1/25",
-    "match": "Bologna 2–2 AS Roma"
-   },
-   {
-    "date": "10/11/24",
-    "match": "AS Roma 2–3 Bologna"
-   }
-  ],
-  "recent": {
-   "Bologna": [
-    {
-     "res": "D",
-     "date": "27/11/26",
-     "match": "Venezia 0–0 Bologna"
-    },
-    {
-     "res": "D",
-     "date": "22/11/26",
-     "match": "Bologna 1–1 Udinese"
-    },
-    {
-     "res": "W",
-     "date": "7/11/26",
-     "match": "Parma 1–2 Bologna"
-    },
-    {
-     "res": "W",
-     "date": "31/10/26",
-     "match": "Bologna 2–1 Monza"
-    },
-    {
-     "res": "W",
-     "date": "28/10/26",
-     "match": "AC Milan 2–4 Bologna"
-    }
-   ]
-  },
-  "absences": {}
- },
- "restDays": {
-  "Bologna": 7
- },
- "fsAbsences": {},
  "footystats": {
-  "home": null,
+  "home": {
+   "team": "Bologna FC 1909",
+   "home": {
+    "seq": "DDLWD",
+    "ppg": 1.0
+   },
+   "away": {
+    "seq": "WWWWD",
+    "ppg": 1.86
+   },
+   "pos": "9 /20"
+  },
   "away": {
    "team": "AS Roma",
    "home": {
@@ -402,7 +317,6 @@
     "✘ Bologna seulement 1/5 victoires à domicile (NVDNN)",
     "✘ Roma a gagné 3/5 à l'extérieur",
     "✘ H2H négatif pour Bologna (1V-1N-2D)",
-    "✘ saison à domicile (football-stats) seulement 1V-3N-2D",
     "✘ Bologna 9e, moins bien classé que Roma (2e)",
     "✔ aucun absent clé chez Bologna"
    ]
@@ -413,7 +327,6 @@
     "✘ Roma seulement 3/5 victoires à l'extérieur (VVNNV)",
     "✔ Bologna 1/5 victoires à domicile",
     "✔ H2H 2V-1N-1D pour Roma",
-    "✔ saison à l'extérieur (football-stats) 4V-2N-0D",
     "✔ Roma 2e contre 9e",
     "✔ aucun absent clé chez Roma"
    ]
@@ -423,8 +336,7 @@
    "reasons": [
     "✔ Bologna 1 défaite(s) sur 5 à domicile (NVDNN)",
     "✘ Roma 3/5 victoires à l'extérieur",
-    "✔ H2H Roma 2 victoire(s) sur 4",
-    "✔ saison à domicile (football-stats) 2 défaite(s)/6"
+    "✔ H2H Roma 2 victoire(s) sur 4"
    ]
   },
   "X2": {
@@ -432,8 +344,7 @@
    "reasons": [
     "✔ Roma 0 défaite(s) sur 5 à l'extérieur (VVNNV)",
     "✔ Bologna 1/5 victoires à domicile",
-    "✔ H2H Bologna 1 victoire(s) sur 4",
-    "✔ saison à l'extérieur (football-stats) 0 défaite(s)/6"
+    "✔ H2H Bologna 1 victoire(s) sur 4"
    ]
   },
   "12": {
@@ -448,8 +359,7 @@
    "reasons": [
     "✔ +1,5 buts : 5/5 matchs de Bologna à domicile",
     "✔ +1,5 buts : 4/5 matchs de Roma à l'extérieur",
-    "✔ H2H 3/4",
-    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+    "✔ H2H 3/4"
    ]
   },
   "O2.5": {
@@ -457,8 +367,7 @@
    "reasons": [
     "✘ +2,5 buts : seulement 3/5 matchs de Bologna à domicile",
     "✘ +2,5 buts : seulement 3/5 matchs de Roma à l'extérieur",
-    "✘ H2H seulement 2/4",
-    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+    "✘ H2H seulement 2/4"
    ]
   },
   "O3.5": {
@@ -466,8 +375,7 @@
    "reasons": [
     "✘ +3,5 buts : seulement 2/5 matchs de Bologna à domicile",
     "✘ +3,5 buts : seulement 3/5 matchs de Roma à l'extérieur",
-    "✘ H2H seulement 2/4",
-    "✔ moyenne saison dom/ext (football-stats) 3.42 buts"
+    "✘ H2H seulement 2/4"
    ]
   },
   "U2.5": {
@@ -475,8 +383,7 @@
    "reasons": [
     "✘ -2,5 buts : seulement 2/5 matchs de Bologna à domicile",
     "✘ -2,5 buts : seulement 2/5 matchs de Roma à l'extérieur",
-    "✘ H2H seulement 2/4",
-    "✘ moyenne saison dom/ext (football-stats) 3.42 buts"
+    "✘ H2H seulement 2/4"
    ]
   },
   "U3.5": {
@@ -484,8 +391,7 @@
    "reasons": [
     "✘ -3,5 buts : seulement 3/5 matchs de Bologna à domicile",
     "✘ -3,5 buts : seulement 2/5 matchs de Roma à l'extérieur",
-    "✘ H2H seulement 2/4",
-    "✘ moyenne saison dom/ext (football-stats) 3.42 buts"
+    "✘ H2H seulement 2/4"
    ]
   },
   "BTTS": {
@@ -511,6 +417,5 @@
    ]
   }
  },
- "fsSlug": "bologna-as-roma-2026-12-04",
- "summary": "2026-12-04 20:45 · Serie A · Bologna – Roma (fixture SportMonks 19713487)\n  Bologna à domicile (5 derniers) : 1V-3N-1D, buts 7-8 (NVDNN)\n  Roma à l'extérieur (5 derniers) : 3V-2N-0D, buts 15-6 (VVNNV)\n  10 derniers toutes venues : Bologna 5V-3N-2D, buts 15-11 (NNVVVVDVND) | Roma 7V-3N-0D, buts 30-10 (VVVVVNVNNV)\n  H2H 4 derniers (SportMonks head-to-head) : 1V Bologna / 1N / 2V Roma — 2026-04-25 Bologna vs Roma 0-2 (score dom de l'équipe qui reçoit) | 2025-08-23 Roma vs Bologna 0-1 (score ext de l'équipe qui reçoit) | 2025-01-12 Bologna vs Roma 2-2 (score dom de l'équipe qui reçoit) | 2024-11-10 Roma vs Bologna 3-2 (score ext de l'équipe qui reçoit)\n  Saison (football-stats) : Bologna dom 1V-3N-2D 7-9 | Roma ext 4V-2N-0D 19-6\n  Classement SportMonks : Bologna 9e (19 pts) | Roma 2e (33 pts)\n  Absents clés (SportMonks) : aucun\n  Repos (jours depuis le dernier match, football-stats) : Bologna 7"
+ "summary": "2026-12-04 20:45 · Serie A · Bologna – Roma (fixture SportMonks 19713487)\n  Bologna à domicile (5 derniers) : 1V-3N-1D, buts 7-8 (NVDNN)\n  Roma à l'extérieur (5 derniers) : 3V-2N-0D, buts 15-6 (VVNNV)\n  10 derniers toutes venues : Bologna 5V-3N-2D, buts 15-11 (NNVVVVDVND) | Roma 7V-3N-0D, buts 30-10 (VVVVVNVNNV)\n  H2H 4 derniers (SportMonks head-to-head) : 1V Bologna / 1N / 2V Roma — 2026-04-25 Bologna vs Roma 0-2 (score dom de l'équipe qui reçoit) | 2025-08-23 Roma vs Bologna 0-1 (score ext de l'équipe qui reçoit) | 2025-01-12 Bologna vs Roma 2-2 (score dom de l'équipe qui reçoit) | 2024-11-10 Roma vs Bologna 3-2 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Bologna 9e (19 pts) | Roma 2e (33 pts)\n  Absents clés (SportMonks) : aucun\n  footystats : Bologna FC 1909 dom DDLWD (PPG 1.0) | AS Roma ext WDDWW (PPG 2.33)"
 }

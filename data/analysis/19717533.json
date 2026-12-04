@@ -111,25 +111,22 @@
   ]
  },
  "h2h": {
-  "n": 5,
-  "homeW": 1,
-  "D": 1,
-  "awayW": 3,
-  "o15": 5,
-  "o25": 3,
+  "n": 2,
+  "homeW": 0,
+  "D": 0,
+  "awayW": 2,
+  "o15": 2,
+  "o25": 2,
   "o35": 1,
-  "u25": 2,
-  "u35": 4,
-  "btts": 2,
-  "bttsNo": 3,
+  "u25": 0,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 1,
   "matches": [
-   "2025-05-17 Nantes 3–0 Montpellier",
-   "2024-08-31 Montpellier 1–3 Nantes",
-   "2024-04-26 Montpellier 1–1 Nantes",
-   "2023-10-22 Nantes 2–0 Montpellier",
-   "2023-05-20 Nantes 0–3 Montpellier"
+   "2025-05-17 Nantes vs Montpellier 0-3 (score ext de l'équipe qui reçoit)",
+   "2024-08-31 Montpellier vs Nantes 1-3 (score dom de l'équipe qui reçoit)"
   ],
-  "source": "football-stats.co.uk (SportMonks < 3 H2H)"
+  "source": "SportMonks head-to-head"
  },
  "standings": {
   "581": {
@@ -194,21 +191,6 @@
    "keyReason": ""
   },
   {
-   "playerId": 37590246,
-   "name": "Alexis Mirbach",
-   "teamId": 59,
-   "category": "injury",
-   "reason": "Meniscus Injury",
-   "since": "2026-09-03",
-   "until": null,
-   "lineups": null,
-   "goals": null,
-   "assists": null,
-   "minutes": null,
-   "key": false,
-   "keyReason": ""
-  },
-  {
    "playerId": 37947728,
    "name": "Tylel Tati",
    "teamId": 59,
@@ -253,89 +235,8 @@
  },
  "sources": [
   "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)",
-  "football-stats.co.uk (bilan dom/ext saison, H2H, absents annoncés, derniers matchs)",
   "footystats.org (forme 5 derniers dom/ext, PPG)"
  ],
- "fs": {
-  "homeAtHome": {
-   "team": "Montpellier",
-   "P": 6,
-   "W": 3,
-   "D": 2,
-   "L": 1,
-   "GF": 8,
-   "GA": 5
-  },
-  "awayAway": {
-   "team": "Nantes",
-   "P": 6,
-   "W": 2,
-   "D": 1,
-   "L": 3,
-   "GF": 8,
-   "GA": 8
-  },
-  "h2hList": [
-   {
-    "date": "17/5/25",
-    "match": "Nantes 3–0 Montpellier"
-   },
-   {
-    "date": "31/8/24",
-    "match": "Montpellier 1–3 Nantes"
-   },
-   {
-    "date": "26/4/24",
-    "match": "Montpellier 1–1 Nantes"
-   },
-   {
-    "date": "22/10/23",
-    "match": "Nantes 2–0 Montpellier"
-   },
-   {
-    "date": "20/5/23",
-    "match": "Nantes 0–3 Montpellier"
-   },
-   {
-    "date": "15/1/23",
-    "match": "Montpellier 0–3 Nantes"
-   }
-  ],
-  "recent": {
-   "Montpellier": [
-    {
-     "res": "L",
-     "date": "21/11/26",
-     "match": "Laval 1–0 Montpellier"
-    },
-    {
-     "res": "L",
-     "date": "6/11/26",
-     "match": "Montpellier 2–3 Metz"
-    },
-    {
-     "res": "W",
-     "date": "31/10/26",
-     "match": "Annecy 0–3 Montpellier"
-    },
-    {
-     "res": "W",
-     "date": "26/10/26",
-     "match": "Montpellier 2–1 RED Star FC 93"
-    },
-    {
-     "res": "W",
-     "date": "19/10/26",
-     "match": "Rodez 0–3 Montpellier"
-    }
-   ]
-  },
-  "absences": {}
- },
- "restDays": {
-  "Montpellier": 13
- },
- "fsAbsences": {},
  "footystats": {
   "home": {
    "team": "Montpellier HSC",
@@ -368,8 +269,7 @@
    "reasons": [
     "✘ Montpellier seulement 3/5 victoires à domicile (DVVVN)",
     "✘ Nantes a gagné 2/5 à l'extérieur",
-    "✘ H2H négatif pour Montpellier (1V-1N-3D)",
-    "✔ saison à domicile (football-stats) 3V-2N-1D",
+    "✘ H2H négatif pour Montpellier (0V-0N-2D)",
     "✔ Montpellier 3e contre 12e",
     "✔ aucun absent clé chez Montpellier"
    ]
@@ -379,8 +279,7 @@
    "reasons": [
     "✘ Nantes seulement 2/5 victoires à l'extérieur (VDVDN)",
     "✘ Montpellier a gagné 3/5 à domicile",
-    "✔ H2H 3V-1N-1D pour Nantes",
-    "✘ saison à l'extérieur (football-stats) seulement 2V-1N-3D",
+    "✔ H2H 2V-0N-0D pour Nantes",
     "✘ Nantes 12e, moins bien classé que Montpellier (3e)",
     "✘ absent(s) clé(s) chez Nantes : Saïdou Sow (titulaire régulier (9 titularisations / 13 matchs))"
    ]
@@ -390,8 +289,7 @@
    "reasons": [
     "✔ Montpellier 1 défaite(s) sur 5 à domicile (DVVVN)",
     "✔ Nantes 2/5 victoires à l'extérieur",
-    "✘ H2H Nantes 3 victoires sur 5",
-    "✔ saison à domicile (football-stats) 1 défaite(s)/6"
+    "✘ H2H Nantes 2 victoires sur 2"
    ]
   },
   "X2": {
@@ -399,15 +297,14 @@
    "reasons": [
     "✘ Nantes 2 défaites sur 5 à l'extérieur (VDVDN)",
     "✘ Montpellier 3/5 victoires à domicile",
-    "✔ H2H Montpellier 1 victoire(s) sur 5",
-    "✘ saison à l'extérieur (football-stats) 3 défaites/6"
+    "✔ H2H Montpellier 0 victoire(s) sur 2"
    ]
   },
   "12": {
    "ok": true,
    "reasons": [
     "✔ peu de nuls (Montpellier 1/5 dom, Nantes 1/5 ext)",
-    "✔ H2H 1 nul(s)"
+    "✔ H2H 0 nul(s)"
    ]
   },
   "O1.5": {
@@ -415,8 +312,7 @@
    "reasons": [
     "✘ +1,5 buts : seulement 3/5 matchs de Montpellier à domicile",
     "✘ +1,5 buts : seulement 3/5 matchs de Nantes à l'extérieur",
-    "✔ H2H 5/5",
-    "✔ moyenne saison dom/ext (football-stats) 2.42 buts"
+    "· H2H : 2 match(s) seulement, non décisif"
    ]
   },
   "O2.5": {
@@ -424,8 +320,7 @@
    "reasons": [
     "✘ +2,5 buts : seulement 2/5 matchs de Montpellier à domicile",
     "✘ +2,5 buts : seulement 2/5 matchs de Nantes à l'extérieur",
-    "✔ H2H 3/5",
-    "✘ moyenne saison dom/ext (football-stats) 2.42 buts"
+    "· H2H : 2 match(s) seulement, non décisif"
    ]
   },
   "O3.5": {
@@ -433,8 +328,7 @@
    "reasons": [
     "✘ +3,5 buts : seulement 1/5 matchs de Montpellier à domicile",
     "✘ +3,5 buts : seulement 1/5 matchs de Nantes à l'extérieur",
-    "✘ H2H seulement 1/5",
-    "✘ moyenne saison dom/ext (football-stats) 2.42 buts"
+    "· H2H : 2 match(s) seulement, non décisif"
    ]
   },
   "U2.5": {
@@ -442,8 +336,7 @@
    "reasons": [
     "✘ -2,5 buts : seulement 3/5 matchs de Montpellier à domicile",
     "✘ -2,5 buts : seulement 3/5 matchs de Nantes à l'extérieur",
-    "✘ H2H seulement 2/5",
-    "✘ moyenne saison dom/ext (football-stats) 2.42 buts"
+    "· H2H : 2 match(s) seulement, non décisif"
    ]
   },
   "U3.5": {
@@ -451,8 +344,7 @@
    "reasons": [
     "✔ -3,5 buts : 4/5 matchs de Montpellier à domicile",
     "✔ -3,5 buts : 4/5 matchs de Nantes à l'extérieur",
-    "✔ H2H 4/5",
-    "✔ moyenne saison dom/ext (football-stats) 2.42 buts"
+    "· H2H : 2 match(s) seulement, non décisif"
    ]
   },
   "BTTS": {
@@ -460,7 +352,7 @@
    "reasons": [
     "✘ les 2 marquent : seulement 2/5 matchs de Montpellier à domicile",
     "✘ les 2 marquent : seulement 2/5 matchs de Nantes à l'extérieur",
-    "✘ H2H seulement 2/5"
+    "· H2H : 2 match(s) seulement, non décisif"
    ]
   },
   "BTTSN": {
@@ -468,7 +360,7 @@
    "reasons": [
     "✘ les 2 ne marquent pas : seulement 3/5 matchs de Montpellier à domicile",
     "✘ les 2 ne marquent pas : seulement 3/5 matchs de Nantes à l'extérieur",
-    "✔ H2H 3/5"
+    "· H2H : 2 match(s) seulement, non décisif"
    ]
   },
   "X": {
@@ -478,6 +370,5 @@
    ]
   }
  },
- "fsSlug": "montpellier-nantes-2026-12-05",
- "summary": "2026-12-04 20:00 · Ligue 2 · Montpellier – Nantes (fixture SportMonks 19717533)\n  Montpellier à domicile (5 derniers) : 3V-1N-1D, buts 7-4 (DVVVN)\n  Nantes à l'extérieur (5 derniers) : 2V-1N-2D, buts 7-6 (VDVDN)\n  10 derniers toutes venues : Montpellier 5V-2N-3D, buts 15-9 (DDVVVVNVDN) | Nantes 4V-3N-3D, buts 12-10 (VVNDDNVDVN)\n  H2H 5 derniers (football-stats.co.uk (SportMonks < 3 H2H)) : 1V Montpellier / 1N / 3V Nantes — 2025-05-17 Nantes 3–0 Montpellier | 2024-08-31 Montpellier 1–3 Nantes | 2024-04-26 Montpellier 1–1 Nantes | 2023-10-22 Nantes 2–0 Montpellier | 2023-05-20 Nantes 0–3 Montpellier\n  Saison (football-stats) : Montpellier dom 3V-2N-1D 8-5 | Nantes ext 2V-1N-3D 8-8\n  Classement SportMonks : Montpellier 3e (24 pts) | Nantes 12e (15 pts)\n  Absents clés (SportMonks) : Saïdou Sow (ext)\n  Repos (jours depuis le dernier match, football-stats) : Montpellier 13\n  footystats : Montpellier HSC dom DWWWL (PPG 1.83) | FC Nantes ext DLWLW (PPG 1.17)"
+ "summary": "2026-12-04 20:00 · Ligue 2 · Montpellier – Nantes (fixture SportMonks 19717533)\n  Montpellier à domicile (5 derniers) : 3V-1N-1D, buts 7-4 (DVVVN)\n  Nantes à l'extérieur (5 derniers) : 2V-1N-2D, buts 7-6 (VDVDN)\n  10 derniers toutes venues : Montpellier 5V-2N-3D, buts 15-9 (DDVVVVNVDN) | Nantes 4V-3N-3D, buts 12-10 (VVNDDNVDVN)\n  H2H 2 derniers (SportMonks head-to-head) : 0V Montpellier / 0N / 2V Nantes — 2025-05-17 Nantes vs Montpellier 0-3 (score ext de l'équipe qui reçoit) | 2024-08-31 Montpellier vs Nantes 1-3 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Montpellier 3e (24 pts) | Nantes 12e (15 pts)\n  Absents clés (SportMonks) : Saïdou Sow (ext)\n  footystats : Montpellier HSC dom DWWWL (PPG 1.83) | FC Nantes ext DLWLW (PPG 1.17)"
 }
