@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T03:52:59+01:00",
+  "generatedAt": "2026-12-04T04:10:16+01:00",
   "timezone": "Europe/Paris",
   "date": "2026-12-04",
   "source": "SportMonks",
@@ -40,8 +40,7 @@
     ],
     "addOns": []
   },
-  "matches": [],
-  "upcoming": [
+  "matches": [
     {
       "id": "19902654",
       "sportmonksId": 19902654,
@@ -53,8 +52,9 @@
       "countryCode": "",
       "league": "Liga MX",
       "venue": "Monterrey Stadium",
-      "status": "NS",
-      "stateLabel": "À venir",
+      "status": "LIVE",
+      "stateLabel": "5ʹ",
+      "minute": 5,
       "score": {
         "home": 0,
         "away": 0
@@ -63,23 +63,50 @@
         "home": 0,
         "away": 0
       },
+      "stats": {
+        "attacks": {
+          "away": 3,
+          "home": 7
+        },
+        "dangerousAttacks": {
+          "away": 1,
+          "home": 3
+        },
+        "possession": {
+          "away": 53,
+          "home": 47
+        },
+        "fouls": {
+          "away": 2,
+          "home": 0
+        }
+      },
       "suggestions": [
+        {
+          "market": "NEXT_GOAL",
+          "label": "Prochain but le plus probable : Guadalajara",
+          "pick": "away",
+          "confidence": "Faible",
+          "reason": "D'après les statistiques disponibles (possession 47–53, attaques dangereuses 3–1). Aucun chiffre n'a été inventé."
+        },
+        {
+          "market": "BTTS",
+          "label": "Les deux équipes marquent encore possible",
+          "pick": "yes",
+          "confidence": "Moyenne",
+          "reason": "Monterrey et Guadalajara n'a pas encore marqué à la 5e minute. Jugement fondé uniquement sur le score et le temps écoulé."
+        },
         {
           "market": "HT_RESULT",
           "label": "Résultat MT : nul",
           "pick": "X",
-          "confidence": "Élevée",
-          "reason": "Score à la mi-temps : 0–0."
-        },
-        {
-          "market": "MORE_GOALS_HALF_SO_FAR",
-          "label": "Buts à la MT : 0 · buts en 2e mi-temps pour l'instant : 0",
-          "pick": null,
-          "confidence": "Élevée",
-          "reason": "Comparaison des buts déjà enregistrés dans chaque période. Projection ci-dessous si le match n'est pas terminé."
+          "confidence": "Faible",
+          "reason": "Score actuel 0–0 à la 5e minute (40 min. réglementaires avant la pause)."
         }
       ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "id": "19719181",
       "sportmonksId": 19719181,
