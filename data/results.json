@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:00:10+01:00",
+  "updatedAt": "2026-12-05T01:03:41+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -19382,15 +19382,246 @@
         }
       ],
       "combos": []
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "dateLabel": "Samedi 5 décembre 2026",
+      "matches": {
+        "bayer-leverkusen-borussia-monchengladbach": {
+          "home": "Bayer Leverkusen",
+          "away": "Borussia Mönchengladbach",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-05",
+          "note": null
+        },
+        "paris-fc-le-mans-fc": {
+          "home": "Paris FC",
+          "away": "Le Mans FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-05",
+          "note": null
+        },
+        "fc-augsburg-1-fc-cologne": {
+          "home": "FC Augsburg",
+          "away": "1. FC Cologne",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205",
+          "note": null
+        },
+        "rc-lens-le-havre-ac": {
+          "home": "RC Lens",
+          "away": "Le Havre AC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-05",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 2.49,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Bayer Leverkusen",
+              "away": "Borussia Mönchengladbach",
+              "league": "Bundesliga",
+              "country": "Allemagne",
+              "date": "2026-12-05",
+              "time": "15:30",
+              "pick": "1 & +2,5",
+              "market": "1&O2.5",
+              "odds": 1.53,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O2.5": "pending"
+              },
+              "note": "1 : pending ; O2.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": null,
+              "home": "Paris FC",
+              "away": "Le Mans FC",
+              "league": "Ligue 1",
+              "country": "France",
+              "date": "2026-12-05",
+              "time": "20:45",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.63,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        },
+        {
+          "id": "grosse",
+          "kind": "grosse",
+          "title": "Grosse cote combo — RISQUÉ",
+          "risky": true,
+          "totalOdds": 10.32,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 4,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "FC Augsburg",
+              "away": "1. FC Cologne",
+              "league": "Bundesliga",
+              "country": "Allemagne",
+              "date": "2026-12-05",
+              "time": "15:30",
+              "pick": "1X & BTTS",
+              "market": "1X&BTTS",
+              "odds": 1.89,
+              "status": "pending",
+              "parts": {
+                "1X": "pending",
+                "BTTS": "pending"
+              },
+              "note": "1X : pending ; BTTS : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": null,
+              "home": "Bayer Leverkusen",
+              "away": "Borussia Mönchengladbach",
+              "league": "Bundesliga",
+              "country": "Allemagne",
+              "date": "2026-12-05",
+              "time": "15:30",
+              "pick": "1 & +2,5",
+              "market": "1&O2.5",
+              "odds": 1.53,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O2.5": "pending"
+              },
+              "note": "1 : pending ; O2.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": null,
+              "home": "RC Lens",
+              "away": "Le Havre AC",
+              "league": "Ligue 1",
+              "country": "France",
+              "date": "2026-12-05",
+              "time": "20:45",
+              "pick": "12 & BTTS",
+              "market": "12&BTTS",
+              "odds": 2.19,
+              "status": "pending",
+              "parts": {
+                "12": "pending",
+                "BTTS": "pending"
+              },
+              "note": "12 : pending ; BTTS : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": null,
+              "home": "Paris FC",
+              "away": "Le Mans FC",
+              "league": "Ligue 1",
+              "country": "France",
+              "date": "2026-12-05",
+              "time": "20:45",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.63,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-04",
+    "to": "2026-12-05",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 0,
+      "pending": 1,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -19845,13 +20076,24 @@
             "totalOdds": 1.54
           }
         ]
+      },
+      {
+        "date": "2026-12-05",
+        "dateLabel": "Samedi 5 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 0,
         "lost": 0,
-        "pending": 0,
+        "pending": 2,
         "unverified": 0,
         "settled": 0,
         "winRate": null
@@ -19859,7 +20101,7 @@
       "toptip": {
         "won": 0,
         "lost": 0,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 0,
         "winRate": null
@@ -19875,7 +20117,7 @@
       "grosse": {
         "won": 0,
         "lost": 0,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 0,
         "winRate": null
@@ -19883,12 +20125,33 @@
       "legs": {
         "won": 0,
         "lost": 0,
-        "pending": 0,
+        "pending": 6,
         "unverified": 0,
         "settled": 0,
         "winRate": null
       },
-      "byDay": []
+      "byDay": [
+        {
+          "date": "2026-12-05",
+          "dateLabel": "Samedi 5 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 2.49
+            },
+            {
+              "id": "grosse",
+              "title": "Grosse cote combo — RISQUÉ",
+              "kind": "grosse",
+              "status": "pending",
+              "totalOdds": 10.32
+            }
+          ]
+        }
+      ]
     }
   }
 }
