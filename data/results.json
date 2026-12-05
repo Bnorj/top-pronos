@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:44:20+01:00",
+  "updatedAt": "2026-12-05T01:00:10+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -2264,7 +2264,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-11-24": {
       "date": "2026-11-24",
@@ -4510,7 +4511,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-11-25": {
       "date": "2026-11-25",
@@ -6047,7 +6049,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-11-26": {
       "date": "2026-11-26",
@@ -8878,7 +8881,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-11-27": {
       "date": "2026-11-27",
@@ -10127,7 +10131,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-11-28": {
       "date": "2026-11-28",
@@ -12241,7 +12246,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-11-29": {
       "date": "2026-11-29",
@@ -14699,7 +14705,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-11-30": {
       "date": "2026-11-30",
@@ -15767,7 +15774,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-12-01": {
       "date": "2026-12-01",
@@ -16749,7 +16757,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-12-02": {
       "date": "2026-12-02",
@@ -18628,7 +18637,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-12-03": {
       "date": "2026-12-03",
@@ -18884,7 +18894,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     },
     "2026-12-04": {
       "date": "2026-12-04",
@@ -19078,26 +19089,26 @@
         "union-saint-gilloise-kvc-westerlo-2026-12-04": {
           "home": "Union Saint-Gilloise",
           "away": "KVC Westerlo",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         },
         "sporting-cp-maritimo-madeira-2026-12-04": {
           "home": "Sporting CP",
           "away": "Maritimo Madeira",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         }
       },
       "topTip": {
@@ -19107,8 +19118,8 @@
         "status": "lost",
         "won": 3,
         "lost": 1,
-        "pending": 2,
-        "unverified": 0,
+        "pending": 0,
+        "unverified": 2,
         "legs": [
           {
             "matchId": "sporting-cp-maritimo-madeira-2026-12-04",
@@ -19117,8 +19128,8 @@
             "pick": "Double chance 1X",
             "market": "1X",
             "odds": 1.03,
-            "status": "pending",
-            "note": "Match pas encore terminé.",
+            "status": "unverified",
+            "note": "Score introuvable sur les sources publiques ; non vérifié.",
             "score": null,
             "scoreText": null,
             "matchStatus": "NS",
@@ -19131,8 +19142,8 @@
             "pick": "Double chance 1X",
             "market": "1X",
             "odds": 1.04,
-            "status": "pending",
-            "note": "Match pas encore terminé.",
+            "status": "unverified",
+            "note": "Score introuvable sur les sources publiques ; non vérifié.",
             "score": null,
             "scoreText": null,
             "matchStatus": "NS",
@@ -19302,8 +19313,8 @@
           "status": "lost",
           "won": 1,
           "lost": 1,
-          "pending": 2,
-          "unverified": 0,
+          "pending": 0,
+          "unverified": 2,
           "legs": [
             {
               "matchId": "galatasaray-istanbul-caykur-rizespor-2026-12-04",
@@ -19346,8 +19357,8 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.04,
-              "status": "pending",
-              "note": "Match pas encore terminé.",
+              "status": "unverified",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -19360,8 +19371,8 @@
               "pick": "Double chance 1X",
               "market": "1X",
               "odds": 1.03,
-              "status": "pending",
-              "note": "Match pas encore terminé.",
+              "status": "unverified",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -19369,7 +19380,8 @@
             }
           ]
         }
-      ]
+      ],
+      "combos": []
     }
   },
   "summary": {
@@ -19386,8 +19398,8 @@
     "topTipLegs": {
       "won": 69,
       "lost": 7,
-      "pending": 2,
-      "unverified": 0,
+      "pending": 0,
+      "unverified": 2,
       "settled": 76,
       "winRate": 90.8
     },
@@ -19418,8 +19430,8 @@
     "ticketLegs": {
       "won": 205,
       "lost": 50,
-      "pending": 2,
-      "unverified": 1,
+      "pending": 0,
+      "unverified": 3,
       "settled": 255,
       "winRate": 80.4
     },
@@ -19815,8 +19827,8 @@
         "topTipOdds": 2.15,
         "topTipWonLegs": 3,
         "topTipLostLegs": 1,
-        "topTipPendingLegs": 2,
-        "topTipUnverifiedLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 2,
         "tickets": [
           {
             "id": "us-a",
@@ -19834,6 +19846,49 @@
           }
         ]
       }
-    ]
+    ],
+    "combos": {
+      "all": {
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "settled": 0,
+        "winRate": null
+      },
+      "toptip": {
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "settled": 0,
+        "winRate": null
+      },
+      "combo": {
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "settled": 0,
+        "winRate": null
+      },
+      "grosse": {
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "settled": 0,
+        "winRate": null
+      },
+      "legs": {
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "settled": 0,
+        "winRate": null
+      },
+      "byDay": []
+    }
   }
 }

@@ -1,6 +1,7 @@
 # Top Pronos
 
-Application web installable (PWA) de pronostics football, en français.
+Application web installable (PWA) en français : uniquement les **combos du jour** (Top Tip combo, combos de 2 matchs, grosse cote combo) et leurs résultats.
+Les commandes quotidiennes des routines sont décrites dans `/workspace/predictions-build/README.md`.
 
 Site public : https://bnorj.github.io/top-pronos/
 
