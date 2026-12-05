@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:03:41+01:00",
+  "updatedAt": "2026-12-05T23:44:06+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -19390,35 +19390,108 @@
         "bayer-leverkusen-borussia-monchengladbach": {
           "home": "Bayer Leverkusen",
           "away": "Borussia Mönchengladbach",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "P. Schick",
+              "team": "home",
+              "minute": 80,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "W. Mohya",
+              "team": "away",
+              "minute": 4,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Wael Mohya",
+              "team": "away",
+              "minute": 4,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Patrik Schick",
+              "team": "home",
+              "minute": 80,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Patrik Schick",
+              "team": "home",
+              "minute": 89,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Patrik Schick",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": true
+            }
+          ],
+          "scorerNote": "P. Schick 80' (sp), W. Mohya 4', Wael Mohya 4', Patrik Schick 80' (sp), Patrik Schick 89', Patrik Schick 90' (sp)",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-05",
           "note": null
         },
         "paris-fc-le-mans-fc": {
           "home": "Paris FC",
           "away": "Le Mans FC",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
           "scorers": [],
           "scorerNote": null,
-          "source": "BBC Sport",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-05",
           "note": null
         },
         "fc-augsburg-1-fc-cologne": {
           "home": "FC Augsburg",
           "away": "1. FC Cologne",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Borna Sosa",
+              "team": "home",
+              "minute": 75,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "Jahmai Simpson-Pusey",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": true,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Borna Sosa 75' (CSC), Jahmai Simpson-Pusey 90' (CSC)",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261205",
           "note": null
@@ -19426,12 +19499,33 @@
         "rc-lens-le-havre-ac": {
           "home": "RC Lens",
           "away": "Le Havre AC",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "V. Sasso",
+              "team": "away",
+              "minute": 10,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Vincent Sasso",
+              "team": "away",
+              "minute": 10,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "V. Sasso 10', Vincent Sasso 10'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-05",
           "note": null
         }
@@ -19455,10 +19549,10 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 2.49,
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 2,
+          "status": "lost",
+          "won": 1,
+          "lost": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -19472,16 +19566,19 @@
               "pick": "1 & +2,5",
               "market": "1&O2.5",
               "odds": 1.53,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O2.5": "pending"
+                "1": "won",
+                "O2.5": "won"
               },
-              "note": "1 : pending ; O2.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1 : won ; O2.5 : won",
+              "score": {
+                "home": 3,
+                "away": 1
+              },
+              "scoreText": "3–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": null,
@@ -19494,16 +19591,19 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.63,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "1": "pending",
-                "O1.5": "pending"
+                "1": "lost",
+                "O1.5": "lost"
               },
-              "note": "1 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1 : lost ; O1.5 : lost",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         },
@@ -19513,10 +19613,10 @@
           "title": "Grosse cote combo — RISQUÉ",
           "risky": true,
           "totalOdds": 10.32,
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 4,
+          "status": "lost",
+          "won": 1,
+          "lost": 3,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -19530,18 +19630,18 @@
               "pick": "1X & BTTS",
               "market": "1X&BTTS",
               "odds": 1.89,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "1X": "pending",
-                "BTTS": "pending"
+                "1X": "won",
+                "BTTS": "lost"
               },
-              "note": "1X : pending ; BTTS : pending",
+              "note": "1X : won ; BTTS : lost",
               "score": {
-                "home": 0,
+                "home": 2,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "2–0",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -19555,16 +19655,19 @@
               "pick": "1 & +2,5",
               "market": "1&O2.5",
               "odds": 1.53,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O2.5": "pending"
+                "1": "won",
+                "O2.5": "won"
               },
-              "note": "1 : pending ; O2.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1 : won ; O2.5 : won",
+              "score": {
+                "home": 3,
+                "away": 1
+              },
+              "scoreText": "3–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": null,
@@ -19577,16 +19680,19 @@
               "pick": "12 & BTTS",
               "market": "12&BTTS",
               "odds": 2.19,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "12": "pending",
-                "BTTS": "pending"
+                "12": "won",
+                "BTTS": "lost"
               },
-              "note": "12 : pending ; BTTS : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "12 : won ; BTTS : lost",
+              "score": {
+                "home": 0,
+                "away": 1
+              },
+              "scoreText": "0–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": null,
@@ -19599,16 +19705,19 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.63,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "1": "pending",
-                "O1.5": "pending"
+                "1": "lost",
+                "O1.5": "lost"
               },
-              "note": "1 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1 : lost ; O1.5 : lost",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         }
@@ -20092,19 +20201,19 @@
     "combos": {
       "all": {
         "won": 0,
-        "lost": 0,
-        "pending": 2,
+        "lost": 2,
+        "pending": 0,
         "unverified": 0,
-        "settled": 0,
-        "winRate": null
+        "settled": 2,
+        "winRate": 0.0
       },
       "toptip": {
         "won": 0,
-        "lost": 0,
-        "pending": 1,
+        "lost": 1,
+        "pending": 0,
         "unverified": 0,
-        "settled": 0,
-        "winRate": null
+        "settled": 1,
+        "winRate": 0.0
       },
       "combo": {
         "won": 0,
@@ -20116,19 +20225,19 @@
       },
       "grosse": {
         "won": 0,
-        "lost": 0,
-        "pending": 1,
+        "lost": 1,
+        "pending": 0,
         "unverified": 0,
-        "settled": 0,
-        "winRate": null
+        "settled": 1,
+        "winRate": 0.0
       },
       "legs": {
-        "won": 0,
-        "lost": 0,
-        "pending": 6,
+        "won": 2,
+        "lost": 4,
+        "pending": 0,
         "unverified": 0,
-        "settled": 0,
-        "winRate": null
+        "settled": 6,
+        "winRate": 33.3
       },
       "byDay": [
         {
@@ -20139,14 +20248,14 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "lost",
               "totalOdds": 2.49
             },
             {
               "id": "grosse",
               "title": "Grosse cote combo — RISQUÉ",
               "kind": "grosse",
-              "status": "pending",
+              "status": "lost",
               "totalOdds": 10.32
             }
           ]
