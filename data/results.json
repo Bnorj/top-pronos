@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T10:19:55+01:00",
+  "updatedAt": "2026-12-13T23:43:03+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -19730,11 +19730,39 @@
         "19629500": {
           "home": "Viking",
           "away": "HamKam",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 0
+          },
+          "htScore": {
+            "home": 0,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "K. Askildsen",
+              "team": "home",
+              "minute": 61,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "P. Christiansen",
+              "team": "home",
+              "minute": 68,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "T. Moi",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "K. Askildsen 61', P. Christiansen 68', T. Moi 90'",
           "source": "BBC Sport",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-13",
           "note": null
@@ -19742,12 +19770,75 @@
         "19736734": {
           "home": "Porto",
           "away": "Estrela Amadora",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
+          "htScore": {
+            "home": 1,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "V. Froholdt",
+              "team": "home",
+              "minute": 39,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Samu Aghehowa",
+              "team": "home",
+              "minute": 85,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "K. Höög Jansson",
+              "team": "away",
+              "minute": 30,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "I. Stoica",
+              "team": "away",
+              "minute": 67,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kevin Höög Jansson",
+              "team": "away",
+              "minute": 30,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Victor Froholdt",
+              "team": "home",
+              "minute": 39,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Victor Froholdt",
+              "team": "home",
+              "minute": 48,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ianis Stoica",
+              "team": "away",
+              "minute": 67,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "V. Froholdt 39', Samu Aghehowa 85', K. Höög Jansson 30', I. Stoica 67', Kevin Höög Jansson 30', Victor Froholdt 39', Victor Froholdt 48', Ianis Stoica 67'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-13",
           "note": null
         }
@@ -19771,10 +19862,10 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 1.65,
-          "status": "pending",
-          "won": 0,
+          "status": "won",
+          "won": 2,
           "lost": 0,
-          "pending": 2,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -19788,15 +19879,18 @@
               "pick": "1 & +2,5",
               "market": "1&O2.5",
               "odds": 1.32,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O2.5": "pending"
+                "1": "won",
+                "O2.5": "won"
               },
-              "note": "1 : pending ; O2.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
+              "note": "1 : won ; O2.5 : won",
+              "score": {
+                "home": 3,
+                "away": 0
+              },
+              "scoreText": "3–0",
+              "matchStatus": "FT",
               "source": "BBC Sport"
             },
             {
@@ -19810,16 +19904,19 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.25,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O1.5": "pending"
+                "1": "won",
+                "O1.5": "won"
               },
-              "note": "1 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1 : won ; O1.5 : won",
+              "score": {
+                "home": 3,
+                "away": 2
+              },
+              "scoreText": "3–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         }
@@ -20313,20 +20410,20 @@
     ],
     "combos": {
       "all": {
-        "won": 0,
+        "won": 1,
         "lost": 2,
-        "pending": 1,
+        "pending": 0,
         "unverified": 0,
-        "settled": 2,
-        "winRate": 0.0
+        "settled": 3,
+        "winRate": 33.3
       },
       "toptip": {
-        "won": 0,
+        "won": 1,
         "lost": 1,
-        "pending": 1,
+        "pending": 0,
         "unverified": 0,
-        "settled": 1,
-        "winRate": 0.0
+        "settled": 2,
+        "winRate": 50.0
       },
       "combo": {
         "won": 0,
@@ -20345,12 +20442,12 @@
         "winRate": 0.0
       },
       "legs": {
-        "won": 2,
+        "won": 4,
         "lost": 4,
-        "pending": 2,
+        "pending": 0,
         "unverified": 0,
-        "settled": 6,
-        "winRate": 33.3
+        "settled": 8,
+        "winRate": 50.0
       },
       "byDay": [
         {
@@ -20381,7 +20478,7 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "won",
               "totalOdds": 1.65
             }
           ]
