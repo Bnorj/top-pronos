@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:46:26+01:00",
+  "updatedAt": "2026-12-13T10:19:55+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -19722,15 +19722,117 @@
           ]
         }
       ]
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "dateLabel": "Dimanche 13 décembre 2026",
+      "matches": {
+        "19629500": {
+          "home": "Viking",
+          "away": "HamKam",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-13",
+          "note": null
+        },
+        "19736734": {
+          "home": "Porto",
+          "away": "Estrela Amadora",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-13",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 1.65,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": 19629500,
+              "home": "Viking",
+              "away": "HamKam",
+              "league": "Eliteserien",
+              "country": "Norvège",
+              "date": "2026-12-13",
+              "time": "17:00",
+              "pick": "1 & +2,5",
+              "market": "1&O2.5",
+              "odds": 1.32,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O2.5": "pending"
+              },
+              "note": "1 : pending ; O2.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": 19736734,
+              "home": "Porto",
+              "away": "Estrela Amadora",
+              "league": "Liga Portugal",
+              "country": "Portugal",
+              "date": "2026-12-13",
+              "time": "21:30",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.25,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-05",
+    "to": "2026-12-13",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 1,
+      "pending": 2,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -20196,13 +20298,24 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-13",
+        "dateLabel": "Dimanche 13 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 0,
         "lost": 2,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 2,
         "winRate": 0.0
@@ -20210,7 +20323,7 @@
       "toptip": {
         "won": 0,
         "lost": 1,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 1,
         "winRate": 0.0
@@ -20234,7 +20347,7 @@
       "legs": {
         "won": 2,
         "lost": 4,
-        "pending": 0,
+        "pending": 2,
         "unverified": 0,
         "settled": 6,
         "winRate": 33.3
@@ -20257,6 +20370,19 @@
               "kind": "grosse",
               "status": "lost",
               "totalOdds": 10.32
+            }
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "dateLabel": "Dimanche 13 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 1.65
             }
           ]
         }

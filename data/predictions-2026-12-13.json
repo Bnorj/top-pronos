@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-13",
+  "dateLabel": "Dimanche 13 décembre 2026",
+  "generatedAt": "2026-12-13T10:20+01:00",
+  "timezone": "Europe/Paris",
+  "oddsSource": "betPawa Cameroun",
+  "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "mode": "combos",
+  "responsibleGambling": {
+    "title": "Jeu responsable — 18 ans et plus",
+    "text": "Les paris sportifs comportent des risques. Ne misez que ce que vous pouvez vous permettre de perdre. Aucun gain n'est garanti.",
+    "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
+  },
+  "combo_toptip": {
+    "id": "toptip",
+    "legs": [
+      {
+        "league": "Eliteserien",
+        "country": "Norvège",
+        "countryCode": "NO",
+        "date": "2026-12-13",
+        "time": "17:00",
+        "home": "Viking",
+        "away": "HamKam",
+        "match": "Viking – HamKam",
+        "pick": "1 & +2,5",
+        "odds": 1.32,
+        "matchId": 19629500,
+        "kickoffIso": "2026-12-13T17:00:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O2.5": true
+          }
+        },
+        "market": "1&O2.5"
+      },
+      {
+        "league": "Liga Portugal",
+        "country": "Portugal",
+        "countryCode": "PT",
+        "date": "2026-12-13",
+        "time": "21:30",
+        "home": "Porto",
+        "away": "Estrela Amadora",
+        "match": "Porto – Estrela Amadora",
+        "pick": "1 & +1,5",
+        "odds": 1.25,
+        "matchId": 19736734,
+        "kickoffIso": "2026-12-13T21:30:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O1.5": true
+          }
+        },
+        "market": "1&O1.5"
+      }
+    ],
+    "total": 1.65,
+    "kind": "toptip",
+    "title": "Top Tip combo du jour"
+  },
+  "combos": []
+}
