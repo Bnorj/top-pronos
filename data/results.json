@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:49:01+01:00",
+  "updatedAt": "2026-12-19T10:14:03+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -19921,15 +19921,117 @@
           ]
         }
       ]
+    },
+    "2026-12-19": {
+      "date": "2026-12-19",
+      "dateLabel": "Samedi 19 décembre 2026",
+      "matches": {
+        "19735078": {
+          "home": "Bayer 04 Leverkusen",
+          "away": "Eintracht Frankfurt",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-19",
+          "note": null
+        },
+        "19722713": {
+          "home": "Hibernian",
+          "away": "St. Johnstone",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-19",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 3.45,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": 19735078,
+              "home": "Bayer 04 Leverkusen",
+              "away": "Eintracht Frankfurt",
+              "league": "Bundesliga",
+              "country": "Allemagne",
+              "date": "2026-12-19",
+              "time": "15:30",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.47,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": 19722713,
+              "home": "Hibernian",
+              "away": "St. Johnstone",
+              "league": "Premiership",
+              "country": "Écosse",
+              "date": "2026-12-19",
+              "time": "16:00",
+              "pick": "12 & BTTS",
+              "market": "12&BTTS",
+              "odds": 2.35,
+              "status": "pending",
+              "parts": {
+                "12": "pending",
+                "BTTS": "pending"
+              },
+              "note": "12 : pending ; BTTS : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-13",
+    "to": "2026-12-19",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 2,
+      "pending": 3,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -20406,13 +20508,24 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-19",
+        "dateLabel": "Samedi 19 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 1,
         "lost": 2,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 3,
         "winRate": 33.3
@@ -20420,7 +20533,7 @@
       "toptip": {
         "won": 1,
         "lost": 1,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 2,
         "winRate": 50.0
@@ -20444,7 +20557,7 @@
       "legs": {
         "won": 4,
         "lost": 4,
-        "pending": 0,
+        "pending": 2,
         "unverified": 0,
         "settled": 8,
         "winRate": 50.0
@@ -20480,6 +20593,19 @@
               "kind": "toptip",
               "status": "won",
               "totalOdds": 1.65
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "dateLabel": "Samedi 19 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 3.45
             }
           ]
         }

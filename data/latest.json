@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-13",
-  "dateLabel": "Dimanche 13 décembre 2026",
-  "generatedAt": "2026-12-13T10:20+01:00",
+  "date": "2026-12-19",
+  "dateLabel": "Samedi 19 décembre 2026",
+  "generatedAt": "2026-12-19T10:15+01:00",
   "timezone": "Europe/Paris",
   "oddsSource": "betPawa Cameroun",
   "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
@@ -15,40 +15,18 @@
     "id": "toptip",
     "legs": [
       {
-        "league": "Eliteserien",
-        "country": "Norvège",
-        "countryCode": "NO",
-        "date": "2026-12-13",
-        "time": "17:00",
-        "home": "Viking",
-        "away": "HamKam",
-        "match": "Viking – HamKam",
-        "pick": "1 & +2,5",
-        "odds": 1.32,
-        "matchId": 19629500,
-        "kickoffIso": "2026-12-13T17:00:00+01:00",
-        "verification": {
-          "verdict": "KEEP",
-          "parts": {
-            "1": true,
-            "O2.5": true
-          }
-        },
-        "market": "1&O2.5"
-      },
-      {
-        "league": "Liga Portugal",
-        "country": "Portugal",
-        "countryCode": "PT",
-        "date": "2026-12-13",
-        "time": "21:30",
-        "home": "Porto",
-        "away": "Estrela Amadora",
-        "match": "Porto – Estrela Amadora",
+        "league": "Bundesliga",
+        "country": "Allemagne",
+        "countryCode": "DE",
+        "date": "2026-12-19",
+        "time": "15:30",
+        "home": "Bayer 04 Leverkusen",
+        "away": "Eintracht Frankfurt",
+        "match": "Bayer 04 Leverkusen – Eintracht Frankfurt",
         "pick": "1 & +1,5",
-        "odds": 1.25,
-        "matchId": 19736734,
-        "kickoffIso": "2026-12-13T21:30:00+01:00",
+        "odds": 1.47,
+        "matchId": 19735078,
+        "kickoffIso": "2026-12-19T15:30:00+01:00",
         "verification": {
           "verdict": "KEEP",
           "parts": {
@@ -57,9 +35,31 @@
           }
         },
         "market": "1&O1.5"
+      },
+      {
+        "league": "Premiership",
+        "country": "Écosse",
+        "countryCode": "GB-SCT",
+        "date": "2026-12-19",
+        "time": "16:00",
+        "home": "Hibernian",
+        "away": "St. Johnstone",
+        "match": "Hibernian – St. Johnstone",
+        "pick": "12 & BTTS",
+        "odds": 2.35,
+        "matchId": 19722713,
+        "kickoffIso": "2026-12-19T16:00:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "12": true,
+            "BTTS": true
+          }
+        },
+        "market": "12&BTTS"
       }
     ],
-    "total": 1.65,
+    "total": 3.45,
     "kind": "toptip",
     "title": "Top Tip combo du jour"
   },
