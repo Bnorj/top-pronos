@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:14:03+01:00",
+  "updatedAt": "2026-12-19T23:40:26+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -10399,7 +10399,7 @@
               "penalty": false
             },
             {
-              "name": "Jano Horst",
+              "name": "Jano Ter Horst",
               "team": "home",
               "minute": 21,
               "ownGoal": false,
@@ -10462,7 +10462,7 @@
               "penalty": false
             }
           ],
-          "scorerNote": "J. ter Horst 21', S. Marino 39', S. Tigges 55', D. Zeitler 73', G. Vidović 85' (sp), F. Götze 90', A. Aouchiche 59', Jano Horst 21', Stefano Marino 39', Stefano Marino 45', Steffen Tigges 55', Stefano Marino 57', Adil Aouchiche 59', Deniz Zeitler 73', Gabriel Vidovic 85' (sp), Felix Götze 90'",
+          "scorerNote": "J. ter Horst 21', S. Marino 39', S. Tigges 55', D. Zeitler 73', G. Vidović 85' (sp), F. Götze 90', A. Aouchiche 59', Jano Ter Horst 21', Stefano Marino 39', Stefano Marino 45', Steffen Tigges 55', Stefano Marino 57', Adil Aouchiche 59', Deniz Zeitler 73', Gabriel Vidovic 85' (sp), Felix Götze 90'",
           "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-11-28",
           "note": null
@@ -19929,24 +19929,143 @@
         "19735078": {
           "home": "Bayer 04 Leverkusen",
           "away": "Eintracht Frankfurt",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 4,
+            "away": 1
+          },
+          "htScore": {
+            "home": 1,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "Afonso Moreira",
+              "team": "home",
+              "minute": 11,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "P. Schick",
+              "team": "home",
+              "minute": 83,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "N. Tella",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "M. Pimpong",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Patrik Schick",
+              "team": "home",
+              "minute": 83,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Afonso Moreira",
+              "team": "home",
+              "minute": 88,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Malik Pimpong",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Nathan Tella",
+              "team": "home",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Afonso Moreira 11', P. Schick 83' (sp), N. Tella 90', M. Pimpong 90', Patrik Schick 83' (sp), Afonso Moreira 88', Malik Pimpong 90', Nathan Tella 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-19",
           "note": null
         },
         "19722713": {
           "home": "Hibernian",
           "away": "St. Johnstone",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 2
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "O. Elding",
+              "team": "home",
+              "minute": 34,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "G. Hanley",
+              "team": "away",
+              "minute": 80,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "C. Diabate",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Owen Elding",
+              "team": "home",
+              "minute": 34,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Owen Elding",
+              "team": "home",
+              "minute": 37,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Grant Hanley",
+              "team": "away",
+              "minute": 80,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "Cheick Diabaté",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "O. Elding 34', G. Hanley 80' (CSC), C. Diabate 90', Owen Elding 34', Owen Elding 37', Grant Hanley 80' (CSC), Cheick Diabaté 90'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-19",
           "note": null
         }
@@ -19970,10 +20089,10 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 3.45,
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 2,
+          "status": "lost",
+          "won": 1,
+          "lost": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -19987,16 +20106,19 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.47,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O1.5": "pending"
+                "1": "won",
+                "O1.5": "won"
               },
-              "note": "1 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1 : won ; O1.5 : won",
+              "score": {
+                "home": 4,
+                "away": 1
+              },
+              "scoreText": "4–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": 19722713,
@@ -20009,16 +20131,19 @@
               "pick": "12 & BTTS",
               "market": "12&BTTS",
               "odds": 2.35,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "12": "pending",
-                "BTTS": "pending"
+                "12": "lost",
+                "BTTS": "won"
               },
-              "note": "12 : pending ; BTTS : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "12 : lost ; BTTS : won",
+              "score": {
+                "home": 2,
+                "away": 2
+              },
+              "scoreText": "2–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         }
@@ -20524,19 +20649,19 @@
     "combos": {
       "all": {
         "won": 1,
-        "lost": 2,
-        "pending": 1,
+        "lost": 3,
+        "pending": 0,
         "unverified": 0,
-        "settled": 3,
-        "winRate": 33.3
+        "settled": 4,
+        "winRate": 25.0
       },
       "toptip": {
         "won": 1,
-        "lost": 1,
-        "pending": 1,
+        "lost": 2,
+        "pending": 0,
         "unverified": 0,
-        "settled": 2,
-        "winRate": 50.0
+        "settled": 3,
+        "winRate": 33.3
       },
       "combo": {
         "won": 0,
@@ -20555,11 +20680,11 @@
         "winRate": 0.0
       },
       "legs": {
-        "won": 4,
-        "lost": 4,
-        "pending": 2,
+        "won": 5,
+        "lost": 5,
+        "pending": 0,
         "unverified": 0,
-        "settled": 8,
+        "settled": 10,
         "winRate": 50.0
       },
       "byDay": [
@@ -20604,7 +20729,7 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "lost",
               "totalOdds": 3.45
             }
           ]
