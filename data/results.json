@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:23:57+01:00",
+  "updatedAt": "2026-12-20T23:42:12+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -20156,23 +20156,125 @@
         "19722052": {
           "home": "Arsenal",
           "away": "Manchester United",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
+          "htScore": {
+            "home": 2,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "C. Tzolis",
+              "team": "home",
+              "minute": 7,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "P. Hincapié",
+              "team": "home",
+              "minute": 32,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "K. Havertz",
+              "team": "home",
+              "minute": 49,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Bruno Fernandes",
+              "team": "away",
+              "minute": 45,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Christos Tzolis",
+              "team": "home",
+              "minute": 7,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Piero Hincapié",
+              "team": "home",
+              "minute": 32,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kai Havertz",
+              "team": "home",
+              "minute": 49,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Bruno Fernandes",
+              "team": "away",
+              "minute": 52,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "C. Tzolis 7', P. Hincapié 32', K. Havertz 49', Bruno Fernandes 45' (sp), Christos Tzolis 7', Piero Hincapié 32', Kai Havertz 49', Bruno Fernandes 52'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-20",
           "note": null
         },
         "palermo-fc-virtus-entella": {
           "home": "Palermo FC",
           "away": "Virtus Entella",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 5,
+            "away": 0
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Filippo Ranocchia",
+              "team": "home",
+              "minute": 15,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Dennis Johnsen",
+              "team": "home",
+              "minute": 30,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Joel Pohjanpalo",
+              "team": "home",
+              "minute": 39,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Hernani",
+              "team": "home",
+              "minute": 74,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Joel Pohjanpalo",
+              "team": "home",
+              "minute": 76,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Filippo Ranocchia 15', Dennis Johnsen 30', Joel Pohjanpalo 39' (sp), Hernani 74', Joel Pohjanpalo 76'",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261220",
           "note": null
@@ -20180,11 +20282,29 @@
         "sv-darmstadt-98-greuther-furth": {
           "home": "SV Darmstadt 98",
           "away": "Greuther Fürth",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 0
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Marco Richter",
+              "team": "home",
+              "minute": 8,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Milan Smit",
+              "team": "home",
+              "minute": 14,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Marco Richter 8', Milan Smit 14'",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261220",
           "note": null
@@ -20192,11 +20312,29 @@
         "us-catanzaro-ss-arezzo": {
           "home": "US Catanzaro",
           "away": "SS Arezzo",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 1
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Matteo Gilli",
+              "team": "away",
+              "minute": 16,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ruggero Frosinini",
+              "team": "home",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Matteo Gilli 16', Ruggero Frosinini 65'",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261220",
           "note": null
@@ -20204,11 +20342,50 @@
         "1-fc-heidenheim-eintracht-braunschweig": {
           "home": "1. FC Heidenheim",
           "away": "Eintracht Braunschweig",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 3,
+            "away": 2
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Kevin Ehlers",
+              "team": "away",
+              "minute": 21,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Paul Hennrich",
+              "team": "home",
+              "minute": 43,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Jan Schöppner",
+              "team": "home",
+              "minute": 59,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Marcel Costly",
+              "team": "home",
+              "minute": 63,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Mavin Awuah",
+              "team": "away",
+              "minute": 90,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Kevin Ehlers 21', Paul Hennrich 43', Jan Schöppner 59', Marcel Costly 63', Mavin Awuah 90'",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261220",
           "note": null
@@ -20216,24 +20393,143 @@
         "19722711": {
           "home": "Rangers",
           "away": "Hearts",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 4,
+            "away": 1
+          },
+          "htScore": {
+            "home": 2,
+            "away": 0
+          },
+          "scorers": [
+            {
+              "name": "M. Fagan-Walcott",
+              "team": "home",
+              "minute": 14,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "N. Raskin",
+              "team": "home",
+              "minute": 19,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kim Min-Su",
+              "team": "home",
+              "minute": 55,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "R. Naderi",
+              "team": "home",
+              "minute": 56,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "M. Fagan-Walcott",
+              "team": "away",
+              "minute": 77,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Malachi Walcott",
+              "team": "home",
+              "minute": 14,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "Nicolas Raskin",
+              "team": "home",
+              "minute": 19,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ryan Naderi",
+              "team": "home",
+              "minute": 56,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Malachi Walcott",
+              "team": "away",
+              "minute": 77,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "M. Fagan-Walcott 14' (CSC), N. Raskin 19', Kim Min-Su 55', R. Naderi 56', M. Fagan-Walcott 77', Malachi Walcott 14' (CSC), Nicolas Raskin 19', Ryan Naderi 56', Malachi Walcott 77'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-20",
           "note": null
         },
         "19722715": {
           "home": "Aberdeen",
           "away": "Celtic",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 3
+          },
+          "htScore": {
+            "home": 0,
+            "away": 2
+          },
+          "scorers": [
+            {
+              "name": "C. Durán",
+              "team": "away",
+              "minute": 29,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "J. van den Berg",
+              "team": "away",
+              "minute": 35,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "L. McCowan",
+              "team": "away",
+              "minute": 81,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Camilo Durán",
+              "team": "away",
+              "minute": 29,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Joel Van Den Berg",
+              "team": "away",
+              "minute": 35,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Luke McCowan",
+              "team": "away",
+              "minute": 81,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "C. Durán 29', J. van den Berg 35', L. McCowan 81', Camilo Durán 29', Joel Van Den Berg 35', Luke McCowan 81'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-20",
           "note": null
         }
@@ -20257,10 +20553,10 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 2.47,
-          "status": "pending",
-          "won": 0,
+          "status": "won",
+          "won": 2,
           "lost": 0,
-          "pending": 2,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -20274,16 +20570,19 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.5,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O1.5": "pending"
+                "1": "won",
+                "O1.5": "won"
               },
-              "note": "1 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1 : won ; O1.5 : won",
+              "score": {
+                "home": 3,
+                "away": 2
+              },
+              "scoreText": "3–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": null,
@@ -20296,18 +20595,18 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.65,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O1.5": "pending"
+                "1": "won",
+                "O1.5": "won"
               },
-              "note": "1 : pending ; O1.5 : pending",
+              "note": "1 : won ; O1.5 : won",
               "score": {
-                "home": 0,
+                "home": 5,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "5–0",
+              "matchStatus": "FT",
               "source": "ESPN"
             }
           ]
@@ -20318,10 +20617,10 @@
           "title": "Combo 2 matchs #1",
           "risky": false,
           "totalOdds": 3.08,
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 2,
+          "status": "lost",
+          "won": 1,
+          "lost": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -20335,18 +20634,18 @@
               "pick": "1X & +1,5",
               "market": "1X&O1.5",
               "odds": 1.79,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1X": "pending",
-                "O1.5": "pending"
+                "1X": "won",
+                "O1.5": "won"
               },
-              "note": "1X : pending ; O1.5 : pending",
+              "note": "1X : won ; O1.5 : won",
               "score": {
-                "home": 0,
+                "home": 2,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "2–0",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -20360,18 +20659,18 @@
               "pick": "12 & +1,5",
               "market": "12&O1.5",
               "odds": 1.72,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "12": "pending",
-                "O1.5": "pending"
+                "12": "lost",
+                "O1.5": "won"
               },
-              "note": "12 : pending ; O1.5 : pending",
+              "note": "12 : lost ; O1.5 : won",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 1,
+                "away": 1
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "1–1",
+              "matchStatus": "FT",
               "source": "ESPN"
             }
           ]
@@ -20382,10 +20681,10 @@
           "title": "Combo 2 matchs #2",
           "risky": false,
           "totalOdds": 2.13,
-          "status": "pending",
-          "won": 0,
+          "status": "won",
+          "won": 2,
           "lost": 0,
-          "pending": 2,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -20399,18 +20698,18 @@
               "pick": "1X & +1,5",
               "market": "1X&O1.5",
               "odds": 1.49,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1X": "pending",
-                "O1.5": "pending"
+                "1X": "won",
+                "O1.5": "won"
               },
-              "note": "1X : pending ; O1.5 : pending",
+              "note": "1X : won ; O1.5 : won",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 3,
+                "away": 2
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "3–2",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -20424,16 +20723,19 @@
               "pick": "12 & +1,5",
               "market": "12&O1.5",
               "odds": 1.43,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "12": "pending",
-                "O1.5": "pending"
+                "12": "won",
+                "O1.5": "won"
               },
-              "note": "12 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "12 : won ; O1.5 : won",
+              "score": {
+                "home": 4,
+                "away": 1
+              },
+              "scoreText": "4–1",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         },
@@ -20443,10 +20745,10 @@
           "title": "Grosse cote combo — RISQUÉ",
           "risky": true,
           "totalOdds": 8.56,
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 5,
+          "status": "lost",
+          "won": 4,
+          "lost": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -20460,16 +20762,19 @@
               "pick": "12 & +1,5",
               "market": "12&O1.5",
               "odds": 1.35,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "12": "pending",
-                "O1.5": "pending"
+                "12": "won",
+                "O1.5": "won"
               },
-              "note": "12 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "12 : won ; O1.5 : won",
+              "score": {
+                "home": 0,
+                "away": 3
+              },
+              "scoreText": "0–3",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": null,
@@ -20482,18 +20787,18 @@
               "pick": "1X & +1,5",
               "market": "1X&O1.5",
               "odds": 1.49,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1X": "pending",
-                "O1.5": "pending"
+                "1X": "won",
+                "O1.5": "won"
               },
-              "note": "1X : pending ; O1.5 : pending",
+              "note": "1X : won ; O1.5 : won",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 3,
+                "away": 2
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "3–2",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -20507,18 +20812,18 @@
               "pick": "12 & +1,5",
               "market": "12&O1.5",
               "odds": 1.72,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "12": "pending",
-                "O1.5": "pending"
+                "12": "lost",
+                "O1.5": "won"
               },
-              "note": "12 : pending ; O1.5 : pending",
+              "note": "12 : lost ; O1.5 : won",
               "score": {
-                "home": 0,
-                "away": 0
+                "home": 1,
+                "away": 1
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "1–1",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -20532,18 +20837,18 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.65,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O1.5": "pending"
+                "1": "won",
+                "O1.5": "won"
               },
-              "note": "1 : pending ; O1.5 : pending",
+              "note": "1 : won ; O1.5 : won",
               "score": {
-                "home": 0,
+                "home": 5,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "5–0",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -20557,16 +20862,19 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.5,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
-                "O1.5": "pending"
+                "1": "won",
+                "O1.5": "won"
               },
-              "note": "1 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1 : won ; O1.5 : won",
+              "score": {
+                "home": 3,
+                "away": 2
+              },
+              "scoreText": "3–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         }
@@ -21082,44 +21390,44 @@
     ],
     "combos": {
       "all": {
-        "won": 1,
-        "lost": 3,
-        "pending": 4,
+        "won": 3,
+        "lost": 5,
+        "pending": 0,
         "unverified": 0,
-        "settled": 4,
-        "winRate": 25.0
+        "settled": 8,
+        "winRate": 37.5
       },
       "toptip": {
-        "won": 1,
+        "won": 2,
         "lost": 2,
-        "pending": 1,
+        "pending": 0,
         "unverified": 0,
-        "settled": 3,
-        "winRate": 33.3
+        "settled": 4,
+        "winRate": 50.0
       },
       "combo": {
-        "won": 0,
-        "lost": 0,
-        "pending": 2,
+        "won": 1,
+        "lost": 1,
+        "pending": 0,
         "unverified": 0,
-        "settled": 0,
-        "winRate": null
+        "settled": 2,
+        "winRate": 50.0
       },
       "grosse": {
         "won": 0,
-        "lost": 1,
-        "pending": 1,
+        "lost": 2,
+        "pending": 0,
         "unverified": 0,
-        "settled": 1,
+        "settled": 2,
         "winRate": 0.0
       },
       "legs": {
-        "won": 5,
-        "lost": 5,
-        "pending": 11,
+        "won": 14,
+        "lost": 7,
+        "pending": 0,
         "unverified": 0,
-        "settled": 10,
-        "winRate": 50.0
+        "settled": 21,
+        "winRate": 66.7
       },
       "byDay": [
         {
@@ -21176,28 +21484,28 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "won",
               "totalOdds": 2.47
             },
             {
               "id": "c1",
               "title": "Combo 2 matchs #1",
               "kind": "combo",
-              "status": "pending",
+              "status": "lost",
               "totalOdds": 3.08
             },
             {
               "id": "c2",
               "title": "Combo 2 matchs #2",
               "kind": "combo",
-              "status": "pending",
+              "status": "won",
               "totalOdds": 2.13
             },
             {
               "id": "grosse_cote",
               "title": "Grosse cote combo — RISQUÉ",
               "kind": "grosse",
-              "status": "pending",
+              "status": "lost",
               "totalOdds": 8.56
             }
           ]
