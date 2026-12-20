@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-20",
+  "dateLabel": "Dimanche 20 décembre 2026",
+  "timezone": "Europe/Paris",
+  "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "mode": "combos",
+  "responsibleGambling": {
+    "title": "Jeu responsable — 18 ans et plus",
+    "text": "Les paris sportifs comportent des risques. Ne misez que ce que vous pouvez vous permettre de perdre. Aucun gain n'est garanti.",
+    "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
+  },
+  "combo_toptip": {
+    "id": "toptip",
+    "title": "Top Tip combo du jour",
+    "legs": [
+      {
+        "league": "Premier League",
+        "country": "Angleterre",
+        "countryCode": "GB-ENG",
+        "date": "2026-12-20",
+        "time": "17:30",
+        "home": "Arsenal",
+        "away": "Manchester United",
+        "match": "Arsenal – Manchester United",
+        "pick": "1 & +1,5",
+        "odds": 1.5,
+        "matchId": 19722052,
+        "kickoffIso": "2026-12-20T17:30:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O1.5": true
+          }
+        },
+        "market": "1&O1.5"
+      },
+      {
+        "league": "Serie B",
+        "country": "Italie",
+        "countryCode": "IT",
+        "date": "2026-12-20",
+        "time": "17:15",
+        "home": "Palermo FC",
+        "away": "Virtus Entella",
+        "match": "Palermo FC – Virtus Entella",
+        "pick": "1 & +1,5",
+        "odds": 1.65,
+        "kickoffIso": "2026-12-20T17:15:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O1.5": true
+          }
+        },
+        "market": "1&O1.5"
+      }
+    ],
+    "total": 2.47,
+    "kind": "toptip"
+  },
+  "combos": [
+    {
+      "id": "c1",
+      "title": "Combo 2 matchs #1",
+      "legs": [
+        {
+          "league": "2. Bundesliga",
+          "country": "Allemagne",
+          "countryCode": "DE",
+          "date": "2026-12-20",
+          "time": "13:30",
+          "home": "SV Darmstadt 98",
+          "away": "Greuther Fürth",
+          "match": "SV Darmstadt 98 – Greuther Fürth",
+          "pick": "1X & +1,5",
+          "odds": 1.79,
+          "kickoffIso": "2026-12-20T13:30:00+01:00",
+          "verification": {
+            "verdict": "KEEP",
+            "parts": {
+              "1X": true,
+              "O1.5": true
+            }
+          },
+          "market": "1X&O1.5"
+        },
+        {
+          "league": "Serie B",
+          "country": "Italie",
+          "countryCode": "IT",
+          "date": "2026-12-20",
+          "time": "15:00",
+          "home": "US Catanzaro",
+          "away": "SS Arezzo",
+          "match": "US Catanzaro – SS Arezzo",
+          "pick": "12 & +1,5",
+          "odds": 1.72,
+          "kickoffIso": "2026-12-20T15:00:00+01:00",
+          "verification": {
+            "verdict": "KEEP",
+            "parts": {
+              "12": true,
+              "O1.5": true
+            }
+          },
+          "market": "12&O1.5"
+        }
+      ],
+      "total": 3.08,
+      "kind": "combo"
+    },
+    {
+      "id": "c2",
+      "title": "Combo 2 matchs #2",
+      "legs": [
+        {
+          "league": "2. Bundesliga",
+          "country": "Allemagne",
+          "countryCode": "DE",
+          "date": "2026-12-20",
+          "time": "13:30",
+          "home": "1. FC Heidenheim",
+          "away": "Eintracht Braunschweig",
+          "match": "1. FC Heidenheim – Eintracht Braunschweig",
+          "pick": "1X & +1,5",
+          "odds": 1.49,
+          "kickoffIso": "2026-12-20T13:30:00+01:00",
+          "verification": {
+            "verdict": "KEEP",
+            "parts": {
+              "1X": true,
+              "O1.5": true
+            }
+          },
+          "market": "1X&O1.5"
+        },
+        {
+          "league": "Premiership",
+          "country": "Écosse",
+          "countryCode": "GB-SCT",
+          "date": "2026-12-20",
+          "time": "15:30",
+          "home": "Rangers",
+          "away": "Hearts",
+          "match": "Rangers – Hearts",
+          "pick": "12 & +1,5",
+          "odds": 1.43,
+          "matchId": 19722711,
+          "kickoffIso": "2026-12-20T15:30:00+01:00",
+          "verification": {
+            "verdict": "KEEP",
+            "parts": {
+              "12": true,
+              "O1.5": true
+            }
+          },
+          "market": "12&O1.5"
+        }
+      ],
+      "total": 2.13,
+      "kind": "combo"
+    }
+  ],
+  "combo_grosse_cote": {
+    "id": "grosse_cote",
+    "title": "Grosse cote combo — RISQUÉ",
+    "risky": true,
+    "legs": [
+      {
+        "league": "Premiership",
+        "country": "Écosse",
+        "countryCode": "GB-SCT",
+        "date": "2026-12-20",
+        "time": "13:00",
+        "home": "Aberdeen",
+        "away": "Celtic",
+        "match": "Aberdeen – Celtic",
+        "pick": "12 & +1,5",
+        "odds": 1.35,
+        "matchId": 19722715,
+        "kickoffIso": "2026-12-20T13:00:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "12": true,
+            "O1.5": true
+          }
+        },
+        "market": "12&O1.5"
+      },
+      {
+        "league": "2. Bundesliga",
+        "country": "Allemagne",
+        "countryCode": "DE",
+        "date": "2026-12-20",
+        "time": "13:30",
+        "home": "1. FC Heidenheim",
+        "away": "Eintracht Braunschweig",
+        "match": "1. FC Heidenheim – Eintracht Braunschweig",
+        "pick": "1X & +1,5",
+        "odds": 1.49,
+        "kickoffIso": "2026-12-20T13:30:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1X": true,
+            "O1.5": true
+          }
+        },
+        "market": "1X&O1.5"
+      },
+      {
+        "league": "Serie B",
+        "country": "Italie",
+        "countryCode": "IT",
+        "date": "2026-12-20",
+        "time": "15:00",
+        "home": "US Catanzaro",
+        "away": "SS Arezzo",
+        "match": "US Catanzaro – SS Arezzo",
+        "pick": "12 & +1,5",
+        "odds": 1.72,
+        "kickoffIso": "2026-12-20T15:00:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "12": true,
+            "O1.5": true
+          }
+        },
+        "market": "12&O1.5"
+      },
+      {
+        "league": "Serie B",
+        "country": "Italie",
+        "countryCode": "IT",
+        "date": "2026-12-20",
+        "time": "17:15",
+        "home": "Palermo FC",
+        "away": "Virtus Entella",
+        "match": "Palermo FC – Virtus Entella",
+        "pick": "1 & +1,5",
+        "odds": 1.65,
+        "kickoffIso": "2026-12-20T17:15:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O1.5": true
+          }
+        },
+        "market": "1&O1.5"
+      },
+      {
+        "league": "Premier League",
+        "country": "Angleterre",
+        "countryCode": "GB-ENG",
+        "date": "2026-12-20",
+        "time": "17:30",
+        "home": "Arsenal",
+        "away": "Manchester United",
+        "match": "Arsenal – Manchester United",
+        "pick": "1 & +1,5",
+        "odds": 1.5,
+        "matchId": 19722052,
+        "kickoffIso": "2026-12-20T17:30:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O1.5": true
+          }
+        },
+        "market": "1&O1.5"
+      }
+    ],
+    "total": 8.56,
+    "kind": "grosse"
+  }
+}

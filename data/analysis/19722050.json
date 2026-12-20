@@ -1,0 +1,332 @@
+{
+ "fixtureId": 19722050,
+ "date": "2026-12-20",
+ "time": "15:00",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Brighton & Hove Albion",
+ "away": "Ipswich Town",
+ "homeId": 78,
+ "awayId": 116,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 0,
+  "L": 1,
+  "GF": 12,
+  "GA": 2,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VDVVV",
+  "matches": [
+   "2026-12-13 dom vs Everton 2-1",
+   "2026-11-29 dom vs Newcastle United 0-1",
+   "2026-11-08 dom vs Brentford 2-0",
+   "2026-10-18 dom vs Crystal Palace 5-0",
+   "2026-09-19 dom vs Arsenal 3-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 1,
+  "L": 4,
+  "GF": 5,
+  "GA": 11,
+  "o15": 5,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "DDDND",
+  "matches": [
+   "2026-12-05 ext vs Leeds United 1-2",
+   "2026-12-01 ext vs Coventry City 0-2",
+   "2026-11-21 ext vs Tottenham Hotspur 0-2",
+   "2026-10-31 ext vs Hull City 2-2",
+   "2026-10-17 ext vs Manchester City 2-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 2,
+  "L": 3,
+  "GF": 12,
+  "GA": 6,
+  "o15": 6,
+  "o25": 2,
+  "o35": 1,
+  "u25": 8,
+  "u35": 9,
+  "btts": 1,
+  "bttsNo": 9,
+  "seq": "VNNDDVVDVV",
+  "matches": [
+   "2026-12-13 dom vs Everton 2-1",
+   "2026-12-05 ext vs Nottingham Forest 0-0",
+   "2026-12-02 ext vs AFC Bournemouth 0-0",
+   "2026-11-29 dom vs Newcastle United 0-1",
+   "2026-11-22 ext vs Hull City 0-2",
+   "2026-11-08 dom vs Brentford 2-0",
+   "2026-10-31 ext vs Manchester City 1-0",
+   "2026-10-25 ext vs Liverpool 0-2",
+   "2026-10-18 dom vs Crystal Palace 5-0",
+   "2026-10-10 ext vs Sunderland 2-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 3,
+  "L": 6,
+  "GF": 11,
+  "GA": 20,
+  "o15": 10,
+  "o25": 7,
+  "o35": 3,
+  "u25": 3,
+  "u35": 7,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DDDNDDNNDV",
+  "matches": [
+   "2026-12-12 dom vs Newcastle United 0-3",
+   "2026-12-05 ext vs Leeds United 1-2",
+   "2026-12-01 ext vs Coventry City 0-2",
+   "2026-11-28 dom vs Aston Villa 2-2",
+   "2026-11-21 ext vs Tottenham Hotspur 0-2",
+   "2026-11-08 dom vs AFC Bournemouth 1-2",
+   "2026-10-31 ext vs Hull City 2-2",
+   "2026-10-23 dom vs Nottingham Forest 1-1",
+   "2026-10-17 ext vs Manchester City 2-3",
+   "2026-10-10 dom vs Fulham 2-1"
+  ]
+ },
+ "h2h": {
+  "n": 2,
+  "homeW": 1,
+  "D": 1,
+  "awayW": 0,
+  "o15": 1,
+  "o25": 0,
+  "o35": 0,
+  "u25": 2,
+  "u35": 2,
+  "btts": 0,
+  "bttsNo": 2,
+  "matches": [
+   "2025-01-16 Ipswich Town vs Brighton & Hove Albion 2-0 (score ext de l'équipe qui reçoit)",
+   "2024-09-14 Brighton & Hove Albion vs Ipswich Town 0-0 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "78": {
+   "position": 4,
+   "points": 27,
+   "played": 15,
+   "home": {
+    "P": 7,
+    "W": 5,
+    "D": 1,
+    "L": 1,
+    "GF": 17,
+    "GA": 3
+   },
+   "away": {
+    "P": 8,
+    "W": 3,
+    "D": 2,
+    "L": 3,
+    "GF": 11,
+    "GA": 8
+   },
+   "nTeams": 20
+  },
+  "116": {
+   "position": 18,
+   "points": 12,
+   "played": 15,
+   "home": {
+    "P": 7,
+    "W": 2,
+    "D": 2,
+    "L": 3,
+    "GF": 8,
+    "GA": 12
+   },
+   "away": {
+    "P": 8,
+    "W": 1,
+    "D": 1,
+    "L": 6,
+    "GF": 10,
+    "GA": 19
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37682332,
+   "name": "Malick Yalcouyé",
+   "teamId": 78,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-11-21",
+   "until": null,
+   "lineups": 3,
+   "goals": 2,
+   "assists": null,
+   "minutes": 324,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 2461,
+   "name": "Lewis Dunk",
+   "teamId": 78,
+   "category": "injury",
+   "reason": "Hip Injury",
+   "since": "2026-11-28",
+   "until": null,
+   "lineups": 9,
+   "goals": 1,
+   "assists": null,
+   "minutes": 840,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 15 matchs)"
+  }
+ ],
+ "congestion": {
+  "Brighton & Hove Albion": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Ipswich Town": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✔ Brighton & Hove Albion 4/5 victoires à domicile (VDVVV)",
+    "✔ Ipswich Town 0/5 victoires à l'extérieur",
+    "✔ H2H 1V-1N-0D pour Brighton & Hove Albion",
+    "✔ Brighton & Hove Albion 4e contre 18e",
+    "✘ absent(s) clé(s) chez Brighton & Hove Albion : Lewis Dunk (titulaire régulier (9 titularisations / 15 matchs))"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Ipswich Town seulement 0/5 victoires à l'extérieur (DDDND)",
+    "✘ Brighton & Hove Albion a gagné 4/5 à domicile",
+    "✘ H2H négatif pour Ipswich Town (0V-1N-1D)",
+    "✘ Ipswich Town 18e, moins bien classé que Brighton & Hove Albion (4e)",
+    "✔ aucun absent clé chez Ipswich Town"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Brighton & Hove Albion 1 défaite(s) sur 5 à domicile (VDVVV)",
+    "✔ Ipswich Town 0/5 victoires à l'extérieur",
+    "✔ H2H Ipswich Town 0 victoire(s) sur 2"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Ipswich Town 4 défaites sur 5 à l'extérieur (DDDND)",
+    "✘ Brighton & Hove Albion 4/5 victoires à domicile",
+    "✔ H2H Brighton & Hove Albion 1 victoire(s) sur 2"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Brighton & Hove Albion 0/5 dom, Ipswich Town 1/5 ext)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Brighton & Hove Albion à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Ipswich Town à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Brighton & Hove Albion à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Brighton & Hove Albion à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Brighton & Hove Albion à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Brighton & Hove Albion à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Brighton & Hove Albion à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Brighton & Hove Albion à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2026-12-20 15:00 · Premier League · Brighton & Hove Albion – Ipswich Town (fixture SportMonks 19722050)\n  Brighton & Hove Albion à domicile (5 derniers) : 4V-0N-1D, buts 12-2 (VDVVV)\n  Ipswich Town à l'extérieur (5 derniers) : 0V-1N-4D, buts 5-11 (DDDND)\n  10 derniers toutes venues : Brighton & Hove Albion 5V-2N-3D, buts 12-6 (VNNDDVVDVV) | Ipswich Town 1V-3N-6D, buts 11-20 (DDDNDDNNDV)\n  H2H 2 derniers (SportMonks head-to-head) : 1V Brighton & Hove Albion / 1N / 0V Ipswich Town — 2025-01-16 Ipswich Town vs Brighton & Hove Albion 2-0 (score ext de l'équipe qui reçoit) | 2024-09-14 Brighton & Hove Albion vs Ipswich Town 0-0 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Brighton & Hove Albion 4e (27 pts) | Ipswich Town 18e (12 pts)\n  Absents clés (SportMonks) : Lewis Dunk (dom)"
+}

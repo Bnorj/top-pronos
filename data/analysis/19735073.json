@@ -1,0 +1,380 @@
+{
+ "fixtureId": 19735073,
+ "date": "2026-12-20",
+ "time": "19:30",
+ "league": "Bundesliga",
+ "leagueId": 82,
+ "home": "Schalke 04",
+ "away": "Borussia Mönchengladbach",
+ "homeId": 67,
+ "awayId": 683,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 0,
+  "D": 2,
+  "L": 3,
+  "GF": 0,
+  "GA": 4,
+  "o15": 1,
+  "o25": 0,
+  "o35": 0,
+  "u25": 5,
+  "u35": 5,
+  "btts": 0,
+  "bttsNo": 5,
+  "seq": "DNDDN",
+  "matches": [
+   "2026-12-06 dom vs Borussia Dortmund 0-1",
+   "2026-11-21 dom vs VfB Stuttgart 0-0",
+   "2026-10-31 dom vs RB Leipzig 0-2",
+   "2026-10-17 dom vs FSV Mainz 05 0-1",
+   "2026-09-20 dom vs Elversberg 0-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 1,
+  "L": 3,
+  "GF": 9,
+  "GA": 13,
+  "o15": 5,
+  "o25": 5,
+  "o35": 4,
+  "u25": 0,
+  "u35": 1,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "DNDVD",
+  "matches": [
+   "2026-12-05 ext vs Bayer 04 Leverkusen 1-3",
+   "2026-11-27 ext vs Werder Bremen 3-3",
+   "2026-11-06 ext vs Hamburger SV 1-3",
+   "2026-10-23 ext vs VfB Stuttgart 3-2",
+   "2026-10-11 ext vs FC Köln 1-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 3,
+  "L": 6,
+  "GF": 6,
+  "GA": 17,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 6,
+  "u35": 8,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "VDDNDDNDDN",
+  "matches": [
+   "2026-12-11 ext vs Hamburger SV 3-1",
+   "2026-12-06 dom vs Borussia Dortmund 0-1",
+   "2026-11-28 ext vs Paderborn 1-8",
+   "2026-11-21 dom vs VfB Stuttgart 0-0",
+   "2026-11-08 ext vs TSG Hoffenheim 1-2",
+   "2026-10-31 dom vs RB Leipzig 0-2",
+   "2026-10-24 ext vs FC Köln 0-0",
+   "2026-10-17 dom vs FSV Mainz 05 0-1",
+   "2026-10-11 ext vs SC Freiburg 1-2",
+   "2026-09-20 dom vs Elversberg 0-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 1,
+  "D": 3,
+  "L": 6,
+  "GF": 15,
+  "GA": 22,
+  "o15": 8,
+  "o25": 8,
+  "o35": 6,
+  "u25": 2,
+  "u35": 4,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "NDNDDNVDDD",
+  "matches": [
+   "2026-12-12 dom vs Eintracht Frankfurt 2-2",
+   "2026-12-05 ext vs Bayer 04 Leverkusen 1-3",
+   "2026-11-27 ext vs Werder Bremen 3-3",
+   "2026-11-21 dom vs Borussia Dortmund 0-1",
+   "2026-11-06 ext vs Hamburger SV 1-3",
+   "2026-10-31 dom vs Paderborn 0-0",
+   "2026-10-23 ext vs VfB Stuttgart 3-2",
+   "2026-10-18 dom vs TSG Hoffenheim 1-2",
+   "2026-10-11 ext vs FC Köln 1-2",
+   "2026-09-19 dom vs FSV Mainz 05 3-4"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 2,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2023-02-04 Borussia Mönchengladbach vs Schalke 04 0-0 (score ext de l'équipe qui reçoit)",
+   "2022-08-13 Schalke 04 vs Borussia Mönchengladbach 2-2 (score dom de l'équipe qui reçoit)",
+   "2021-03-20 Schalke 04 vs Borussia Mönchengladbach 0-3 (score dom de l'équipe qui reçoit)",
+   "2020-11-28 Borussia Mönchengladbach vs Schalke 04 1-4 (score ext de l'équipe qui reçoit)",
+   "2020-01-17 Schalke 04 vs Borussia Mönchengladbach 2-0 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "67": {
+   "position": 16,
+   "points": 10,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 0,
+    "D": 3,
+    "L": 3,
+    "GF": 0,
+    "GA": 4
+   },
+   "away": {
+    "P": 7,
+    "W": 2,
+    "D": 1,
+    "L": 4,
+    "GF": 9,
+    "GA": 17
+   },
+   "nTeams": 18
+  },
+  "683": {
+   "position": 18,
+   "points": 6,
+   "played": 13,
+   "home": {
+    "P": 6,
+    "W": 0,
+    "D": 2,
+    "L": 4,
+    "GF": 9,
+    "GA": 13
+   },
+   "away": {
+    "P": 7,
+    "W": 1,
+    "D": 1,
+    "L": 5,
+    "GF": 9,
+    "GA": 21
+   },
+   "nTeams": 18
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 3862358,
+   "name": "Enzo Leopold",
+   "teamId": 683,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-09-02",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 52850,
+   "name": "Maximilian Wöber",
+   "teamId": 67,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-10-20",
+   "until": "2026-12-31",
+   "lineups": 1,
+   "goals": 1,
+   "assists": null,
+   "minutes": 180,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 3876667,
+   "name": "Daiki Hashioka",
+   "teamId": 683,
+   "category": "injury",
+   "reason": "Muscular problems",
+   "since": "2026-11-02",
+   "until": null,
+   "lineups": 4,
+   "goals": null,
+   "assists": null,
+   "minutes": 380,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37558984,
+   "name": "Lukas Ullrich",
+   "teamId": 683,
+   "category": "injury",
+   "reason": "Broken Collarbone",
+   "since": "2026-11-07",
+   "until": null,
+   "lineups": 8,
+   "goals": null,
+   "assists": 3,
+   "minutes": 676,
+   "key": true,
+   "keyReason": "titulaire régulier (8 titularisations / 13 matchs)"
+  },
+  {
+   "playerId": 5283870,
+   "name": "Junior Dina Ebimbe",
+   "teamId": 67,
+   "category": "injury",
+   "reason": "Hamstring Injury",
+   "since": "2026-12-02",
+   "until": null,
+   "lineups": 5,
+   "goals": null,
+   "assists": null,
+   "minutes": 509,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Schalke 04": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Borussia Mönchengladbach": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Schalke 04 seulement 0/5 victoires à domicile (DNDDN)",
+    "✔ Borussia Mönchengladbach 1/5 victoires à l'extérieur",
+    "✘ H2H négatif pour Schalke 04 (1V-2N-2D)",
+    "✔ Schalke 04 16e contre 18e",
+    "✔ aucun absent clé chez Schalke 04"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Borussia Mönchengladbach seulement 1/5 victoires à l'extérieur (DNDVD)",
+    "✔ Schalke 04 0/5 victoires à domicile",
+    "✔ H2H 2V-2N-1D pour Borussia Mönchengladbach",
+    "✘ Borussia Mönchengladbach 18e, moins bien classé que Schalke 04 (16e)",
+    "✘ absent(s) clé(s) chez Borussia Mönchengladbach : Lukas Ullrich (titulaire régulier (8 titularisations / 13 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Schalke 04 3 défaites sur 5 à domicile (DNDDN)",
+    "✔ Borussia Mönchengladbach 1/5 victoires à l'extérieur",
+    "✔ H2H Borussia Mönchengladbach 2 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Borussia Mönchengladbach 3 défaites sur 5 à l'extérieur (DNDVD)",
+    "✔ Schalke 04 0/5 victoires à domicile",
+    "✔ H2H Schalke 04 1 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Schalke 04 2/5, Borussia Mönchengladbach 1/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 1/5 matchs de Schalke 04 à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Borussia Mönchengladbach à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 0/5 matchs de Schalke 04 à domicile",
+    "✔ +2,5 buts : 5/5 matchs de Borussia Mönchengladbach à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de Schalke 04 à domicile",
+    "✔ +3,5 buts : 4/5 matchs de Borussia Mönchengladbach à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -2,5 buts : 5/5 matchs de Schalke 04 à domicile",
+    "✘ -2,5 buts : seulement 0/5 matchs de Borussia Mönchengladbach à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de Schalke 04 à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de Borussia Mönchengladbach à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 0/5 matchs de Schalke 04 à domicile",
+    "✔ les 2 marquent : 5/5 matchs de Borussia Mönchengladbach à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 5/5 matchs de Schalke 04 à domicile",
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de Borussia Mönchengladbach à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2026-12-20 19:30 · Bundesliga · Schalke 04 – Borussia Mönchengladbach (fixture SportMonks 19735073)\n  Schalke 04 à domicile (5 derniers) : 0V-2N-3D, buts 0-4 (DNDDN)\n  Borussia Mönchengladbach à l'extérieur (5 derniers) : 1V-1N-3D, buts 9-13 (DNDVD)\n  10 derniers toutes venues : Schalke 04 1V-3N-6D, buts 6-17 (VDDNDDNDDN) | Borussia Mönchengladbach 1V-3N-6D, buts 15-22 (NDNDDNVDDD)\n  H2H 5 derniers (SportMonks head-to-head) : 1V Schalke 04 / 2N / 2V Borussia Mönchengladbach — 2023-02-04 Borussia Mönchengladbach vs Schalke 04 0-0 (score ext de l'équipe qui reçoit) | 2022-08-13 Schalke 04 vs Borussia Mönchengladbach 2-2 (score dom de l'équipe qui reçoit) | 2021-03-20 Schalke 04 vs Borussia Mönchengladbach 0-3 (score dom de l'équipe qui reçoit) | 2020-11-28 Borussia Mönchengladbach vs Schalke 04 1-4 (score ext de l'équipe qui reçoit) | 2020-01-17 Schalke 04 vs Borussia Mönchengladbach 2-0 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Schalke 04 16e (10 pts) | Borussia Mönchengladbach 18e (6 pts)\n  Absents clés (SportMonks) : Lukas Ullrich (ext)"
+}

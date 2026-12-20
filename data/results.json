@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:40:26+01:00",
+  "updatedAt": "2026-12-20T10:23:57+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -20148,15 +20148,438 @@
           ]
         }
       ]
+    },
+    "2026-12-20": {
+      "date": "2026-12-20",
+      "dateLabel": "Dimanche 20 décembre 2026",
+      "matches": {
+        "19722052": {
+          "home": "Arsenal",
+          "away": "Manchester United",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-20",
+          "note": null
+        },
+        "palermo-fc-virtus-entella": {
+          "home": "Palermo FC",
+          "away": "Virtus Entella",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261220",
+          "note": null
+        },
+        "sv-darmstadt-98-greuther-furth": {
+          "home": "SV Darmstadt 98",
+          "away": "Greuther Fürth",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261220",
+          "note": null
+        },
+        "us-catanzaro-ss-arezzo": {
+          "home": "US Catanzaro",
+          "away": "SS Arezzo",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261220",
+          "note": null
+        },
+        "1-fc-heidenheim-eintracht-braunschweig": {
+          "home": "1. FC Heidenheim",
+          "away": "Eintracht Braunschweig",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=20261220",
+          "note": null
+        },
+        "19722711": {
+          "home": "Rangers",
+          "away": "Hearts",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-20",
+          "note": null
+        },
+        "19722715": {
+          "home": "Aberdeen",
+          "away": "Celtic",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-20",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 2.47,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": 19722052,
+              "home": "Arsenal",
+              "away": "Manchester United",
+              "league": "Premier League",
+              "country": "Angleterre",
+              "date": "2026-12-20",
+              "time": "17:30",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.5,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": null,
+              "home": "Palermo FC",
+              "away": "Virtus Entella",
+              "league": "Serie B",
+              "country": "Italie",
+              "date": "2026-12-20",
+              "time": "17:15",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.65,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            }
+          ]
+        },
+        {
+          "id": "c1",
+          "kind": "combo",
+          "title": "Combo 2 matchs #1",
+          "risky": false,
+          "totalOdds": 3.08,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "SV Darmstadt 98",
+              "away": "Greuther Fürth",
+              "league": "2. Bundesliga",
+              "country": "Allemagne",
+              "date": "2026-12-20",
+              "time": "13:30",
+              "pick": "1X & +1,5",
+              "market": "1X&O1.5",
+              "odds": 1.79,
+              "status": "pending",
+              "parts": {
+                "1X": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1X : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": null,
+              "home": "US Catanzaro",
+              "away": "SS Arezzo",
+              "league": "Serie B",
+              "country": "Italie",
+              "date": "2026-12-20",
+              "time": "15:00",
+              "pick": "12 & +1,5",
+              "market": "12&O1.5",
+              "odds": 1.72,
+              "status": "pending",
+              "parts": {
+                "12": "pending",
+                "O1.5": "pending"
+              },
+              "note": "12 : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            }
+          ]
+        },
+        {
+          "id": "c2",
+          "kind": "combo",
+          "title": "Combo 2 matchs #2",
+          "risky": false,
+          "totalOdds": 2.13,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "1. FC Heidenheim",
+              "away": "Eintracht Braunschweig",
+              "league": "2. Bundesliga",
+              "country": "Allemagne",
+              "date": "2026-12-20",
+              "time": "13:30",
+              "pick": "1X & +1,5",
+              "market": "1X&O1.5",
+              "odds": 1.49,
+              "status": "pending",
+              "parts": {
+                "1X": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1X : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": 19722711,
+              "home": "Rangers",
+              "away": "Hearts",
+              "league": "Premiership",
+              "country": "Écosse",
+              "date": "2026-12-20",
+              "time": "15:30",
+              "pick": "12 & +1,5",
+              "market": "12&O1.5",
+              "odds": 1.43,
+              "status": "pending",
+              "parts": {
+                "12": "pending",
+                "O1.5": "pending"
+              },
+              "note": "12 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        },
+        {
+          "id": "grosse_cote",
+          "kind": "grosse",
+          "title": "Grosse cote combo — RISQUÉ",
+          "risky": true,
+          "totalOdds": 8.56,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 5,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": 19722715,
+              "home": "Aberdeen",
+              "away": "Celtic",
+              "league": "Premiership",
+              "country": "Écosse",
+              "date": "2026-12-20",
+              "time": "13:00",
+              "pick": "12 & +1,5",
+              "market": "12&O1.5",
+              "odds": 1.35,
+              "status": "pending",
+              "parts": {
+                "12": "pending",
+                "O1.5": "pending"
+              },
+              "note": "12 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": null,
+              "home": "1. FC Heidenheim",
+              "away": "Eintracht Braunschweig",
+              "league": "2. Bundesliga",
+              "country": "Allemagne",
+              "date": "2026-12-20",
+              "time": "13:30",
+              "pick": "1X & +1,5",
+              "market": "1X&O1.5",
+              "odds": 1.49,
+              "status": "pending",
+              "parts": {
+                "1X": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1X : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": null,
+              "home": "US Catanzaro",
+              "away": "SS Arezzo",
+              "league": "Serie B",
+              "country": "Italie",
+              "date": "2026-12-20",
+              "time": "15:00",
+              "pick": "12 & +1,5",
+              "market": "12&O1.5",
+              "odds": 1.72,
+              "status": "pending",
+              "parts": {
+                "12": "pending",
+                "O1.5": "pending"
+              },
+              "note": "12 : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": null,
+              "home": "Palermo FC",
+              "away": "Virtus Entella",
+              "league": "Serie B",
+              "country": "Italie",
+              "date": "2026-12-20",
+              "time": "17:15",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.65,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": 19722052,
+              "home": "Arsenal",
+              "away": "Manchester United",
+              "league": "Premier League",
+              "country": "Angleterre",
+              "date": "2026-12-20",
+              "time": "17:30",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.5,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-19",
+    "to": "2026-12-20",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 3,
+      "pending": 4,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -20644,13 +21067,24 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-20",
+        "dateLabel": "Dimanche 20 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 1,
         "lost": 3,
-        "pending": 0,
+        "pending": 4,
         "unverified": 0,
         "settled": 4,
         "winRate": 25.0
@@ -20658,7 +21092,7 @@
       "toptip": {
         "won": 1,
         "lost": 2,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 3,
         "winRate": 33.3
@@ -20666,7 +21100,7 @@
       "combo": {
         "won": 0,
         "lost": 0,
-        "pending": 0,
+        "pending": 2,
         "unverified": 0,
         "settled": 0,
         "winRate": null
@@ -20674,7 +21108,7 @@
       "grosse": {
         "won": 0,
         "lost": 1,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 1,
         "winRate": 0.0
@@ -20682,7 +21116,7 @@
       "legs": {
         "won": 5,
         "lost": 5,
-        "pending": 0,
+        "pending": 11,
         "unverified": 0,
         "settled": 10,
         "winRate": 50.0
@@ -20731,6 +21165,40 @@
               "kind": "toptip",
               "status": "lost",
               "totalOdds": 3.45
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "dateLabel": "Dimanche 20 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 2.47
+            },
+            {
+              "id": "c1",
+              "title": "Combo 2 matchs #1",
+              "kind": "combo",
+              "status": "pending",
+              "totalOdds": 3.08
+            },
+            {
+              "id": "c2",
+              "title": "Combo 2 matchs #2",
+              "kind": "combo",
+              "status": "pending",
+              "totalOdds": 2.13
+            },
+            {
+              "id": "grosse_cote",
+              "title": "Grosse cote combo — RISQUÉ",
+              "kind": "grosse",
+              "status": "pending",
+              "totalOdds": 8.56
             }
           ]
         }

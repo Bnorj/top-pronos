@@ -1,0 +1,350 @@
+{
+ "fixtureId": 19722715,
+ "date": "2026-12-20",
+ "time": "13:00",
+ "league": "Premiership",
+ "leagueId": 501,
+ "home": "Aberdeen",
+ "away": "Celtic",
+ "homeId": 273,
+ "awayId": 53,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 6,
+  "GA": 8,
+  "o15": 4,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVDDV",
+  "matches": [
+   "2026-12-05 dom vs Dundee United 1-2",
+   "2026-11-28 dom vs Dundee 2-0",
+   "2026-11-07 dom vs Hibernian 0-4",
+   "2026-10-28 dom vs Falkirk 0-1",
+   "2026-10-17 dom vs St. Mirren 3-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 8,
+  "GA": 7,
+  "o15": 5,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VDDVV",
+  "matches": [
+   "2026-12-02 ext vs Dundee 3-1",
+   "2026-11-29 ext vs Hearts 1-3",
+   "2026-11-01 ext vs Falkirk 0-2",
+   "2026-10-25 ext vs Hibernian 2-1",
+   "2026-10-11 ext vs Motherwell 2-0"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 1,
+  "L": 6,
+  "GF": 15,
+  "GA": 20,
+  "o15": 8,
+  "o25": 7,
+  "o35": 6,
+  "u25": 3,
+  "u35": 4,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "NDDVDVDDDV",
+  "matches": [
+   "2026-12-12 ext vs Falkirk 0-0",
+   "2026-12-05 dom vs Dundee United 1-2",
+   "2026-12-02 ext vs Hearts 1-4",
+   "2026-11-28 dom vs Dundee 2-0",
+   "2026-11-24 ext vs Rangers 2-3",
+   "2026-11-21 ext vs Kilmarnock 4-2",
+   "2026-11-07 dom vs Hibernian 0-4",
+   "2026-10-28 dom vs Falkirk 0-1",
+   "2026-10-24 ext vs Dundee United 2-3",
+   "2026-10-17 dom vs St. Mirren 3-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 7,
+  "D": 1,
+  "L": 2,
+  "GF": 27,
+  "GA": 12,
+  "o15": 9,
+  "o25": 7,
+  "o35": 6,
+  "u25": 3,
+  "u35": 4,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "VVDVVDNVVV",
+  "matches": [
+   "2026-12-05 dom vs St. Johnstone 5-1",
+   "2026-12-02 ext vs Dundee 3-1",
+   "2026-11-29 ext vs Hearts 1-3",
+   "2026-11-21 dom vs St. Mirren 4-1",
+   "2026-11-08 dom vs Kilmarnock 1-0",
+   "2026-11-01 ext vs Falkirk 0-2",
+   "2026-10-28 dom vs Dundee United 2-2",
+   "2026-10-25 ext vs Hibernian 2-1",
+   "2026-10-18 dom vs Hearts 7-1",
+   "2026-10-11 ext vs Motherwell 2-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 0,
+  "D": 0,
+  "awayW": 5,
+  "o15": 5,
+  "o25": 4,
+  "o35": 2,
+  "u25": 1,
+  "u35": 3,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2026-09-02 Celtic vs Aberdeen 0-3 (score ext de l'équipe qui reçoit)",
+   "2026-03-04 Aberdeen vs Celtic 1-2 (score dom de l'équipe qui reçoit)",
+   "2025-12-21 Celtic vs Aberdeen 1-3 (score ext de l'équipe qui reçoit)",
+   "2025-08-10 Aberdeen vs Celtic 0-2 (score dom de l'équipe qui reçoit)",
+   "2025-05-14 Aberdeen vs Celtic 1-5 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "53": {
+   "position": 2,
+   "points": 40,
+   "played": 17,
+   "home": {
+    "P": 9,
+    "W": 7,
+    "D": 1,
+    "L": 1,
+    "GF": 25,
+    "GA": 7
+   },
+   "away": {
+    "P": 8,
+    "W": 6,
+    "D": 0,
+    "L": 2,
+    "GF": 16,
+    "GA": 9
+   },
+   "nTeams": 12
+  },
+  "273": {
+   "position": 10,
+   "points": 18,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 3,
+    "D": 1,
+    "L": 5,
+    "GF": 8,
+    "GA": 11
+   },
+   "away": {
+    "P": 9,
+    "W": 2,
+    "D": 2,
+    "L": 5,
+    "GF": 14,
+    "GA": 18
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 35659846,
+   "name": "Alistair Johnston",
+   "teamId": 53,
+   "category": "injury",
+   "reason": "Leg Injury",
+   "since": "2026-08-10",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 157,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37582048,
+   "name": "Mika Baur",
+   "teamId": 53,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-11-09",
+   "until": null,
+   "lineups": 10,
+   "goals": 1,
+   "assists": null,
+   "minutes": 900,
+   "key": true,
+   "keyReason": "titulaire régulier (10 titularisations / 17 matchs)"
+  },
+  {
+   "playerId": 7522,
+   "name": "Connor Ronan",
+   "teamId": 273,
+   "category": "injury",
+   "reason": "Inner Ligament Injury",
+   "since": "2026-11-07",
+   "until": null,
+   "lineups": 8,
+   "goals": 2,
+   "assists": 2,
+   "minutes": 596,
+   "key": true,
+   "keyReason": "2 buts + 2 passes déc."
+  }
+ ],
+ "congestion": {
+  "Aberdeen": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Celtic": {
+   "prev": null,
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Aberdeen seulement 2/5 victoires à domicile (DVDDV)",
+    "✘ Celtic a gagné 3/5 à l'extérieur",
+    "✘ H2H négatif pour Aberdeen (0V-0N-5D)",
+    "✘ Aberdeen 10e, moins bien classé que Celtic (2e)",
+    "✘ absent(s) clé(s) chez Aberdeen : Connor Ronan (2 buts + 2 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Celtic seulement 3/5 victoires à l'extérieur (VDDVV)",
+    "✘ Aberdeen a gagné 2/5 à domicile",
+    "✔ H2H 5V-0N-0D pour Celtic",
+    "✔ Celtic 2e contre 10e",
+    "✘ absent(s) clé(s) chez Celtic : Mika Baur (titulaire régulier (10 titularisations / 17 matchs))"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Aberdeen 3 défaites sur 5 à domicile (DVDDV)",
+    "✘ Celtic 3/5 victoires à l'extérieur",
+    "✘ H2H Celtic 5 victoires sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Celtic 2 défaites sur 5 à l'extérieur (VDDVV)",
+    "✔ Aberdeen 2/5 victoires à domicile",
+    "✔ H2H Aberdeen 0 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Aberdeen 0/5 dom, Celtic 0/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Aberdeen à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Celtic à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Aberdeen à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Celtic à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Aberdeen à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Celtic à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Aberdeen à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Celtic à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Aberdeen à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Celtic à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Aberdeen à domicile",
+    "✘ les 2 marquent : seulement 3/5 matchs de Celtic à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Aberdeen à domicile",
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Celtic à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2026-12-20 13:00 · Premiership · Aberdeen – Celtic (fixture SportMonks 19722715)\n  Aberdeen à domicile (5 derniers) : 2V-0N-3D, buts 6-8 (DVDDV)\n  Celtic à l'extérieur (5 derniers) : 3V-0N-2D, buts 8-7 (VDDVV)\n  10 derniers toutes venues : Aberdeen 3V-1N-6D, buts 15-20 (NDDVDVDDDV) | Celtic 7V-1N-2D, buts 27-12 (VVDVVDNVVV)\n  H2H 5 derniers (SportMonks head-to-head) : 0V Aberdeen / 0N / 5V Celtic — 2026-09-02 Celtic vs Aberdeen 0-3 (score ext de l'équipe qui reçoit) | 2026-03-04 Aberdeen vs Celtic 1-2 (score dom de l'équipe qui reçoit) | 2025-12-21 Celtic vs Aberdeen 1-3 (score ext de l'équipe qui reçoit) | 2025-08-10 Aberdeen vs Celtic 0-2 (score dom de l'équipe qui reçoit) | 2025-05-14 Aberdeen vs Celtic 1-5 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Aberdeen 10e (18 pts) | Celtic 2e (40 pts)\n  Absents clés (SportMonks) : Mika Baur (ext), Connor Ronan (dom)"
+}
