@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-21",
+  "dateLabel": "Lundi 21 décembre 2026",
+  "generatedAt": "2026-12-21T10:11:44+01:00",
+  "timezone": "Europe/Paris",
+  "oddsSource": "betPawa Cameroun",
+  "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "mode": "combos",
+  "responsibleGambling": {
+    "title": "Jeu responsable — 18 ans et plus",
+    "text": "Les paris sportifs comportent des risques. Ne misez que ce que vous pouvez vous permettre de perdre. Aucun gain n'est garanti.",
+    "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
+  },
+  "combo_toptip": {
+    "id": "toptip",
+    "title": "Top Tip combo du jour",
+    "legs": [
+      {
+        "league": "Liga Portugal",
+        "country": "Portugal",
+        "countryCode": "PT",
+        "date": "2026-12-21",
+        "time": "19:45",
+        "home": "Rio Ave FC",
+        "away": "SL Benfica",
+        "match": "Rio Ave FC – SL Benfica",
+        "pick": "2 & +2,5",
+        "odds": 1.32,
+        "kickoffIso": "2026-12-21T19:45:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "2": true,
+            "O2.5": true
+          }
+        },
+        "market": "2&O2.5"
+      },
+      {
+        "league": "Liga Portugal",
+        "country": "Portugal",
+        "countryCode": "PT",
+        "date": "2026-12-21",
+        "time": "21:45",
+        "home": "FC Famalicão",
+        "away": "FC Porto",
+        "match": "FC Famalicão – FC Porto",
+        "pick": "2 & +1,5",
+        "odds": 1.62,
+        "kickoffIso": "2026-12-21T21:45:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "2": true,
+            "O1.5": true
+          }
+        },
+        "market": "2&O1.5"
+      }
+    ],
+    "total": 2.14,
+    "kind": "toptip"
+  },
+  "combos": []
+}

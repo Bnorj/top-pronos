@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:42:12+01:00",
+  "updatedAt": "2026-12-21T10:14:52+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -20879,15 +20879,117 @@
           ]
         }
       ]
+    },
+    "2026-12-21": {
+      "date": "2026-12-21",
+      "dateLabel": "Lundi 21 décembre 2026",
+      "matches": {
+        "rio-ave-fc-sl-benfica": {
+          "home": "Rio Ave FC",
+          "away": "SL Benfica",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-21",
+          "note": null
+        },
+        "fc-famalicao-fc-porto": {
+          "home": "FC Famalicão",
+          "away": "FC Porto",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-21",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 2.14,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Rio Ave FC",
+              "away": "SL Benfica",
+              "league": "Liga Portugal",
+              "country": "Portugal",
+              "date": "2026-12-21",
+              "time": "19:45",
+              "pick": "2 & +2,5",
+              "market": "2&O2.5",
+              "odds": 1.32,
+              "status": "pending",
+              "parts": {
+                "2": "pending",
+                "O2.5": "pending"
+              },
+              "note": "2 : pending ; O2.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": null,
+              "home": "FC Famalicão",
+              "away": "FC Porto",
+              "league": "Liga Portugal",
+              "country": "Portugal",
+              "date": "2026-12-21",
+              "time": "21:45",
+              "pick": "2 & +1,5",
+              "market": "2&O1.5",
+              "odds": 1.62,
+              "status": "pending",
+              "parts": {
+                "2": "pending",
+                "O1.5": "pending"
+              },
+              "note": "2 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-20",
+    "to": "2026-12-21",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 4,
+      "pending": 5,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -21386,13 +21488,24 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-21",
+        "dateLabel": "Lundi 21 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 3,
         "lost": 5,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 8,
         "winRate": 37.5
@@ -21400,7 +21513,7 @@
       "toptip": {
         "won": 2,
         "lost": 2,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 4,
         "winRate": 50.0
@@ -21424,7 +21537,7 @@
       "legs": {
         "won": 14,
         "lost": 7,
-        "pending": 0,
+        "pending": 2,
         "unverified": 0,
         "settled": 21,
         "winRate": 66.7
@@ -21507,6 +21620,19 @@
               "kind": "grosse",
               "status": "lost",
               "totalOdds": 8.56
+            }
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "dateLabel": "Lundi 21 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 2.14
             }
           ]
         }
