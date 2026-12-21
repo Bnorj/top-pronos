@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:14:52+01:00",
+  "updatedAt": "2026-12-21T23:40:48+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -20887,23 +20887,156 @@
         "rio-ave-fc-sl-benfica": {
           "home": "Rio Ave FC",
           "away": "SL Benfica",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 2,
+            "away": 5
+          },
+          "htScore": {
+            "home": 1,
+            "away": 2
+          },
+          "scorers": [
+            {
+              "name": "Tamble Monteiro",
+              "team": "home",
+              "minute": 11,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "M. Sellouki",
+              "team": "home",
+              "minute": 84,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "A. Bah",
+              "team": "away",
+              "minute": 19,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "V. Pavlidis",
+              "team": "away",
+              "minute": 32,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "C. Echeverri",
+              "team": "away",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "H. Sudakov",
+              "team": "away",
+              "minute": 86,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Tamble",
+              "team": "home",
+              "minute": 11,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Alexander Bah",
+              "team": "away",
+              "minute": 19,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Vangelis Pavlidis",
+              "team": "away",
+              "minute": 32,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Vangelis Pavlidis",
+              "team": "away",
+              "minute": 58,
+              "ownGoal": false,
+              "penalty": true
+            },
+            {
+              "name": "Claudio Echeverri",
+              "team": "away",
+              "minute": 65,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Malik Sellouki",
+              "team": "home",
+              "minute": 84,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Georgiy Sudakov",
+              "team": "away",
+              "minute": 86,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Tamble Monteiro 11', M. Sellouki 84', A. Bah 19', V. Pavlidis 32' (sp), C. Echeverri 65', H. Sudakov 86', Tamble 11', Alexander Bah 19', Vangelis Pavlidis 32' (sp), Vangelis Pavlidis 58' (sp), Claudio Echeverri 65', Malik Sellouki 84', Georgiy Sudakov 86'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-21",
           "note": null
         },
         "fc-famalicao-fc-porto": {
           "home": "FC Famalicão",
           "away": "FC Porto",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "status": "LIVE",
+          "score": {
+            "home": 3,
+            "away": 4
+          },
+          "htScore": {
+            "home": 1,
+            "away": 3
+          },
+          "scorers": [
+            {
+              "name": "Óscar Aranda",
+              "team": "home",
+              "minute": 26,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Samu Aghehowa",
+              "team": "away",
+              "minute": 15,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Borja Sainz",
+              "team": "away",
+              "minute": 45,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "P. Rosario",
+              "team": "away",
+              "minute": 66,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Óscar Aranda 26', Samu Aghehowa 15', Borja Sainz 45', P. Rosario 66'",
           "source": "BBC Sport",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-21",
           "note": null
@@ -20929,9 +21062,9 @@
           "risky": false,
           "totalOdds": 2.14,
           "status": "pending",
-          "won": 0,
+          "won": 1,
           "lost": 0,
-          "pending": 2,
+          "pending": 1,
           "unverified": 0,
           "legs": [
             {
@@ -20945,16 +21078,19 @@
               "pick": "2 & +2,5",
               "market": "2&O2.5",
               "odds": 1.32,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "2": "pending",
-                "O2.5": "pending"
+                "2": "won",
+                "O2.5": "won"
               },
-              "note": "2 : pending ; O2.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "2 : won ; O2.5 : won",
+              "score": {
+                "home": 2,
+                "away": 5
+              },
+              "scoreText": "2–5",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": null,
@@ -20970,12 +21106,15 @@
               "status": "pending",
               "parts": {
                 "2": "pending",
-                "O1.5": "pending"
+                "O1.5": "won"
               },
-              "note": "2 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
+              "note": "2 : pending ; O1.5 : won",
+              "score": {
+                "home": 3,
+                "away": 4
+              },
+              "scoreText": "3–4",
+              "matchStatus": "LIVE",
               "source": "BBC Sport"
             }
           ]
@@ -21535,12 +21674,12 @@
         "winRate": 0.0
       },
       "legs": {
-        "won": 14,
+        "won": 15,
         "lost": 7,
-        "pending": 2,
+        "pending": 1,
         "unverified": 0,
-        "settled": 21,
-        "winRate": 66.7
+        "settled": 22,
+        "winRate": 68.2
       },
       "byDay": [
         {
