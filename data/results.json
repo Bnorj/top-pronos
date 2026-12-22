@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:40:48+01:00",
+  "updatedAt": "2026-12-22T10:12:37+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -20997,7 +20997,7 @@
         "fc-famalicao-fc-porto": {
           "home": "FC Famalicão",
           "away": "FC Porto",
-          "status": "LIVE",
+          "status": "FT",
           "score": {
             "home": 3,
             "away": 4
@@ -21034,10 +21034,38 @@
               "minute": 66,
               "ownGoal": false,
               "penalty": false
+            },
+            {
+              "name": "Samu Aghehowa",
+              "team": "away",
+              "minute": 30,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Óscar Aranda",
+              "team": "home",
+              "minute": 50,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Óscar Aranda",
+              "team": "home",
+              "minute": 60,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Pablo Rosario",
+              "team": "away",
+              "minute": 66,
+              "ownGoal": false,
+              "penalty": false
             }
           ],
-          "scorerNote": "Óscar Aranda 26', Samu Aghehowa 15', Borja Sainz 45', P. Rosario 66'",
-          "source": "BBC Sport",
+          "scorerNote": "Óscar Aranda 26', Samu Aghehowa 15', Borja Sainz 45', P. Rosario 66', Samu Aghehowa 30', Óscar Aranda 50', Óscar Aranda 60', Pablo Rosario 66'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-21",
           "note": null
         }
@@ -21061,10 +21089,10 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 2.14,
-          "status": "pending",
-          "won": 1,
+          "status": "won",
+          "won": 2,
           "lost": 0,
-          "pending": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -21103,18 +21131,117 @@
               "pick": "2 & +1,5",
               "market": "2&O1.5",
               "odds": 1.62,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "2": "pending",
+                "2": "won",
                 "O1.5": "won"
               },
-              "note": "2 : pending ; O1.5 : won",
+              "note": "2 : won ; O1.5 : won",
               "score": {
                 "home": 3,
                 "away": 4
               },
               "scoreText": "3–4",
-              "matchStatus": "LIVE",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-22": {
+      "date": "2026-12-22",
+      "dateLabel": "Mardi 22 décembre 2026",
+      "matches": {
+        "al-zulfi-fc-al-okhdood-club": {
+          "home": "Al-Zulfi FC",
+          "away": "Al-Okhdood Club",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        },
+        "sporting-cp-estoril-praia": {
+          "home": "Sporting CP",
+          "away": "Estoril Praia",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-22",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 2.12,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Al-Zulfi FC",
+              "away": "Al-Okhdood Club",
+              "league": "Division 1",
+              "country": "Arabie Saoudite",
+              "date": "2026-12-22",
+              "time": "13:15",
+              "pick": "1X & -3,5",
+              "market": "1X&U3.5",
+              "odds": 1.68,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": null,
+              "home": "Sporting CP",
+              "away": "Estoril Praia",
+              "league": "Liga Portugal",
+              "country": "Portugal",
+              "date": "2026-12-22",
+              "time": "21:45",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.26,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
               "source": "BBC Sport"
             }
           ]
@@ -21124,11 +21251,11 @@
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-21",
+    "to": "2026-12-22",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 5,
+      "pending": 6,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -21638,24 +21765,35 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-22",
+        "dateLabel": "Mardi 22 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
-        "won": 3,
+        "won": 4,
         "lost": 5,
         "pending": 1,
         "unverified": 0,
-        "settled": 8,
-        "winRate": 37.5
+        "settled": 9,
+        "winRate": 44.4
       },
       "toptip": {
-        "won": 2,
+        "won": 3,
         "lost": 2,
         "pending": 1,
         "unverified": 0,
-        "settled": 4,
-        "winRate": 50.0
+        "settled": 5,
+        "winRate": 60.0
       },
       "combo": {
         "won": 1,
@@ -21674,12 +21812,12 @@
         "winRate": 0.0
       },
       "legs": {
-        "won": 15,
+        "won": 16,
         "lost": 7,
-        "pending": 1,
+        "pending": 2,
         "unverified": 0,
-        "settled": 22,
-        "winRate": 68.2
+        "settled": 23,
+        "winRate": 69.6
       },
       "byDay": [
         {
@@ -21770,8 +21908,21 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "won",
               "totalOdds": 2.14
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "dateLabel": "Mardi 22 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 2.12
             }
           ]
         }

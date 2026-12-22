@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-22",
+  "dateLabel": "Mardi 22 décembre 2026",
+  "generatedAt": "2026-12-22T10:20:00+01:00",
+  "oddsSource": "betPawa Cameroun",
+  "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "mode": "combos",
+  "responsibleGambling": {
+    "title": "Jeu responsable — 18 ans et plus",
+    "text": "Les paris sportifs comportent des risques. Ne misez que ce que vous pouvez vous permettre de perdre. Aucun gain n'est garanti.",
+    "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
+  },
+  "combo_toptip": {
+    "id": "toptip",
+    "title": "Top Tip combo du jour",
+    "legs": [
+      {
+        "league": "Division 1",
+        "country": "Arabie Saoudite",
+        "countryCode": "SA",
+        "date": "2026-12-22",
+        "time": "13:15",
+        "home": "Al-Zulfi FC",
+        "away": "Al-Okhdood Club",
+        "match": "Al-Zulfi FC – Al-Okhdood Club",
+        "pick": "1X & -3,5",
+        "odds": 1.68,
+        "kickoffIso": "2026-12-22T13:15:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1X": true,
+            "U3.5": true
+          }
+        },
+        "market": "1X&U3.5"
+      },
+      {
+        "league": "Liga Portugal",
+        "country": "Portugal",
+        "countryCode": "PT",
+        "date": "2026-12-22",
+        "time": "21:45",
+        "home": "Sporting CP",
+        "away": "Estoril Praia",
+        "match": "Sporting CP – Estoril Praia",
+        "pick": "1 & +1,5",
+        "odds": 1.26,
+        "kickoffIso": "2026-12-22T21:45:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O1.5": true
+          }
+        },
+        "market": "1&O1.5"
+      }
+    ],
+    "total": 2.12,
+    "kind": "toptip"
+  },
+  "combos": []
+}
