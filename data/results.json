@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:12:37+01:00",
+  "updatedAt": "2026-12-22T23:43:53+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -21168,11 +21168,46 @@
         "sporting-cp-estoril-praia": {
           "home": "Sporting CP",
           "away": "Estoril Praia",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "status": "LIVE",
+          "score": {
+            "home": 3,
+            "away": 1
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "R. Zalazar",
+              "team": "home",
+              "minute": 49,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Luís Guilherme",
+              "team": "home",
+              "minute": 62,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "F. Ioannidis",
+              "team": "home",
+              "minute": 75,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Y. Begraoui",
+              "team": "away",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "R. Zalazar 49', Luís Guilherme 62', F. Ioannidis 75', Y. Begraoui 36'",
           "source": "BBC Sport",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-22",
           "note": null
@@ -21236,12 +21271,15 @@
               "status": "pending",
               "parts": {
                 "1": "pending",
-                "O1.5": "pending"
+                "O1.5": "won"
               },
-              "note": "1 : pending ; O1.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
+              "note": "1 : pending ; O1.5 : won",
+              "score": {
+                "home": 3,
+                "away": 1
+              },
+              "scoreText": "3–1",
+              "matchStatus": "LIVE",
               "source": "BBC Sport"
             }
           ]
