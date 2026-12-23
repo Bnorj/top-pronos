@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:43:53+01:00",
+  "updatedAt": "2026-12-23T10:20:54+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -21156,19 +21156,19 @@
         "al-zulfi-fc-al-okhdood-club": {
           "home": "Al-Zulfi FC",
           "away": "Al-Okhdood Club",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         },
         "sporting-cp-estoril-praia": {
           "home": "Sporting CP",
           "away": "Estoril Praia",
-          "status": "LIVE",
+          "status": "FT",
           "score": {
             "home": 3,
             "away": 1
@@ -21205,10 +21205,31 @@
               "minute": 36,
               "ownGoal": false,
               "penalty": false
+            },
+            {
+              "name": "Yanis Begraoui",
+              "team": "away",
+              "minute": 36,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Rodrigo Zalazar",
+              "team": "home",
+              "minute": 49,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Fotis Ioannidis",
+              "team": "home",
+              "minute": 75,
+              "ownGoal": false,
+              "penalty": false
             }
           ],
-          "scorerNote": "R. Zalazar 49', Luís Guilherme 62', F. Ioannidis 75', Y. Begraoui 36'",
-          "source": "BBC Sport",
+          "scorerNote": "R. Zalazar 49', Luís Guilherme 62', F. Ioannidis 75', Y. Begraoui 36', Yanis Begraoui 36', Rodrigo Zalazar 49', Fotis Ioannidis 75'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-22",
           "note": null
         }
@@ -21232,11 +21253,11 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 2.12,
-          "status": "pending",
-          "won": 0,
+          "status": "unverified",
+          "won": 1,
           "lost": 0,
-          "pending": 2,
-          "unverified": 0,
+          "pending": 0,
+          "unverified": 1,
           "legs": [
             {
               "matchId": null,
@@ -21249,9 +21270,9 @@
               "pick": "1X & -3,5",
               "market": "1X&U3.5",
               "odds": 1.68,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21268,18 +21289,317 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.26,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "1": "pending",
+                "1": "won",
                 "O1.5": "won"
               },
-              "note": "1 : pending ; O1.5 : won",
+              "note": "1 : won ; O1.5 : won",
               "score": {
                 "home": 3,
                 "away": 1
               },
               "scoreText": "3–1",
-              "matchStatus": "LIVE",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "dateLabel": "Mercredi 23 décembre 2026",
+      "matches": {
+        "al-masry-el-gouna-fc": {
+          "home": "Al-Masry",
+          "away": "El Gouna FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        },
+        "ross-county-fc-montrose-fc": {
+          "home": "Ross County FC",
+          "away": "Montrose FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-23",
+          "note": null
+        },
+        "ajman-club-al-wasl-fc": {
+          "home": "Ajman Club",
+          "away": "Al Wasl FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        },
+        "smouha-sc-pyramids-fc": {
+          "home": "Smouha SC",
+          "away": "Pyramids FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        },
+        "persib-bandung-bhayangkara-presisi-lampung-fc": {
+          "home": "Persib Bandung",
+          "away": "Bhayangkara Presisi Lampung FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 1.89,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Al-Masry",
+              "away": "El Gouna FC",
+              "league": "Premier League",
+              "country": "Égypte",
+              "date": "2026-12-23",
+              "time": "16:00",
+              "pick": "1X & -3,5",
+              "market": "1X&U3.5",
+              "odds": 1.42,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": null,
+              "home": "Ross County FC",
+              "away": "Montrose FC",
+              "league": "League One",
+              "country": "Écosse",
+              "date": "2026-12-23",
+              "time": "20:45",
+              "pick": "1 & +2,5",
+              "market": "1&O2.5",
+              "odds": 1.33,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O2.5": "pending"
+              },
+              "note": "1 : pending ; O2.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        },
+        {
+          "id": "combo-1",
+          "kind": "combo",
+          "title": "Combo 1",
+          "risky": false,
+          "totalOdds": 3.08,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Ajman Club",
+              "away": "Al Wasl FC",
+              "league": "Ligue du Golfe arabique",
+              "country": "Émirats arabes unis",
+              "date": "2026-12-23",
+              "time": "16:35",
+              "pick": "2 & +1,5",
+              "market": "2&O1.5",
+              "odds": 1.61,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": null,
+              "home": "Smouha SC",
+              "away": "Pyramids FC",
+              "league": "Premier League",
+              "country": "Égypte",
+              "date": "2026-12-23",
+              "time": "19:00",
+              "pick": "2 & -3,5",
+              "market": "2&U3.5",
+              "odds": 1.91,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            }
+          ]
+        },
+        {
+          "id": "grosse",
+          "kind": "grosse",
+          "title": "Grosse cote combo — RISQUÉ",
+          "risky": true,
+          "totalOdds": 9.58,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 5,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Persib Bandung",
+              "away": "Bhayangkara Presisi Lampung FC",
+              "league": "Liga 1",
+              "country": "Indonésie",
+              "date": "2026-12-23",
+              "time": "13:00",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.65,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": null,
+              "home": "Al-Masry",
+              "away": "El Gouna FC",
+              "league": "Premier League",
+              "country": "Égypte",
+              "date": "2026-12-23",
+              "time": "16:00",
+              "pick": "1X & -3,5",
+              "market": "1X&U3.5",
+              "odds": 1.42,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": null,
+              "home": "Ajman Club",
+              "away": "Al Wasl FC",
+              "league": "Ligue du Golfe arabique",
+              "country": "Émirats arabes unis",
+              "date": "2026-12-23",
+              "time": "16:35",
+              "pick": "2 & +1,5",
+              "market": "2&O1.5",
+              "odds": 1.61,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": null,
+              "home": "Smouha SC",
+              "away": "Pyramids FC",
+              "league": "Premier League",
+              "country": "Égypte",
+              "date": "2026-12-23",
+              "time": "19:00",
+              "pick": "2 & -3,5",
+              "market": "2&U3.5",
+              "odds": 1.91,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": null,
+              "home": "Ross County FC",
+              "away": "Montrose FC",
+              "league": "League One",
+              "country": "Écosse",
+              "date": "2026-12-23",
+              "time": "20:45",
+              "pick": "1 & +2,5",
+              "market": "1&O2.5",
+              "odds": 1.33,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O2.5": "pending"
+              },
+              "note": "1 : pending ; O2.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
               "source": "BBC Sport"
             }
           ]
@@ -21289,11 +21609,11 @@
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-22",
+    "to": "2026-12-23",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 6,
+      "pending": 7,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -21814,14 +22134,25 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-23",
+        "dateLabel": "Mercredi 23 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 4,
         "lost": 5,
-        "pending": 1,
-        "unverified": 0,
+        "pending": 3,
+        "unverified": 1,
         "settled": 9,
         "winRate": 44.4
       },
@@ -21829,14 +22160,14 @@
         "won": 3,
         "lost": 2,
         "pending": 1,
-        "unverified": 0,
+        "unverified": 1,
         "settled": 5,
         "winRate": 60.0
       },
       "combo": {
         "won": 1,
         "lost": 1,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 2,
         "winRate": 50.0
@@ -21844,18 +22175,18 @@
       "grosse": {
         "won": 0,
         "lost": 2,
-        "pending": 0,
+        "pending": 1,
         "unverified": 0,
         "settled": 2,
         "winRate": 0.0
       },
       "legs": {
-        "won": 16,
+        "won": 17,
         "lost": 7,
-        "pending": 2,
-        "unverified": 0,
-        "settled": 23,
-        "winRate": 69.6
+        "pending": 9,
+        "unverified": 1,
+        "settled": 24,
+        "winRate": 70.8
       },
       "byDay": [
         {
@@ -21959,8 +22290,35 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "unverified",
               "totalOdds": 2.12
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "dateLabel": "Mercredi 23 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 1.89
+            },
+            {
+              "id": "combo-1",
+              "title": "Combo 1",
+              "kind": "combo",
+              "status": "pending",
+              "totalOdds": 3.08
+            },
+            {
+              "id": "grosse",
+              "title": "Grosse cote combo — RISQUÉ",
+              "kind": "grosse",
+              "status": "pending",
+              "totalOdds": 9.58
             }
           ]
         }
