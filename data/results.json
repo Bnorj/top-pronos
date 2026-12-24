@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:46:43+01:00",
+  "updatedAt": "2026-12-24T23:47:43+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -21314,14 +21314,14 @@
         "al-masry-el-gouna-fc": {
           "home": "Al-Masry",
           "away": "El Gouna FC",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         },
         "ross-county-fc-montrose-fc": {
           "home": "Ross County FC",
@@ -21344,38 +21344,38 @@
         "ajman-club-al-wasl-fc": {
           "home": "Ajman Club",
           "away": "Al Wasl FC",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         },
         "smouha-sc-pyramids-fc": {
           "home": "Smouha SC",
           "away": "Pyramids FC",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         },
         "persib-bandung-bhayangkara-presisi-lampung-fc": {
           "home": "Persib Bandung",
           "away": "Bhayangkara Presisi Lampung FC",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         }
       },
       "topTip": {
@@ -21400,8 +21400,8 @@
           "status": "lost",
           "won": 0,
           "lost": 1,
-          "pending": 1,
-          "unverified": 0,
+          "pending": 0,
+          "unverified": 1,
           "legs": [
             {
               "matchId": null,
@@ -21414,9 +21414,9 @@
               "pick": "1X & -3,5",
               "market": "1X&U3.5",
               "odds": 1.42,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21455,11 +21455,11 @@
           "title": "Combo 1",
           "risky": false,
           "totalOdds": 3.08,
-          "status": "pending",
+          "status": "unverified",
           "won": 0,
           "lost": 0,
-          "pending": 2,
-          "unverified": 0,
+          "pending": 0,
+          "unverified": 2,
           "legs": [
             {
               "matchId": null,
@@ -21472,9 +21472,9 @@
               "pick": "2 & +1,5",
               "market": "2&O1.5",
               "odds": 1.61,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21491,9 +21491,9 @@
               "pick": "2 & -3,5",
               "market": "2&U3.5",
               "odds": 1.91,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21510,8 +21510,8 @@
           "status": "lost",
           "won": 0,
           "lost": 1,
-          "pending": 4,
-          "unverified": 0,
+          "pending": 0,
+          "unverified": 4,
           "legs": [
             {
               "matchId": null,
@@ -21524,9 +21524,9 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.65,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21543,9 +21543,9 @@
               "pick": "1X & -3,5",
               "market": "1X&U3.5",
               "odds": 1.42,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21562,9 +21562,9 @@
               "pick": "2 & +1,5",
               "market": "2&O1.5",
               "odds": 1.61,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21581,9 +21581,9 @@
               "pick": "2 & -3,5",
               "market": "2&U3.5",
               "odds": 1.91,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -22163,8 +22163,8 @@
       "all": {
         "won": 4,
         "lost": 7,
-        "pending": 1,
-        "unverified": 1,
+        "pending": 0,
+        "unverified": 2,
         "settled": 11,
         "winRate": 36.4
       },
@@ -22179,8 +22179,8 @@
       "combo": {
         "won": 1,
         "lost": 1,
-        "pending": 1,
-        "unverified": 0,
+        "pending": 0,
+        "unverified": 1,
         "settled": 2,
         "winRate": 50.0
       },
@@ -22195,8 +22195,8 @@
       "legs": {
         "won": 17,
         "lost": 9,
-        "pending": 7,
-        "unverified": 1,
+        "pending": 0,
+        "unverified": 8,
         "settled": 26,
         "winRate": 65.4
       },
@@ -22322,7 +22322,7 @@
               "id": "combo-1",
               "title": "Combo 1",
               "kind": "combo",
-              "status": "pending",
+              "status": "unverified",
               "totalOdds": 3.08
             },
             {
