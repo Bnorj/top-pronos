@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:47:43+01:00",
+  "updatedAt": "2026-12-25T10:21:24+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -21617,15 +21617,111 @@
           ]
         }
       ]
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "dateLabel": "Vendredi 25 décembre 2026",
+      "matches": {
+        "al-jazira-uae-al-dhafra-ssc": {
+          "home": "Al Jazira (UAE)",
+          "away": "Al Dhafra SSC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        },
+        "usm-blida-mc-el-bayadh": {
+          "home": "USM Blida",
+          "away": "MC El Bayadh",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": null,
+          "sourceUrl": null,
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 2.13,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Al Jazira (UAE)",
+              "away": "Al Dhafra SSC",
+              "league": "Ligue du Golfe arabique",
+              "country": "Émirats arabes unis",
+              "date": "2026-12-25",
+              "time": "13:50",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.27,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            },
+            {
+              "matchId": null,
+              "home": "USM Blida",
+              "away": "MC El Bayadh",
+              "league": "Ligue 2",
+              "country": "Algérie",
+              "date": "2026-12-25",
+              "time": "15:00",
+              "pick": "1 & -3,5",
+              "market": "1&U3.5",
+              "odds": 1.68,
+              "status": "pending",
+              "parts": null,
+              "note": "Match pas encore terminé.",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": null
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-23",
+    "to": "2026-12-25",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 7,
+      "pending": 8,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -22157,13 +22253,24 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-25",
+        "dateLabel": "Vendredi 25 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 4,
         "lost": 7,
-        "pending": 0,
+        "pending": 1,
         "unverified": 2,
         "settled": 11,
         "winRate": 36.4
@@ -22171,7 +22278,7 @@
       "toptip": {
         "won": 3,
         "lost": 3,
-        "pending": 0,
+        "pending": 1,
         "unverified": 1,
         "settled": 6,
         "winRate": 50.0
@@ -22195,7 +22302,7 @@
       "legs": {
         "won": 17,
         "lost": 9,
-        "pending": 0,
+        "pending": 2,
         "unverified": 8,
         "settled": 26,
         "winRate": 65.4
@@ -22331,6 +22438,19 @@
               "kind": "grosse",
               "status": "lost",
               "totalOdds": 9.58
+            }
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "dateLabel": "Vendredi 25 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 2.13
             }
           ]
         }

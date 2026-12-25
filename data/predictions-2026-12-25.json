@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-25",
+  "dateLabel": "Vendredi 25 décembre 2026",
+  "generatedAt": "2026-12-25T10:25+01:00",
+  "oddsSource": "betPawa Cameroun",
+  "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "mode": "combos",
+  "responsibleGambling": {
+    "title": "Jeu responsable — 18 ans et plus",
+    "text": "Les paris sportifs comportent des risques. Ne misez que ce que vous pouvez vous permettre de perdre. Aucun gain n'est garanti.",
+    "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
+  },
+  "combo_toptip": {
+    "title": "Top Tip combo du jour",
+    "legs": [
+      {
+        "league": "Ligue du Golfe arabique",
+        "country": "Émirats arabes unis",
+        "countryCode": "AE",
+        "date": "2026-12-25",
+        "time": "13:50",
+        "home": "Al Jazira (UAE)",
+        "away": "Al Dhafra SSC",
+        "match": "Al Jazira (UAE) – Al Dhafra SSC",
+        "pick": "1 & +1,5",
+        "odds": 1.27,
+        "kickoffIso": "2026-12-25T13:50:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O1.5": true
+          }
+        },
+        "market": "1&O1.5"
+      },
+      {
+        "league": "Ligue 2",
+        "country": "Algérie",
+        "countryCode": "DZ",
+        "date": "2026-12-25",
+        "time": "15:00",
+        "home": "USM Blida",
+        "away": "MC El Bayadh",
+        "match": "USM Blida – MC El Bayadh",
+        "pick": "1 & -3,5",
+        "odds": 1.68,
+        "kickoffIso": "2026-12-25T15:00:00+01:00",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "U3.5": true
+          }
+        },
+        "market": "1&U3.5"
+      }
+    ],
+    "total": 2.13,
+    "kind": "toptip",
+    "id": "toptip"
+  },
+  "combos": []
+}
