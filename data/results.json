@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:44:08+01:00",
+  "updatedAt": "2026-12-26T10:16:24+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -21625,26 +21625,26 @@
         "al-jazira-uae-al-dhafra-ssc": {
           "home": "Al Jazira (UAE)",
           "away": "Al Dhafra SSC",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         },
         "usm-blida-mc-el-bayadh": {
           "home": "USM Blida",
           "away": "MC El Bayadh",
-          "status": "NS",
+          "status": "unverified",
           "score": null,
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
           "source": null,
           "sourceUrl": null,
-          "note": null
+          "note": "Score introuvable sur les sources publiques."
         }
       },
       "topTip": {
@@ -21666,11 +21666,11 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 2.13,
-          "status": "pending",
+          "status": "unverified",
           "won": 0,
           "lost": 0,
-          "pending": 2,
-          "unverified": 0,
+          "pending": 0,
+          "unverified": 2,
           "legs": [
             {
               "matchId": null,
@@ -21683,9 +21683,9 @@
               "pick": "1 & +1,5",
               "market": "1&O1.5",
               "odds": 1.27,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21702,9 +21702,9 @@
               "pick": "1 & -3,5",
               "market": "1&U3.5",
               "odds": 1.68,
-              "status": "pending",
+              "status": "unverified",
               "parts": null,
-              "note": "Match pas encore terminé.",
+              "note": "Score introuvable sur les sources publiques ; non vérifié.",
               "score": null,
               "scoreText": null,
               "matchStatus": "NS",
@@ -21713,15 +21713,117 @@
           ]
         }
       ]
+    },
+    "2026-12-26": {
+      "date": "2026-12-26",
+      "dateLabel": "Samedi 26 décembre 2026",
+      "matches": {
+        "kilmarnock-fc-glasgow-rangers": {
+          "home": "Kilmarnock FC",
+          "away": "Glasgow Rangers",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-26",
+          "note": null
+        },
+        "exeter-city-newport-county": {
+          "home": "Exeter City",
+          "away": "Newport County",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-26",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 2.82,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Kilmarnock FC",
+              "away": "Glasgow Rangers",
+              "league": "Premiership",
+              "country": "Écosse",
+              "date": "2026-12-26",
+              "time": "18:45",
+              "pick": "X2 & +2,5",
+              "market": "X2&O2.5",
+              "odds": 1.61,
+              "status": "pending",
+              "parts": {
+                "X2": "pending",
+                "O2.5": "pending"
+              },
+              "note": "X2 : pending ; O2.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": null,
+              "home": "Exeter City",
+              "away": "Newport County",
+              "league": "League Two",
+              "country": "Angleterre",
+              "date": "2026-12-26",
+              "time": "16:00",
+              "pick": "1X & -3,5",
+              "market": "1X&U3.5",
+              "odds": 1.75,
+              "status": "pending",
+              "parts": {
+                "1X": "pending",
+                "U3.5": "pending"
+              },
+              "note": "1X : pending ; U3.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-25",
+    "to": "2026-12-26",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 8,
+      "pending": 9,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -22264,6 +22366,17 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-26",
+        "dateLabel": "Samedi 26 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
@@ -22271,7 +22384,7 @@
         "won": 4,
         "lost": 7,
         "pending": 1,
-        "unverified": 2,
+        "unverified": 3,
         "settled": 11,
         "winRate": 36.4
       },
@@ -22279,7 +22392,7 @@
         "won": 3,
         "lost": 3,
         "pending": 1,
-        "unverified": 1,
+        "unverified": 2,
         "settled": 6,
         "winRate": 50.0
       },
@@ -22303,7 +22416,7 @@
         "won": 17,
         "lost": 9,
         "pending": 2,
-        "unverified": 8,
+        "unverified": 10,
         "settled": 26,
         "winRate": 65.4
       },
@@ -22449,8 +22562,21 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "unverified",
               "totalOdds": 2.13
+            }
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "dateLabel": "Samedi 26 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 2.82
             }
           ]
         }

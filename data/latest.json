@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "dateLabel": "Vendredi 25 décembre 2026",
-  "generatedAt": "2026-12-25T10:25+01:00",
+  "date": "2026-12-26",
+  "dateLabel": "Samedi 26 décembre 2026",
+  "generatedAt": "2026-12-26T10:15+01:00",
   "oddsSource": "betPawa Cameroun",
   "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
   "mode": "combos",
@@ -11,54 +11,54 @@
     "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
   },
   "combo_toptip": {
+    "id": "toptip",
     "title": "Top Tip combo du jour",
     "legs": [
       {
-        "league": "Ligue du Golfe arabique",
-        "country": "Émirats arabes unis",
-        "countryCode": "AE",
-        "date": "2026-12-25",
-        "time": "13:50",
-        "home": "Al Jazira (UAE)",
-        "away": "Al Dhafra SSC",
-        "match": "Al Jazira (UAE) – Al Dhafra SSC",
-        "pick": "1 & +1,5",
-        "odds": 1.27,
-        "kickoffIso": "2026-12-25T13:50:00+01:00",
+        "league": "Premiership",
+        "country": "Écosse",
+        "countryCode": "GB-SCT",
+        "date": "2026-12-26",
+        "time": "18:45",
+        "home": "Kilmarnock FC",
+        "away": "Glasgow Rangers",
+        "match": "Kilmarnock FC – Glasgow Rangers",
+        "pick": "X2 & +2,5",
+        "odds": 1.61,
+        "kickoffIso": "2026-12-26T18:45:00+01:00",
         "verification": {
           "verdict": "KEEP",
           "parts": {
-            "1": true,
-            "O1.5": true
+            "X2": true,
+            "O2.5": true
           }
         },
-        "market": "1&O1.5"
+        "market": "X2&O2.5"
       },
       {
-        "league": "Ligue 2",
-        "country": "Algérie",
-        "countryCode": "DZ",
-        "date": "2026-12-25",
-        "time": "15:00",
-        "home": "USM Blida",
-        "away": "MC El Bayadh",
-        "match": "USM Blida – MC El Bayadh",
-        "pick": "1 & -3,5",
-        "odds": 1.68,
-        "kickoffIso": "2026-12-25T15:00:00+01:00",
+        "league": "League Two",
+        "country": "Angleterre",
+        "countryCode": "EN",
+        "date": "2026-12-26",
+        "time": "16:00",
+        "home": "Exeter City",
+        "away": "Newport County",
+        "match": "Exeter City – Newport County",
+        "pick": "1X & -3,5",
+        "odds": 1.75,
+        "kickoffIso": "2026-12-26T16:00:00+01:00",
         "verification": {
           "verdict": "KEEP",
           "parts": {
-            "1": true,
+            "1X": true,
             "U3.5": true
           }
         },
-        "market": "1&U3.5"
+        "market": "1X&U3.5"
       }
     ],
-    "total": 2.13,
-    "kind": "toptip",
-    "id": "toptip"
+    "total": 2.82,
+    "kind": "toptip"
   },
   "combos": []
 }
