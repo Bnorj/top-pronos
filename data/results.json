@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:16:24+01:00",
+  "updatedAt": "2026-12-26T23:47:30+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -21721,24 +21721,129 @@
         "kilmarnock-fc-glasgow-rangers": {
           "home": "Kilmarnock FC",
           "away": "Glasgow Rangers",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 4
+          },
+          "htScore": {
+            "home": 0,
+            "away": 2
+          },
+          "scorers": [
+            {
+              "name": "G. Kiltie",
+              "team": "home",
+              "minute": 75,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "E. Fernandez",
+              "team": "away",
+              "minute": 6,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "R. Naderi",
+              "team": "away",
+              "minute": 32,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "C. McCarthy",
+              "team": "away",
+              "minute": 56,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "Kim Min-Su",
+              "team": "away",
+              "minute": 70,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Emmanuel Fernandez",
+              "team": "away",
+              "minute": 6,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Ryan Naderi",
+              "team": "away",
+              "minute": 32,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Cathal McCarthy",
+              "team": "away",
+              "minute": 56,
+              "ownGoal": true,
+              "penalty": false
+            },
+            {
+              "name": "Greg Kiltie",
+              "team": "home",
+              "minute": 75,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "G. Kiltie 75', E. Fernandez 6', R. Naderi 32', C. McCarthy 56' (CSC), Kim Min-Su 70', Emmanuel Fernandez 6', Ryan Naderi 32', Cathal McCarthy 56' (CSC), Greg Kiltie 75'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-26",
           "note": null
         },
         "exeter-city-newport-county": {
           "home": "Exeter City",
           "away": "Newport County",
-          "status": "NS",
-          "score": null,
-          "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
-          "source": "BBC Sport",
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 2
+          },
+          "htScore": {
+            "home": 0,
+            "away": 1
+          },
+          "scorers": [
+            {
+              "name": "K. Etete",
+              "team": "away",
+              "minute": 2,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "H. Biggins",
+              "team": "away",
+              "minute": 76,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Kion Etete",
+              "team": "away",
+              "minute": 2,
+              "ownGoal": false,
+              "penalty": false
+            },
+            {
+              "name": "Harrison Biggins",
+              "team": "away",
+              "minute": 76,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "K. Etete 2', H. Biggins 76', Kion Etete 2', Harrison Biggins 76'",
+          "source": "BBC Sport + ESPN",
           "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2026-12-26",
           "note": null
         }
@@ -21762,10 +21867,10 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 2.82,
-          "status": "pending",
-          "won": 0,
-          "lost": 0,
-          "pending": 2,
+          "status": "lost",
+          "won": 1,
+          "lost": 1,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -21779,16 +21884,19 @@
               "pick": "X2 & +2,5",
               "market": "X2&O2.5",
               "odds": 1.61,
-              "status": "pending",
+              "status": "won",
               "parts": {
-                "X2": "pending",
-                "O2.5": "pending"
+                "X2": "won",
+                "O2.5": "won"
               },
-              "note": "X2 : pending ; O2.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "X2 : won ; O2.5 : won",
+              "score": {
+                "home": 1,
+                "away": 4
+              },
+              "scoreText": "1–4",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             },
             {
               "matchId": null,
@@ -21801,16 +21909,19 @@
               "pick": "1X & -3,5",
               "market": "1X&U3.5",
               "odds": 1.75,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "1X": "pending",
-                "U3.5": "pending"
+                "1X": "lost",
+                "U3.5": "won"
               },
-              "note": "1X : pending ; U3.5 : pending",
-              "score": null,
-              "scoreText": null,
-              "matchStatus": "NS",
-              "source": "BBC Sport"
+              "note": "1X : lost ; U3.5 : won",
+              "score": {
+                "home": 0,
+                "away": 2
+              },
+              "scoreText": "0–2",
+              "matchStatus": "FT",
+              "source": "BBC Sport + ESPN"
             }
           ]
         }
@@ -22382,19 +22493,19 @@
     "combos": {
       "all": {
         "won": 4,
-        "lost": 7,
-        "pending": 1,
+        "lost": 8,
+        "pending": 0,
         "unverified": 3,
-        "settled": 11,
-        "winRate": 36.4
+        "settled": 12,
+        "winRate": 33.3
       },
       "toptip": {
         "won": 3,
-        "lost": 3,
-        "pending": 1,
+        "lost": 4,
+        "pending": 0,
         "unverified": 2,
-        "settled": 6,
-        "winRate": 50.0
+        "settled": 7,
+        "winRate": 42.9
       },
       "combo": {
         "won": 1,
@@ -22413,12 +22524,12 @@
         "winRate": 0.0
       },
       "legs": {
-        "won": 17,
-        "lost": 9,
-        "pending": 2,
+        "won": 18,
+        "lost": 10,
+        "pending": 0,
         "unverified": 10,
-        "settled": 26,
-        "winRate": 65.4
+        "settled": 28,
+        "winRate": 64.3
       },
       "byDay": [
         {
@@ -22575,7 +22686,7 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "lost",
               "totalOdds": 2.82
             }
           ]
