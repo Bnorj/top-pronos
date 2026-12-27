@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:19:35+01:00",
+  "updatedAt": "2026-12-27T23:42:09+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -21934,11 +21934,22 @@
         "mantova-1911-calcio-padova": {
           "home": "Mantova 1911",
           "away": "Calcio Padova",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 1,
+            "away": 0
+          },
           "htScore": null,
-          "scorers": [],
-          "scorerNote": null,
+          "scorers": [
+            {
+              "name": "Lorenzo Ignacchiti",
+              "team": "home",
+              "minute": 51,
+              "ownGoal": false,
+              "penalty": false
+            }
+          ],
+          "scorerNote": "Lorenzo Ignacchiti 51'",
           "source": "ESPN",
           "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261227",
           "note": null
@@ -21946,8 +21957,11 @@
         "us-catanzaro-empoli-fc": {
           "home": "US Catanzaro",
           "away": "Empoli FC",
-          "status": "NS",
-          "score": null,
+          "status": "FT",
+          "score": {
+            "home": 0,
+            "away": 0
+          },
           "htScore": null,
           "scorers": [],
           "scorerNote": null,
@@ -21975,10 +21989,10 @@
           "title": "Top Tip combo du jour",
           "risky": false,
           "totalOdds": 2.07,
-          "status": "pending",
+          "status": "lost",
           "won": 0,
-          "lost": 0,
-          "pending": 2,
+          "lost": 2,
+          "pending": 0,
           "unverified": 0,
           "legs": [
             {
@@ -21992,18 +22006,18 @@
               "pick": "1X & +1,5",
               "market": "1X&O1.5",
               "odds": 1.36,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "1X": "pending",
-                "O1.5": "pending"
+                "1X": "won",
+                "O1.5": "lost"
               },
-              "note": "1X : pending ; O1.5 : pending",
+              "note": "1X : won ; O1.5 : lost",
               "score": {
-                "home": 0,
+                "home": 1,
                 "away": 0
               },
-              "scoreText": "0–0",
-              "matchStatus": "NS",
+              "scoreText": "1–0",
+              "matchStatus": "FT",
               "source": "ESPN"
             },
             {
@@ -22017,18 +22031,18 @@
               "pick": "1X & +1,5",
               "market": "1X&O1.5",
               "odds": 1.52,
-              "status": "pending",
+              "status": "lost",
               "parts": {
-                "1X": "pending",
-                "O1.5": "pending"
+                "1X": "won",
+                "O1.5": "lost"
               },
-              "note": "1X : pending ; O1.5 : pending",
+              "note": "1X : won ; O1.5 : lost",
               "score": {
                 "home": 0,
                 "away": 0
               },
               "scoreText": "0–0",
-              "matchStatus": "NS",
+              "matchStatus": "FT",
               "source": "ESPN"
             }
           ]
@@ -22612,19 +22626,19 @@
     "combos": {
       "all": {
         "won": 4,
-        "lost": 8,
-        "pending": 1,
+        "lost": 9,
+        "pending": 0,
         "unverified": 3,
-        "settled": 12,
-        "winRate": 33.3
+        "settled": 13,
+        "winRate": 30.8
       },
       "toptip": {
         "won": 3,
-        "lost": 4,
-        "pending": 1,
+        "lost": 5,
+        "pending": 0,
         "unverified": 2,
-        "settled": 7,
-        "winRate": 42.9
+        "settled": 8,
+        "winRate": 37.5
       },
       "combo": {
         "won": 1,
@@ -22644,11 +22658,11 @@
       },
       "legs": {
         "won": 18,
-        "lost": 10,
-        "pending": 2,
+        "lost": 12,
+        "pending": 0,
         "unverified": 10,
-        "settled": 28,
-        "winRate": 64.3
+        "settled": 30,
+        "winRate": 60.0
       },
       "byDay": [
         {
@@ -22818,7 +22832,7 @@
               "id": "toptip",
               "title": "Top Tip combo du jour",
               "kind": "toptip",
-              "status": "pending",
+              "status": "lost",
               "totalOdds": 2.07
             }
           ]
