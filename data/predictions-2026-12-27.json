@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-27",
+  "dateLabel": "Dimanche 27 décembre 2026",
+  "generatedAt": "2026-12-27T10:17+01:00",
+  "oddsSource": "betPawa Cameroun",
+  "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "mode": "combos",
+  "responsibleGambling": {
+    "title": "Jeu responsable — 18 ans et plus",
+    "text": "Les paris sportifs comportent des risques. Ne misez que ce que vous pouvez vous permettre de perdre. Aucun gain n'est garanti.",
+    "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
+  },
+  "combo_toptip": {
+    "legs": [
+      {
+        "league": "Serie B",
+        "country": "Italie",
+        "countryCode": "IT",
+        "date": "2026-12-27",
+        "time": "15:00",
+        "home": "Mantova 1911",
+        "away": "Calcio Padova",
+        "kickoffIso": "2026-12-27T15:00:00+01:00",
+        "match": "Mantova 1911 – Calcio Padova",
+        "pick": "1X & +1,5",
+        "odds": 1.36,
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1X": true,
+            "O1.5": true
+          }
+        },
+        "market": "1X&O1.5"
+      },
+      {
+        "league": "Serie B",
+        "country": "Italie",
+        "countryCode": "IT",
+        "date": "2026-12-27",
+        "time": "15:00",
+        "home": "US Catanzaro",
+        "away": "Empoli FC",
+        "kickoffIso": "2026-12-27T15:00:00+01:00",
+        "match": "US Catanzaro – Empoli FC",
+        "pick": "1X & +1,5",
+        "odds": 1.52,
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1X": true,
+            "O1.5": true
+          }
+        },
+        "market": "1X&O1.5"
+      }
+    ],
+    "total": 2.07,
+    "title": "Top Tip combo du jour",
+    "id": "toptip",
+    "kind": "toptip"
+  },
+  "combos": []
+}

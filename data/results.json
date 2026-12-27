@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:47:30+01:00",
+  "updatedAt": "2026-12-27T10:19:35+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -21926,15 +21926,123 @@
           ]
         }
       ]
+    },
+    "2026-12-27": {
+      "date": "2026-12-27",
+      "dateLabel": "Dimanche 27 décembre 2026",
+      "matches": {
+        "mantova-1911-calcio-padova": {
+          "home": "Mantova 1911",
+          "away": "Calcio Padova",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261227",
+          "note": null
+        },
+        "us-catanzaro-empoli-fc": {
+          "home": "US Catanzaro",
+          "away": "Empoli FC",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=20261227",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 2.07,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 2,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Mantova 1911",
+              "away": "Calcio Padova",
+              "league": "Serie B",
+              "country": "Italie",
+              "date": "2026-12-27",
+              "time": "15:00",
+              "pick": "1X & +1,5",
+              "market": "1X&O1.5",
+              "odds": 1.36,
+              "status": "pending",
+              "parts": {
+                "1X": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1X : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": null,
+              "home": "US Catanzaro",
+              "away": "Empoli FC",
+              "league": "Serie B",
+              "country": "Italie",
+              "date": "2026-12-27",
+              "time": "15:00",
+              "pick": "1X & +1,5",
+              "market": "1X&O1.5",
+              "odds": 1.52,
+              "status": "pending",
+              "parts": {
+                "1X": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1X : pending ; O1.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-26",
+    "to": "2026-12-27",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 9,
+      "pending": 10,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -22488,13 +22596,24 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2026-12-27",
+        "dateLabel": "Dimanche 27 décembre 2026",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 4,
         "lost": 8,
-        "pending": 0,
+        "pending": 1,
         "unverified": 3,
         "settled": 12,
         "winRate": 33.3
@@ -22502,7 +22621,7 @@
       "toptip": {
         "won": 3,
         "lost": 4,
-        "pending": 0,
+        "pending": 1,
         "unverified": 2,
         "settled": 7,
         "winRate": 42.9
@@ -22526,7 +22645,7 @@
       "legs": {
         "won": 18,
         "lost": 10,
-        "pending": 0,
+        "pending": 2,
         "unverified": 10,
         "settled": 28,
         "winRate": 64.3
@@ -22688,6 +22807,19 @@
               "kind": "toptip",
               "status": "lost",
               "totalOdds": 2.82
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "dateLabel": "Dimanche 27 décembre 2026",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 2.07
             }
           ]
         }
