@@ -1,0 +1,304 @@
+{
+ "fixtureId": 19722694,
+ "date": "2027-01-02",
+ "time": "15:00",
+ "league": "Premiership",
+ "leagueId": 501,
+ "home": "Motherwell",
+ "away": "St. Johnstone",
+ "homeId": 309,
+ "awayId": 734,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 0,
+  "L": 2,
+  "GF": 7,
+  "GA": 3,
+  "o15": 3,
+  "o25": 2,
+  "o35": 0,
+  "u25": 3,
+  "u35": 5,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "VDVDV",
+  "matches": [
+   "2026-12-19 dom vs Dundee 2-0",
+   "2026-12-05 dom vs Kilmarnock 0-1",
+   "2026-11-28 dom vs Hibernian 3-0",
+   "2026-11-21 dom vs Rangers 1-2",
+   "2026-10-31 dom vs St. Mirren 1-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 1,
+  "D": 2,
+  "L": 2,
+  "GF": 13,
+  "GA": 13,
+  "o15": 5,
+  "o25": 5,
+  "o35": 4,
+  "u25": 0,
+  "u35": 1,
+  "btts": 5,
+  "bttsNo": 0,
+  "seq": "NDVDN",
+  "matches": [
+   "2026-12-19 ext vs Hibernian 2-2",
+   "2026-12-05 ext vs Celtic 1-5",
+   "2026-11-28 ext vs Dundee United 7-2",
+   "2026-11-21 ext vs Falkirk 1-2",
+   "2026-10-31 ext vs Kilmarnock 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 4,
+  "L": 3,
+  "GF": 11,
+  "GA": 10,
+  "o15": 8,
+  "o25": 3,
+  "o35": 0,
+  "u25": 7,
+  "u35": 10,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NNVDDNVDNV",
+  "matches": [
+   "2026-12-30 ext vs Aberdeen 1-1",
+   "2026-12-26 ext vs Celtic 1-1",
+   "2026-12-19 dom vs Dundee 2-0",
+   "2026-12-13 ext vs Hearts 0-3",
+   "2026-12-05 dom vs Kilmarnock 0-1",
+   "2026-12-02 ext vs Falkirk 1-1",
+   "2026-11-28 dom vs Hibernian 3-0",
+   "2026-11-21 dom vs Rangers 1-2",
+   "2026-11-07 ext vs Dundee United 1-1",
+   "2026-10-31 dom vs St. Mirren 1-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 2,
+  "D": 4,
+  "L": 4,
+  "GF": 20,
+  "GA": 23,
+  "o15": 9,
+  "o25": 9,
+  "o35": 7,
+  "u25": 1,
+  "u35": 3,
+  "btts": 9,
+  "bttsNo": 1,
+  "seq": "NDNDDVDVNN",
+  "matches": [
+   "2026-12-30 dom vs Hearts 0-0",
+   "2026-12-26 dom vs Aberdeen 2-3",
+   "2026-12-19 ext vs Hibernian 2-2",
+   "2026-12-05 ext vs Celtic 1-5",
+   "2026-12-02 dom vs St. Mirren 1-4",
+   "2026-11-28 ext vs Dundee United 7-2",
+   "2026-11-21 ext vs Falkirk 1-2",
+   "2026-11-07 dom vs Dundee 2-1",
+   "2026-10-31 ext vs Kilmarnock 2-2",
+   "2026-10-28 dom vs Motherwell 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 3,
+  "D": 1,
+  "awayW": 1,
+  "o15": 5,
+  "o25": 5,
+  "o35": 2,
+  "u25": 0,
+  "u35": 3,
+  "btts": 5,
+  "bttsNo": 0,
+  "matches": [
+   "2026-10-28 St. Johnstone vs Motherwell 2-2 (score ext de l'équipe qui reçoit)",
+   "2025-04-26 Motherwell vs St. Johnstone 3-2 (score dom de l'équipe qui reçoit)",
+   "2025-01-25 St. Johnstone vs Motherwell 1-2 (score ext de l'équipe qui reçoit)",
+   "2024-11-09 Motherwell vs St. Johnstone 2-1 (score dom de l'équipe qui reçoit)",
+   "2024-08-31 St. Johnstone vs Motherwell 2-1 (score ext de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "309": {
+   "position": 7,
+   "points": 22,
+   "played": 21,
+   "home": {
+    "P": 10,
+    "W": 4,
+    "D": 1,
+    "L": 5,
+    "GF": 10,
+    "GA": 11
+   },
+   "away": {
+    "P": 11,
+    "W": 1,
+    "D": 6,
+    "L": 4,
+    "GF": 14,
+    "GA": 19
+   },
+   "nTeams": 12
+  },
+  "734": {
+   "position": 8,
+   "points": 22,
+   "played": 20,
+   "home": {
+    "P": 10,
+    "W": 3,
+    "D": 4,
+    "L": 3,
+    "GF": 15,
+    "GA": 17
+   },
+   "away": {
+    "P": 10,
+    "W": 2,
+    "D": 3,
+    "L": 5,
+    "GF": 16,
+    "GA": 21
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Motherwell": {
+   "prev": "2026-12-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "St. Johnstone": {
+   "prev": "2026-12-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Motherwell seulement 3/5 victoires à domicile (VDVDV)",
+    "✔ St. Johnstone 1/5 victoires à l'extérieur",
+    "✔ H2H 3V-1N-1D pour Motherwell",
+    "✔ Motherwell 7e contre 8e",
+    "✔ aucun absent clé chez Motherwell"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ St. Johnstone seulement 1/5 victoires à l'extérieur (NDVDN)",
+    "✘ Motherwell a gagné 3/5 à domicile",
+    "✘ H2H négatif pour St. Johnstone (1V-1N-3D)",
+    "✘ St. Johnstone 8e, moins bien classé que Motherwell (7e)",
+    "✔ aucun absent clé chez St. Johnstone"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Motherwell 2 défaites sur 5 à domicile (VDVDV)",
+    "✔ St. Johnstone 1/5 victoires à l'extérieur",
+    "✔ H2H St. Johnstone 1 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ St. Johnstone 2 défaites sur 5 à l'extérieur (NDVDN)",
+    "✘ Motherwell 3/5 victoires à domicile",
+    "✘ H2H Motherwell 3 victoires sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Motherwell 0/5, St. Johnstone 2/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Motherwell à domicile",
+    "✔ +1,5 buts : 5/5 matchs de St. Johnstone à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Motherwell à domicile",
+    "✔ +2,5 buts : 5/5 matchs de St. Johnstone à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de Motherwell à domicile",
+    "✔ +3,5 buts : 4/5 matchs de St. Johnstone à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Motherwell à domicile",
+    "✘ -2,5 buts : seulement 0/5 matchs de St. Johnstone à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de Motherwell à domicile",
+    "✘ -3,5 buts : seulement 1/5 matchs de St. Johnstone à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Motherwell à domicile",
+    "✔ les 2 marquent : 5/5 matchs de St. Johnstone à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Motherwell à domicile",
+    "✘ les 2 ne marquent pas : seulement 0/5 matchs de St. Johnstone à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2027-01-02 15:00 · Premiership · Motherwell – St. Johnstone (fixture SportMonks 19722694)\n  Motherwell à domicile (5 derniers) : 3V-0N-2D, buts 7-3 (VDVDV)\n  St. Johnstone à l'extérieur (5 derniers) : 1V-2N-2D, buts 13-13 (NDVDN)\n  10 derniers toutes venues : Motherwell 3V-4N-3D, buts 11-10 (NNVDDNVDNV) | St. Johnstone 2V-4N-4D, buts 20-23 (NDNDDVDVNN)\n  H2H 5 derniers (SportMonks head-to-head) : 3V Motherwell / 1N / 1V St. Johnstone — 2026-10-28 St. Johnstone vs Motherwell 2-2 (score ext de l'équipe qui reçoit) | 2025-04-26 Motherwell vs St. Johnstone 3-2 (score dom de l'équipe qui reçoit) | 2025-01-25 St. Johnstone vs Motherwell 1-2 (score ext de l'équipe qui reçoit) | 2024-11-09 Motherwell vs St. Johnstone 2-1 (score dom de l'équipe qui reçoit) | 2024-08-31 St. Johnstone vs Motherwell 2-1 (score ext de l'équipe qui reçoit)\n  Classement SportMonks : Motherwell 7e (22 pts) | St. Johnstone 8e (22 pts)\n  Absents clés (SportMonks) : aucun"
+}

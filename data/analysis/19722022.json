@@ -1,0 +1,304 @@
+{
+ "fixtureId": 19722022,
+ "date": "2027-01-02",
+ "time": "15:00",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Arsenal",
+ "away": "Ipswich Town",
+ "homeId": 19,
+ "awayId": 116,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 4,
+  "D": 1,
+  "L": 0,
+  "GF": 12,
+  "GA": 5,
+  "o15": 4,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VVNVV",
+  "matches": [
+   "2026-12-20 dom vs Manchester United 3-2",
+   "2026-12-13 dom vs AFC Bournemouth 4-1",
+   "2026-11-29 dom vs Manchester City 2-2",
+   "2026-11-07 dom vs Hull City 1-0",
+   "2026-10-24 dom vs Everton 2-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 1,
+  "L": 4,
+  "GF": 3,
+  "GA": 12,
+  "o15": 5,
+  "o25": 3,
+  "o35": 2,
+  "u25": 2,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DDDDN",
+  "matches": [
+   "2026-12-20 ext vs Brighton & Hove Albion 0-4",
+   "2026-12-05 ext vs Leeds United 1-2",
+   "2026-12-01 ext vs Coventry City 0-2",
+   "2026-11-21 ext vs Tottenham Hotspur 0-2",
+   "2026-10-31 ext vs Hull City 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 5,
+  "L": 0,
+  "GF": 18,
+  "GA": 11,
+  "o15": 8,
+  "o25": 5,
+  "o35": 4,
+  "u25": 5,
+  "u35": 6,
+  "btts": 8,
+  "bttsNo": 2,
+  "seq": "VNVVNNNNVV",
+  "matches": [
+   "2026-12-30 ext vs Fulham 2-1",
+   "2026-12-27 ext vs Crystal Palace 1-1",
+   "2026-12-20 dom vs Manchester United 3-2",
+   "2026-12-13 dom vs AFC Bournemouth 4-1",
+   "2026-12-06 ext vs Tottenham Hotspur 1-1",
+   "2026-12-02 ext vs Brentford 1-1",
+   "2026-11-29 dom vs Manchester City 2-2",
+   "2026-11-21 ext vs Newcastle United 2-2",
+   "2026-11-07 dom vs Hull City 1-0",
+   "2026-11-01 ext vs Liverpool 1-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 0,
+  "D": 3,
+  "L": 7,
+  "GF": 6,
+  "GA": 23,
+  "o15": 9,
+  "o25": 7,
+  "o35": 4,
+  "u25": 3,
+  "u35": 6,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DNDDDDNDDN",
+  "matches": [
+   "2026-12-30 dom vs Chelsea 0-4",
+   "2026-12-26 dom vs Brentford 0-0",
+   "2026-12-20 ext vs Brighton & Hove Albion 0-4",
+   "2026-12-12 dom vs Newcastle United 0-3",
+   "2026-12-05 ext vs Leeds United 1-2",
+   "2026-12-01 ext vs Coventry City 0-2",
+   "2026-11-28 dom vs Aston Villa 2-2",
+   "2026-11-21 ext vs Tottenham Hotspur 0-2",
+   "2026-11-08 dom vs AFC Bournemouth 1-2",
+   "2026-10-31 ext vs Hull City 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 5,
+  "D": 0,
+  "awayW": 0,
+  "o15": 3,
+  "o25": 1,
+  "o35": 1,
+  "u25": 4,
+  "u35": 4,
+  "btts": 0,
+  "bttsNo": 5,
+  "matches": [
+   "2025-04-20 Ipswich Town vs Arsenal 4-0 (score ext de l'équipe qui reçoit)",
+   "2024-12-27 Arsenal vs Ipswich Town 1-0 (score dom de l'équipe qui reçoit)",
+   "2002-04-21 Arsenal vs Ipswich Town 2-0 (score dom de l'équipe qui reçoit)",
+   "2001-12-01 Ipswich Town vs Arsenal 2-0 (score ext de l'équipe qui reçoit)",
+   "2001-02-10 Arsenal vs Ipswich Town 1-0 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "19": {
+   "position": 1,
+   "points": 41,
+   "played": 18,
+   "home": {
+    "P": 8,
+    "W": 7,
+    "D": 1,
+    "L": 0,
+    "GF": 19,
+    "GA": 7
+   },
+   "away": {
+    "P": 10,
+    "W": 5,
+    "D": 4,
+    "L": 1,
+    "GF": 12,
+    "GA": 9
+   },
+   "nTeams": 20
+  },
+  "116": {
+   "position": 20,
+   "points": 13,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 2,
+    "D": 3,
+    "L": 4,
+    "GF": 8,
+    "GA": 16
+   },
+   "away": {
+    "P": 9,
+    "W": 1,
+    "D": 1,
+    "L": 7,
+    "GF": 10,
+    "GA": 23
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [],
+ "congestion": {
+  "Arsenal": {
+   "prev": "2026-12-30",
+   "next": "2027-01-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Ipswich Town": {
+   "prev": "2026-12-30",
+   "next": "2027-01-06",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": true,
+   "reasons": [
+    "✔ Arsenal 4/5 victoires à domicile (VVNVV)",
+    "✔ Ipswich Town 0/5 victoires à l'extérieur",
+    "✔ H2H 5V-0N-0D pour Arsenal",
+    "✔ Arsenal 1e contre 20e",
+    "✔ aucun absent clé chez Arsenal"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Ipswich Town seulement 0/5 victoires à l'extérieur (DDDDN)",
+    "✘ Arsenal a gagné 4/5 à domicile",
+    "✘ H2H négatif pour Ipswich Town (0V-0N-5D)",
+    "✘ Ipswich Town 20e, moins bien classé que Arsenal (1e)",
+    "✔ aucun absent clé chez Ipswich Town"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Arsenal 0 défaite(s) sur 5 à domicile (VVNVV)",
+    "✔ Ipswich Town 0/5 victoires à l'extérieur",
+    "✔ H2H Ipswich Town 0 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Ipswich Town 4 défaites sur 5 à l'extérieur (DDDDN)",
+    "✘ Arsenal 4/5 victoires à domicile",
+    "✘ H2H Arsenal 5 victoires sur 5"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Arsenal 1/5 dom, Ipswich Town 1/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Arsenal à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Ipswich Town à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Arsenal à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 3/5 matchs de Arsenal à domicile",
+    "✘ +3,5 buts : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Arsenal à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 2/5 matchs de Arsenal à domicile",
+    "✘ -3,5 buts : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Arsenal à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Ipswich Town à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Arsenal à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Ipswich Town à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2027-01-02 15:00 · Premier League · Arsenal – Ipswich Town (fixture SportMonks 19722022)\n  Arsenal à domicile (5 derniers) : 4V-1N-0D, buts 12-5 (VVNVV)\n  Ipswich Town à l'extérieur (5 derniers) : 0V-1N-4D, buts 3-12 (DDDDN)\n  10 derniers toutes venues : Arsenal 5V-5N-0D, buts 18-11 (VNVVNNNNVV) | Ipswich Town 0V-3N-7D, buts 6-23 (DNDDDDNDDN)\n  H2H 5 derniers (SportMonks head-to-head) : 5V Arsenal / 0N / 0V Ipswich Town — 2025-04-20 Ipswich Town vs Arsenal 4-0 (score ext de l'équipe qui reçoit) | 2024-12-27 Arsenal vs Ipswich Town 1-0 (score dom de l'équipe qui reçoit) | 2002-04-21 Arsenal vs Ipswich Town 2-0 (score dom de l'équipe qui reçoit) | 2001-12-01 Ipswich Town vs Arsenal 2-0 (score ext de l'équipe qui reçoit) | 2001-02-10 Arsenal vs Ipswich Town 1-0 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Arsenal 1e (41 pts) | Ipswich Town 20e (13 pts)\n  Absents clés (SportMonks) : aucun"
+}

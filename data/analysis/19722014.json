@@ -1,0 +1,410 @@
+{
+ "fixtureId": 19722014,
+ "date": "2027-01-02",
+ "time": "15:00",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Sunderland",
+ "away": "Hull City",
+ "homeId": 3,
+ "awayId": 22,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 3,
+  "L": 1,
+  "GF": 5,
+  "GA": 6,
+  "o15": 3,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "NNDVN",
+  "matches": [
+   "2026-12-20 dom vs Crystal Palace 2-2",
+   "2026-12-13 dom vs Nottingham Forest 2-2",
+   "2026-11-29 dom vs Tottenham Hotspur 0-2",
+   "2026-11-08 dom vs Chelsea 1-0",
+   "2026-10-25 dom vs Leeds United 0-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 0,
+  "L": 3,
+  "GF": 6,
+  "GA": 6,
+  "o15": 3,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVVDD",
+  "matches": [
+   "2026-12-19 ext vs Manchester City 1-2",
+   "2026-12-05 ext vs AFC Bournemouth 2-0",
+   "2026-11-29 ext vs Crystal Palace 3-2",
+   "2026-11-07 ext vs Arsenal 0-1",
+   "2026-10-17 ext vs Fulham 0-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 10,
+  "GA": 13,
+  "o15": 7,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 4,
+  "bttsNo": 6,
+  "seq": "DVNNVDDNVD",
+  "matches": [
+   "2026-12-30 ext vs Manchester United 0-2",
+   "2026-12-26 ext vs Everton 2-0",
+   "2026-12-20 dom vs Crystal Palace 2-2",
+   "2026-12-13 dom vs Nottingham Forest 2-2",
+   "2026-12-06 ext vs Newcastle United 1-0",
+   "2026-12-02 ext vs Liverpool 1-2",
+   "2026-11-29 dom vs Tottenham Hotspur 0-2",
+   "2026-11-21 ext vs Aston Villa 0-0",
+   "2026-11-08 dom vs Chelsea 1-0",
+   "2026-10-31 ext vs Coventry City 1-3"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 3,
+  "L": 3,
+  "GF": 14,
+  "GA": 14,
+  "o15": 9,
+  "o25": 4,
+  "o35": 3,
+  "u25": 6,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "DNDVVNVVDN",
+  "matches": [
+   "2026-12-29 dom vs Leeds United 0-5",
+   "2026-12-26 dom vs Liverpool 1-1",
+   "2026-12-19 ext vs Manchester City 1-2",
+   "2026-12-14 dom vs Tottenham Hotspur 2-0",
+   "2026-12-05 ext vs AFC Bournemouth 2-0",
+   "2026-12-02 dom vs Nottingham Forest 1-1",
+   "2026-11-29 ext vs Crystal Palace 3-2",
+   "2026-11-22 dom vs Brighton & Hove Albion 2-0",
+   "2026-11-07 ext vs Arsenal 0-1",
+   "2026-10-31 dom vs Ipswich Town 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 2,
+  "o15": 5,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2017-05-06 Hull City vs Sunderland 2-0 (score ext de l'équipe qui reçoit)",
+   "2016-11-19 Sunderland vs Hull City 3-0 (score dom de l'équipe qui reçoit)",
+   "2015-03-03 Hull City vs Sunderland 1-1 (score ext de l'équipe qui reçoit)",
+   "2014-12-26 Sunderland vs Hull City 1-3 (score dom de l'équipe qui reçoit)",
+   "2014-02-08 Sunderland vs Hull City 0-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "22": {
+   "position": 11,
+   "points": 25,
+   "played": 18,
+   "home": {
+    "P": 10,
+    "W": 3,
+    "D": 6,
+    "L": 1,
+    "GF": 13,
+    "GA": 12
+   },
+   "away": {
+    "P": 8,
+    "W": 3,
+    "D": 1,
+    "L": 4,
+    "GF": 10,
+    "GA": 10
+   },
+   "nTeams": 20
+  },
+  "3": {
+   "position": 16,
+   "points": 17,
+   "played": 18,
+   "home": {
+    "P": 8,
+    "W": 2,
+    "D": 3,
+    "L": 3,
+    "GF": 6,
+    "GA": 10
+   },
+   "away": {
+    "P": 10,
+    "W": 2,
+    "D": 2,
+    "L": 6,
+    "GF": 10,
+    "GA": 17
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 21412837,
+   "name": "Eliot Matazo",
+   "teamId": 22,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-04-25",
+   "until": "2027-02-19",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37259208,
+   "name": "Romaine Mundle",
+   "teamId": 3,
+   "category": "injury",
+   "reason": "Knee Injury",
+   "since": "2026-09-20",
+   "until": "2027-01-10",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": 1,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 4892,
+   "name": "Kieran Dowell",
+   "teamId": 22,
+   "category": "suspended",
+   "reason": "No Eligibility",
+   "since": "2026-09-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37595365,
+   "name": "Óscar Zambrano",
+   "teamId": 22,
+   "category": "suspended",
+   "reason": "No Eligibility",
+   "since": "2026-09-07",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 7330507,
+   "name": "Brian Brobbey",
+   "teamId": 3,
+   "category": "injury",
+   "reason": "Muscle Injury",
+   "since": "2026-11-08",
+   "until": null,
+   "lineups": 8,
+   "goals": 3,
+   "assists": null,
+   "minutes": 668,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 11022894,
+   "name": "Hidemasa Morita",
+   "teamId": 22,
+   "category": "injury",
+   "reason": "Calf Problems",
+   "since": "2026-11-23",
+   "until": "2027-01-09",
+   "lineups": 1,
+   "goals": null,
+   "assists": null,
+   "minutes": 107,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 258137,
+   "name": "Omar Alderete",
+   "teamId": 3,
+   "category": "injury",
+   "reason": "Unknown Injury",
+   "since": "2026-11-26",
+   "until": null,
+   "lineups": 2,
+   "goals": null,
+   "assists": null,
+   "minutes": 210,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Sunderland": {
+   "prev": "2026-12-30",
+   "next": "2027-01-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Hull City": {
+   "prev": "2026-12-29",
+   "next": "2027-01-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Sunderland seulement 1/5 victoires à domicile (NNDVN)",
+    "✘ Hull City a gagné 2/5 à l'extérieur",
+    "✔ H2H 2V-1N-2D pour Sunderland",
+    "✘ Sunderland 16e, moins bien classé que Hull City (11e)",
+    "✔ aucun absent clé chez Sunderland"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Hull City seulement 2/5 victoires à l'extérieur (DVVDD)",
+    "✔ Sunderland 1/5 victoires à domicile",
+    "✔ H2H 2V-1N-2D pour Hull City",
+    "✔ Hull City 11e contre 16e",
+    "✔ aucun absent clé chez Hull City"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Sunderland 1 défaite(s) sur 5 à domicile (NNDVN)",
+    "✔ Hull City 2/5 victoires à l'extérieur",
+    "✔ H2H Hull City 2 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Hull City 3 défaites sur 5 à l'extérieur (DVVDD)",
+    "✔ Sunderland 1/5 victoires à domicile",
+    "✔ H2H Sunderland 2 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Sunderland 3/5, Hull City 0/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Sunderland à domicile",
+    "✘ +1,5 buts : seulement 3/5 matchs de Hull City à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Sunderland à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Hull City à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 2/5 matchs de Sunderland à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Hull City à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Sunderland à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Hull City à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -3,5 buts : seulement 3/5 matchs de Sunderland à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Hull City à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Sunderland à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Hull City à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Sunderland à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Hull City à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2027-01-02 15:00 · Premier League · Sunderland – Hull City (fixture SportMonks 19722014)\n  Sunderland à domicile (5 derniers) : 1V-3N-1D, buts 5-6 (NNDVN)\n  Hull City à l'extérieur (5 derniers) : 2V-0N-3D, buts 6-6 (DVVDD)\n  10 derniers toutes venues : Sunderland 3V-3N-4D, buts 10-13 (DVNNVDDNVD) | Hull City 4V-3N-3D, buts 14-14 (DNDVVNVVDN)\n  H2H 5 derniers (SportMonks head-to-head) : 2V Sunderland / 1N / 2V Hull City — 2017-05-06 Hull City vs Sunderland 2-0 (score ext de l'équipe qui reçoit) | 2016-11-19 Sunderland vs Hull City 3-0 (score dom de l'équipe qui reçoit) | 2015-03-03 Hull City vs Sunderland 1-1 (score ext de l'équipe qui reçoit) | 2014-12-26 Sunderland vs Hull City 1-3 (score dom de l'équipe qui reçoit) | 2014-02-08 Sunderland vs Hull City 0-2 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Sunderland 16e (17 pts) | Hull City 11e (25 pts)\n  Absents clés (SportMonks) : aucun"
+}

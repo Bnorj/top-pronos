@@ -1,0 +1,91 @@
+{
+  "date": "2027-01-02",
+  "dateLabel": "Samedi 2 janvier 2027",
+  "generatedAt": "2027-01-02T11:36+01:00",
+  "oddsSource": "betPawa Cameroun",
+  "verificationNote": "Chaque partie vérifiée avec SportMonks ou football-stats : forme récente, domicile/extérieur, H2H, classement, absents.",
+  "mode": "combos",
+  "responsibleGambling": {
+    "title": "Jeu responsable — 18 ans et plus",
+    "text": "Les paris sportifs comportent des risques. Ne misez que ce que vous pouvez vous permettre de perdre. Aucun gain n'est garanti.",
+    "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
+  },
+  "combo_toptip": {
+    "id": "toptip",
+    "title": "Top Tip combo du jour",
+    "legs": [
+      {
+        "league": "Segunda División",
+        "country": "Espagne",
+        "countryCode": "ES",
+        "date": "2027-01-02",
+        "time": "14:00",
+        "home": "Eibar",
+        "away": "Real Sociedad II",
+        "kickoffIso": "2027-01-02T14:00+01:00",
+        "match": "Eibar – Real Sociedad II",
+        "pick": "1X & -4,5",
+        "odds": 1.42,
+        "fsUrl": "https://football-stats.co.uk/match/eibar-real-sociedad-ii-2027-01-02/",
+        "betpawaId": "38696271",
+        "market": "1X&U4.5",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1X": true,
+            "U4.5": true
+          }
+        }
+      },
+      {
+        "league": "Premier League",
+        "country": "Angleterre",
+        "countryCode": "GB",
+        "date": "2027-01-02",
+        "time": "16:00",
+        "home": "Arsenal",
+        "away": "Ipswich",
+        "kickoffIso": "2027-01-02T16:00+01:00",
+        "match": "Arsenal – Ipswich",
+        "pick": "1 & +1,5",
+        "odds": 1.28,
+        "fsUrl": "https://football-stats.co.uk/match/arsenal-ipswich-2027-01-02/",
+        "betpawaId": "40047303",
+        "market": "1&O1.5",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "1": true,
+            "O1.5": true
+          }
+        }
+      },
+      {
+        "league": "LaLiga",
+        "country": "Espagne",
+        "countryCode": "ES",
+        "date": "2027-01-02",
+        "time": "21:00",
+        "home": "Espanyol",
+        "away": "FC Barcelone",
+        "kickoffIso": "2027-01-02T21:00+01:00",
+        "match": "Espanyol – FC Barcelone",
+        "pick": "2 & +1,5",
+        "odds": 1.24,
+        "fsUrl": "https://football-stats.co.uk/match/espanyol-barcelona-2027-01-02/",
+        "betpawaId": "38696267",
+        "market": "2&O1.5",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "2": true,
+            "O1.5": true
+          }
+        }
+      }
+    ],
+    "total": 2.25,
+    "kind": "toptip"
+  },
+  "combos": []
+}

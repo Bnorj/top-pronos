@@ -1,0 +1,441 @@
+{
+ "fixtureId": 19722033,
+ "date": "2026-12-30",
+ "time": "20:15",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Aston Villa",
+ "away": "Liverpool",
+ "homeId": 15,
+ "awayId": 8,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 3,
+  "L": 0,
+  "GF": 8,
+  "GA": 5,
+  "o15": 4,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 3,
+  "bttsNo": 2,
+  "seq": "VNVNN",
+  "matches": [
+   "2026-12-26 dom vs Leeds United 2-0",
+   "2026-12-05 dom vs Crystal Palace 3-3",
+   "2026-12-02 dom vs Everton 2-1",
+   "2026-11-21 dom vs Sunderland 0-0",
+   "2026-10-31 dom vs Fulham 1-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 7,
+  "GA": 7,
+  "o15": 5,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NDNVV",
+  "matches": [
+   "2026-12-26 ext vs Hull City 1-1",
+   "2026-12-05 ext vs Chelsea 0-3",
+   "2026-11-29 ext vs Everton 1-1",
+   "2026-11-08 ext vs Crystal Palace 3-1",
+   "2026-10-17 ext vs Brentford 2-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 5,
+  "L": 0,
+  "GF": 24,
+  "GA": 12,
+  "o15": 9,
+  "o25": 6,
+  "o35": 4,
+  "u25": 4,
+  "u35": 6,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VVVNVNNNNV",
+  "matches": [
+   "2026-12-26 dom vs Leeds United 2-0",
+   "2026-12-21 ext vs Chelsea 2-0",
+   "2026-12-13 ext vs Coventry City 6-0",
+   "2026-12-05 dom vs Crystal Palace 3-3",
+   "2026-12-02 dom vs Everton 2-1",
+   "2026-11-28 ext vs Ipswich Town 2-2",
+   "2026-11-21 dom vs Sunderland 0-0",
+   "2026-11-08 ext vs Manchester United 4-4",
+   "2026-10-31 dom vs Fulham 1-1",
+   "2026-10-24 dom vs Manchester City 2-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 15,
+  "GA": 9,
+  "o15": 8,
+  "o25": 5,
+  "o35": 2,
+  "u25": 5,
+  "u35": 8,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NVNDVNVVDV",
+  "matches": [
+   "2026-12-26 ext vs Hull City 1-1",
+   "2026-12-19 dom vs Tottenham Hotspur 2-1",
+   "2026-12-12 dom vs Leeds United 0-0",
+   "2026-12-05 ext vs Chelsea 0-3",
+   "2026-12-02 dom vs Sunderland 2-1",
+   "2026-11-29 ext vs Everton 1-1",
+   "2026-11-22 dom vs Manchester United 4-0",
+   "2026-11-08 ext vs Crystal Palace 3-1",
+   "2026-11-01 dom vs Arsenal 0-1",
+   "2026-10-25 dom vs Brighton & Hove Albion 2-0"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 1,
+  "D": 2,
+  "awayW": 2,
+  "o15": 5,
+  "o25": 3,
+  "o35": 3,
+  "u25": 2,
+  "u35": 2,
+  "btts": 3,
+  "bttsNo": 2,
+  "matches": [
+   "2026-05-15 Aston Villa vs Liverpool 4-2 (score dom de l'équipe qui reçoit)",
+   "2025-11-01 Liverpool vs Aston Villa 0-2 (score ext de l'équipe qui reçoit)",
+   "2025-02-19 Aston Villa vs Liverpool 2-2 (score dom de l'équipe qui reçoit)",
+   "2024-11-09 Liverpool vs Aston Villa 0-2 (score ext de l'équipe qui reçoit)",
+   "2024-05-13 Aston Villa vs Liverpool 3-3 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "8": {
+   "position": 5,
+   "points": 30,
+   "played": 17,
+   "home": {
+    "P": 9,
+    "W": 4,
+    "D": 3,
+    "L": 2,
+    "GF": 12,
+    "GA": 8
+   },
+   "away": {
+    "P": 8,
+    "W": 4,
+    "D": 3,
+    "L": 1,
+    "GF": 12,
+    "GA": 9
+   },
+   "nTeams": 20
+  },
+  "15": {
+   "position": 6,
+   "points": 28,
+   "played": 17,
+   "home": {
+    "P": 9,
+    "W": 3,
+    "D": 4,
+    "L": 2,
+    "GF": 13,
+    "GA": 11
+   },
+   "away": {
+    "P": 8,
+    "W": 4,
+    "D": 3,
+    "L": 1,
+    "GF": 18,
+    "GA": 12
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37316835,
+   "name": "Conor Bradley",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-01-09",
+   "until": "2027-01-30",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 9606060,
+   "name": "Vitezslav Jaros",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-02-20",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37288979,
+   "name": "Hugo Ekitiké",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Achilles tendon rupture",
+   "since": "2026-04-15",
+   "until": "2027-02-28",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 22878573,
+   "name": "Amadou Onana",
+   "teamId": 15,
+   "category": "injury",
+   "reason": "Cruciate Ligament Tear",
+   "since": "2026-07-07",
+   "until": "2027-06-01",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 5270462,
+   "name": "Ryan Gravenberch",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Heel Injury",
+   "since": "2026-11-03",
+   "until": "2026-12-30",
+   "lineups": 4,
+   "goals": null,
+   "assists": 1,
+   "minutes": 344,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 1743,
+   "name": "Virgil van Dijk",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Inflammation In The Knee",
+   "since": "2026-12-06",
+   "until": "2027-01-02",
+   "lineups": 14,
+   "goals": null,
+   "assists": null,
+   "minutes": 1260,
+   "key": true,
+   "keyReason": "titulaire régulier (14 titularisations / 17 matchs)"
+  },
+  {
+   "playerId": 37317369,
+   "name": "Bradley Barcola",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Muscular problems",
+   "since": "2026-12-23",
+   "until": null,
+   "lineups": 11,
+   "goals": 1,
+   "assists": 5,
+   "minutes": 905,
+   "key": true,
+   "keyReason": "titulaire régulier (11 titularisations / 17 matchs) ; 1 buts + 5 passes déc."
+  },
+  {
+   "playerId": 30062,
+   "name": "Cody Gakpo",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Muscular problems",
+   "since": "2026-12-24",
+   "until": null,
+   "lineups": 9,
+   "goals": 3,
+   "assists": 3,
+   "minutes": 782,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 17 matchs) ; 3 buts + 3 passes déc."
+  },
+  {
+   "playerId": 37402348,
+   "name": "João Gomes",
+   "teamId": 15,
+   "category": "suspended",
+   "reason": "Indirect Card Suspension",
+   "since": "2026-12-22",
+   "until": "2026-12-31",
+   "lineups": 9,
+   "goals": 2,
+   "assists": 2,
+   "minutes": 756,
+   "key": true,
+   "keyReason": "titulaire régulier (9 titularisations / 17 matchs) ; 2 buts + 2 passes déc."
+  }
+ ],
+ "congestion": {
+  "Aston Villa": {
+   "prev": "2026-12-26",
+   "next": "2027-01-02",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Liverpool": {
+   "prev": "2026-12-26",
+   "next": "2027-01-02",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Aston Villa seulement 2/5 victoires à domicile (VNVNN)",
+    "✘ Liverpool a gagné 2/5 à l'extérieur",
+    "✘ H2H négatif pour Aston Villa (1V-2N-2D)",
+    "✘ Aston Villa 6e, moins bien classé que Liverpool (5e)",
+    "✘ absent(s) clé(s) chez Aston Villa : João Gomes (titulaire régulier (9 titularisations / 17 matchs) ; 2 buts + 2 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Liverpool seulement 2/5 victoires à l'extérieur (NDNVV)",
+    "✘ Aston Villa a gagné 2/5 à domicile",
+    "✔ H2H 2V-2N-1D pour Liverpool",
+    "✔ Liverpool 5e contre 6e",
+    "✘ absent(s) clé(s) chez Liverpool : Virgil van Dijk (titulaire régulier (14 titularisations / 17 matchs)), Bradley Barcola (titulaire régulier (11 titularisations / 17 matchs) ; 1 buts + 5 passes déc.), Cody Gakpo (titulaire régulier (9 titularisations / 17 matchs) ; 3 buts + 3 passes déc.)"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Aston Villa 0 défaite(s) sur 5 à domicile (VNVNN)",
+    "✔ Liverpool 2/5 victoires à l'extérieur",
+    "✔ H2H Liverpool 2 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✔ Liverpool 1 défaite(s) sur 5 à l'extérieur (NDNVV)",
+    "✔ Aston Villa 2/5 victoires à domicile",
+    "✔ H2H Aston Villa 1 victoire(s) sur 5",
+    "✘ 3 absents clés chez Liverpool"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Aston Villa 3/5, Liverpool 2/5)",
+    "✔ H2H 2 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Aston Villa à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Liverpool à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 2/5 matchs de Aston Villa à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Liverpool à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Aston Villa à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Liverpool à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 3/5 matchs de Aston Villa à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Liverpool à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Aston Villa à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Liverpool à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 3/5 matchs de Aston Villa à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Liverpool à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 2/5 matchs de Aston Villa à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Liverpool à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2026-12-30 20:15 · Premier League · Aston Villa – Liverpool (fixture SportMonks 19722033)\n  Aston Villa à domicile (5 derniers) : 2V-3N-0D, buts 8-5 (VNVNN)\n  Liverpool à l'extérieur (5 derniers) : 2V-2N-1D, buts 7-7 (NDNVV)\n  10 derniers toutes venues : Aston Villa 5V-5N-0D, buts 24-12 (VVVNVNNNNV) | Liverpool 5V-3N-2D, buts 15-9 (NVNDVNVVDV)\n  H2H 5 derniers (SportMonks head-to-head) : 1V Aston Villa / 2N / 2V Liverpool — 2026-05-15 Aston Villa vs Liverpool 4-2 (score dom de l'équipe qui reçoit) | 2025-11-01 Liverpool vs Aston Villa 0-2 (score ext de l'équipe qui reçoit) | 2025-02-19 Aston Villa vs Liverpool 2-2 (score dom de l'équipe qui reçoit) | 2024-11-09 Liverpool vs Aston Villa 0-2 (score ext de l'équipe qui reçoit) | 2024-05-13 Aston Villa vs Liverpool 3-3 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Aston Villa 6e (28 pts) | Liverpool 5e (30 pts)\n  Absents clés (SportMonks) : Virgil van Dijk (ext), Bradley Barcola (ext), Cody Gakpo (ext), João Gomes (dom)"
+}

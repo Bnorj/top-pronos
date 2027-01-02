@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-27",
-  "dateLabel": "Dimanche 27 décembre 2026",
-  "generatedAt": "2026-12-27T10:17+01:00",
+  "date": "2027-01-02",
+  "dateLabel": "Samedi 2 janvier 2027",
+  "generatedAt": "2027-01-02T11:36+01:00",
   "oddsSource": "betPawa Cameroun",
-  "verificationNote": "Chaque partie de chaque jambe combo vérifiée : forme dom/ext (5 derniers), H2H, classement, absents clés (SportMonks) — voir data/analysis/.",
+  "verificationNote": "Chaque partie vérifiée avec SportMonks ou football-stats : forme récente, domicile/extérieur, H2H, classement, absents.",
   "mode": "combos",
   "responsibleGambling": {
     "title": "Jeu responsable — 18 ans et plus",
@@ -11,53 +11,80 @@
     "help": "Besoin d'aide ? Joueurs Info Service, 09 74 75 13 13 (appel non surtaxé)."
   },
   "combo_toptip": {
+    "id": "toptip",
+    "title": "Top Tip combo du jour",
     "legs": [
       {
-        "league": "Serie B",
-        "country": "Italie",
-        "countryCode": "IT",
-        "date": "2026-12-27",
-        "time": "15:00",
-        "home": "Mantova 1911",
-        "away": "Calcio Padova",
-        "kickoffIso": "2026-12-27T15:00:00+01:00",
-        "match": "Mantova 1911 – Calcio Padova",
-        "pick": "1X & +1,5",
-        "odds": 1.36,
+        "league": "Segunda División",
+        "country": "Espagne",
+        "countryCode": "ES",
+        "date": "2027-01-02",
+        "time": "14:00",
+        "home": "Eibar",
+        "away": "Real Sociedad II",
+        "kickoffIso": "2027-01-02T14:00+01:00",
+        "match": "Eibar – Real Sociedad II",
+        "pick": "1X & -4,5",
+        "odds": 1.42,
+        "fsUrl": "https://football-stats.co.uk/match/eibar-real-sociedad-ii-2027-01-02/",
+        "betpawaId": "38696271",
+        "market": "1X&U4.5",
         "verification": {
           "verdict": "KEEP",
           "parts": {
             "1X": true,
-            "O1.5": true
+            "U4.5": true
           }
-        },
-        "market": "1X&O1.5"
+        }
       },
       {
-        "league": "Serie B",
-        "country": "Italie",
-        "countryCode": "IT",
-        "date": "2026-12-27",
-        "time": "15:00",
-        "home": "US Catanzaro",
-        "away": "Empoli FC",
-        "kickoffIso": "2026-12-27T15:00:00+01:00",
-        "match": "US Catanzaro – Empoli FC",
-        "pick": "1X & +1,5",
-        "odds": 1.52,
+        "league": "Premier League",
+        "country": "Angleterre",
+        "countryCode": "GB",
+        "date": "2027-01-02",
+        "time": "16:00",
+        "home": "Arsenal",
+        "away": "Ipswich",
+        "kickoffIso": "2027-01-02T16:00+01:00",
+        "match": "Arsenal – Ipswich",
+        "pick": "1 & +1,5",
+        "odds": 1.28,
+        "fsUrl": "https://football-stats.co.uk/match/arsenal-ipswich-2027-01-02/",
+        "betpawaId": "40047303",
+        "market": "1&O1.5",
         "verification": {
           "verdict": "KEEP",
           "parts": {
-            "1X": true,
+            "1": true,
             "O1.5": true
           }
-        },
-        "market": "1X&O1.5"
+        }
+      },
+      {
+        "league": "LaLiga",
+        "country": "Espagne",
+        "countryCode": "ES",
+        "date": "2027-01-02",
+        "time": "21:00",
+        "home": "Espanyol",
+        "away": "FC Barcelone",
+        "kickoffIso": "2027-01-02T21:00+01:00",
+        "match": "Espanyol – FC Barcelone",
+        "pick": "2 & +1,5",
+        "odds": 1.24,
+        "fsUrl": "https://football-stats.co.uk/match/espanyol-barcelona-2027-01-02/",
+        "betpawaId": "38696267",
+        "market": "2&O1.5",
+        "verification": {
+          "verdict": "KEEP",
+          "parts": {
+            "2": true,
+            "O1.5": true
+          }
+        }
       }
     ],
-    "total": 2.07,
-    "title": "Top Tip combo du jour",
-    "id": "toptip",
+    "total": 2.25,
     "kind": "toptip"
   },
   "combos": []

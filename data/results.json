@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:43:20+01:00",
+  "updatedAt": "2027-01-02T11:39:18+01:00",
   "timezone": "Europe/Paris",
   "sourceNote": "Scores relevés sur des pages publiques (BBC Sport et ESPN), sans clé API. Aucun score n'a été inventé. Si un résultat est introuvable, contradictoire, ou si une donnée manque (par exemple un buteur sans liste de buteurs), le pronostic est indiqué « non vérifié ».",
   "responsibleGambling": {
@@ -22048,15 +22048,154 @@
           ]
         }
       ]
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "dateLabel": "Samedi 2 janvier 2027",
+      "matches": {
+        "eibar-real-sociedad-ii": {
+          "home": "Eibar",
+          "away": "Real Sociedad II",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "ESPN",
+          "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=20270102",
+          "note": null
+        },
+        "arsenal-ipswich": {
+          "home": "Arsenal",
+          "away": "Ipswich",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2027-01-02",
+          "note": null
+        },
+        "espanyol-fc-barcelone": {
+          "home": "Espanyol",
+          "away": "FC Barcelone",
+          "status": "NS",
+          "score": null,
+          "htScore": null,
+          "scorers": [],
+          "scorerNote": null,
+          "source": "BBC Sport",
+          "sourceUrl": "https://www.bbc.com/sport/football/scores-fixtures/2027-01-02",
+          "note": null
+        }
+      },
+      "topTip": {
+        "title": "Top Tip IA du jour",
+        "totalOdds": null,
+        "confidence": null,
+        "status": "pending",
+        "won": 0,
+        "lost": 0,
+        "pending": 0,
+        "unverified": 0,
+        "legs": []
+      },
+      "tickets": [],
+      "combos": [
+        {
+          "id": "toptip",
+          "kind": "toptip",
+          "title": "Top Tip combo du jour",
+          "risky": false,
+          "totalOdds": 2.25,
+          "status": "pending",
+          "won": 0,
+          "lost": 0,
+          "pending": 3,
+          "unverified": 0,
+          "legs": [
+            {
+              "matchId": null,
+              "home": "Eibar",
+              "away": "Real Sociedad II",
+              "league": "Segunda División",
+              "country": "Espagne",
+              "date": "2027-01-02",
+              "time": "14:00",
+              "pick": "1X & -4,5",
+              "market": "1X&U4.5",
+              "odds": 1.42,
+              "status": "pending",
+              "parts": {
+                "1X": "pending",
+                "U4.5": "pending"
+              },
+              "note": "1X : pending ; U4.5 : pending",
+              "score": {
+                "home": 0,
+                "away": 0
+              },
+              "scoreText": "0–0",
+              "matchStatus": "NS",
+              "source": "ESPN"
+            },
+            {
+              "matchId": null,
+              "home": "Arsenal",
+              "away": "Ipswich",
+              "league": "Premier League",
+              "country": "Angleterre",
+              "date": "2027-01-02",
+              "time": "16:00",
+              "pick": "1 & +1,5",
+              "market": "1&O1.5",
+              "odds": 1.28,
+              "status": "pending",
+              "parts": {
+                "1": "pending",
+                "O1.5": "pending"
+              },
+              "note": "1 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            },
+            {
+              "matchId": null,
+              "home": "Espanyol",
+              "away": "FC Barcelone",
+              "league": "LaLiga",
+              "country": "Espagne",
+              "date": "2027-01-02",
+              "time": "21:00",
+              "pick": "2 & +1,5",
+              "market": "2&O1.5",
+              "odds": 1.24,
+              "status": "pending",
+              "parts": {
+                "2": "pending",
+                "O1.5": "pending"
+              },
+              "note": "2 : pending ; O1.5 : pending",
+              "score": null,
+              "scoreText": null,
+              "matchStatus": "NS",
+              "source": "BBC Sport"
+            }
+          ]
+        }
+      ]
     }
   },
   "summary": {
     "from": "2026-11-23",
-    "to": "2026-12-27",
+    "to": "2027-01-02",
     "topTipTickets": {
       "won": 6,
       "lost": 6,
-      "pending": 10,
+      "pending": 11,
       "unverified": 0,
       "settled": 12,
       "winRate": 50.0
@@ -22621,13 +22760,24 @@
         "topTipPendingLegs": 0,
         "topTipUnverifiedLegs": 0,
         "tickets": []
+      },
+      {
+        "date": "2027-01-02",
+        "dateLabel": "Samedi 2 janvier 2027",
+        "topTip": "pending",
+        "topTipOdds": null,
+        "topTipWonLegs": 0,
+        "topTipLostLegs": 0,
+        "topTipPendingLegs": 0,
+        "topTipUnverifiedLegs": 0,
+        "tickets": []
       }
     ],
     "combos": {
       "all": {
         "won": 4,
         "lost": 9,
-        "pending": 0,
+        "pending": 1,
         "unverified": 3,
         "settled": 13,
         "winRate": 30.8
@@ -22635,7 +22785,7 @@
       "toptip": {
         "won": 3,
         "lost": 5,
-        "pending": 0,
+        "pending": 1,
         "unverified": 2,
         "settled": 8,
         "winRate": 37.5
@@ -22659,7 +22809,7 @@
       "legs": {
         "won": 18,
         "lost": 12,
-        "pending": 0,
+        "pending": 3,
         "unverified": 10,
         "settled": 30,
         "winRate": 60.0
@@ -22834,6 +22984,19 @@
               "kind": "toptip",
               "status": "lost",
               "totalOdds": 2.07
+            }
+          ]
+        },
+        {
+          "date": "2027-01-02",
+          "dateLabel": "Samedi 2 janvier 2027",
+          "tickets": [
+            {
+              "id": "toptip",
+              "title": "Top Tip combo du jour",
+              "kind": "toptip",
+              "status": "pending",
+              "totalOdds": 2.25
             }
           ]
         }

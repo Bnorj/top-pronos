@@ -1,0 +1,320 @@
+{
+ "fixtureId": 19722703,
+ "date": "2026-12-30",
+ "time": "19:45",
+ "league": "Premiership",
+ "leagueId": 501,
+ "home": "Aberdeen",
+ "away": "Motherwell",
+ "homeId": 273,
+ "awayId": 309,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 1,
+  "D": 0,
+  "L": 4,
+  "GF": 3,
+  "GA": 10,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 1,
+  "bttsNo": 4,
+  "seq": "DDVDD",
+  "matches": [
+   "2026-12-20 dom vs Celtic 0-3",
+   "2026-12-05 dom vs Dundee United 1-2",
+   "2026-11-28 dom vs Dundee 2-0",
+   "2026-11-07 dom vs Hibernian 0-4",
+   "2026-10-28 dom vs Falkirk 0-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 4,
+  "L": 1,
+  "GF": 5,
+  "GA": 8,
+  "o15": 5,
+  "o25": 2,
+  "o35": 1,
+  "u25": 3,
+  "u35": 4,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NDNNN",
+  "matches": [
+   "2026-12-26 ext vs Celtic 1-1",
+   "2026-12-13 ext vs Hearts 0-3",
+   "2026-12-02 ext vs Falkirk 1-1",
+   "2026-11-07 ext vs Dundee United 1-1",
+   "2026-10-28 ext vs St. Johnstone 2-2"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 1,
+  "L": 6,
+  "GF": 13,
+  "GA": 21,
+  "o15": 8,
+  "o25": 7,
+  "o35": 5,
+  "u25": 3,
+  "u35": 5,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDNDDVDVDD",
+  "matches": [
+   "2026-12-26 ext vs St. Johnstone 3-2",
+   "2026-12-20 dom vs Celtic 0-3",
+   "2026-12-12 ext vs Falkirk 0-0",
+   "2026-12-05 dom vs Dundee United 1-2",
+   "2026-12-02 ext vs Hearts 1-4",
+   "2026-11-28 dom vs Dundee 2-0",
+   "2026-11-24 ext vs Rangers 2-3",
+   "2026-11-21 ext vs Kilmarnock 4-2",
+   "2026-11-07 dom vs Hibernian 0-4",
+   "2026-10-28 dom vs Falkirk 0-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 4,
+  "L": 3,
+  "GF": 12,
+  "GA": 11,
+  "o15": 8,
+  "o25": 4,
+  "o35": 1,
+  "u25": 6,
+  "u35": 9,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "NVDDNVDNVN",
+  "matches": [
+   "2026-12-26 ext vs Celtic 1-1",
+   "2026-12-19 dom vs Dundee 2-0",
+   "2026-12-13 ext vs Hearts 0-3",
+   "2026-12-05 dom vs Kilmarnock 0-1",
+   "2026-12-02 ext vs Falkirk 1-1",
+   "2026-11-28 dom vs Hibernian 3-0",
+   "2026-11-21 dom vs Rangers 1-2",
+   "2026-11-07 ext vs Dundee United 1-1",
+   "2026-10-31 dom vs St. Mirren 1-0",
+   "2026-10-28 ext vs St. Johnstone 2-2"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 2,
+  "o15": 5,
+  "o25": 2,
+  "o35": 2,
+  "u25": 3,
+  "u35": 3,
+  "btts": 2,
+  "bttsNo": 3,
+  "matches": [
+   "2026-09-15 Motherwell vs Aberdeen 4-0 (score ext de l'équipe qui reçoit)",
+   "2026-02-15 Motherwell vs Aberdeen 0-2 (score ext de l'équipe qui reçoit)",
+   "2025-11-09 Aberdeen vs Motherwell 1-1 (score dom de l'équipe qui reçoit)",
+   "2025-09-27 Motherwell vs Aberdeen 0-2 (score ext de l'équipe qui reçoit)",
+   "2025-03-29 Aberdeen vs Motherwell 4-1 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "309": {
+   "position": 7,
+   "points": 21,
+   "played": 20,
+   "home": {
+    "P": 10,
+    "W": 4,
+    "D": 1,
+    "L": 5,
+    "GF": 10,
+    "GA": 11
+   },
+   "away": {
+    "P": 10,
+    "W": 1,
+    "D": 5,
+    "L": 4,
+    "GF": 13,
+    "GA": 18
+   },
+   "nTeams": 12
+  },
+  "273": {
+   "position": 9,
+   "points": 21,
+   "played": 20,
+   "home": {
+    "P": 10,
+    "W": 3,
+    "D": 1,
+    "L": 6,
+    "GF": 8,
+    "GA": 14
+   },
+   "away": {
+    "P": 10,
+    "W": 3,
+    "D": 2,
+    "L": 5,
+    "GF": 17,
+    "GA": 20
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 7522,
+   "name": "Connor Ronan",
+   "teamId": 273,
+   "category": "injury",
+   "reason": "Inner Ligament Injury",
+   "since": "2026-11-07",
+   "until": null,
+   "lineups": 8,
+   "goals": 2,
+   "assists": 2,
+   "minutes": 596,
+   "key": true,
+   "keyReason": "2 buts + 2 passes déc."
+  }
+ ],
+ "congestion": {
+  "Aberdeen": {
+   "prev": "2026-12-26",
+   "next": "2027-01-03",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Motherwell": {
+   "prev": "2026-12-26",
+   "next": "2027-01-02",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Aberdeen seulement 1/5 victoires à domicile (DDVDD)",
+    "✔ Motherwell 0/5 victoires à l'extérieur",
+    "✔ H2H 2V-1N-2D pour Aberdeen",
+    "✘ Aberdeen 9e, moins bien classé que Motherwell (7e)",
+    "✘ absent(s) clé(s) chez Aberdeen : Connor Ronan (2 buts + 2 passes déc.)"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Motherwell seulement 0/5 victoires à l'extérieur (NDNNN)",
+    "✔ Aberdeen 1/5 victoires à domicile",
+    "✔ H2H 2V-1N-2D pour Motherwell",
+    "✔ Motherwell 7e contre 9e",
+    "✔ aucun absent clé chez Motherwell"
+   ]
+  },
+  "1X": {
+   "ok": false,
+   "reasons": [
+    "✘ Aberdeen 4 défaites sur 5 à domicile (DDVDD)",
+    "✔ Motherwell 0/5 victoires à l'extérieur",
+    "✔ H2H Motherwell 2 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": true,
+   "reasons": [
+    "✔ Motherwell 1 défaite(s) sur 5 à l'extérieur (NDNNN)",
+    "✔ Aberdeen 1/5 victoires à domicile",
+    "✔ H2H Aberdeen 2 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Aberdeen 0/5, Motherwell 4/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": true,
+   "reasons": [
+    "✔ +1,5 buts : 4/5 matchs de Aberdeen à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Motherwell à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Aberdeen à domicile",
+    "✘ +2,5 buts : seulement 2/5 matchs de Motherwell à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Aberdeen à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Motherwell à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Aberdeen à domicile",
+    "✘ -2,5 buts : seulement 3/5 matchs de Motherwell à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "U3.5": {
+   "ok": true,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Aberdeen à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Motherwell à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 1/5 matchs de Aberdeen à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Motherwell à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✔ les 2 ne marquent pas : 4/5 matchs de Aberdeen à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Motherwell à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2026-12-30 19:45 · Premiership · Aberdeen – Motherwell (fixture SportMonks 19722703)\n  Aberdeen à domicile (5 derniers) : 1V-0N-4D, buts 3-10 (DDVDD)\n  Motherwell à l'extérieur (5 derniers) : 0V-4N-1D, buts 5-8 (NDNNN)\n  10 derniers toutes venues : Aberdeen 3V-1N-6D, buts 13-21 (VDNDDVDVDD) | Motherwell 3V-4N-3D, buts 12-11 (NVDDNVDNVN)\n  H2H 5 derniers (SportMonks head-to-head) : 2V Aberdeen / 1N / 2V Motherwell — 2026-09-15 Motherwell vs Aberdeen 4-0 (score ext de l'équipe qui reçoit) | 2026-02-15 Motherwell vs Aberdeen 0-2 (score ext de l'équipe qui reçoit) | 2025-11-09 Aberdeen vs Motherwell 1-1 (score dom de l'équipe qui reçoit) | 2025-09-27 Motherwell vs Aberdeen 0-2 (score ext de l'équipe qui reçoit) | 2025-03-29 Aberdeen vs Motherwell 4-1 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Aberdeen 9e (21 pts) | Motherwell 7e (21 pts)\n  Absents clés (SportMonks) : Connor Ronan (dom)"
+}

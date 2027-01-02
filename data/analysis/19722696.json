@@ -1,0 +1,320 @@
+{
+ "fixtureId": 19722696,
+ "date": "2027-01-02",
+ "time": "15:00",
+ "league": "Premiership",
+ "leagueId": 501,
+ "home": "Falkirk",
+ "away": "Hibernian",
+ "homeId": 770,
+ "awayId": 66,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 2,
+  "D": 2,
+  "L": 1,
+  "GF": 5,
+  "GA": 3,
+  "o15": 3,
+  "o25": 1,
+  "o35": 0,
+  "u25": 4,
+  "u35": 5,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DNNVV",
+  "matches": [
+   "2026-12-26 dom vs Dundee United 0-1",
+   "2026-12-12 dom vs Aberdeen 0-0",
+   "2026-12-02 dom vs Motherwell 1-1",
+   "2026-11-21 dom vs St. Johnstone 2-1",
+   "2026-11-01 dom vs Celtic 2-0"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 2,
+  "D": 1,
+  "L": 2,
+  "GF": 7,
+  "GA": 6,
+  "o15": 4,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "DVDVN",
+  "matches": [
+   "2026-12-27 ext vs Hearts 0-1",
+   "2026-12-02 ext vs Kilmarnock 2-1",
+   "2026-11-28 ext vs Motherwell 0-3",
+   "2026-11-07 ext vs Aberdeen 4-0",
+   "2026-10-28 ext vs St. Mirren 1-1"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 3,
+  "L": 4,
+  "GF": 14,
+  "GA": 12,
+  "o15": 7,
+  "o25": 5,
+  "o35": 2,
+  "u25": 5,
+  "u35": 8,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "DDNNDNDVVV",
+  "matches": [
+   "2026-12-30 ext vs Kilmarnock 1-2",
+   "2026-12-26 dom vs Dundee United 0-1",
+   "2026-12-19 ext vs St. Mirren 2-2",
+   "2026-12-12 dom vs Aberdeen 0-0",
+   "2026-12-05 ext vs Dundee 0-1",
+   "2026-12-02 dom vs Motherwell 1-1",
+   "2026-11-28 ext vs Rangers 1-2",
+   "2026-11-21 dom vs St. Johnstone 2-1",
+   "2026-11-08 ext vs Hearts 5-2",
+   "2026-11-01 dom vs Celtic 2-0"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 4,
+  "D": 2,
+  "L": 4,
+  "GF": 13,
+  "GA": 15,
+  "o15": 8,
+  "o25": 7,
+  "o35": 3,
+  "u25": 3,
+  "u35": 7,
+  "btts": 5,
+  "bttsNo": 5,
+  "seq": "VDNDVDVDVN",
+  "matches": [
+   "2026-12-30 dom vs St. Mirren 1-0",
+   "2026-12-27 ext vs Hearts 0-1",
+   "2026-12-19 dom vs St. Johnstone 2-2",
+   "2026-12-07 dom vs Rangers 1-2",
+   "2026-12-02 ext vs Kilmarnock 2-1",
+   "2026-11-28 ext vs Motherwell 0-3",
+   "2026-11-24 dom vs Dundee 2-1",
+   "2026-11-21 dom vs Dundee United 0-4",
+   "2026-11-07 ext vs Aberdeen 4-0",
+   "2026-10-28 ext vs St. Mirren 1-1"
+  ]
+ },
+ "h2h": {
+  "n": 5,
+  "homeW": 2,
+  "D": 1,
+  "awayW": 2,
+  "o15": 5,
+  "o25": 5,
+  "o35": 3,
+  "u25": 0,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "matches": [
+   "2026-10-17 Hibernian vs Falkirk 2-1 (score ext de l'équipe qui reçoit)",
+   "2026-05-09 Falkirk vs Hibernian 1-3 (score dom de l'équipe qui reçoit)",
+   "2026-01-24 Falkirk vs Hibernian 4-1 (score dom de l'équipe qui reçoit)",
+   "2025-12-06 Hibernian vs Falkirk 0-3 (score ext de l'équipe qui reçoit)",
+   "2025-09-23 Falkirk vs Hibernian 2-2 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "770": {
+   "position": 5,
+   "points": 27,
+   "played": 21,
+   "home": {
+    "P": 10,
+    "W": 4,
+    "D": 2,
+    "L": 4,
+    "GF": 12,
+    "GA": 10
+   },
+   "away": {
+    "P": 11,
+    "W": 3,
+    "D": 4,
+    "L": 4,
+    "GF": 15,
+    "GA": 14
+   },
+   "nTeams": 12
+  },
+  "66": {
+   "position": 10,
+   "points": 21,
+   "played": 20,
+   "home": {
+    "P": 11,
+    "W": 2,
+    "D": 2,
+    "L": 7,
+    "GF": 11,
+    "GA": 20
+   },
+   "away": {
+    "P": 9,
+    "W": 4,
+    "D": 1,
+    "L": 4,
+    "GF": 12,
+    "GA": 11
+   },
+   "nTeams": 12
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 1452162,
+   "name": "Rocky Bushiri",
+   "teamId": 66,
+   "category": "injury",
+   "reason": "Achilles tendon problems",
+   "since": "2026-05-20",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Falkirk": {
+   "prev": "2026-12-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Hibernian": {
+   "prev": "2026-12-30",
+   "next": null,
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Falkirk seulement 2/5 victoires à domicile (DNNVV)",
+    "✘ Hibernian a gagné 2/5 à l'extérieur",
+    "✔ H2H 2V-1N-2D pour Falkirk",
+    "✔ Falkirk 5e contre 10e",
+    "✔ aucun absent clé chez Falkirk"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Hibernian seulement 2/5 victoires à l'extérieur (DVDVN)",
+    "✘ Falkirk a gagné 2/5 à domicile",
+    "✔ H2H 2V-1N-2D pour Hibernian",
+    "✘ Hibernian 10e, moins bien classé que Falkirk (5e)",
+    "✔ aucun absent clé chez Hibernian"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Falkirk 1 défaite(s) sur 5 à domicile (DNNVV)",
+    "✔ Hibernian 2/5 victoires à l'extérieur",
+    "✔ H2H Hibernian 2 victoire(s) sur 5"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Hibernian 2 défaites sur 5 à l'extérieur (DVDVN)",
+    "✔ Falkirk 2/5 victoires à domicile",
+    "✔ H2H Falkirk 2 victoire(s) sur 5"
+   ]
+  },
+  "12": {
+   "ok": false,
+   "reasons": [
+    "✘ trop de nuls (Falkirk 2/5, Hibernian 1/5)",
+    "✔ H2H 1 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Falkirk à domicile",
+    "✔ +1,5 buts : 4/5 matchs de Hibernian à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 1/5 matchs de Falkirk à domicile",
+    "✘ +2,5 buts : seulement 3/5 matchs de Hibernian à l'extérieur",
+    "✔ H2H 5/5"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 0/5 matchs de Falkirk à domicile",
+    "✘ +3,5 buts : seulement 1/5 matchs de Hibernian à l'extérieur",
+    "✔ H2H 3/5"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -2,5 buts : 4/5 matchs de Falkirk à domicile",
+    "✘ -2,5 buts : seulement 2/5 matchs de Hibernian à l'extérieur",
+    "✘ H2H seulement 0/5"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 5/5 matchs de Falkirk à domicile",
+    "✔ -3,5 buts : 4/5 matchs de Hibernian à l'extérieur",
+    "✘ H2H seulement 2/5"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Falkirk à domicile",
+    "✘ les 2 marquent : seulement 2/5 matchs de Hibernian à l'extérieur",
+    "✔ H2H 4/5"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Falkirk à domicile",
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Hibernian à l'extérieur",
+    "✘ H2H seulement 1/5"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2027-01-02 15:00 · Premiership · Falkirk – Hibernian (fixture SportMonks 19722696)\n  Falkirk à domicile (5 derniers) : 2V-2N-1D, buts 5-3 (DNNVV)\n  Hibernian à l'extérieur (5 derniers) : 2V-1N-2D, buts 7-6 (DVDVN)\n  10 derniers toutes venues : Falkirk 3V-3N-4D, buts 14-12 (DDNNDNDVVV) | Hibernian 4V-2N-4D, buts 13-15 (VDNDVDVDVN)\n  H2H 5 derniers (SportMonks head-to-head) : 2V Falkirk / 1N / 2V Hibernian — 2026-10-17 Hibernian vs Falkirk 2-1 (score ext de l'équipe qui reçoit) | 2026-05-09 Falkirk vs Hibernian 1-3 (score dom de l'équipe qui reçoit) | 2026-01-24 Falkirk vs Hibernian 4-1 (score dom de l'équipe qui reçoit) | 2025-12-06 Hibernian vs Falkirk 0-3 (score ext de l'équipe qui reçoit) | 2025-09-23 Falkirk vs Hibernian 2-2 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Falkirk 5e (27 pts) | Hibernian 10e (21 pts)\n  Absents clés (SportMonks) : aucun"
+}

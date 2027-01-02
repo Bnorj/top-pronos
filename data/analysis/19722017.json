@@ -1,0 +1,377 @@
+{
+ "fixtureId": 19722017,
+ "date": "2027-01-02",
+ "time": "15:00",
+ "league": "Premier League",
+ "leagueId": 8,
+ "home": "Liverpool",
+ "away": "Coventry City",
+ "homeId": 8,
+ "awayId": 117,
+ "homeHomeForm": {
+  "n": 5,
+  "W": 3,
+  "D": 1,
+  "L": 1,
+  "GF": 8,
+  "GA": 3,
+  "o15": 3,
+  "o25": 3,
+  "o35": 1,
+  "u25": 2,
+  "u35": 4,
+  "btts": 2,
+  "bttsNo": 3,
+  "seq": "VNVVD",
+  "matches": [
+   "2026-12-19 dom vs Tottenham Hotspur 2-1",
+   "2026-12-12 dom vs Leeds United 0-0",
+   "2026-12-02 dom vs Sunderland 2-1",
+   "2026-11-22 dom vs Manchester United 4-0",
+   "2026-11-01 dom vs Arsenal 0-1"
+  ]
+ },
+ "awayAwayForm": {
+  "n": 5,
+  "W": 0,
+  "D": 1,
+  "L": 4,
+  "GF": 4,
+  "GA": 13,
+  "o15": 5,
+  "o25": 4,
+  "o35": 3,
+  "u25": 1,
+  "u35": 2,
+  "btts": 4,
+  "bttsNo": 1,
+  "seq": "NDDDD",
+  "matches": [
+   "2026-12-19 ext vs AFC Bournemouth 1-1",
+   "2026-12-05 ext vs Manchester United 1-3",
+   "2026-11-28 ext vs Leeds United 0-3",
+   "2026-11-06 ext vs Everton 1-3",
+   "2026-10-19 ext vs Tottenham Hotspur 1-3"
+  ]
+ },
+ "homeLast10": {
+  "n": 10,
+  "W": 5,
+  "D": 3,
+  "L": 2,
+  "GF": 18,
+  "GA": 11,
+  "o15": 8,
+  "o25": 6,
+  "o35": 3,
+  "u25": 4,
+  "u35": 7,
+  "btts": 6,
+  "bttsNo": 4,
+  "seq": "VNVNDVNVVD",
+  "matches": [
+   "2026-12-30 ext vs Aston Villa 5-2",
+   "2026-12-26 ext vs Hull City 1-1",
+   "2026-12-19 dom vs Tottenham Hotspur 2-1",
+   "2026-12-12 dom vs Leeds United 0-0",
+   "2026-12-05 ext vs Chelsea 0-3",
+   "2026-12-02 dom vs Sunderland 2-1",
+   "2026-11-29 ext vs Everton 1-1",
+   "2026-11-22 dom vs Manchester United 4-0",
+   "2026-11-08 ext vs Crystal Palace 3-1",
+   "2026-11-01 dom vs Arsenal 0-1"
+  ]
+ },
+ "awayLast10": {
+  "n": 10,
+  "W": 3,
+  "D": 1,
+  "L": 6,
+  "GF": 13,
+  "GA": 25,
+  "o15": 10,
+  "o25": 8,
+  "o35": 7,
+  "u25": 2,
+  "u35": 3,
+  "btts": 7,
+  "bttsNo": 3,
+  "seq": "DDNDDVDVDV",
+  "matches": [
+   "2026-12-30 dom vs Brentford 1-3",
+   "2026-12-27 dom vs Chelsea 1-3",
+   "2026-12-19 ext vs AFC Bournemouth 1-1",
+   "2026-12-13 dom vs Aston Villa 0-6",
+   "2026-12-05 ext vs Manchester United 1-3",
+   "2026-12-01 dom vs Ipswich Town 2-0",
+   "2026-11-28 ext vs Leeds United 0-3",
+   "2026-11-21 dom vs Crystal Palace 3-2",
+   "2026-11-06 ext vs Everton 1-3",
+   "2026-10-31 dom vs Sunderland 3-1"
+  ]
+ },
+ "h2h": {
+  "n": 2,
+  "homeW": 2,
+  "D": 0,
+  "awayW": 0,
+  "o15": 2,
+  "o25": 1,
+  "o35": 1,
+  "u25": 1,
+  "u35": 1,
+  "btts": 1,
+  "bttsNo": 1,
+  "matches": [
+   "2001-04-28 Coventry City vs Liverpool 2-0 (score ext de l'équipe qui reçoit)",
+   "2000-11-12 Liverpool vs Coventry City 4-1 (score dom de l'équipe qui reçoit)"
+  ],
+  "source": "SportMonks head-to-head"
+ },
+ "standings": {
+  "8": {
+   "position": 5,
+   "points": 33,
+   "played": 18,
+   "home": {
+    "P": 9,
+    "W": 4,
+    "D": 3,
+    "L": 2,
+    "GF": 12,
+    "GA": 8
+   },
+   "away": {
+    "P": 9,
+    "W": 5,
+    "D": 3,
+    "L": 1,
+    "GF": 17,
+    "GA": 11
+   },
+   "nTeams": 20
+  },
+  "117": {
+   "position": 17,
+   "points": 16,
+   "played": 18,
+   "home": {
+    "P": 10,
+    "W": 4,
+    "D": 0,
+    "L": 6,
+    "GF": 14,
+    "GA": 23
+   },
+   "away": {
+    "P": 8,
+    "W": 1,
+    "D": 1,
+    "L": 6,
+    "GF": 5,
+    "GA": 17
+   },
+   "nTeams": 20
+  }
+ },
+ "absentees": [
+  {
+   "playerId": 37316835,
+   "name": "Conor Bradley",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-01-09",
+   "until": "2027-01-30",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 9606060,
+   "name": "Vitezslav Jaros",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Knee Surgery",
+   "since": "2026-02-20",
+   "until": null,
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 37288979,
+   "name": "Hugo Ekitiké",
+   "teamId": 8,
+   "category": "injury",
+   "reason": "Achilles tendon rupture",
+   "since": "2026-04-15",
+   "until": "2027-02-28",
+   "lineups": null,
+   "goals": null,
+   "assists": null,
+   "minutes": null,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 26506,
+   "name": "Taiwo Awoniyi",
+   "teamId": 117,
+   "category": "injury",
+   "reason": "Ankle Injury",
+   "since": "2026-11-21",
+   "until": "2027-01-04",
+   "lineups": 6,
+   "goals": 2,
+   "assists": null,
+   "minutes": 491,
+   "key": false,
+   "keyReason": ""
+  },
+  {
+   "playerId": 537108,
+   "name": "Frank Onyeka",
+   "teamId": 117,
+   "category": "suspended",
+   "reason": "Indirect Card Suspension",
+   "since": "2026-12-31",
+   "until": "2027-01-03",
+   "lineups": 6,
+   "goals": null,
+   "assists": null,
+   "minutes": 587,
+   "key": false,
+   "keyReason": ""
+  }
+ ],
+ "congestion": {
+  "Liverpool": {
+   "prev": "2026-12-30",
+   "next": "2027-01-05",
+   "source": "SportMonks (ligues de l'abonnement)"
+  },
+  "Coventry City": {
+   "prev": "2026-12-30",
+   "next": "2027-01-06",
+   "source": "SportMonks (ligues de l'abonnement)"
+  }
+ },
+ "sources": [
+  "SportMonks API v3 (forme dom/ext, H2H, classement, absents, calendrier)"
+ ],
+ "markets": {
+  "1": {
+   "ok": false,
+   "reasons": [
+    "✘ Liverpool seulement 3/5 victoires à domicile (VNVVD)",
+    "✔ Coventry City 0/5 victoires à l'extérieur",
+    "✔ H2H 2V-0N-0D pour Liverpool",
+    "✔ Liverpool 5e contre 17e",
+    "✔ aucun absent clé chez Liverpool"
+   ]
+  },
+  "2": {
+   "ok": false,
+   "reasons": [
+    "✘ Coventry City seulement 0/5 victoires à l'extérieur (NDDDD)",
+    "✘ Liverpool a gagné 3/5 à domicile",
+    "✘ H2H négatif pour Coventry City (0V-0N-2D)",
+    "✘ Coventry City 17e, moins bien classé que Liverpool (5e)",
+    "✔ aucun absent clé chez Coventry City"
+   ]
+  },
+  "1X": {
+   "ok": true,
+   "reasons": [
+    "✔ Liverpool 1 défaite(s) sur 5 à domicile (VNVVD)",
+    "✔ Coventry City 0/5 victoires à l'extérieur",
+    "✔ H2H Coventry City 0 victoire(s) sur 2"
+   ]
+  },
+  "X2": {
+   "ok": false,
+   "reasons": [
+    "✘ Coventry City 4 défaites sur 5 à l'extérieur (NDDDD)",
+    "✘ Liverpool 3/5 victoires à domicile",
+    "✘ H2H Liverpool 2 victoires sur 2"
+   ]
+  },
+  "12": {
+   "ok": true,
+   "reasons": [
+    "✔ peu de nuls (Liverpool 1/5 dom, Coventry City 1/5 ext)",
+    "✔ H2H 0 nul(s)"
+   ]
+  },
+  "O1.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +1,5 buts : seulement 3/5 matchs de Liverpool à domicile",
+    "✔ +1,5 buts : 5/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "O2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +2,5 buts : seulement 3/5 matchs de Liverpool à domicile",
+    "✔ +2,5 buts : 4/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "O3.5": {
+   "ok": false,
+   "reasons": [
+    "✘ +3,5 buts : seulement 1/5 matchs de Liverpool à domicile",
+    "✘ +3,5 buts : seulement 3/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "U2.5": {
+   "ok": false,
+   "reasons": [
+    "✘ -2,5 buts : seulement 2/5 matchs de Liverpool à domicile",
+    "✘ -2,5 buts : seulement 1/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "U3.5": {
+   "ok": false,
+   "reasons": [
+    "✔ -3,5 buts : 4/5 matchs de Liverpool à domicile",
+    "✘ -3,5 buts : seulement 2/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTS": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 marquent : seulement 2/5 matchs de Liverpool à domicile",
+    "✔ les 2 marquent : 4/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "BTTSN": {
+   "ok": false,
+   "reasons": [
+    "✘ les 2 ne marquent pas : seulement 3/5 matchs de Liverpool à domicile",
+    "✘ les 2 ne marquent pas : seulement 1/5 matchs de Coventry City à l'extérieur",
+    "· H2H : 2 match(s) seulement, non décisif"
+   ]
+  },
+  "X": {
+   "ok": false,
+   "reasons": [
+    "Nul jamais retenu"
+   ]
+  }
+ },
+ "summary": "2027-01-02 15:00 · Premier League · Liverpool – Coventry City (fixture SportMonks 19722017)\n  Liverpool à domicile (5 derniers) : 3V-1N-1D, buts 8-3 (VNVVD)\n  Coventry City à l'extérieur (5 derniers) : 0V-1N-4D, buts 4-13 (NDDDD)\n  10 derniers toutes venues : Liverpool 5V-3N-2D, buts 18-11 (VNVNDVNVVD) | Coventry City 3V-1N-6D, buts 13-25 (DDNDDVDVDV)\n  H2H 2 derniers (SportMonks head-to-head) : 2V Liverpool / 0N / 0V Coventry City — 2001-04-28 Coventry City vs Liverpool 2-0 (score ext de l'équipe qui reçoit) | 2000-11-12 Liverpool vs Coventry City 4-1 (score dom de l'équipe qui reçoit)\n  Classement SportMonks : Liverpool 5e (33 pts) | Coventry City 17e (16 pts)\n  Absents clés (SportMonks) : aucun"
+}
