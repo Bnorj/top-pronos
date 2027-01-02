@@ -58,8 +58,8 @@ function legHtml(l, res) {
 
 function ticketHtml(t, date) {
   const res = resultFor(date, t);
-  const kicker = t.kind === "toptip" ? "★ Le plus solide du jour" : t.kind === "grosse" ? "Risqué · petite mise" : "Combo de 2 matchs";
-  const title = t.kind === "toptip" ? "Top Tip combo du jour" : t.kind === "grosse" ? "Grosse cote combo — RISQUÉ" : t.title;
+  const kicker = t.kind === "toptip" ? "★ Le plus solide du jour" : t.kind === "grosse" ? "Risqué · petite mise" : t.type === "wins" ? "Victoires sèches (1 ou 2)" : "Combo de 2 matchs";
+  const title = t.kind === "toptip" ? "Top Tip combo du jour" : t.kind === "grosse" ? (t.type === "wins" ? "Grosse cote victoires — RISQUÉ" : "Grosse cote combo — RISQUÉ") : t.title;
   const overall = res ? `<span class="tag ${esc(res.status)}">${STATUS_FR[res.status] || ""}</span>` : "";
   const legs = t.legs.map((l, i) => legHtml(l, res && res.legs && res.legs[i])).join("");
   const note = t.kind === "grosse" ? `<div class="stake-note">Ticket de ${t.legs.length} matchs : miser très peu (1 à 2 % de la bankroll).</div>` : "";
@@ -95,7 +95,7 @@ function renderCombos() {
   const gc = ts.filter((t) => t.kind === "grosse");
   let h = chipsHtml();
   h += tip.map((t) => ticketHtml(t, state.date)).join("");
-  if (combos.length) h += `<div class="section-title">Combos de 2 matchs</div>` + combos.map((t) => ticketHtml(t, state.date)).join("");
+  if (combos.length) h += `<div class="section-title">${combos.every((t) => t.type === "wins") ? "Victoires" : combos.some((t) => t.type === "wins") ? "Combos et victoires" : "Combos de 2 matchs"}</div>` + combos.map((t) => ticketHtml(t, state.date)).join("");
   if (gc.length) h += `<div class="section-title">Grosse cote</div>` + gc.map((t) => ticketHtml(t, state.date)).join("");
   return h + (d.verificationNote ? `<p class="muted" style="font-size:.72rem;margin:6px 2px">${esc(d.verificationNote)}</p>` : "") + rgHtml();
 }
